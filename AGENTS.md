@@ -1,0 +1,324 @@
+# AGENTS.md
+
+Guía para agentes que trabajan en este repositorio. Léela completa antes de tocar código.
+Si una decisión de aquí cambia, actualiza este archivo en el mismo cambio.
+
+> Estado: diseño funcional en curso. Las secciones marcadas **(propuesta)** son valores por defecto
+> razonables que aún pueden cambiar; lo demás está decidido.
+
+---
+
+## 1. Qué es el proyecto
+
+App web (mobile-first, instalable como PWA) para aprender japonés. Mezcla dos ideas:
+
+- **De Busuu:** lecciones estructuradas de gramática, lecturas y audios.
+- **De Duolingo:** un camino claro, sesiones cortas y rápidas, racha y flashcards divertidas.
+
+**Meta del usuario:** llegar lo más rápido posible a tener suficiente vocabulario y estructuras
+para entender episodios sencillos de anime shōnen (referencia: My Hero Academia, Jujutsu Kaisen).
+
+**Público inicial:** gente que ya lee hiragana y katakana.
+**Alcance inicial:** estructuras de N5 y N4.
+**A futuro:** más idiomas que se estudian (ruso, alemán) y más idiomas de interfaz (inglés).
+La arquitectura tiene que soportarlo desde el día uno (ver §6 y §7).
+
+---
+
+## 2. Principios pedagógicos (decididos)
+
+1. **El vocabulario y los kanji son el centro.** Toda la gramática se practica con vocabulario
+   útil para el objetivo (anime shōnen).
+2. **Secuencia gramatical guiada por Minna no Nihongo.** Las lecciones 1–25 de MnN ≈ N5 y las
+   26–50 ≈ N4, y se usan como guía del orden. **No** se copian sus personajes, escenarios ni
+   textos: la app tiene **personajes, mundo y vocabulario propios, en clave shōnen**.
+3. **La forma casual es la base y la formal es complemento.** Cada estructura se enseña primero
+   en forma casual (食べる, 食べない, 食べた…) y luego en su equivalente formal (食べます…).
+   Se incluyen cápsulas de "japonés de anime" para *reconocer* (俺, お前, 〜ぞ, 〜ぜ, てめえ…),
+   no para producir.
+4. **Kanji desde el principio, con furigana adaptativo.** El texto siempre va en kanji. El furigana
+   solo aparece sobre las palabras que el usuario todavía no domina, y desaparece conforme las
+   aprende (ver §5.3).
+5. **El kanji se enseña a través del vocabulario.** No hay listas sueltas de lecturas on/kun. Cada
+   palabra de vocabulario tiene una **mini-ficha de kanji** (significado, lecturas relevantes y
+   partes/mnemotecnia) que se abre al tocar el kanji. No es una tarjeta obligatoria.
+6. **i+1 estricto en los ejemplos.** Las oraciones de ejemplo y los ejercicios solo usan vocabulario
+   y gramática ya vistos, más lo nuevo de la lección en curso. Esto se valida automáticamente en el
+   build del contenido (§8.2).
+7. **El corpus decide las prioridades.** El vocabulario se ordena según su frecuencia en los
+   diálogos de referencia (§8.1). El corpus solo se usa por dentro: **no** hay un medidor de
+   cobertura en la interfaz.
+
+---
+
+## 3. Experiencia de usuario
+
+### 3.1 Estética
+- **Pantallas de navegación y selección** (inicio, camino, menús, selección de lección, fin de
+  sesión): con identidad juguetona, **estilo manga**.
+- **Ejercicios y flashcards:** **limpios** y sin distracciones.
+- La sensación general tiene que ser de **velocidad**: sin pantallas de carga entre ejercicios,
+  interacciones de un toque y respuesta instantánea a cada intento.
+- **Referencia visual:** `docs/design/README.md` (tokens y reglas) y `docs/design/mockups/`.
+
+### 3.2 Pantalla principal
+- **Camino (roadmap) dividido en arcos/unidades.** A diferencia de Duolingo, cada nodo muestra
+  **claramente qué se va a aprender**: título del concepto gramatical, palabras nuevas (con vista
+  previa) y si es un nodo de repaso.
+- **Repasos pendientes** de flashcards, accesibles desde arriba.
+- **Racha** diaria.
+- Sin medidor de cobertura de anime y sin sistema de "vidas" (no se castiga equivocarse).
+
+### 3.3 Estructura de una lección (5–8 min)
+1. **Historia:** diálogo corto de los personajes, con audio. Sirve de presentación de las palabras y la estructura nuevas.
+2. **Gramática:** explicación breve de la estructura (casual primero, formal después).
+3. **Práctica:** ejercicios rápidos.
+4. **Lectura:** mini-texto que solo usa lo visto.
+
+Al terminar, las palabras nuevas entran al mazo de flashcards.
+
+### 3.4 Tipos de ejercicio (MVP, propuesta)
+- Elegir el significado (ja → es)
+- Elegir la lectura de una palabra en kanji
+- Escuchar y elegir (audio → significado u oración)
+- Completar la partícula o la conjugación
+- Armar la oración con bloques (es → ja)
+- Emparejar (palabra ↔ significado)
+
+### 3.5 Flashcards
+- El algoritmo de repaso es **FSRS** (propuesta: librería `ts-fsrs`).
+- Solo contienen lo que el usuario ya vio en lecciones.
+- Cada tarjeta de vocabulario incluye **1–2 oraciones de ejemplo construidas solo con lo ya
+  estudiado** y la mini-ficha de kanji.
+- Variantes de tarjeta (propuesta): reconocimiento (ja → es), lectura (kanji → kana) y
+  audio → significado. La producción (es → ja) queda para después del MVP.
+- Tienen que sentirse ágiles y divertidas: microanimaciones, combos por aciertos seguidos y sesiones cortas.
+
+---
+
+## 4. Stack (decidido salvo lo marcado)
+
+| Capa | Tecnología |
+|---|---|
+| Lenguaje | TypeScript en todo el stack de la app |
+| Monorepo | pnpm workspaces **(propuesta)** |
+| Frontend | React + Vite, PWA **(Vite propuesta)** |
+| Almacenamiento local | IndexedDB (propuesta: Dexie) |
+| API | Hono |
+| Base de datos | PostgreSQL + Drizzle ORM |
+| Auth | Better Auth, **username + password**; correo opcional más adelante |
+| Validación / tipos compartidos | Zod |
+| Tests | Vitest **(propuesta)** |
+| Herramientas de contenido | Python (tokenización japonesa, pipeline de TTS) **(propuesta)** |
+| TTS | Piper (familia), detrás de un adaptador por idioma (§9) |
+| Desarrollo | Docker Compose (api + postgres) |
+
+El backend tiene que ser **pequeño**. No hay que invertir en él más allá de lo descrito en §7.
+
+---
+
+## 5. Arquitectura del cliente
+
+### 5.1 Local-first
+- Todo funciona en el dispositivo y sin conexión: lecciones, ejercicios y flashcards.
+- El progreso se guarda en IndexedDB y se sincroniza con la API cuando hay red.
+- El contenido (lecciones, vocabulario, audio) son **archivos estáticos** generados en el build.
+  No pasan por la API.
+
+### 5.2 Historial de repasos como eventos
+- Cada repaso, lección completada o cambio relevante es un **evento inmutable** con un UUID
+  generado en el cliente (ej. `{id, cardId, rating, reviewedAt, deviceId}`).
+- El estado de cada tarjeta (FSRS) y la racha se **recalculan** a partir de los eventos.
+- Sincronizar = subir los eventos locales que faltan y bajar los ajenos desde un cursor. Como los
+  eventos solo se agregan, no hay conflictos, y la operación es idempotente por `id`.
+- Ventaja extra: si se cambia o reajusta el algoritmo de repaso, el historial se puede reprocesar.
+
+### 5.3 Ayudas de lectura adaptativas (generalización del furigana)
+El motor maneja el concepto genérico de **ayuda de lectura**: una ayuda visual sobre una palabra
+que se muestra mientras el usuario no la domina y se oculta cuando sí.
+
+- El motor decide *cuándo* mostrarla según el estado FSRS de la palabra (propuesta: se oculta
+  cuando la tarjeta supera un umbral de estabilidad configurable). El usuario puede tocar una
+  palabra para ver la ayuda temporalmente.
+- Cada idioma define *qué* es la ayuda:
+  - **ja:** furigana
+  - **ru:** marca de acento tónico (за́мок / замо́к)
+  - **de:** pista de género (der/die/das) por color o etiqueta
+
+Para que esto sea posible, el contenido guarda las oraciones **tokenizadas**: cada token tiene su
+superficie, su lectura y un `lemmaId` que apunta a la entrada de vocabulario (ver §8.2).
+
+---
+
+## 6. Multi-idioma: motor + paquetes de idioma
+
+Separación estricta:
+
+- **Motor (`packages/engine`):** SRS, reproductor de lecciones, tipos de ejercicio genéricos,
+  progreso, camino, racha, ayudas de lectura, sincronización. **No conoce ningún idioma concreto.**
+- **Paquete de idioma (`content/<lang>/` + `packages/lang-<lang>/`):** lecciones, vocabulario,
+  personajes, voces y un módulo con lo específico del idioma: cómo se renderiza la ayuda de
+  lectura, la mini-ficha (kanji en ja), ejercicios exclusivos (ej. teclado de kana) y la
+  configuración del tokenizador y del TTS.
+
+Regla: si un cambio en el motor necesita un `if (lang === 'ja')`, está en el lugar equivocado. Va
+detrás de una interfaz que implementa el paquete de idioma.
+
+**Idioma que se estudia ≠ idioma de la interfaz.** Son dos ejes independientes.
+
+### 6.1 Internacionalización de la interfaz (obligatoria por tipos)
+- Por ahora solo se usa **español** (`es`), pero el código tiene que estar listo para agregar `en`.
+- `es` es la fuente de verdad de las claves. Cualquier otro idioma se declara con el tipo derivado
+  de `es` (ej. `const en: Messages = {...}` o `satisfies Messages`), de modo que **una clave
+  faltante rompe el typecheck y el build**.
+- **Cero strings literales visibles al usuario en los componentes.** Configurar una regla de lint
+  que lo prohíba.
+- Las explicaciones de gramática y las traducciones dentro del contenido también se localizan
+  (`{ es: "..." }`). El validador de contenido falla si un idioma de interfaz habilitado no tiene
+  traducción.
+
+---
+
+## 7. Backend (mínimo)
+
+Responsabilidades, y nada más por ahora:
+1. Registro e inicio de sesión (username + password, sesión con cookie).
+2. Sincronizar eventos: `POST /sync` sube eventos y devuelve los nuevos desde un cursor.
+3. Ajustes del usuario (`GET/PUT /settings`).
+
+Tablas (propuesta): las de Better Auth (`user`, `session`, `account`) más:
+- `event` — `id uuid PK` (del cliente), `user_id`, `type`, `payload jsonb`, `occurred_at`,
+  `device_id`, `server_seq bigserial` (el cursor de sync).
+- `user_settings` — `user_id PK`, `settings jsonb`.
+
+La racha y el estado de las tarjetas se derivan de los eventos; no se guardan como estado aparte
+salvo como caché.
+
+**Preparado para hacerse comercial, sin implementarlo:** la API no guarda estado, la persistencia
+es Postgres y la monetización entraría después como una tabla de suscripciones. No metas lógica de
+pagos ni planes en el MVP.
+
+---
+
+## 8. Contenido y pipelines
+
+### 8.1 Corpus de referencia (NO forma parte del repo)
+- En `references/` hay diálogos de referencia en PDF: 5 episodios de My Hero Academia,
+  5 episodios de Jujutsu Kaisen y la película Jujutsu Kaisen 0.
+- **`references/` tiene que estar en `.gitignore`.** Nunca se commitea, nunca se copia al build y
+  nunca se muestra en la app.
+- Uso: un script en `tools/corpus/` extrae el texto, lo tokeniza (propuesta: SudachiPy o fugashi +
+  UniDic), lo lleva a la forma de diccionario y genera **listas de frecuencia** de vocabulario y
+  patrones gramaticales. Solo se commitean esas estadísticas derivadas (lema + conteo), nunca
+  líneas de diálogo.
+- **El contenido de la app es 100% original.** No copies ni parafrasees de cerca diálogos del
+  corpus en lecciones o ejemplos.
+
+### 8.2 Formato del contenido
+- El contenido se escribe en archivos de datos versionados (propuesta: YAML) dentro de
+  `content/ja/`: `lessons/`, `vocab/`, `kanji/`, `grammar/`, `characters/`.
+- Las oraciones se guardan tokenizadas (superficie, lectura y `lemmaId` por token), para no
+  depender de un tokenizador en tiempo de ejecución.
+- `tools/content/` compila el contenido a JSON estático para la app y **valida**:
+  - el esquema (Zod);
+  - **i+1**: cada token de una oración ya fue introducido en una lección anterior o en la actual,
+    y lo mismo con cada punto gramatical;
+  - que cada palabra de vocabulario tenga 1–2 ejemplos que cumplan i+1;
+  - que estén todas las traducciones de los idiomas de interfaz habilitados;
+  - que exista el audio de cada línea que lo requiere.
+- Cualquier error de validación rompe el build.
+
+### 8.3 Plan de lecciones
+- Cada lección mapea a uno o más puntos gramaticales de MnN, en un orden ajustado para que la forma
+  casual vaya primero.
+- El vocabulario de cada lección se elige combinando la frecuencia del corpus (§8.1) con lo que la
+  gramática de esa lección necesita.
+
+---
+
+## 9. Audio (TTS local)
+
+- Los audios se **pregeneran** en un pipeline (`tools/tts/`), no en tiempo de ejecución.
+- Cada archivo se nombra con un **hash de (texto + voz + parámetros)**, así que solo se regenera
+  lo que cambió.
+- Cada personaje tiene una voz fija por idioma (mapeo en `content/<lang>/characters/`).
+- El TTS va detrás de un **adaptador por idioma**, nunca amarrado a un modelo concreto.
+- **Ojo con Piper y japonés:** el Piper original (rhasspy/piper, ya archivado) no trae voces en
+  japonés. Opciones dentro de la familia Piper:
+  - **ja:** `piper-plus` (fork con licencia MIT y soporte de japonés vía OpenJTalk).
+  - **ru / de:** Piper original o `piper1-gpl` (GPL-3.0); ambos tienen voces en ruso y alemán.
+- Registra en `tools/tts/VOICES.md` el modelo, la voz y la **licencia** de cada voz que se use.
+  La app podría volverse comercial, así que cada voz debe tener una licencia compatible antes de
+  usarse en producción.
+- El audio generado va a `generated/` (en `.gitignore`) y se regenera con un comando.
+  Ver la decisión pendiente en §12 sobre si se versiona.
+
+---
+
+## 10. Estructura del repo (propuesta)
+
+```
+.
+├── AGENTS.md
+├── docker-compose.yml
+├── apps/
+│   ├── web/              # React PWA
+│   └── api/              # Hono + Drizzle + Better Auth
+├── packages/
+│   ├── engine/           # motor agnóstico de idioma (SRS, lecciones, sync, ayudas de lectura)
+│   ├── shared/           # esquemas Zod y tipos compartidos web/api
+│   ├── i18n/             # mensajes de interfaz (es como fuente de verdad)
+│   └── lang-ja/          # módulo específico de japonés (furigana, mini-ficha de kanji, kana input)
+├── content/
+│   └── ja/               # lecciones, vocab, kanji, gramática, personajes (fuente)
+├── tools/
+│   ├── corpus/           # análisis de frecuencia sobre references/
+│   ├── content/          # compilación + validación del contenido
+│   └── tts/              # pipeline de audio
+├── references/           # .gitignore — PDFs del corpus, solo locales
+└── generated/            # .gitignore — audio y JSON compilados
+```
+
+`.gitignore` debe incluir como mínimo: `references/`, `generated/`, `node_modules/`, `.env*`,
+caches de Python y de build.
+
+---
+
+## 11. Reglas de trabajo para el agente
+
+- **Typecheck, lint, tests y validación de contenido pasan antes de dar algo por terminado.**
+- Haz cambios pequeños y enfocados, cada uno con su propósito claro.
+- No pongas strings de interfaz en los componentes: todo pasa por `packages/i18n`.
+- No metas lógica específica de un idioma en `packages/engine`.
+- Ningún archivo de `references/` sale de esa carpeta, y ninguna línea de diálogo del corpus
+  aparece en el repo.
+- Nada de secretos en el repo; usa `.env` (ignorado) con un `.env.example` versionado.
+- Si una decisión de este documento resulta inviable, no la rodees en silencio: documenta el
+  problema y propone la alternativa aquí.
+- Comandos de desarrollo: documéntalos aquí en cuanto existan (instalar, levantar en dev, tests,
+  compilar contenido, generar audio).
+
+---
+
+## 12. Decisiones pendientes
+
+- Personajes concretos de la historia original (el mundo ya está decidido, ver §12.1).
+- Tipografías y componentes concretos (la dirección visual ya está decidida, ver §12.1).
+- Alcance exacto del MVP. Propuesta: el equivalente a MnN 1–10 completo de punta a punta
+  (lecciones, flashcards, audio y sync) antes de producir más contenido.
+- Umbral de FSRS para ocultar las ayudas de lectura.
+- Voces concretas de Piper por personaje y su licencia.
+- Si el audio generado se versiona, se guarda en almacenamiento de objetos o se regenera en CI.
+- Si es comercial o no (por ahora: MVP, pero sin decisiones que lo impidan).
+- Hosting de producción.
+
+### 12.1 Decididas (2026-11-21)
+
+- **Nombre:** YaldaLang.
+- **Mundo y tono:** cazadores urbanos en un Tokio moderno, con criaturas ocultas y un equipo
+  pequeño que las caza. Tono algo oscuro (estilo JJK) que mezcla la vida diaria con misiones.
+- **Dirección visual de la navegación: manga nocturno.** Base de tinta con tramas, viñetas y líneas
+  cinéticas sobre un azul tinta oscuro (no negro puro). Colores de ciudad apagados (ámbar de farola,
+  rojo de linterna, verde de semáforo) y neón cian/magenta muy sutil, reservado para elementos
+  activos (nodo actual, racha). Medio oscuro, pero animado. Los ejercicios y flashcards siguen
+  limpios (§3.1). Tokens y mockups en `docs/design/`.

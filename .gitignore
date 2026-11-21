@@ -1,0 +1,29 @@
+# Reference corpus (never committed, see AGENTS.md §8.1)
+references/
+japanesse-resources/
+
+# Generated audio and compiled content
+generated/
+
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Tooling
+.codegraph/
+.DS_Store
