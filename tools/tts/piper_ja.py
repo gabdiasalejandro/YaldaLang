@@ -1,0 +1,154 @@
+from array import array
+import hashlib
+import os
+from pathlib import Path
+import subprocess
+import wave
+
+# Each model lives in its own folder under PIPER_MODEL_DIR (see VOICES.md).
+MODELS = {
+    "css10": "css10-ja-6lang-fp16.onnx",
+    "tsukuyomi": "tsukuyomi-chan-6lang-fp16.onnx",
+}
+
+# length_scale slows synthesis; pitch_ratio changes pitch by resampling, which also
+# changes playback speed. Effective pace = length_scale / pitch_ratio (1.25 = 25 % slower).
+VOICE_PROFILES = {
+    "ren": {"model": "tsukuyomi", "length_scale": 0.98, "pitch_ratio": 0.78},
+    "sui": {"model": "tsukuyomi", "length_scale": 1.25, "pitch_ratio": 1.0},
+    # Kai: lower than Ren, brisker and with more variation (rough rival).
+    "kai": {"model": "tsukuyomi", "length_scale": 0.85, "pitch_ratio": 0.70, "noise_scale": 0.6},
+    # Hayato: the lowest voice, calm, flat and a bit slower than the others.
+    "hayato": {"model": "tsukuyomi", "length_scale": 0.84, "pitch_ratio": 0.60, "noise_scale": 0.3},
+    "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
+}
+
+# Silence added before each clip so the first syllable is not lost while playback starts.
+LEAD_SILENCE_SECONDS = 0.15
+# Silence added after each clip: Piper ends right on the last phoneme, and players that stop
+# at the final sample swallow the end of the last syllable.
+TAIL_SILENCE_SECONDS = 0.45
+# The model clips the final vowel of an utterance. A throwaway filler sentence is synthesized
+# after the real text, so the real last vowel is not final, and the clip is cut in the pause
+# before the filler.
+END_FILLER = "ね。"
+SILENCE_LEVEL = 400
+MIN_PAUSE_SECONDS = 0.06
+MAX_FILLER_SECONDS = 0.6
+FADE_SECONDS = 0.015
+SYNTHESIS_ATTEMPTS = 4
+
+
+def cut_before_filler(samples, sample_rate):
+    """Index where the filler starts after the last pause, or None if no clean pause is found."""
+    window = sample_rate // 100
+    levels = [max(map(abs, samples[i:i + window])) for i in range(0, len(samples) - window + 1, window)]
+    speech = [i for i, level in enumerate(levels) if level >= SILENCE_LEVEL]
+    if not speech:
+        return None
+    end = speech[-1]
+    silent = 0
+    for i in range(end, -1, -1):
+        if levels[i] < SILENCE_LEVEL:
+            silent += 1
+            continue
+        pause_start = i + 1
+        if silent * 0.01 >= MIN_PAUSE_SECONDS and (end - pause_start - silent) * 0.01 <= MAX_FILLER_SECONDS:
+            return pause_start * window
+        silent = 0
+    return None
+
+
+def fade_out(samples, length):
+    for offset in range(1, min(length, len(samples)) + 1):
+        samples[-offset] = round(samples[-offset] * (offset - 1) / length)
+
+
+def file_hash(path):
+    with path.open("rb") as source:
+        return hashlib.file_digest(source, "sha256").hexdigest()
+
+
+class JapanesePiper:
+    def __init__(self, root):
+        self.model_dir = Path(os.environ.get("PIPER_MODEL_DIR", root / "generated/tts-models"))
+        self.binary = os.environ.get("PIPER_PLUS", "piper-plus")
+        self.base_settings = {
+            "engine": "piper-plus-2.1.0",
+            "language": "ja",
+            "speaker": 0,
+            "noise_scale": 0.4,
+            "noise_w": 0.5,
+            "sentence_silence": 0.2,
+            "lead_silence": LEAD_SILENCE_SECONDS,
+            "tail_silence": TAIL_SILENCE_SECONDS,
+            "end_filler": END_FILLER,
+        }
+        self.model_hashes = {}
+
+    def files(self, model):
+        folder = self.model_dir / model
+        return folder / MODELS[model], folder / "config.json"
+
+    def parameters(self, voice):
+        profile = VOICE_PROFILES[voice]
+        model = profile["model"]
+        if model not in self.model_hashes:
+            onnx, config = self.files(model)
+            self.model_hashes[model] = {"model_hash": file_hash(onnx), "config_hash": file_hash(config)}
+        return self.base_settings | self.model_hashes[model] | profile
+
+    def text(self, tokens, field="surface"):
+        text = "".join(token[field] for token in tokens)
+        return text if text.endswith(("。", "？", "！", "?", "!")) else text + "。"
+
+    def synthesize(self, text, parameters, source):
+        subprocess.run(
+            [
+                self.binary, "--quiet",
+                "--model", str(self.files(parameters["model"])[0]),
+                "--config", str(self.files(parameters["model"])[1]),
+                "--language", parameters["language"],
+                "--speaker", str(parameters["speaker"]),
+                "--length_scale", str(parameters["length_scale"]),
+                "--noise_scale", str(parameters["noise_scale"]),
+                "--noise_w", str(parameters["noise_w"]),
+                "--sentence_silence", str(parameters["sentence_silence"]),
+                "--output_file", str(source),
+            ],
+            input=text + END_FILLER + "\n",
+            text=True,
+            encoding="utf-8",
+            check=True,
+        )
+
+        with wave.open(str(source), "rb") as audio:
+            if audio.getsampwidth() != 2 or audio.getnchannels() != 1:
+                raise ValueError(f"Piper produjo un formato inesperado para {source.name}")
+            return array("h", audio.readframes(audio.getnframes())), audio.getframerate()
+
+    def generate(self, text, parameters, destination):
+        source = destination.with_name("piper.wav")
+        # Synthesis is random (noise_scale), so a missing pause is retried a few times.
+        for _ in range(SYNTHESIS_ATTEMPTS):
+            samples, model_rate = self.synthesize(text, parameters, source)
+            if not any(samples):
+                raise ValueError(f"Piper produjo audio vacío para {destination.name}")
+            cut = cut_before_filler(samples, model_rate)
+            if cut is not None:
+                break
+        else:
+            raise ValueError(
+                f"No se encontró la pausa antes del relleno en {destination.name} "
+                f"tras {SYNTHESIS_ATTEMPTS} intentos"
+            )
+        samples = samples[:cut]
+        fade_out(samples, round(model_rate * FADE_SECONDS))
+        sample_rate = round(model_rate * parameters["pitch_ratio"])
+        lead = bytes(round(sample_rate * LEAD_SILENCE_SECONDS) * 2)
+        tail = bytes(round(sample_rate * TAIL_SILENCE_SECONDS) * 2)
+        with wave.open(str(destination), "wb") as output:
+            output.setnchannels(1)
+            output.setsampwidth(2)
+            output.setframerate(sample_rate)
+            output.writeframes(lead + samples.tobytes() + tail)

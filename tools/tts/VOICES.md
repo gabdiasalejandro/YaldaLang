@@ -1,0 +1,94 @@
+# Voces de YaldaLang
+
+Cada perfil usa un modelo de Piper Plus. El adaptador ajusta la duración en
+Piper Plus y cambia el tono al cambiar la tasa de reproducción del WAV. El ritmo
+efectivo (duración / tono) queda en torno a 1.25, más lento que el natural para
+quien aprende. Cada clip empieza con 0.15 s de silencio para que no se pierda la
+primera sílaba. El audio de cada palabra se sintetiza desde su lectura en kana,
+porque un kanji aislado es ambiguo (人: ひと, じん, にん).
+
+| ID del perfil | Uso | Modelo | Escala de duración | Relación de tono |
+| --- | --- | --- | --- | --- |
+| `ren` | Ren (voz de chico joven) | Tsukuyomi-chan con el tono bajado | 0.98 | 0.78 |
+| `sui` | Sui | Tsukuyomi-chan | 1.25 | 1.0 |
+| `kai` | Kai (rival brusco) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.6 | 0.85 | 0.70 |
+| `hayato` | Hayato (mentor tranquilo) | Tsukuyomi-chan con el tono más bajo y `noise_scale` 0.3 | 0.84 | 0.60 |
+| `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
+
+Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
+para Ren por su calidad) y Tsukuyomi-chan. El modelo multilingüe `base` clona
+voces a partir de un audio de referencia y no trae voces listas.
+
+Kai y Hayato también usan Tsukuyomi-chan. CSS10 se probó para ellos, pero no
+hace una pausa fiable antes de la oración de relleno (ver abajo) y la generación
+falla en varias frases. Las tres voces masculinas se distinguen por el tono y el
+ritmo, medidos con la misma frase (frecuencia fundamental mediana aproximada):
+
+- Ren: ≈ 270 Hz, ritmo 1.26. Suave.
+- Kai: ≈ 245 Hz, ritmo 1.21, más rápido y con más variación (`noise_scale` 0.6).
+- Hayato: ≈ 205 Hz, ritmo 1.40, el más grave y lento, con entonación más plana
+  (`noise_scale` 0.3).
+
+Bajar tanto el tono de una voz femenina oscurece también el timbre. Si se consigue
+una voz masculina con licencia compatible, Kai y Hayato son los primeros perfiles
+que conviene cambiar. Sus licencias son las de Tsukuyomi-chan (abajo).
+
+> El proyecto no es comercial por ahora. Antes de un uso comercial hay que revisar
+> los términos de Tsukuyomi-chan y, si no encajan, cambiar de voz.
+
+## Licencias y atribución
+
+- Piper Plus v2.1.0 de ayutaz, basado en Piper de Michael Hansen, se distribuye
+  bajo MIT. Las distribuciones del ejecutable incluyen avisos de dependencias.
+  [Distribución y código fuente](https://github.com/ayutaz/piper-plus/releases/tag/v2.1.0)
+- La ficha de CSS10 Japanese identifica la voz como `css10-public-domain` y
+  remite al corpus CSS10 de Kyubyong Park y Thomas Mulc. El repositorio del
+  corpus lleva licencia Apache-2.0 y acredita a ekzemplaro como lector de
+  *Meian* para LibriVox.
+  [Ficha del modelo](https://huggingface.co/ayousanz/piper-plus-css10-ja-6lang)
+  · [CSS10 y fuentes de las grabaciones](https://github.com/Kyubyong/css10)
+- La voz se afinó a partir de Piper Plus Base de ayousanz, cuyo checkpoint
+  original lleva licencia CC BY 4.0. Conserva esta atribución y los enlaces de
+  procedencia al redistribuir los recursos correspondientes.
+  [Modelo base](https://huggingface.co/ayousanz/piper-plus-base)
+  · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+- Tsukuyomi-chan (`ayousanz/piper-plus-tsukuyomi-chan`) se basa en el corpus de
+  つくよみちゃん (personaje de 夢前黎). El audio generado debe acreditar
+  «Piper Plus:つくよみちゃん» y respetar sus términos y usos prohibidos.
+  [Ficha del modelo](https://huggingface.co/ayousanz/piper-plus-tsukuyomi-chan)
+
+## Generar los audios
+
+Usa Python 3.11 o posterior y el ejecutable C++ de Piper Plus v2.1.0. Este
+ejemplo supone que el archivo Linux x64 se descomprimió en `/tmp`.
+
+```sh
+export LD_LIBRARY_PATH="/tmp/piper-plus/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export PIPER_PLUS=/tmp/piper-plus/bin/piper-plus
+export PIPER_MODEL_DIR="$PWD/generated/tts-models"
+"$PIPER_PLUS" --download-model tsukuyomi --model-dir "$PIPER_MODEL_DIR/tsukuyomi"
+pnpm audio
+```
+
+El descargador requiere red. Con el modelo local, la síntesis funciona sin
+red y escribe WAV y un manifiesto en `generated/audio/`. El nombre de cada
+WAV incluye el hash del texto, el perfil de voz, los archivos del modelo y
+los parámetros de síntesis. Las ejecuciones sucesivas reutilizan los clips
+vigentes.
+
+El modelo recorta la vocal final de cada enunciado. Por eso el adaptador
+sintetiza una oración de relleno (`ね。`) después del texto, corta el clip en
+la pausa anterior al relleno, aplica un fundido de 15 ms y añade silencio al
+final. Como la síntesis es aleatoria, lo reintenta hasta cuatro veces; si sigue sin encontrar esa pausa, la generación falla con un error en lugar de
+guardar un clip cortado.
+
+| Archivo del modelo | SHA-256 de la versión comprobada |
+| --- | --- |
+| `css10/css10-ja-6lang-fp16.onnx` | `5ebc51dbf897238523f3df0d6e0f6c93033bc5cda3f8602a8379ebe2a4738c42` |
+| `css10/config.json` | `3c613dacf139349c20159433559b2e94e6364e9a340d95245f3de6006f453fcc` |
+| `tsukuyomi/tsukuyomi-chan-6lang-fp16.onnx` | `5289e9b6eaf21080803b7fe1c4dc85b5491d4c216121207a41df18dd5f68e5d7` |
+| `tsukuyomi/config.json` | `516058f405ec914140f34832a9d8bb5d8272ba62af9bc7ffb29349715a539780` |
+
+El [repositorio de CSS10](https://huggingface.co/ayousanz/piper-plus-css10-ja-6lang/tree/bd0d812)
+conserva los archivos comprobados en la revisión `bd0d812`.
