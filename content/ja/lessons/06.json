@@ -1,0 +1,652 @@
+{
+  "id": "ja-06",
+  "title": {
+    "es": "Preguntar dónde con どこ"
+  },
+  "goal": {
+    "es": "Al terminar podrás preguntar dónde está algo y señalar aquí, ahí y allí."
+  },
+  "intro": {
+    "es": "La estudiante huye a la azotea. Mientras Kai la busca, un hombre con un traje gris gastado sube las escaleras. Lleva el farol apagado colgado del cinturón."
+  },
+  "scene": "/scenes/school-rooftop.webp",
+  "vocab": [
+    "koko",
+    "soko",
+    "asoko",
+    "doko",
+    "ima",
+    "namae",
+    "mika"
+  ],
+  "cards": [
+    "ima",
+    "koko",
+    "soko",
+    "doko",
+    "namae",
+    "asoko"
+  ],
+  "grammar": [
+    "location"
+  ],
+  "story": [
+    {
+      "id": "ren-where",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Dónde está el monstruo?"
+      },
+      "grammarIds": [
+        "location",
+        "question"
+      ]
+    },
+    {
+      "id": "kai-there",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "monster": "/monsters/student-disguise.webp",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aquí no! ¡Está allí!"
+      },
+      "grammarIds": [
+        "location",
+        "negation"
+      ]
+    },
+    {
+      "id": "hayato-there",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Está ahí."
+      },
+      "grammarIds": [
+        "location"
+      ]
+    },
+    {
+      "id": "ren-now",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Maestro! ¡Ahora!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "hayato-name",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "panel": "/panels/arc1-hayato-binds.webp",
+      "monster": "/monsters/student-revealed.webp",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese nombre es de Mika."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "kai-what",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué… fue eso?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-ima",
+      "after": "word:ima",
+      "kind": "reading",
+      "wordId": "ima",
+      "prompt": {
+        "es": "¿Cómo se lee 今?"
+      },
+      "options": [
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "いま"
+        },
+        {
+          "es": "てき"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "今 se lee いま y significa «ahora». En plena pelea, 今だ！ es «¡ahora!»."
+      }
+    },
+    {
+      "id": "check-koko",
+      "after": "word:koko",
+      "kind": "meaning",
+      "wordId": "koko",
+      "prompt": {
+        "es": "¿Qué significa ここ?"
+      },
+      "options": [
+        {
+          "es": "aquí"
+        },
+        {
+          "es": "ahora"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ここ es «aquí», el lugar donde estás tú. Se parece a これ."
+      }
+    },
+    {
+      "id": "check-soko",
+      "after": "word:soko",
+      "kind": "meaning",
+      "wordId": "soko",
+      "prompt": {
+        "es": "¿Qué significa そこ?"
+      },
+      "options": [
+        {
+          "es": "aquí"
+        },
+        {
+          "es": "ahí (cerca de quien escucha)"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "そこ es «ahí», cerca de la otra persona. Se parece a それ."
+      }
+    },
+    {
+      "id": "check-doko",
+      "after": "word:doko",
+      "kind": "meaning",
+      "wordId": "doko",
+      "prompt": {
+        "es": "¿Qué significa どこ?"
+      },
+      "options": [
+        {
+          "es": "dónde"
+        },
+        {
+          "es": "quién"
+        },
+        {
+          "es": "qué"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "どこ es «dónde». 誰 es «quién» y 何, «qué»."
+      }
+    },
+    {
+      "id": "check-namae",
+      "after": "word:namae",
+      "kind": "meaning",
+      "wordId": "namae",
+      "prompt": {
+        "es": "¿Qué significa 名前?"
+      },
+      "options": [
+        {
+          "es": "nombre"
+        },
+        {
+          "es": "compañero de equipo"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名前 es «nombre». En este mundo, un nombre es lo más valioso que tienes."
+      }
+    },
+    {
+      "id": "check-asoko",
+      "after": "word:asoko",
+      "kind": "meaning",
+      "wordId": "asoko",
+      "prompt": {
+        "es": "¿Qué significa あそこ?"
+      },
+      "options": [
+        {
+          "es": "ahí (cerca de quien escucha)"
+        },
+        {
+          "es": "allí (lejos de los dos)"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "あそこ es «allí», lejos de los dos. Se parece a あれ."
+      }
+    },
+    {
+      "id": "listen-name",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "namae",
+      "lineId": "hayato-name",
+      "prompt": {
+        "es": "Escucha al maestro. ¿Qué le dice al monstruo?"
+      },
+      "options": [
+        {
+          "es": "Está ahí."
+        },
+        {
+          "es": "Ese nombre es de Mika."
+        },
+        {
+          "es": "¡Aquí no! ¡Está allí!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "El maestro dice その名前は、ミカのです: el nombre que lleva el monstruo es de Mika."
+      }
+    },
+    {
+      "id": "where-doko",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "doko",
+      "lineId": "ren-where",
+      "prompt": {
+        "es": "Ren no ve al monstruo. Completa su pregunta."
+      },
+      "options": [
+        {
+          "es": "誰"
+        },
+        {
+          "es": "どこ"
+        },
+        {
+          "es": "何"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Pregunta por un lugar, así que usa どこ («dónde»)."
+      }
+    },
+    {
+      "id": "where-soko",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "soko",
+      "lineId": "hayato-there",
+      "prompt": {
+        "es": "El monstruo está junto a Ren y Sui. ¿Qué les dice el maestro?"
+      },
+      "options": [
+        {
+          "es": "ここ"
+        },
+        {
+          "es": "そこ"
+        },
+        {
+          "es": "あそこ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "El monstruo está cerca de quienes escuchan, así que el maestro dice そこ."
+      }
+    },
+    {
+      "id": "build-where",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "ren-where",
+      "distractors": [
+        "dare"
+      ],
+      "prompt": {
+        "es": "Arma la pregunta de Ren."
+      },
+      "feedback": {
+        "es": "El tema (化け物は) y luego どこ. En casual, la voz sube al final."
+      }
+    },
+    {
+      "id": "read-namae",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "namae",
+      "prompt": {
+        "es": "¿Cómo se lee 名前?"
+      },
+      "options": [
+        {
+          "es": "なかま"
+        },
+        {
+          "es": "なまえ"
+        },
+        {
+          "es": "せんせい"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "名前 se lee なまえ."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Dónde está el maestro?"
+      },
+      "grammarIds": [
+        "location",
+        "question"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui está aquí."
+      },
+      "grammarIds": [
+        "location"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me llamo Sui."
+      },
+      "grammarIds": [
+        "possession"
+      ]
+    }
+  ]
+}

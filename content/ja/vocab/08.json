@@ -1,0 +1,637 @@
+[
+  {
+    "id": "suru",
+    "surface": "する",
+    "reading": "する",
+    "meaning": {
+      "es": "hacer"
+    },
+    "forms": [
+      {
+        "surface": "しない",
+        "reading": "しない"
+      },
+      {
+        "surface": "します",
+        "reading": "します"
+      },
+      {
+        "surface": "しません",
+        "reading": "しません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "する",
+            "reading": "する",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Y yo qué hago?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "します",
+            "reading": "します",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué hace usted?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kuru",
+    "surface": "来る",
+    "reading": "くる",
+    "meaning": {
+      "es": "venir"
+    },
+    "forms": [
+      {
+        "surface": "来ない",
+        "reading": "こない"
+      },
+      {
+        "surface": "来ます",
+        "reading": "きます"
+      },
+      {
+        "surface": "来ません",
+        "reading": "きません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "来る",
+            "reading": "くる",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren, ¿vienes?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "来ます",
+            "reading": "きます",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El maestro viene."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iku",
+    "surface": "行く",
+    "reading": "いく",
+    "meaning": {
+      "es": "ir"
+    },
+    "forms": [
+      {
+        "surface": "行かない",
+        "reading": "いかない"
+      },
+      {
+        "surface": "行きます",
+        "reading": "いきます"
+      },
+      {
+        "surface": "行きません",
+        "reading": "いきません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo voy."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El maestro va."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "miru",
+    "surface": "見る",
+    "reading": "みる",
+    "meaning": {
+      "es": "ver, mirar"
+    },
+    "forms": [
+      {
+        "surface": "見ない",
+        "reading": "みない"
+      },
+      {
+        "surface": "見ます",
+        "reading": "みます"
+      },
+      {
+        "surface": "見ません",
+        "reading": "みません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "見る",
+            "reading": "みる",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo miro."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "見ます",
+            "reading": "みます",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Sui lo ve?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kaeru",
+    "surface": "帰る",
+    "reading": "かえる",
+    "meaning": {
+      "es": "volver (a casa)"
+    },
+    "forms": [
+      {
+        "surface": "帰らない",
+        "reading": "かえらない"
+      },
+      {
+        "surface": "帰ります",
+        "reading": "かえります"
+      },
+      {
+        "surface": "帰りません",
+        "reading": "かえりません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy a casa."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰ります",
+            "reading": "かえります",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Sui se va a casa?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wakaru",
+    "surface": "分かる",
+    "reading": "わかる",
+    "meaning": {
+      "es": "entender, saber"
+    },
+    "forms": [
+      {
+        "surface": "分からない",
+        "reading": "わからない"
+      },
+      {
+        "surface": "分かります",
+        "reading": "わかります"
+      },
+      {
+        "surface": "分かりません",
+        "reading": "わかりません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "分かる",
+            "reading": "わかる",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo entiendo."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "分かります",
+            "reading": "わかります",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Lo entiende?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zo",
+    "surface": "ぞ",
+    "reading": "ぞ",
+    "meaning": {
+      "es": "¡…! (final enérgico y brusco)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "ぞ",
+            "reading": "ぞ",
+            "lemmaId": "zo"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Vamos."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yo",
+    "surface": "よ",
+    "reading": "よ",
+    "meaning": {
+      "es": "te lo digo (final que informa)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "よ",
+            "reading": "よ",
+            "lemmaId": "yo"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy a casa, ¿eh?"
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ze",
+    "surface": "ぜ",
+    "reading": "ぜ",
+    "meaning": {
+      "es": "¡…! (final chulesco)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "俺",
+            "reading": "おれ",
+            "lemmaId": "ore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "ぜ",
+            "reading": "ぜ",
+            "lemmaId": "ze"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo voy, ¿eh?"
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  }
+]

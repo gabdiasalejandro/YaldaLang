@@ -1,0 +1,900 @@
+{
+  "id": "ja-e1",
+  "kind": "episode",
+  "title": {
+    "es": "Episodio 1: Emboscada en el andén"
+  },
+  "goal": {
+    "es": "Al terminar podrás seguir una escena completa de oído, solo con lo que aprendiste en el arco."
+  },
+  "intro": {
+    "es": "Medianoche otra vez en el andén. Ren y Sui vuelven a casa después de la escuela. La lámpara parpadea y algo se mueve entre las vías."
+  },
+  "scene": "/scenes/platform.webp",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "ep1-sui-there",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, allí!"
+      },
+      "grammarIds": [
+        "location"
+      ]
+    },
+    {
+      "id": "ep1-ren-what",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué es aquello?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "ep1-sui-monster",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No es humano! ¡Es un monstruo!"
+      },
+      "grammarIds": [
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "ep1-sui-here",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No está ahí… ¡Está aquí!"
+      },
+      "grammarIds": [
+        "location",
+        "negation"
+      ]
+    },
+    {
+      "id": "ep1-kai-me",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy yo."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ep1-ren-ally",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Kai? ¿Estás de nuestro lado?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "ep1-kai-not",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "お前",
+          "reading": "おまえ",
+          "lemmaId": "omae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No soy de tu equipo."
+      },
+      "grammarIds": [
+        "possession",
+        "negation"
+      ]
+    },
+    {
+      "id": "ep1-kai-now",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pero ahora no soy tu enemigo."
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "id": "ep1-kai-strike",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ahí!"
+      },
+      "grammarIds": [
+        "location"
+      ]
+    },
+    {
+      "id": "ep1-hayato-ok",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Están bien?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "ep1-ren-ok",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Maestro! Estoy bien."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ep1-hayato-warn",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este monstruo es compañero del de la azotea."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "ep1-sui-ally",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Compañero… de un monstruo?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "ep1-hayato-real",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién será el verdadero enemigo?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ep1-listen-here",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "koko",
+      "lineId": "ep1-sui-here",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Dónde está el monstruo?"
+      },
+      "options": [
+        {
+          "es": "¡Ren, allí!"
+        },
+        {
+          "es": "No está ahí… ¡Está aquí!"
+        },
+        {
+          "es": "¡Ahí!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Sui dice そこじゃない。ここだ！: no está ahí, sino aquí, junto a ellos."
+      }
+    },
+    {
+      "id": "ep1-listen-kai",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "nakama",
+      "lineId": "ep1-kai-not",
+      "prompt": {
+        "es": "Escucha a Kai. ¿Qué le contesta a Ren?"
+      },
+      "options": [
+        {
+          "es": "No soy de tu equipo."
+        },
+        {
+          "es": "Soy yo."
+        },
+        {
+          "es": "¿Están bien?"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Kai dice お前の仲間じゃない: no es de su equipo, aunque luego ayuda."
+      }
+    },
+    {
+      "id": "ep1-listen-now",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "ima",
+      "lineId": "ep1-kai-now",
+      "prompt": {
+        "es": "Escucha a Kai otra vez. ¿Qué añade?"
+      },
+      "options": [
+        {
+          "es": "¡Ahí!"
+        },
+        {
+          "es": "Pero ahora no soy tu enemigo."
+        },
+        {
+          "es": "Soy yo."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "今は、敵じゃない: «ahora no soy tu enemigo». 今は marca que habla solo de este momento."
+      }
+    },
+    {
+      "id": "ep1-listen-warn",
+      "after": "practice",
+      "kind": "listening",
+      "wordId": "nakama",
+      "lineId": "ep1-hayato-warn",
+      "prompt": {
+        "es": "Escucha al maestro. ¿Qué descubre?"
+      },
+      "options": [
+        {
+          "es": "¿Quién será el verdadero enemigo?"
+        },
+        {
+          "es": "Este monstruo es compañero del de la azotea."
+        },
+        {
+          "es": "¿Están bien?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "あの化け物の仲間です: este monstruo es compañero del de la azotea. No estaba solo."
+      }
+    },
+    {
+      "id": "ep1-listen-real",
+      "after": "practice",
+      "kind": "listening",
+      "wordId": "teki",
+      "lineId": "ep1-hayato-real",
+      "prompt": {
+        "es": "Escucha la última frase del maestro. ¿Qué pregunta?"
+      },
+      "options": [
+        {
+          "es": "¿Quién será el verdadero enemigo?"
+        },
+        {
+          "es": "¿Compañero… de un monstruo?"
+        },
+        {
+          "es": "¿Qué es aquello?"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "本当の敵は、誰ですか: «¿quién es el verdadero enemigo?». Alguien está detrás de los monstruos."
+      }
+    },
+    {
+      "id": "ep1-boku",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "boku",
+      "lineId": "ep1-ren-ok",
+      "prompt": {
+        "es": "Ren le contesta al maestro. ¿Cómo dice «yo»?"
+      },
+      "options": [
+        {
+          "es": "僕"
+        },
+        {
+          "es": "俺"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Ren usa 僕, su «yo» suave. 俺 es el «yo» brusco de Kai."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai no es un enemigo."
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este monstruo es compañero de aquel."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién es el verdadero enemigo?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "place-de",
+    "minnaLessons": [
+      6
+    ],
+    "title": {
+      "es": "Decir dónde y cómo haces algo con で"
+    },
+    "pattern": "Lugar で Verbo ・ Medio で Verbo",
+    "casual": {
+      "es": "で marca el lugar donde pasa una acción: ここで仕事をする («trabaja aquí»). También marca el medio o la manera: 一人でやる («lo hago solo»). Ojo: el destino de 行く lleva に (駅に行く), pero lo que haces en un sitio lleva で (駅で待つ)."
+    },
+    "formal": {
+      "es": "で no cambia; solo cambia el verbo: 一人で行きます («voy solo»)."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "待つ",
+            "reading": "まつ",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Espero aquí."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "一人",
+            "reading": "ひとり",
+            "lemmaId": "hitori"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy solo."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "lemmaId": "shigoto"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "する",
+            "reading": "する",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Trabaja en la estación."
+        },
+        "grammarIds": [
+          "place-de",
+          "object-wo"
+        ]
+      }
+    ]
+  }
+]

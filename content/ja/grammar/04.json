@@ -1,0 +1,154 @@
+[
+  {
+    "id": "possession",
+    "minnaLessons": [
+      1
+    ],
+    "title": {
+      "es": "Decir de quién es algo con の"
+    },
+    "pattern": "A の B",
+    "casual": {
+      "es": "の une dos palabras: A の B es «el B de A». 僕の仲間 es «mi compañero» y お前の力 es «tu poder». Si no hay nada detrás, の significa «el de»: あの化け物は俺のだ («aquel monstruo es mío»)."
+    },
+    "formal": {
+      "es": "の no cambia en formal: solo cambia el final. スイは僕の仲間です («Sui es mi compañera»)."
+    },
+    "anime": {
+      "es": "Cada personaje dice «yo» a su manera: 俺 (brusco y seguro, como Kai), 僕 (suave, como Ren) y 私 (neutro, como Sui). Reconoce 俺, pero cuando practiques usa 僕 o 私."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui es mi compañera."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "俺",
+            "reading": "おれ",
+            "lemmaId": "ore"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquel monstruo es mío."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "君",
+            "reading": "きみ",
+            "lemmaId": "kimi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "力",
+            "reading": "ちから",
+            "lemmaId": "chikara"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es su poder?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
+      }
+    ]
+  }
+]

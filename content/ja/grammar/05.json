@@ -1,0 +1,147 @@
+[
+  {
+    "id": "demonstratives",
+    "minnaLessons": [
+      2
+    ],
+    "title": {
+      "es": "Señalar con これ, それ y あれ"
+    },
+    "pattern": "これ／それ／あれ ・ この／その／あの + B",
+    "casual": {
+      "es": "これ es lo que está cerca de ti, それ lo que está cerca de quien escucha y あれ lo que está lejos de los dos: それは何？ («¿qué es eso?»). Delante de una palabra se usa この, その y あの: この化け物 («este monstruo»). その también señala algo que el otro acaba de mencionar: その学生 («esa estudiante que dices»)."
+    },
+    "formal": {
+      "es": "Las palabras para señalar no cambian; solo cambia el final: あれは何ですか («¿qué es aquello?»)."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es mío."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es aquello?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta persona es el maestro."
+        },
+        "grammarIds": [
+          "demonstratives"
+        ]
+      }
+    ]
+  }
+]

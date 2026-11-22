@@ -1,0 +1,474 @@
+[
+  {
+    "id": "mina",
+    "surface": "皆",
+    "reading": "みんな",
+    "meaning": {
+      "es": "todos"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos van."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos, vamos a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eki",
+    "surface": "駅",
+    "reading": "えき",
+    "meaning": {
+      "es": "estación"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está la estación?"
+        },
+        "grammarIds": [
+          "location",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gakkou",
+    "surface": "学校",
+    "reading": "がっこう",
+    "meaning": {
+      "es": "escuela"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "学校",
+            "reading": "がっこう",
+            "lemmaId": "gakkou"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy a la escuela."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "学校",
+            "reading": "がっこう",
+            "lemmaId": "gakkou"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "あそこ",
+            "reading": "あそこ",
+            "lemmaId": "asoko"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La escuela está allí."
+        },
+        "grammarIds": [
+          "location"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ie",
+    "surface": "家",
+    "reading": "いえ",
+    "meaning": {
+      "es": "casa"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Vuelvo a casa."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi casa está aquí."
+        },
+        "grammarIds": [
+          "location",
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saki",
+    "surface": "先",
+    "reading": "さき",
+    "meaning": {
+      "es": "delante; 先に: primero, antes que nadie"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "先",
+            "reading": "さき",
+            "lemmaId": "saki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo voy primero."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先",
+            "reading": "さき",
+            "lemmaId": "saki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy antes."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ni",
+    "surface": "に",
+    "reading": "に",
+    "meaning": {
+      "es": "a, hacia (destino); en (momento)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "he",
+    "surface": "へ",
+    "reading": "え",
+    "meaning": {
+      "es": "hacia (dirección)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "へ",
+            "reading": "え",
+            "lemmaId": "he"
+          },
+          {
+            "surface": "帰ります",
+            "reading": "かえります",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Vuelvo a casa."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      }
+    ]
+  }
+]

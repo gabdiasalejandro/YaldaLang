@@ -1,0 +1,749 @@
+{
+  "id": "ja-12",
+  "title": {
+    "es": "Decir dónde y cómo con で"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir dónde pasa algo y si lo haces solo o con algo."
+  },
+  "intro": {
+    "es": "El vestíbulo de la estación está vacío. Junto a un torniquete, bajo el único fluorescente encendido, un empleado con gorra sonríe sin moverse."
+  },
+  "scene": "/scenes/station-gates.webp",
+  "vocab": [
+    "yaru",
+    "naka",
+    "hitori",
+    "shigoto",
+    "denki",
+    "tsuku",
+    "de"
+  ],
+  "cards": [
+    "yaru",
+    "naka",
+    "hitori",
+    "shigoto",
+    "denki",
+    "tsuku"
+  ],
+  "grammar": [
+    "place-de"
+  ],
+  "story": [
+    {
+      "id": "l12-ren-worker",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "monster": "/monsters/gate-disguise.webp",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Aquel es un empleado de la estación?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "l12-sui-never",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "lemmaId": "shigoto"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Trabaja aquí. Nunca vuelve a casa."
+      },
+      "grammarIds": [
+        "place-de",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l12-ren-light",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Voy a usar el farol!"
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "l12-ren-fail",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No se enciende!"
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l12-kai-electric",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Bajo la luz eléctrica, el farol no se enciende!"
+      },
+      "grammarIds": [
+        "place-de",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l12-kai-alone",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "ぜ",
+          "reading": "ぜ",
+          "lemmaId": "ze"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo me encargo solo."
+      },
+      "grammarIds": [
+        "place-de"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-yaru",
+      "after": "word:yaru",
+      "kind": "meaning",
+      "wordId": "yaru",
+      "prompt": {
+        "es": "¿Qué significa やる?"
+      },
+      "options": [
+        {
+          "es": "hacer (casual, brusco)"
+        },
+        {
+          "es": "encenderse (una luz)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "やる es «hacer», más brusco que する. Kai lo usa mucho."
+      }
+    },
+    {
+      "id": "check-naka",
+      "after": "word:naka",
+      "kind": "meaning",
+      "wordId": "naka",
+      "prompt": {
+        "es": "¿Qué significa 中?"
+      },
+      "options": [
+        {
+          "es": "dentro, en medio"
+        },
+        {
+          "es": "trabajo"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "中 es «dentro». 電気の中で es «en medio de la luz eléctrica»."
+      }
+    },
+    {
+      "id": "check-hitori",
+      "after": "word:hitori",
+      "kind": "reading",
+      "wordId": "hitori",
+      "prompt": {
+        "es": "¿Cómo se lee 一人?"
+      },
+      "options": [
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "ひとり"
+        },
+        {
+          "es": "なか"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "一人 se lee ひとり. Solo, 人 se lee ひと."
+      }
+    },
+    {
+      "id": "check-shigoto",
+      "after": "word:shigoto",
+      "kind": "meaning",
+      "wordId": "shigoto",
+      "prompt": {
+        "es": "¿Qué significa 仕事?"
+      },
+      "options": [
+        {
+          "es": "trabajo"
+        },
+        {
+          "es": "estación"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "仕事 es «trabajo». 仕事をする es «trabajar»."
+      }
+    },
+    {
+      "id": "check-denki",
+      "after": "word:denki",
+      "kind": "meaning",
+      "wordId": "denki",
+      "prompt": {
+        "es": "¿Qué significa 電気?"
+      },
+      "options": [
+        {
+          "es": "electricidad, luz eléctrica"
+        },
+        {
+          "es": "farol (de tōmori), luz"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気 es «electricidad» y también la luz eléctrica. Su kanji lleva 雨, «lluvia», y un rayo."
+      }
+    },
+    {
+      "id": "check-tsuku",
+      "after": "word:tsuku",
+      "kind": "meaning",
+      "wordId": "tsuku",
+      "prompt": {
+        "es": "¿Qué significa つく?"
+      },
+      "options": [
+        {
+          "es": "encenderse (una luz)"
+        },
+        {
+          "es": "hacer (casual, brusco)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "つく es «encenderse». つかない es «no se enciende»."
+      }
+    },
+    {
+      "id": "listen-electric",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "denki",
+      "lineId": "l12-kai-electric",
+      "prompt": {
+        "es": "Escucha a Kai. ¿Por qué no se enciende el farol?"
+      },
+      "options": [
+        {
+          "es": "¡No se enciende!"
+        },
+        {
+          "es": "¡Bajo la luz eléctrica, el farol no se enciende!"
+        },
+        {
+          "es": "Yo me encargo solo."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Kai dice 電気の中で: bajo la luz eléctrica, el farol no prende."
+      }
+    },
+    {
+      "id": "de-here",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "de",
+      "lineId": "l12-sui-never",
+      "prompt": {
+        "es": "Sui dice dónde trabaja el empleado. Completa."
+      },
+      "options": [
+        {
+          "es": "に"
+        },
+        {
+          "es": "で"
+        },
+        {
+          "es": "を"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Donde pasa una acción lleva で: ここで仕事をする."
+      }
+    },
+    {
+      "id": "de-electric",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "de",
+      "lineId": "l12-kai-electric",
+      "prompt": {
+        "es": "Kai entiende el problema. Completa."
+      },
+      "options": [
+        {
+          "es": "で"
+        },
+        {
+          "es": "の"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気の中で: で marca el lugar donde el farol no se enciende."
+      }
+    },
+    {
+      "id": "build-never",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l12-sui-never",
+      "distractors": [
+        "eki"
+      ],
+      "prompt": {
+        "es": "Arma lo que dice Sui del empleado."
+      },
+      "feedback": {
+        "es": "あの人は (el tema), ここで (dónde), 仕事をする (qué hace) y, aparte, 帰らない."
+      }
+    },
+    {
+      "id": "read-denki",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "denki",
+      "prompt": {
+        "es": "¿Cómo se lee 電気?"
+      },
+      "options": [
+        {
+          "es": "でんき"
+        },
+        {
+          "es": "しごと"
+        },
+        {
+          "es": "えき"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気 se lee でんき."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai se encarga solo."
+      },
+      "grammarIds": [
+        "place-de"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Bajo la luz eléctrica, el farol no se enciende."
+      },
+      "grammarIds": [
+        "place-de",
+        "verb-negative"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "lemmaId": "shigoto"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquella persona trabaja en la estación."
+      },
+      "grammarIds": [
+        "place-de",
+        "object-wo"
+      ]
+    }
+  ]
+}

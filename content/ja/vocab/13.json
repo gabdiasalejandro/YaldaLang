@@ -1,0 +1,475 @@
+[
+  {
+    "id": "itsu",
+    "surface": "いつ",
+    "reading": "いつ",
+    "meaning": {
+      "es": "cuándo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "いつ",
+            "reading": "いつ",
+            "lemmaId": "itsu"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuándo vuelves?"
+        },
+        "grammarIds": [
+          "time-ni",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いつ",
+            "reading": "いつ",
+            "lemmaId": "itsu"
+          },
+          {
+            "surface": "来ます",
+            "reading": "きます",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuándo viene?"
+        },
+        "grammarIds": [
+          "time-ni",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owaru",
+    "surface": "終わる",
+    "reading": "おわる",
+    "meaning": {
+      "es": "terminar"
+    },
+    "forms": [
+      {
+        "surface": "終わらない",
+        "reading": "おわらない"
+      },
+      {
+        "surface": "終わります",
+        "reading": "おわります"
+      },
+      {
+        "surface": "終わりません",
+        "reading": "おわりません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "lemmaId": "shigoto"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "いつ",
+            "reading": "いつ",
+            "lemmaId": "itsu"
+          },
+          {
+            "surface": "終わる",
+            "reading": "おわる",
+            "lemmaId": "owaru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuándo termina el trabajo?"
+        },
+        "grammarIds": [
+          "time-ni",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "lemmaId": "shigoto"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "終わりません",
+            "reading": "おわりません",
+            "lemmaId": "owaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El trabajo no termina."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jikan",
+    "surface": "時間",
+    "reading": "じかん",
+    "meaning": {
+      "es": "tiempo; hora de algo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "時間",
+            "reading": "じかん",
+            "lemmaId": "jikan"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la hora."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "時間",
+            "reading": "じかん",
+            "lemmaId": "jikan"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la hora."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kyou",
+    "surface": "今日",
+    "reading": "きょう",
+    "meaning": {
+      "es": "hoy"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "今日",
+            "reading": "きょう",
+            "lemmaId": "kyou"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hoy voy a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "今日",
+            "reading": "きょう",
+            "lemmaId": "kyou"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "仕事",
+            "reading": "しごと",
+            "lemmaId": "shigoto"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "終わる",
+            "reading": "おわる",
+            "lemmaId": "owaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El trabajo de hoy se acaba."
+        },
+        "grammarIds": [
+          "possession",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yoru",
+    "surface": "夜",
+    "reading": "よる",
+    "meaning": {
+      "es": "noche"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "夜",
+            "reading": "よる",
+            "lemmaId": "yoru"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "来る",
+            "reading": "くる",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Viene por la noche."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "今日",
+            "reading": "きょう",
+            "lemmaId": "kyou"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "夜",
+            "reading": "よる",
+            "lemmaId": "yoru"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy esta noche."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taberu",
+    "surface": "食べる",
+    "reading": "たべる",
+    "meaning": {
+      "es": "comer"
+    },
+    "forms": [
+      {
+        "surface": "食べない",
+        "reading": "たべない"
+      },
+      {
+        "surface": "食べます",
+        "reading": "たべます"
+      },
+      {
+        "surface": "食べません",
+        "reading": "たべません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "食べる",
+            "reading": "たべる",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué comemos?"
+        },
+        "grammarIds": [
+          "object-wo",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べます",
+            "reading": "たべます",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Comemos todos juntos."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,518 @@
+{
+  "id": "ja-02",
+  "title": {
+    "es": "Negar con じゃない"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir lo que alguien no es, entre amigos y con cortesía."
+  },
+  "intro": {
+    "es": "Patrulla nocturna en una escuela vacía. En la azotea hay alguien con uniforme. Sui no se fía."
+  },
+  "vocab": [
+    "gakusei",
+    "ningen",
+    "sensei",
+    "bakemono",
+    "janai",
+    "jaarimasen"
+  ],
+  "cards": [
+    "gakusei",
+    "ningen",
+    "sensei",
+    "bakemono"
+  ],
+  "grammar": [
+    "negation"
+  ],
+  "story": [
+    {
+      "id": "ren-student",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Aquella persona es una estudiante."
+      }
+    },
+    {
+      "id": "sui-not-student",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "No es una estudiante."
+      }
+    },
+    {
+      "id": "sui-not-human",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "¡No es humana!"
+      }
+    },
+    {
+      "id": "ren-report",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "じゃありません",
+          "reading": "じゃありません",
+          "lemmaId": "jaarimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "Maestro, aquella persona no es humana."
+      }
+    },
+    {
+      "id": "sui-monster",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¡Es un monstruo!"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-gakusei",
+      "after": "word:gakusei",
+      "kind": "meaning",
+      "wordId": "gakusei",
+      "prompt": {
+        "es": "¿Qué significa 学生?"
+      },
+      "options": [
+        {
+          "es": "estudiante"
+        },
+        {
+          "es": "enemigo"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "学生 es «estudiante». 学 significa «estudiar»."
+      }
+    },
+    {
+      "id": "check-ningen",
+      "after": "word:ningen",
+      "kind": "meaning",
+      "wordId": "ningen",
+      "prompt": {
+        "es": "¿Qué significa 人間?"
+      },
+      "options": [
+        {
+          "es": "estudiante"
+        },
+        {
+          "es": "ser humano"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "人間 es «ser humano». Lleva el 人 de «persona»."
+      }
+    },
+    {
+      "id": "check-sensei",
+      "after": "word:sensei",
+      "kind": "meaning",
+      "wordId": "sensei",
+      "prompt": {
+        "es": "¿Qué significa 先生?"
+      },
+      "options": [
+        {
+          "es": "ser humano"
+        },
+        {
+          "es": "estudiante"
+        },
+        {
+          "es": "profesor, maestro (también se usa para llamarlo)"
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "先生 es el maestro. También se usa para llamarlo: «¡先生!»."
+      }
+    },
+    {
+      "id": "check-bakemono",
+      "after": "word:bakemono",
+      "kind": "reading",
+      "wordId": "bakemono",
+      "prompt": {
+        "es": "¿Cómo se lee 化け物?"
+      },
+      "options": [
+        {
+          "es": "にんげん"
+        },
+        {
+          "es": "ばけもの"
+        },
+        {
+          "es": "がくせい"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "化け物 se lee ばけもの: algo que «se transforma»."
+      }
+    },
+    {
+      "id": "listen-report",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "ningen",
+      "lineId": "ren-report",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué le dice a su maestro?"
+      },
+      "options": [
+        {
+          "es": "Aquella persona es una estudiante."
+        },
+        {
+          "es": "Maestro, aquella persona no es humana."
+        },
+        {
+          "es": "¡Es un monstruo!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren dice 人間じゃありません: «no es humana», con cortesía."
+      }
+    },
+    {
+      "id": "negate",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "janai",
+      "lineId": "sui-not-student",
+      "prompt": {
+        "es": "Sui lo niega. Completa su frase."
+      },
+      "options": [
+        {
+          "es": "だ"
+        },
+        {
+          "es": "じゃない"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "じゃない niega: 学生じゃない es «no es estudiante»."
+      }
+    },
+    {
+      "id": "negate-polite",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "jaarimasen",
+      "lineId": "ren-report",
+      "prompt": {
+        "es": "Ren habla con su maestro. ¿Qué final usa?"
+      },
+      "options": [
+        {
+          "es": "じゃない"
+        },
+        {
+          "es": "じゃありません"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Con el maestro, Ren usa la forma cortés じゃありません."
+      }
+    },
+    {
+      "id": "build-report",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "ren-report",
+      "distractors": [
+        "gakusei"
+      ],
+      "prompt": {
+        "es": "Arma el informe de Ren."
+      },
+      "feedback": {
+        "es": "Primero a quién habla (先生), luego el tema (あの人は) y al final la negación cortés (人間じゃありません)."
+      }
+    },
+    {
+      "id": "read-ningen",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "ningen",
+      "prompt": {
+        "es": "¿Cómo se lee 人間?"
+      },
+      "options": [
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "にんげん"
+        },
+        {
+          "es": "せんせい"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "人間 se lee にんげん. Solo, 人 se lee ひと."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "Ren no es un monstruo."
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Sui es estudiante."
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "El maestro es humano."
+      }
+    }
+  ]
+}

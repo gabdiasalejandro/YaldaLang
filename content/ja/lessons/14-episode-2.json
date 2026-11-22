@@ -1,0 +1,915 @@
+{
+  "id": "ja-e2",
+  "kind": "episode",
+  "title": {
+    "es": "Episodio 2: El turno que no termina"
+  },
+  "goal": {
+    "es": "Al terminar podrás seguir de oído la primera patrulla de Ren, solo con lo que aprendiste en el arco."
+  },
+  "intro": {
+    "es": "Medianoche. Hayato apaga los fluorescentes del vestíbulo, uno a uno. Solo queda la luz de la calle. El empleado deja de sonreír."
+  },
+  "scene": "/scenes/station-gates.webp",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "ep2-hayato-dark",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí ya no hay luz eléctrica."
+      },
+      "grammarIds": [
+        "negation",
+        "possession"
+      ]
+    },
+    {
+      "id": "ep2-ren-use",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Voy a usar el farol."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "ep2-sui-look",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "panel": "/panels/arc2-gate-revealed.webp",
+      "monster": "/monsters/gate-revealed.webp",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, aquello!"
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "ep2-ren-fail",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No se enciende!"
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "ep2-ren-doubt",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できない",
+          "reading": "できない",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No puedo. No lo entiendo."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "ep2-hayato-sees",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見ます",
+          "reading": "みます",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol te mira a ti."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "ep2-sui-ok",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren! ¡Estoy bien!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ep2-ren-protect",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "panel": "/panels/arc2-first-light.webp",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Voy a proteger a Sui!"
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "ep2-sui-light",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡El farol se enciende!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "ep2-kai-now",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ahora, Ren!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "ep2-hayato-name",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese nombre es del empleado de la estación."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "ep2-kai-over",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "lemmaId": "shigoto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "終わる",
+          "reading": "おわる",
+          "lemmaId": "owaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Su turno ya se termina."
+      },
+      "grammarIds": [
+        "possession",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "ep2-hayato-eat",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "食べます",
+          "reading": "たべます",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Vamos todos a cenar?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "ep2-ren-eat",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "食べます",
+          "reading": "たべます",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Sí, a cenar!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ep2-listen-dark",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "denki",
+      "lineId": "ep2-hayato-dark",
+      "prompt": {
+        "es": "Escucha al maestro al principio. ¿Por qué apagó las luces?"
+      },
+      "options": [
+        {
+          "es": "Aquí ya no hay luz eléctrica."
+        },
+        {
+          "es": "El farol te mira a ti."
+        },
+        {
+          "es": "¡Ahora, Ren!"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気の中じゃない: ya no están bajo la luz eléctrica, así que el farol puede encenderse."
+      }
+    },
+    {
+      "id": "ep2-listen-doubt",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "dekiru",
+      "lineId": "ep2-ren-doubt",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué le pasa?"
+      },
+      "options": [
+        {
+          "es": "No puedo. No lo entiendo."
+        },
+        {
+          "es": "Voy a usar el farol."
+        },
+        {
+          "es": "¡Voy a proteger a Sui!"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "できない。分からない: Ren duda, y el farol no se enciende."
+      }
+    },
+    {
+      "id": "ep2-listen-sees",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "miru",
+      "lineId": "ep2-hayato-sees",
+      "prompt": {
+        "es": "Escucha al maestro. ¿Qué le dice a Ren?"
+      },
+      "options": [
+        {
+          "es": "Ese nombre es del empleado de la estación."
+        },
+        {
+          "es": "El farol te mira a ti."
+        },
+        {
+          "es": "¿Vamos todos a cenar?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "灯は、君を見ます: el farol responde a quien lo lleva."
+      }
+    },
+    {
+      "id": "ep2-listen-protect",
+      "after": "practice",
+      "kind": "listening",
+      "wordId": "mamoru",
+      "lineId": "ep2-ren-protect",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué decide?"
+      },
+      "options": [
+        {
+          "es": "¡No se enciende!"
+        },
+        {
+          "es": "¡Voy a proteger a Sui!"
+        },
+        {
+          "es": "¡Estoy bien!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "スイを守る: cuando decide proteger a Sui, el farol se enciende."
+      }
+    },
+    {
+      "id": "ep2-listen-over",
+      "after": "practice",
+      "kind": "listening",
+      "wordId": "owaru",
+      "lineId": "ep2-kai-over",
+      "prompt": {
+        "es": "Escucha a Kai. ¿Qué pasa con el empleado?"
+      },
+      "options": [
+        {
+          "es": "Su turno ya se termina."
+        },
+        {
+          "es": "Aquí ya no hay luz eléctrica."
+        },
+        {
+          "es": "¡Ahora, Ren!"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "仕事は、もう終わる: por fin, su turno se acaba."
+      }
+    },
+    {
+      "id": "ep2-wo",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "wo",
+      "lineId": "ep2-ren-protect",
+      "prompt": {
+        "es": "Ren decide. Completa su grito."
+      },
+      "options": [
+        {
+          "es": "を"
+        },
+        {
+          "es": "で"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "スイを守る: Sui es a quien protege, así que lleva を."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol de Ren se enciende."
+      },
+      "grammarIds": [
+        "possession",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren protege a Sui."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "lemmaId": "kyou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べます",
+          "reading": "たべます",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esta noche cenan todos juntos."
+      },
+      "grammarIds": [
+        "time-ni",
+        "place-de"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "id": "ja-05",
+  "title": {
+    "es": "Señalar con これ, それ y あれ"
+  },
+  "goal": {
+    "es": "Al terminar podrás señalar cosas cerca y lejos, y preguntar qué son."
+  },
+  "intro": {
+    "es": "Kai baja con ellos al pasillo de la escuela. Ren no deja de mirar el farol abollado que lleva a la espalda. Al fondo, junto a las taquillas, alguien espera de espaldas."
+  },
+  "scene": "/scenes/school-hallway.webp",
+  "vocab": [
+    "kore",
+    "sore",
+    "are",
+    "kono",
+    "sono",
+    "mono"
+  ],
+  "cards": [
+    "sore",
+    "kore",
+    "kono",
+    "sono",
+    "mono",
+    "are"
+  ],
+  "grammar": [
+    "demonstratives"
+  ],
+  "story": [
+    {
+      "id": "ren-lantern",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué es eso?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "kai-mine",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Esto? Es mío."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "sui-look",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "monster": "/monsters/student-disguise.webp",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, aquello!"
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "ren-that-student",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Aquella estudiante?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "kai-not-student",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Esa estudiante no es humana!"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "negation"
+      ]
+    },
+    {
+      "id": "kai-claim",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Este monstruo es mío!"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-sore",
+      "after": "word:sore",
+      "kind": "meaning",
+      "wordId": "sore",
+      "prompt": {
+        "es": "¿Qué significa それ?"
+      },
+      "options": [
+        {
+          "es": "eso (cerca de quien escucha)"
+        },
+        {
+          "es": "qué"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "それ señala algo cerca de la otra persona: el farol que Kai lleva encima."
+      }
+    },
+    {
+      "id": "check-kore",
+      "after": "word:kore",
+      "kind": "meaning",
+      "wordId": "kore",
+      "prompt": {
+        "es": "¿Qué significa これ?"
+      },
+      "options": [
+        {
+          "es": "eso (cerca de quien escucha)"
+        },
+        {
+          "es": "esto (cerca de quien habla)"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "これ es lo que tienes contigo. Kai habla de su propio farol: これ."
+      }
+    },
+    {
+      "id": "check-kono",
+      "after": "word:kono",
+      "kind": "meaning",
+      "wordId": "kono",
+      "prompt": {
+        "es": "¿Qué significa この?"
+      },
+      "options": [
+        {
+          "es": "este / esta (+ sustantivo)"
+        },
+        {
+          "es": "esto (cerca de quien habla)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "この va delante de una palabra: この人 es «esta persona». これ va solo."
+      }
+    },
+    {
+      "id": "check-sono",
+      "after": "word:sono",
+      "kind": "meaning",
+      "wordId": "sono",
+      "prompt": {
+        "es": "¿Qué significa その?"
+      },
+      "options": [
+        {
+          "es": "ese / esa (+ sustantivo)"
+        },
+        {
+          "es": "este / esta (+ sustantivo)"
+        },
+        {
+          "es": "aquel / aquella"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "その va delante de una palabra, como この y あの: その学生 es «esa estudiante»."
+      }
+    },
+    {
+      "id": "check-mono",
+      "after": "word:mono",
+      "kind": "reading",
+      "wordId": "mono",
+      "prompt": {
+        "es": "¿Cómo se lee 物?"
+      },
+      "options": [
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "もの"
+        },
+        {
+          "es": "てき"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "物 se lee もの, como al final de 化け物. 俺の物 es «lo mío»."
+      }
+    },
+    {
+      "id": "check-are",
+      "after": "word:are",
+      "kind": "meaning",
+      "wordId": "are",
+      "prompt": {
+        "es": "¿Qué significa あれ?"
+      },
+      "options": [
+        {
+          "es": "aquello (lejos de los dos)"
+        },
+        {
+          "es": "eso (cerca de quien escucha)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あれ señala algo lejos de los dos, como あの, pero sin palabra detrás."
+      }
+    },
+    {
+      "id": "listen-not-student",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "sono",
+      "lineId": "kai-not-student",
+      "prompt": {
+        "es": "Escucha a Kai. ¿Qué dice de la estudiante?"
+      },
+      "options": [
+        {
+          "es": "¿Aquella estudiante?"
+        },
+        {
+          "es": "¡Esa estudiante no es humana!"
+        },
+        {
+          "es": "¿Esto? Es mío."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Kai dice 人間じゃない: «no es humana». その学生 es la estudiante que Ren acaba de mencionar."
+      }
+    },
+    {
+      "id": "point-sore",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "sore",
+      "lineId": "ren-lantern",
+      "prompt": {
+        "es": "Ren pregunta por el farol que lleva Kai. Completa la pregunta."
+      },
+      "options": [
+        {
+          "es": "これ"
+        },
+        {
+          "es": "それ"
+        },
+        {
+          "es": "あれ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "El farol está con Kai, que escucha: それ."
+      }
+    },
+    {
+      "id": "point-are",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "are",
+      "lineId": "sui-look",
+      "prompt": {
+        "es": "La figura está lejos de los dos. ¿Qué grita Sui?"
+      },
+      "options": [
+        {
+          "es": "あれ"
+        },
+        {
+          "es": "これ"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Lo que está lejos de quien habla y de quien escucha es あれ."
+      }
+    },
+    {
+      "id": "point-sono",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "sono",
+      "lineId": "kai-not-student",
+      "prompt": {
+        "es": "Kai habla de la estudiante que Ren acaba de mencionar. Completa."
+      },
+      "options": [
+        {
+          "es": "この"
+        },
+        {
+          "es": "その"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "その señala lo que el otro acaba de decir: その学生."
+      }
+    },
+    {
+      "id": "build-lantern",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "ren-lantern",
+      "distractors": [
+        "kore"
+      ],
+      "prompt": {
+        "es": "Arma la pregunta de Ren."
+      },
+      "feedback": {
+        "es": "それ (eso, junto a Kai), は y 何 («qué»). La voz sube al final."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto es mío."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquello es un monstruo."
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esa persona es el maestro."
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    }
+  ]
+}

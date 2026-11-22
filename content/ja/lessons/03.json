@@ -1,0 +1,529 @@
+{
+  "id": "ja-03",
+  "title": {
+    "es": "Preguntar con か y 誰"
+  },
+  "goal": {
+    "es": "Al terminar podrás preguntar quién es alguien y si es aliado o enemigo."
+  },
+  "intro": {
+    "es": "El monstruo desaparece. En la oscuridad de la azotea, una sombra se mueve. Alguien los observa."
+  },
+  "vocab": [
+    "nani",
+    "dare",
+    "omae",
+    "kimi",
+    "ka"
+  ],
+  "cards": [
+    "nani",
+    "dare",
+    "omae",
+    "kimi"
+  ],
+  "grammar": [
+    "question"
+  ],
+  "story": [
+    {
+      "id": "ren-what",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¿Qué es eso?"
+      }
+    },
+    {
+      "id": "sui-who",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Quién anda ahí?"
+      }
+    },
+    {
+      "id": "ren-who",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "お前",
+          "reading": "おまえ",
+          "lemmaId": "omae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¡¿Quién eres tú?!"
+      }
+    },
+    {
+      "id": "sui-ask",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Eres un enemigo?"
+      }
+    },
+    {
+      "id": "sui-polite",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Es usted de los nuestros?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-nani",
+      "after": "word:nani",
+      "kind": "meaning",
+      "wordId": "nani",
+      "prompt": {
+        "es": "¿Qué significa 何?"
+      },
+      "options": [
+        {
+          "es": "qué"
+        },
+        {
+          "es": "tú"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "何 es «qué». Antes de だ se lee なん: 何だ？"
+      }
+    },
+    {
+      "id": "check-dare",
+      "after": "word:dare",
+      "kind": "meaning",
+      "wordId": "dare",
+      "prompt": {
+        "es": "¿Qué significa 誰?"
+      },
+      "options": [
+        {
+          "es": "qué"
+        },
+        {
+          "es": "quién"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "誰 es «quién»; 何 es «qué»."
+      }
+    },
+    {
+      "id": "check-omae",
+      "after": "word:omae",
+      "kind": "meaning",
+      "wordId": "omae",
+      "prompt": {
+        "es": "¿Qué significa お前?"
+      },
+      "options": [
+        {
+          "es": "tú (brusco)"
+        },
+        {
+          "es": "quién"
+        },
+        {
+          "es": "yo"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "お前 es un «tú» brusco. En anime lo oirás mucho, sobre todo entre rivales."
+      }
+    },
+    {
+      "id": "check-kimi",
+      "after": "word:kimi",
+      "kind": "reading",
+      "wordId": "kimi",
+      "prompt": {
+        "es": "¿Cómo se lee 君?"
+      },
+      "options": [
+        {
+          "es": "だれ"
+        },
+        {
+          "es": "きみ"
+        },
+        {
+          "es": "なに"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "君 se lee きみ. Es un «tú» más amable que お前."
+      }
+    },
+    {
+      "id": "listen-ask",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "kimi",
+      "lineId": "sui-ask",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Qué pregunta?"
+      },
+      "options": [
+        {
+          "es": "¿Quién anda ahí?"
+        },
+        {
+          "es": "¿Eres un enemigo?"
+        },
+        {
+          "es": "¿Es usted de los nuestros?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Sui dice 君は敵？: la frase termina en 敵, sin だ, con la voz hacia arriba."
+      }
+    },
+    {
+      "id": "ask-polite",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "ka",
+      "lineId": "sui-polite",
+      "prompt": {
+        "es": "Sui pregunta con cortesía. Completa la frase."
+      },
+      "options": [
+        {
+          "es": "だ"
+        },
+        {
+          "es": "か"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "か después de です convierte la frase en pregunta: 仲間ですか？"
+      }
+    },
+    {
+      "id": "ask-who",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "dare",
+      "lineId": "ren-who",
+      "prompt": {
+        "es": "Ren exige saber quién es. Completa la frase."
+      },
+      "options": [
+        {
+          "es": "誰"
+        },
+        {
+          "es": "何"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Pregunta por una persona, así que usa 誰 («quién»)."
+      }
+    },
+    {
+      "id": "build-who",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "ren-who",
+      "distractors": [
+        "kimi"
+      ],
+      "prompt": {
+        "es": "Arma el grito de Ren."
+      },
+      "feedback": {
+        "es": "お前は (el tema), 誰 (quién) y だ al final, que lo hace sonar brusco."
+      }
+    },
+    {
+      "id": "mean-omae",
+      "after": "practice",
+      "kind": "meaning",
+      "wordId": "omae",
+      "prompt": {
+        "es": "Ren dice お前. ¿Cómo suena?"
+      },
+      "options": [
+        {
+          "es": "tú (brusco)"
+        },
+        {
+          "es": "qué"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "お前 es brusco. Sui usa 君, que es más amable."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Quién eres?"
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Soy Sui."
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Aquella persona es un enemigo?"
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "Ren no es un enemigo."
+      }
+    }
+  ]
+}

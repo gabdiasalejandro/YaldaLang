@@ -1,0 +1,501 @@
+{
+  "id": "ja-01",
+  "title": {
+    "es": "Presentarte con は y だ"
+  },
+  "goal": {
+    "es": "Al terminar podrás presentarte y decir si alguien es aliado o enemigo."
+  },
+  "intro": {
+    "es": "Medianoche en un andén vacío. Ren espera a su nueva compañera. Al fondo, dos figuras salen de las sombras."
+  },
+  "vocab": [
+    "watashi",
+    "wa",
+    "da",
+    "desu",
+    "ren",
+    "sui",
+    "nakama",
+    "teki",
+    "hito",
+    "ano"
+  ],
+  "cards": [
+    "watashi",
+    "nakama",
+    "teki",
+    "hito",
+    "ano"
+  ],
+  "grammar": [
+    "identity"
+  ],
+  "story": [
+    {
+      "id": "ren-intro",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Soy Ren."
+      }
+    },
+    {
+      "id": "sui-intro",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Soy Sui. Encantada."
+      }
+    },
+    {
+      "id": "ren-ally",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Aquella persona es de nuestro equipo."
+      }
+    },
+    {
+      "id": "sui-enemy",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¡Aquella persona es un enemigo!"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-watashi",
+      "after": "word:watashi",
+      "kind": "meaning",
+      "wordId": "watashi",
+      "prompt": {
+        "es": "¿Qué significa 私?"
+      },
+      "options": [
+        {
+          "es": "yo"
+        },
+        {
+          "es": "tú"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "私 significa «yo». Lo usas para hablar de ti."
+      }
+    },
+    {
+      "id": "check-nakama",
+      "after": "word:nakama",
+      "kind": "meaning",
+      "wordId": "nakama",
+      "prompt": {
+        "es": "¿Qué significa 仲間?"
+      },
+      "options": [
+        {
+          "es": "yo"
+        },
+        {
+          "es": "compañero de equipo"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "仲間 es alguien de tu equipo: un aliado."
+      }
+    },
+    {
+      "id": "check-teki",
+      "after": "word:teki",
+      "kind": "meaning",
+      "wordId": "teki",
+      "prompt": {
+        "es": "¿Qué significa 敵?"
+      },
+      "options": [
+        {
+          "es": "compañero de equipo"
+        },
+        {
+          "es": "enemigo"
+        },
+        {
+          "es": "yo"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "敵 es lo contrario de 仲間."
+      }
+    },
+    {
+      "id": "check-hito",
+      "after": "word:hito",
+      "kind": "reading",
+      "wordId": "hito",
+      "prompt": {
+        "es": "¿Cómo se lee 人?"
+      },
+      "options": [
+        {
+          "es": "てき"
+        },
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "なかま"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "人 se lee ひと y significa «persona»."
+      }
+    },
+    {
+      "id": "check-ano",
+      "after": "word:ano",
+      "kind": "meaning",
+      "wordId": "ano",
+      "prompt": {
+        "es": "¿Qué significa あの?"
+      },
+      "options": [
+        {
+          "es": "aquel / aquella"
+        },
+        {
+          "es": "persona"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あの señala algo lejano: あの人 es «aquella persona»."
+      }
+    },
+    {
+      "id": "listen-ally",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "nakama",
+      "lineId": "ren-ally",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué dice de la persona que señala?"
+      },
+      "options": [
+        {
+          "es": "Soy Ren."
+        },
+        {
+          "es": "¡Aquella persona es un enemigo!"
+        },
+        {
+          "es": "Aquella persona es de nuestro equipo."
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "Ren dice 仲間: es una aliada. Sui es quien ve a un 敵."
+      }
+    },
+    {
+      "id": "topic",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "wa",
+      "lineId": "ren-intro",
+      "prompt": {
+        "es": "Completa la presentación de Ren."
+      },
+      "options": [
+        {
+          "es": "だ"
+        },
+        {
+          "es": "は"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "私 es el tema, así que lleva は detrás. La frase termina en だ."
+      }
+    },
+    {
+      "id": "polite",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "desu",
+      "lineId": "sui-intro",
+      "prompt": {
+        "es": "Sui conoce a Ren por primera vez. ¿Cómo termina su frase?"
+      },
+      "options": [
+        {
+          "es": "です"
+        },
+        {
+          "es": "だ"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Con alguien que acabas de conocer, です suena cortés."
+      }
+    },
+    {
+      "id": "build-enemy",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "sui-enemy",
+      "distractors": [
+        "nakama"
+      ],
+      "prompt": {
+        "es": "Arma lo que grita Sui."
+      },
+      "feedback": {
+        "es": "Primero el tema con は (あの人は) y al final lo que es, con だ (敵だ)."
+      }
+    },
+    {
+      "id": "read-teki",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "teki",
+      "prompt": {
+        "es": "¿Cómo se lee 敵?"
+      },
+      "options": [
+        {
+          "es": "ひと"
+        },
+        {
+          "es": "てき"
+        },
+        {
+          "es": "なかま"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "敵 se lee てき."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Ren es del equipo."
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Sui es del equipo."
+      }
+    },
+    {
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Aquella persona es un enemigo."
+      }
+    }
+  ]
+}

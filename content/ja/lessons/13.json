@@ -1,0 +1,666 @@
+{
+  "id": "ja-13",
+  "title": {
+    "es": "Decir cuándo con に y いつ"
+  },
+  "goal": {
+    "es": "Al terminar podrás preguntar cuándo pasa algo y decir que lo harás por la noche."
+  },
+  "intro": {
+    "es": "Salen del vestíbulo a la calle. El empleado sigue junto al torniquete, sonriendo hacia nadie. Kai vuelve sin haber podido acercarse."
+  },
+  "scene": "/scenes/street-lamps.webp",
+  "vocab": [
+    "itsu",
+    "owaru",
+    "jikan",
+    "kyou",
+    "yoru",
+    "taberu"
+  ],
+  "cards": [
+    "jikan",
+    "itsu",
+    "kyou",
+    "yoru",
+    "taberu",
+    "owaru"
+  ],
+  "grammar": [
+    "time-ni"
+  ],
+  "story": [
+    {
+      "id": "l13-sui-when",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "lemmaId": "shigoto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いつ",
+          "reading": "いつ",
+          "lemmaId": "itsu"
+        },
+        {
+          "surface": "終わる",
+          "reading": "おわる",
+          "lemmaId": "owaru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Cuándo termina el turno de ese hombre?"
+      },
+      "grammarIds": [
+        "time-ni",
+        "question",
+        "possession"
+      ]
+    },
+    {
+      "id": "l13-hayato-never",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "終わりません",
+          "reading": "おわりません",
+          "lemmaId": "owaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No termina nunca."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l13-kai-time",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "ぞ",
+          "reading": "ぞ",
+          "lemmaId": "zo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es la hora. Vamos."
+      },
+      "grammarIds": [
+        "identity",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "l13-hayato-eat",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "lemmaId": "kyou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べます",
+          "reading": "たべます",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esta noche cenamos todos juntos."
+      },
+      "grammarIds": [
+        "time-ni",
+        "place-de"
+      ]
+    },
+    {
+      "id": "l13-sui-what",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "食べる",
+          "reading": "たべる",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿En serio? ¿Qué vamos a comer?"
+      },
+      "grammarIds": [
+        "question",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "l13-ren-end",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "lemmaId": "kyou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "終わる",
+          "reading": "おわる",
+          "lemmaId": "owaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esta noche, esto se acaba."
+      },
+      "grammarIds": [
+        "time-ni"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-jikan",
+      "after": "word:jikan",
+      "kind": "meaning",
+      "wordId": "jikan",
+      "prompt": {
+        "es": "¿Qué significa 時間?"
+      },
+      "options": [
+        {
+          "es": "tiempo; hora de algo"
+        },
+        {
+          "es": "noche"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "時間 es «tiempo». 時間だ es «es la hora»."
+      }
+    },
+    {
+      "id": "check-itsu",
+      "after": "word:itsu",
+      "kind": "meaning",
+      "wordId": "itsu",
+      "prompt": {
+        "es": "¿Qué significa いつ?"
+      },
+      "options": [
+        {
+          "es": "dónde"
+        },
+        {
+          "es": "cuándo"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "いつ es «cuándo»; どこ es «dónde»."
+      }
+    },
+    {
+      "id": "check-kyou",
+      "after": "word:kyou",
+      "kind": "reading",
+      "wordId": "kyou",
+      "prompt": {
+        "es": "¿Cómo se lee 今日?"
+      },
+      "options": [
+        {
+          "es": "いま"
+        },
+        {
+          "es": "きょう"
+        },
+        {
+          "es": "いえ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "今日 se lee きょう, aunque 今 solo se lee いま."
+      }
+    },
+    {
+      "id": "check-yoru",
+      "after": "word:yoru",
+      "kind": "meaning",
+      "wordId": "yoru",
+      "prompt": {
+        "es": "¿Qué significa 夜?"
+      },
+      "options": [
+        {
+          "es": "noche"
+        },
+        {
+          "es": "hoy"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "夜 es «noche». 夜に es «por la noche»."
+      }
+    },
+    {
+      "id": "check-taberu",
+      "after": "word:taberu",
+      "kind": "meaning",
+      "wordId": "taberu",
+      "prompt": {
+        "es": "¿Qué significa 食べる?"
+      },
+      "options": [
+        {
+          "es": "comer"
+        },
+        {
+          "es": "terminar"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "食べる es «comer». 何を食べる？ es «¿qué comemos?»."
+      }
+    },
+    {
+      "id": "check-owaru",
+      "after": "word:owaru",
+      "kind": "meaning",
+      "wordId": "owaru",
+      "prompt": {
+        "es": "¿Qué significa 終わる?"
+      },
+      "options": [
+        {
+          "es": "terminar"
+        },
+        {
+          "es": "comer"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "終わる es «terminar». 終わりません es «no termina»."
+      }
+    },
+    {
+      "id": "listen-eat",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "taberu",
+      "lineId": "l13-hayato-eat",
+      "prompt": {
+        "es": "Escucha al maestro. ¿Qué promete?"
+      },
+      "options": [
+        {
+          "es": "No termina nunca."
+        },
+        {
+          "es": "Esta noche cenamos todos juntos."
+        },
+        {
+          "es": "Es la hora. Vamos."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "今日の夜に、皆で食べます: esta noche cenan todos juntos."
+      }
+    },
+    {
+      "id": "time-itsu",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "itsu",
+      "lineId": "l13-sui-when",
+      "prompt": {
+        "es": "Sui pregunta por el turno del empleado. Completa."
+      },
+      "options": [
+        {
+          "es": "どこ"
+        },
+        {
+          "es": "いつ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Pregunta por el momento, así que usa いつ («cuándo»)."
+      }
+    },
+    {
+      "id": "time-ni-night",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "ni",
+      "lineId": "l13-ren-end",
+      "prompt": {
+        "es": "Ren decide cuándo acaba todo. Completa."
+      },
+      "options": [
+        {
+          "es": "に"
+        },
+        {
+          "es": "で"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Un momento concreto lleva に: 今日の夜に."
+      }
+    },
+    {
+      "id": "build-end",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l13-ren-end",
+      "distractors": [
+        "eki"
+      ],
+      "prompt": {
+        "es": "Arma la decisión de Ren."
+      },
+      "feedback": {
+        "es": "今日の夜に (cuándo) y el verbo al final (終わる)."
+      }
+    },
+    {
+      "id": "read-yoru",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "yoru",
+      "prompt": {
+        "es": "¿Cómo se lee 夜?"
+      },
+      "options": [
+        {
+          "es": "よる"
+        },
+        {
+          "es": "きょう"
+        },
+        {
+          "es": "いえ"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "夜 se lee よる."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Por la noche voy a la estación."
+      },
+      "grammarIds": [
+        "time-ni",
+        "destination-ni"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "lemmaId": "shigoto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "いつ",
+          "reading": "いつ",
+          "lemmaId": "itsu"
+        },
+        {
+          "surface": "終わる",
+          "reading": "おわる",
+          "lemmaId": "owaru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Cuándo termina el trabajo?"
+      },
+      "grammarIds": [
+        "time-ni",
+        "question"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べます",
+          "reading": "たべます",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Comemos todos juntos."
+      },
+      "grammarIds": [
+        "place-de"
+      ]
+    }
+  ]
+}

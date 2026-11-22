@@ -1,0 +1,445 @@
+[
+  {
+    "id": "mou",
+    "surface": "もう",
+    "reading": "もう",
+    "meaning": {
+      "es": "ya; ya no (con negación)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "もう",
+            "reading": "もう",
+            "lemmaId": "mou"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ya me voy a casa."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "もう",
+            "reading": "もう",
+            "lemmaId": "mou"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ya no entiendo nada."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mada",
+    "surface": "まだ",
+    "reading": "まだ",
+    "meaning": {
+      "es": "todavía; aún no (con negación)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "まだ",
+            "reading": "まだ",
+            "lemmaId": "mada"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todavía no lo entiendo."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "まだ",
+            "reading": "まだ",
+            "lemmaId": "mada"
+          },
+          {
+            "surface": "帰らない",
+            "reading": "かえらない",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo todavía no me voy."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dekiru",
+    "surface": "できる",
+    "reading": "できる",
+    "meaning": {
+      "es": "poder, ser capaz"
+    },
+    "forms": [
+      {
+        "surface": "できない",
+        "reading": "できない"
+      },
+      {
+        "surface": "できます",
+        "reading": "できます"
+      },
+      {
+        "surface": "できません",
+        "reading": "できません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "できない",
+            "reading": "できない",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No puedo."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "できます",
+            "reading": "できます",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Puede hacerlo?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yameru",
+    "surface": "やめる",
+    "reading": "やめる",
+    "meaning": {
+      "es": "dejar, renunciar"
+    },
+    "forms": [
+      {
+        "surface": "やめない",
+        "reading": "やめない"
+      },
+      {
+        "surface": "やめます",
+        "reading": "やめます"
+      },
+      {
+        "surface": "やめません",
+        "reading": "やめません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "もう",
+            "reading": "もう",
+            "lemmaId": "mou"
+          },
+          {
+            "surface": "やめる",
+            "reading": "やめる",
+            "lemmaId": "yameru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo dejo."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "やめない",
+            "reading": "やめない",
+            "lemmaId": "yameru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo no lo dejo."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shiru",
+    "surface": "知る",
+    "reading": "しる",
+    "meaning": {
+      "es": "saber, conocer"
+    },
+    "forms": [
+      {
+        "surface": "知らない",
+        "reading": "しらない"
+      },
+      {
+        "surface": "知りません",
+        "reading": "しりません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "知らない",
+            "reading": "しらない",
+            "lemmaId": "shiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lo sé."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "知りません",
+            "reading": "しりません",
+            "lemmaId": "shiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lo sé."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iu",
+    "surface": "言う",
+    "reading": "いう",
+    "meaning": {
+      "es": "decir"
+    },
+    "forms": [
+      {
+        "surface": "言わない",
+        "reading": "いわない"
+      },
+      {
+        "surface": "言います",
+        "reading": "いいます"
+      },
+      {
+        "surface": "言いません",
+        "reading": "いいません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "言わない",
+            "reading": "いわない",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lo diré."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "言いません",
+            "reading": "いいません",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El maestro no dice nada."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "object-wo",
+    "minnaLessons": [
+      6
+    ],
+    "title": {
+      "es": "Decir qué haces con を"
+    },
+    "pattern": "A は B を Verbo",
+    "casual": {
+      "es": "を marca lo que recibe la acción y va justo antes del verbo: 灯を持つ («llevo el farol»), スイを守る («protejo a Sui»). Con 誰 queda 誰を助ける？ («¿a quién vas a salvar?»)."
+    },
+    "formal": {
+      "es": "を no cambia; solo cambia el verbo: 灯は名前を守ります («el farol protege los nombres»)."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持つ",
+            "reading": "もつ",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Llevaré el farol."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "守ります",
+            "reading": "まもります",
+            "lemmaId": "mamoru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol protege los nombres."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "助ける",
+            "reading": "たすける",
+            "lemmaId": "tasukeru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿A quién vas a salvar?"
+        },
+        "grammarIds": [
+          "object-wo",
+          "question"
+        ]
+      }
+    ]
+  }
+]

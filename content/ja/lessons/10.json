@@ -1,0 +1,699 @@
+{
+  "id": "ja-10",
+  "title": {
+    "es": "Decir qué haces con を"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir qué usas, qué llevas y a quién proteges."
+  },
+  "intro": {
+    "es": "Hayato no intenta convencerlo. Descuelga un farol de papel rojo de la pared del baño y se lo tiende a Ren."
+  },
+  "scene": "/scenes/base-sento.webp",
+  "vocab": [
+    "akari",
+    "tsukau",
+    "mamoru",
+    "tasukeru",
+    "matsu",
+    "motsu",
+    "wo"
+  ],
+  "cards": [
+    "tasukeru",
+    "tsukau",
+    "matsu",
+    "motsu",
+    "mamoru",
+    "akari"
+  ],
+  "grammar": [
+    "object-wo"
+  ],
+  "story": [
+    {
+      "id": "l10-hayato-lantern",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este es tu farol."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "l10-ren-use",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Yo… voy a usar un farol?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "l10-hayato-names",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守ります",
+          "reading": "まもります",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol protege los nombres."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "l10-kai-who",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "お前",
+          "reading": "おまえ",
+          "lemmaId": "omae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "助ける",
+          "reading": "たすける",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y tú a quién vas a salvar?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "l10-sui-wait",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo te espero, Ren."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "l10-ren-take",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Llevaré el farol."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-tasukeru",
+      "after": "word:tasukeru",
+      "kind": "meaning",
+      "wordId": "tasukeru",
+      "prompt": {
+        "es": "¿Qué significa 助ける?"
+      },
+      "options": [
+        {
+          "es": "salvar, ayudar"
+        },
+        {
+          "es": "esperar"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "助ける es «salvar» o «ayudar». Su kanji lleva 力, «fuerza»."
+      }
+    },
+    {
+      "id": "check-tsukau",
+      "after": "word:tsukau",
+      "kind": "meaning",
+      "wordId": "tsukau",
+      "prompt": {
+        "es": "¿Qué significa 使う?"
+      },
+      "options": [
+        {
+          "es": "llevar, tener en la mano"
+        },
+        {
+          "es": "usar"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "使う es «usar»: 灯を使う, «usar el farol»."
+      }
+    },
+    {
+      "id": "check-matsu",
+      "after": "word:matsu",
+      "kind": "meaning",
+      "wordId": "matsu",
+      "prompt": {
+        "es": "¿Qué significa 待つ?"
+      },
+      "options": [
+        {
+          "es": "esperar"
+        },
+        {
+          "es": "salvar, ayudar"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待つ es «esperar». 待たない es «no espero»."
+      }
+    },
+    {
+      "id": "check-motsu",
+      "after": "word:motsu",
+      "kind": "reading",
+      "wordId": "motsu",
+      "prompt": {
+        "es": "¿Cómo se lee 持つ?"
+      },
+      "options": [
+        {
+          "es": "まつ"
+        },
+        {
+          "es": "もつ"
+        },
+        {
+          "es": "みる"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "持つ se lee もつ; 待つ, con un kanji muy parecido, se lee まつ."
+      }
+    },
+    {
+      "id": "check-mamoru",
+      "after": "word:mamoru",
+      "kind": "meaning",
+      "wordId": "mamoru",
+      "prompt": {
+        "es": "¿Qué significa 守る?"
+      },
+      "options": [
+        {
+          "es": "proteger"
+        },
+        {
+          "es": "usar"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "守る es «proteger». Bajo el techo (宀) de su kanji, alguien vigila."
+      }
+    },
+    {
+      "id": "check-akari",
+      "after": "word:akari",
+      "kind": "meaning",
+      "wordId": "akari",
+      "prompt": {
+        "es": "¿Qué significa 灯?"
+      },
+      "options": [
+        {
+          "es": "farol (de tōmori), luz"
+        },
+        {
+          "es": "nombre"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯 es la luz del farol de un tōmori. Lleva 火, «fuego»."
+      }
+    },
+    {
+      "id": "listen-names",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "mamoru",
+      "lineId": "l10-hayato-names",
+      "prompt": {
+        "es": "Escucha al maestro. ¿Qué hace el farol?"
+      },
+      "options": [
+        {
+          "es": "Este es tu farol."
+        },
+        {
+          "es": "El farol protege los nombres."
+        },
+        {
+          "es": "Llevaré el farol."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "灯は、名前を守ります: el farol protege los nombres. を marca qué protege."
+      }
+    },
+    {
+      "id": "wo-take",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "wo",
+      "lineId": "l10-ren-take",
+      "prompt": {
+        "es": "Ren decide. Completa su frase."
+      },
+      "options": [
+        {
+          "es": "を"
+        },
+        {
+          "es": "は"
+        },
+        {
+          "es": "の"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "を va antes del verbo y marca lo que recibe la acción: 灯を持つ."
+      }
+    },
+    {
+      "id": "wo-wait",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "wo",
+      "lineId": "l10-sui-wait",
+      "prompt": {
+        "es": "Sui le habla a Ren. Completa."
+      },
+      "options": [
+        {
+          "es": "の"
+        },
+        {
+          "es": "を"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "レンを待つ: Ren es a quien espera, así que lleva を."
+      }
+    },
+    {
+      "id": "build-take",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l10-ren-take",
+      "distractors": [
+        "tsukau"
+      ],
+      "prompt": {
+        "es": "Arma la decisión de Ren."
+      },
+      "feedback": {
+        "es": "僕は (el tema), 灯を (lo que lleva) y 持つ al final."
+      }
+    },
+    {
+      "id": "verb-matsu",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "matsu",
+      "lineId": "l10-sui-wait",
+      "prompt": {
+        "es": "¿Qué hace Sui por Ren?"
+      },
+      "options": [
+        {
+          "es": "待つ"
+        },
+        {
+          "es": "持つ"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待つ es «esperar»; 持つ es «llevar». Los kanji se parecen mucho."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren lleva el farol."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui espera a Ren."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守ります",
+          "reading": "まもります",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol protege los nombres."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    }
+  ]
+}

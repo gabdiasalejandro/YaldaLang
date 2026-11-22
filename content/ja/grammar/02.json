@@ -1,0 +1,103 @@
+[
+  {
+    "id": "negation",
+    "minnaLessons": [
+      1
+    ],
+    "title": {
+      "es": "Decir lo que alguien no es"
+    },
+    "pattern": "A は B じゃない",
+    "casual": {
+      "es": "Para negar, cambia だ por じゃない: 学生だ («es estudiante») pasa a 学生じゃない («no es estudiante»). Si ya se sabe de quién hablas, puedes omitir el tema: 人間じゃない."
+    },
+    "formal": {
+      "es": "La versión cortés es じゃありません. Ren la usa para hablar con su maestro: 人間じゃありません."
+    },
+    "anime": {
+      "es": "En anime oirás じゃねえ, una forma brusca de じゃない: 人間じゃねえ. Reconócela, pero no la uses con desconocidos."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "人間",
+            "reading": "にんげん",
+            "lemmaId": "ningen"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "negation"
+        ],
+        "translation": {
+          "es": "Aquella persona no es humana."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "人間",
+            "reading": "にんげん",
+            "lemmaId": "ningen"
+          },
+          {
+            "surface": "じゃありません",
+            "reading": "じゃありません",
+            "lemmaId": "jaarimasen"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "negation"
+        ],
+        "translation": {
+          "es": "Aquella persona no es humana."
+        }
+      }
+    ]
+  }
+]

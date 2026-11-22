@@ -1,0 +1,609 @@
+{
+  "id": "ja-11",
+  "title": {
+    "es": "Decir adónde vas con に y へ"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir adónde vas y adónde vuelves."
+  },
+  "intro": {
+    "es": "Primera patrulla. Hayato prometió llegar a la base a medianoche y llegó a medianoche. Ahora salen todos hacia una estación donde, dicen, un empleado nunca termina su turno."
+  },
+  "scene": "/scenes/street-lamps.webp",
+  "vocab": [
+    "mina",
+    "eki",
+    "gakkou",
+    "ie",
+    "saki",
+    "ni",
+    "he"
+  ],
+  "cards": [
+    "mina",
+    "gakkou",
+    "ie",
+    "saki",
+    "eki"
+  ],
+  "grammar": [
+    "destination-ni"
+  ],
+  "story": [
+    {
+      "id": "l11-hayato-station",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行きます",
+          "reading": "いきます",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todos, vamos a la estación."
+      },
+      "grammarIds": [
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "l11-ren-school",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "学校",
+          "reading": "がっこう",
+          "lemmaId": "gakkou"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿A la estación? ¿No a la escuela?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "question",
+        "negation"
+      ]
+    },
+    {
+      "id": "l11-kai-home",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "お前",
+          "reading": "おまえ",
+          "lemmaId": "omae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y tú? ¿Te vuelves a casa?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "question"
+      ]
+    },
+    {
+      "id": "l11-ren-go",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No me vuelvo. Voy a la estación."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "l11-hayato-first",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先",
+          "reading": "さき",
+          "lemmaId": "saki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行きます",
+          "reading": "いきます",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo voy primero."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-mina",
+      "after": "word:mina",
+      "kind": "meaning",
+      "wordId": "mina",
+      "prompt": {
+        "es": "¿Qué significa 皆?"
+      },
+      "options": [
+        {
+          "es": "todos"
+        },
+        {
+          "es": "escuela"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "皆 (みんな) es «todos». El maestro lo usa para hablarle al grupo."
+      }
+    },
+    {
+      "id": "check-gakkou",
+      "after": "word:gakkou",
+      "kind": "meaning",
+      "wordId": "gakkou",
+      "prompt": {
+        "es": "¿Qué significa 学校?"
+      },
+      "options": [
+        {
+          "es": "estudiante"
+        },
+        {
+          "es": "escuela"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "学校 es «escuela». Comparte 学 con 学生, «estudiante»."
+      }
+    },
+    {
+      "id": "check-ie",
+      "after": "word:ie",
+      "kind": "reading",
+      "wordId": "ie",
+      "prompt": {
+        "es": "¿Cómo se lee 家?"
+      },
+      "options": [
+        {
+          "es": "いえ"
+        },
+        {
+          "es": "いま"
+        },
+        {
+          "es": "ひと"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "家 se lee いえ y significa «casa»."
+      }
+    },
+    {
+      "id": "check-saki",
+      "after": "word:saki",
+      "kind": "meaning",
+      "wordId": "saki",
+      "prompt": {
+        "es": "¿Qué significa 先 en 先に行きます?"
+      },
+      "options": [
+        {
+          "es": "delante; 先に: primero, antes que nadie"
+        },
+        {
+          "es": "casa"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "先に es «primero, antes que los demás». Es el mismo 先 de 先生."
+      }
+    },
+    {
+      "id": "check-eki",
+      "after": "word:eki",
+      "kind": "meaning",
+      "wordId": "eki",
+      "prompt": {
+        "es": "¿Qué significa 駅?"
+      },
+      "options": [
+        {
+          "es": "estación"
+        },
+        {
+          "es": "escuela"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "駅 es «estación» de tren o de metro."
+      }
+    },
+    {
+      "id": "listen-go",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "eki",
+      "lineId": "l11-ren-go",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué le contesta a Kai?"
+      },
+      "options": [
+        {
+          "es": "¿A la estación? ¿No a la escuela?"
+        },
+        {
+          "es": "No me vuelvo. Voy a la estación."
+        },
+        {
+          "es": "Yo voy primero."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren dice 帰らない。駅に行く: no se va a casa, va a la estación."
+      }
+    },
+    {
+      "id": "ni-station",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "ni",
+      "lineId": "l11-ren-go",
+      "prompt": {
+        "es": "Ren dice adónde va. Completa."
+      },
+      "options": [
+        {
+          "es": "を"
+        },
+        {
+          "es": "に"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "El destino de 行く lleva に: 駅に行く."
+      }
+    },
+    {
+      "id": "ni-home",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "ni",
+      "lineId": "l11-kai-home",
+      "prompt": {
+        "es": "Kai se burla de Ren. Completa su pregunta."
+      },
+      "options": [
+        {
+          "es": "に"
+        },
+        {
+          "es": "の"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "家に帰る es «volver a casa». に marca el destino."
+      }
+    },
+    {
+      "id": "build-go",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l11-ren-go",
+      "distractors": [
+        "ie"
+      ],
+      "prompt": {
+        "es": "Arma la respuesta de Ren."
+      },
+      "feedback": {
+        "es": "帰らない (no vuelvo). Luego el destino con に (駅に) y el verbo (行く)."
+      }
+    },
+    {
+      "id": "read-eki",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "eki",
+      "prompt": {
+        "es": "¿Cómo se lee 駅?"
+      },
+      "options": [
+        {
+          "es": "いえ"
+        },
+        {
+          "es": "えき"
+        },
+        {
+          "es": "がっこう"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "駅 se lee えき."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todos van a la estación."
+      },
+      "grammarIds": [
+        "destination-ni"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai no vuelve a casa."
+      },
+      "grammarIds": [
+        "destination-ni",
+        "verb-negative"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "先",
+          "reading": "さき",
+          "lemmaId": "saki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行きます",
+          "reading": "いきます",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro va primero."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    }
+  ]
+}

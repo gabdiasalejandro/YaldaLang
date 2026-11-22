@@ -1,0 +1,109 @@
+[
+  {
+    "id": "verb-dictionary",
+    "minnaLessons": [
+      5
+    ],
+    "title": {
+      "es": "Decir lo que haces: el verbo"
+    },
+    "pattern": "A は Verbo ／ Verbo-ます",
+    "casual": {
+      "es": "El verbo va al final de la frase. La forma de diccionario (行く, 来る, 帰る, 見る, する) sirve en casual para el presente y el futuro: 僕は帰る («me voy a casa»). Como pregunta, sube la voz: 来る？ («¿vienes?»)."
+    },
+    "formal": {
+      "es": "En formal, el verbo termina en ます: 行く → 行きます, 帰る → 帰ります, 見る → 見ます, 来る → 来ます (きます), する → します. Para preguntar, añade か: 分かりますか？"
+    },
+    "anime": {
+      "es": "Al final de la frase oirás よ («te lo digo»), ぞ y ぜ. ぞ y ぜ suenan bruscos y enérgicos: 行くぞ («¡vamos!») es muy de Kai. Reconócelos, pero no los necesitas para hablar."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy a casa."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "来ます",
+            "reading": "きます",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El maestro viene."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "分かります",
+            "reading": "わかります",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Lo entiende?"
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "question"
+        ]
+      }
+    ]
+  }
+]

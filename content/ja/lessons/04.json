@@ -1,0 +1,722 @@
+{
+  "id": "ja-04",
+  "title": {
+    "es": "Decir de quién es algo con の"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir de quién es algo y reconocer las distintas formas de decir «yo»."
+  },
+  "intro": {
+    "es": "El monstruo se esfumó en la azotea. Desde lo alto del depósito de agua, un chico con un farol abollado a la espalda los mira y salta."
+  },
+  "scene": "/scenes/school-rooftop.webp",
+  "vocab": [
+    "ore",
+    "boku",
+    "chikara",
+    "hontou",
+    "daijoubu",
+    "no",
+    "kai"
+  ],
+  "cards": [
+    "ore",
+    "boku",
+    "chikara",
+    "hontou",
+    "daijoubu"
+  ],
+  "grammar": [
+    "possession"
+  ],
+  "story": [
+    {
+      "id": "ren-okay",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿estás bien?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "kai-name",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "panel": "/panels/arc1-kai-watching.webp",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy Kai."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "kai-prey",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese monstruo es mi enemigo."
+      },
+      "grammarIds": [
+        "possession"
+      ]
+    },
+    {
+      "id": "sui-really",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "君",
+          "reading": "きみ",
+          "lemmaId": "kimi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿En serio? ¿Tu enemigo?"
+      },
+      "grammarIds": [
+        "question",
+        "possession"
+      ]
+    },
+    {
+      "id": "ren-team",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy Ren. Sui es mi compañera."
+      },
+      "grammarIds": [
+        "identity",
+        "possession"
+      ]
+    },
+    {
+      "id": "kai-power",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "お前",
+          "reading": "おまえ",
+          "lemmaId": "omae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y cuál es tu poder?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-ore",
+      "after": "word:ore",
+      "kind": "meaning",
+      "wordId": "ore",
+      "prompt": {
+        "es": "¿Qué significa 俺?"
+      },
+      "options": [
+        {
+          "es": "yo (brusco)"
+        },
+        {
+          "es": "tú (brusco)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "俺 es un «yo» brusco y seguro. Lo oirás mucho en anime, sobre todo en boca de chicos rudos."
+      }
+    },
+    {
+      "id": "check-boku",
+      "after": "word:boku",
+      "kind": "meaning",
+      "wordId": "boku",
+      "prompt": {
+        "es": "¿Qué significa 僕?"
+      },
+      "options": [
+        {
+          "es": "yo (brusco)"
+        },
+        {
+          "es": "yo (suave, de chico)"
+        },
+        {
+          "es": "tú"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "僕 también es «yo», pero suave. Ren lo usa; Kai prefiere 俺."
+      }
+    },
+    {
+      "id": "check-chikara",
+      "after": "word:chikara",
+      "kind": "reading",
+      "wordId": "chikara",
+      "prompt": {
+        "es": "¿Cómo se lee 力?"
+      },
+      "options": [
+        {
+          "es": "なかま"
+        },
+        {
+          "es": "ちから"
+        },
+        {
+          "es": "てき"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "力 se lee ちから y significa «fuerza» o «poder»."
+      }
+    },
+    {
+      "id": "check-hontou",
+      "after": "word:hontou",
+      "kind": "meaning",
+      "wordId": "hontou",
+      "prompt": {
+        "es": "¿Qué significa 本当?"
+      },
+      "options": [
+        {
+          "es": "verdad, de verdad"
+        },
+        {
+          "es": "fuerza, poder"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "本当 es «verdad». Con la voz hacia arriba, 本当？ es «¿en serio?»."
+      }
+    },
+    {
+      "id": "check-daijoubu",
+      "after": "word:daijoubu",
+      "kind": "meaning",
+      "wordId": "daijoubu",
+      "prompt": {
+        "es": "¿Qué significa 大丈夫?"
+      },
+      "options": [
+        {
+          "es": "verdad, de verdad"
+        },
+        {
+          "es": "estar bien, no pasa nada"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "大丈夫 es «estar bien». 大丈夫？ es «¿estás bien?»."
+      }
+    },
+    {
+      "id": "listen-team",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "nakama",
+      "lineId": "ren-team",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué le responde a Kai?"
+      },
+      "options": [
+        {
+          "es": "Soy Kai."
+        },
+        {
+          "es": "Soy Ren. Sui es mi compañera."
+        },
+        {
+          "es": "¿Y cuál es tu poder?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren dice 僕の仲間: «mi compañera». の une 僕 y 仲間."
+      }
+    },
+    {
+      "id": "possession-no",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "no",
+      "lineId": "ren-team",
+      "prompt": {
+        "es": "Ren presenta a Sui. Completa la frase."
+      },
+      "options": [
+        {
+          "es": "の"
+        },
+        {
+          "es": "は"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "僕の仲間 es «mi compañera»: の dice de quién es."
+      }
+    },
+    {
+      "id": "possession-really",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "no",
+      "lineId": "sui-really",
+      "prompt": {
+        "es": "Sui no se cree a Kai. Completa su pregunta."
+      },
+      "options": [
+        {
+          "es": "は"
+        },
+        {
+          "es": "の"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "君の敵 es «tu enemigo». は marcaría el tema, no a quién pertenece."
+      }
+    },
+    {
+      "id": "build-team",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "ren-team",
+      "distractors": [
+        "kimi"
+      ],
+      "prompt": {
+        "es": "Arma la respuesta de Ren."
+      },
+      "feedback": {
+        "es": "Primero 僕はレンだ. Luego el tema (スイは) y de quién es compañera (僕の仲間だ)."
+      }
+    },
+    {
+      "id": "read-daijoubu",
+      "after": "practice",
+      "kind": "reading",
+      "wordId": "daijoubu",
+      "prompt": {
+        "es": "¿Cómo se lee 大丈夫?"
+      },
+      "options": [
+        {
+          "es": "ほんとう"
+        },
+        {
+          "es": "だいじょうぶ"
+        },
+        {
+          "es": "ちから"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "大丈夫 se lee だいじょうぶ."
+      }
+    },
+    {
+      "id": "mean-ore",
+      "after": "practice",
+      "kind": "meaning",
+      "wordId": "ore",
+      "prompt": {
+        "es": "Kai dice 俺. ¿Qué significa?"
+      },
+      "options": [
+        {
+          "es": "yo (suave, de chico)"
+        },
+        {
+          "es": "yo (brusco)"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "俺 es el «yo» de Kai: brusco. Ren, más suave, dice 僕."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui es mi compañera."
+      },
+      "grammarIds": [
+        "possession"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquella persona es mi enemiga."
+      },
+      "grammarIds": [
+        "possession"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Cuál es mi poder?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ]
+}

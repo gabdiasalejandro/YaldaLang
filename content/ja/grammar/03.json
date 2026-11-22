@@ -1,0 +1,93 @@
+[
+  {
+    "id": "question",
+    "minnaLessons": [
+      1
+    ],
+    "title": {
+      "es": "Hacer preguntas"
+    },
+    "pattern": "A は B？ ／ B ですか",
+    "casual": {
+      "es": "En casual, la pregunta es la misma frase sin だ y con entonación ascendente: 君は敵？ («¿eres un enemigo?»). Con 誰 («quién») y 何 («qué») funciona igual: 君は誰？"
+    },
+    "formal": {
+      "es": "En formal se añade か después de です: 仲間ですか («¿es usted de los nuestros?»). か marca la pregunta."
+    },
+    "anime": {
+      "es": "誰だ！ y お前は誰だ！ («¡¿quién eres?!») son clásicos del anime. Suenan bruscos y amenazantes: con desconocidos usa 誰ですか."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "君",
+            "reading": "きみ",
+            "lemmaId": "kimi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "translation": {
+          "es": "¿Eres un enemigo?"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "君",
+            "reading": "きみ",
+            "lemmaId": "kimi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "translation": {
+          "es": "¿Es usted un enemigo?"
+        }
+      }
+    ]
+  }
+]

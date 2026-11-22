@@ -1,0 +1,628 @@
+{
+  "id": "ja-08",
+  "title": {
+    "es": "Decir lo que haces con el verbo"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir adónde vas, si vuelves y qué haces, en casual y en formal."
+  },
+  "intro": {
+    "es": "La noche después de la emboscada. Bajo las farolas, Ren camina hacia su casa. Sui y Kai van hacia la base."
+  },
+  "scene": "/scenes/street-lamps.webp",
+  "vocab": [
+    "suru",
+    "kuru",
+    "iku",
+    "miru",
+    "kaeru",
+    "wakaru",
+    "zo",
+    "yo",
+    "ze"
+  ],
+  "cards": [
+    "suru",
+    "kuru",
+    "iku",
+    "miru",
+    "kaeru",
+    "wakaru"
+  ],
+  "grammar": [
+    "verb-dictionary"
+  ],
+  "story": [
+    {
+      "id": "l8-sui-home",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿te vas a casa?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "l8-ren-home",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "よ",
+          "reading": "よ",
+          "lemmaId": "yo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, me voy a casa."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "l8-kai-go",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "ぞ",
+          "reading": "ぞ",
+          "lemmaId": "zo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, nos vamos."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "l8-sui-come",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見る",
+          "reading": "みる",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿vienes? ¿Vienes a verlo?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "l8-ren-do",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y yo qué hago?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "l8-sui-know",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo sé. Ren vendrá."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-suru",
+      "after": "word:suru",
+      "kind": "meaning",
+      "wordId": "suru",
+      "prompt": {
+        "es": "¿Qué significa する?"
+      },
+      "options": [
+        {
+          "es": "hacer"
+        },
+        {
+          "es": "ver, mirar"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "する es «hacer». 何する？ es «¿qué haces?»."
+      }
+    },
+    {
+      "id": "check-kuru",
+      "after": "word:kuru",
+      "kind": "meaning",
+      "wordId": "kuru",
+      "prompt": {
+        "es": "¿Qué significa 来る?"
+      },
+      "options": [
+        {
+          "es": "ir"
+        },
+        {
+          "es": "venir"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "来る es «venir»: hacia donde está quien habla."
+      }
+    },
+    {
+      "id": "check-iku",
+      "after": "word:iku",
+      "kind": "meaning",
+      "wordId": "iku",
+      "prompt": {
+        "es": "¿Qué significa 行く?"
+      },
+      "options": [
+        {
+          "es": "ir"
+        },
+        {
+          "es": "venir"
+        },
+        {
+          "es": "hacer"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "行く es «ir»: lejos de donde estás. 来る es lo contrario."
+      }
+    },
+    {
+      "id": "check-miru",
+      "after": "word:miru",
+      "kind": "reading",
+      "wordId": "miru",
+      "prompt": {
+        "es": "¿Cómo se lee 見る?"
+      },
+      "options": [
+        {
+          "es": "くる"
+        },
+        {
+          "es": "みる"
+        },
+        {
+          "es": "いく"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "見る se lee みる. El kanji tiene un ojo (目)."
+      }
+    },
+    {
+      "id": "check-kaeru",
+      "after": "word:kaeru",
+      "kind": "meaning",
+      "wordId": "kaeru",
+      "prompt": {
+        "es": "¿Qué significa 帰る?"
+      },
+      "options": [
+        {
+          "es": "volver (a casa)"
+        },
+        {
+          "es": "ir"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "帰る es volver a donde perteneces, sobre todo a casa."
+      }
+    },
+    {
+      "id": "check-wakaru",
+      "after": "word:wakaru",
+      "kind": "meaning",
+      "wordId": "wakaru",
+      "prompt": {
+        "es": "¿Qué significa 分かる?"
+      },
+      "options": [
+        {
+          "es": "volver (a casa)"
+        },
+        {
+          "es": "entender, saber"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "分かる es «entender». 分かる。 solo es «entendido» o «lo sé»."
+      }
+    },
+    {
+      "id": "listen-come",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "kuru",
+      "lineId": "l8-sui-come",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Qué le pregunta a Ren?"
+      },
+      "options": [
+        {
+          "es": "Sui, nos vamos."
+        },
+        {
+          "es": "Ren, ¿vienes? ¿Vienes a verlo?"
+        },
+        {
+          "es": "¿Y yo qué hago?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Sui dice 来る？見る？: lo invita a venir y a ver con sus propios ojos."
+      }
+    },
+    {
+      "id": "verb-home",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "kaeru",
+      "lineId": "l8-sui-home",
+      "prompt": {
+        "es": "Sui ve que Ren se aleja. Completa su pregunta."
+      },
+      "options": [
+        {
+          "es": "行く"
+        },
+        {
+          "es": "帰る"
+        },
+        {
+          "es": "見る"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren va hacia su casa, así que es 帰る."
+      }
+    },
+    {
+      "id": "verb-do",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "suru",
+      "lineId": "l8-ren-do",
+      "prompt": {
+        "es": "Ren no sabe qué hacer. Completa su pregunta."
+      },
+      "options": [
+        {
+          "es": "する"
+        },
+        {
+          "es": "来る"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "何する？ es «¿qué hago?». する es «hacer»."
+      }
+    },
+    {
+      "id": "build-know",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l8-sui-know",
+      "distractors": [
+        "iku"
+      ],
+      "prompt": {
+        "es": "Arma la respuesta de Sui."
+      },
+      "feedback": {
+        "es": "分かる (lo sé). Luego el tema (レンは) y el verbo al final (来る)."
+      }
+    },
+    {
+      "id": "polite-iku",
+      "after": "practice",
+      "kind": "meaning",
+      "wordId": "iku",
+      "prompt": {
+        "es": "El maestro dice 行きます. ¿Qué verbo es?"
+      },
+      "options": [
+        {
+          "es": "ir"
+        },
+        {
+          "es": "volver (a casa)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "行きます es la forma formal de 行く, «ir». ます solo cambia el tono, no el significado."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui va."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "来ます",
+          "reading": "きます",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro viene."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y yo qué hago?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    }
+  ]
+}

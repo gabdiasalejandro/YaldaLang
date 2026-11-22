@@ -1,0 +1,599 @@
+{
+  "id": "ja-09",
+  "title": {
+    "es": "Decir lo que no haces con ない"
+  },
+  "goal": {
+    "es": "Al terminar podrás decir lo que no haces, lo que ya no y lo que todavía no."
+  },
+  "intro": {
+    "es": "Al final, Ren va a la base: un baño público cerrado, con bancos de madera y un mural de montaña descolorido. Viene a decir que lo deja."
+  },
+  "scene": "/scenes/base-sento.webp",
+  "vocab": [
+    "mou",
+    "mada",
+    "dekiru",
+    "yameru",
+    "shiru",
+    "iu"
+  ],
+  "cards": [
+    "iu",
+    "dekiru",
+    "mou",
+    "mada",
+    "yameru",
+    "shiru"
+  ],
+  "grammar": [
+    "verb-negative"
+  ],
+  "story": [
+    {
+      "id": "l9-ren-quit",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やめる",
+          "reading": "やめる",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo dejo."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "l9-sui-yet",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿En serio? ¡Todavía no lo sabes!"
+      },
+      "grammarIds": [
+        "question",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l9-ren-cant",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できない",
+          "reading": "できない",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No puedo."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l9-kai-whatever",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "やめる",
+          "reading": "やめる",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Lo dejas? Me da igual."
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l9-sui-stay",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やめない",
+          "reading": "やめない",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no lo dejo."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "l9-hayato-say",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "帰ります",
+          "reading": "かえります",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "言いません",
+          "reading": "いいません",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Te vas a casa? No voy a decirte nada."
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question",
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "check-iu",
+      "after": "word:iu",
+      "kind": "meaning",
+      "wordId": "iu",
+      "prompt": {
+        "es": "¿Qué significa 言う?"
+      },
+      "options": [
+        {
+          "es": "decir"
+        },
+        {
+          "es": "saber, conocer"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "言う es «decir». 言わない es «no decir»."
+      }
+    },
+    {
+      "id": "check-dekiru",
+      "after": "word:dekiru",
+      "kind": "meaning",
+      "wordId": "dekiru",
+      "prompt": {
+        "es": "¿Qué significa できる?"
+      },
+      "options": [
+        {
+          "es": "decir"
+        },
+        {
+          "es": "poder, ser capaz"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "できる es «poder». できない es «no puedo»."
+      }
+    },
+    {
+      "id": "check-mou",
+      "after": "word:mou",
+      "kind": "meaning",
+      "wordId": "mou",
+      "prompt": {
+        "es": "¿Qué significa もう?"
+      },
+      "options": [
+        {
+          "es": "todavía"
+        },
+        {
+          "es": "ya; ya no (con negación)"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "もう es «ya». もうやめる es «ya lo dejo»."
+      }
+    },
+    {
+      "id": "check-mada",
+      "after": "word:mada",
+      "kind": "meaning",
+      "wordId": "mada",
+      "prompt": {
+        "es": "¿Qué significa まだ?"
+      },
+      "options": [
+        {
+          "es": "todavía; aún no (con negación)"
+        },
+        {
+          "es": "ya; ya no (con negación)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "まだ es «todavía». Es lo contrario de もう."
+      }
+    },
+    {
+      "id": "check-yameru",
+      "after": "word:yameru",
+      "kind": "meaning",
+      "wordId": "yameru",
+      "prompt": {
+        "es": "¿Qué significa やめる?"
+      },
+      "options": [
+        {
+          "es": "dejar, renunciar"
+        },
+        {
+          "es": "volver (a casa)"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "やめる es «dejar» algo. やめない es «no lo dejo»."
+      }
+    },
+    {
+      "id": "check-shiru",
+      "after": "word:shiru",
+      "kind": "reading",
+      "wordId": "shiru",
+      "prompt": {
+        "es": "¿Cómo se lee 知る?"
+      },
+      "options": [
+        {
+          "es": "しる"
+        },
+        {
+          "es": "いう"
+        },
+        {
+          "es": "みる"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "知る se lee しる. Su negación, 知らない, es «no lo sé» o, dicho con desdén, «me da igual»."
+      }
+    },
+    {
+      "id": "listen-stay",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "yameru",
+      "lineId": "l9-sui-stay",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Qué dice?"
+      },
+      "options": [
+        {
+          "es": "Lo dejo."
+        },
+        {
+          "es": "Yo no lo dejo."
+        },
+        {
+          "es": "¿Lo dejas? Me da igual."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Sui dice やめない: la ない niega el verbo. Ella se queda."
+      }
+    },
+    {
+      "id": "neg-mou",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "mou",
+      "lineId": "l9-ren-quit",
+      "prompt": {
+        "es": "Ren está cansado. Completa su frase."
+      },
+      "options": [
+        {
+          "es": "まだ"
+        },
+        {
+          "es": "もう"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "もうやめる es «ya lo dejo». まだ sería «todavía»."
+      }
+    },
+    {
+      "id": "neg-mada",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "mada",
+      "lineId": "l9-sui-yet",
+      "prompt": {
+        "es": "Sui cree que Ren no lo sabe todavía. Completa."
+      },
+      "options": [
+        {
+          "es": "まだ"
+        },
+        {
+          "es": "もう"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "まだ分からない es «todavía no lo sabes»."
+      }
+    },
+    {
+      "id": "build-cant",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l9-ren-cant",
+      "distractors": [
+        "kimi"
+      ],
+      "prompt": {
+        "es": "Arma lo que confiesa Ren."
+      },
+      "feedback": {
+        "es": "El tema (僕は) y el verbo negado al final (できない)."
+      }
+    },
+    {
+      "id": "build-stay",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "l9-sui-stay",
+      "distractors": [
+        "boku"
+      ],
+      "prompt": {
+        "es": "Arma la respuesta de Sui."
+      },
+      "feedback": {
+        "es": "私は y luego やめない: «yo no lo dejo»."
+      }
+    }
+  ],
+  "reading": [
+    {
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No me voy a casa."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "やめない",
+          "reading": "やめない",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui no lo deja."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "言いません",
+          "reading": "いいません",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro no dice nada."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ]
+}

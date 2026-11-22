@@ -1,0 +1,517 @@
+[
+  {
+    "id": "kore",
+    "surface": "これ",
+    "reading": "これ",
+    "meaning": {
+      "es": "esto (cerca de quien habla)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "俺",
+            "reading": "おれ",
+            "lemmaId": "ore"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es mío."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sore",
+    "surface": "それ",
+    "reading": "それ",
+    "meaning": {
+      "es": "eso (cerca de quien escucha)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es eso?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eso no es un enemigo."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "are",
+    "surface": "あれ",
+    "reading": "あれ",
+    "meaning": {
+      "es": "aquello (lejos de los dos)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es aquello?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Aquello es un monstruo!"
+        },
+        "grammarIds": [
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kono",
+    "surface": "この",
+    "reading": "この",
+    "meaning": {
+      "es": "este / esta (+ sustantivo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta persona es el maestro."
+        },
+        "grammarIds": [
+          "demonstratives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este monstruo es un enemigo."
+        },
+        "grammarIds": [
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sono",
+    "surface": "その",
+    "reading": "その",
+    "meaning": {
+      "es": "ese / esa (+ sustantivo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "その",
+            "reading": "その",
+            "lemmaId": "sono"
+          },
+          {
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "人間",
+            "reading": "にんげん",
+            "lemmaId": "ningen"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esa estudiante no es humana."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "negation"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "その",
+            "reading": "その",
+            "lemmaId": "sono"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién es esa persona?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mono",
+    "surface": "物",
+    "reading": "もの",
+    "meaning": {
+      "es": "cosa; «lo de alguien»"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es mío."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "君",
+            "reading": "きみ",
+            "lemmaId": "kimi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Eso es tuyo?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession",
+          "question"
+        ]
+      }
+    ]
+  }
+]
