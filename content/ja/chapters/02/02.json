@@ -1,0 +1,436 @@
+{
+  "id": "ja-10",
+  "title": {
+    "es": "El farol de Ren"
+  },
+  "goal": {
+    "es": "Identifica qué se lleva Ren y a quién protege cada uno."
+  },
+  "intro": {
+    "es": "Hayato tiene algo preparado en el sentō."
+  },
+  "vocab": [
+    "akari",
+    "motsu",
+    "wo",
+    "mamoru"
+  ],
+  "cards": [
+    "akari",
+    "motsu",
+    "mamoru"
+  ],
+  "grammar": [
+    "object-wo"
+  ],
+  "story": [
+    {
+      "id": "c2-hayato-lantern",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, este es tu farol."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-ren-carry",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo llevo el farol."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c2-hayato-protect-names",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守ります",
+          "reading": "まもります",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol protege los nombres."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c2-ren-protect-sui-question",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Yo voy a proteger a Sui?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-sui-protect-ren",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también te voy a proteger, Ren."
+      },
+      "grammarIds": [
+        "object-wo",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c2-ren-carry-again",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Llevaré el farol."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-protect-whom",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mamoru",
+      "prompt": {
+        "es": "Escucha a Sui. ¿A quién promete proteger?"
+      },
+      "options": [
+        {
+          "es": "A Mika."
+        },
+        {
+          "es": "A Hayato."
+        },
+        {
+          "es": "A Ren."
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "En レンを守る, を señala a Ren como la persona a la que Sui protegerá."
+      },
+      "lineId": "c2-sui-protect-ren"
+    },
+    {
+      "id": "c2-objeto-farol",
+      "kind": "cloze",
+      "wordId": "wo",
+      "lineId": "c2-ren-carry-again",
+      "prompt": {
+        "es": "Completa la respuesta de Ren. El farol es lo que va a llevar."
+      },
+      "options": [
+        {
+          "es": "の"
+        },
+        {
+          "es": "は"
+        },
+        {
+          "es": "を"
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "灯を持つ. を marca lo que Ren va a llevar."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "Faroles de papel colgados sobre los bancos de un antiguo baño público."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato descuelga un farol de papel y se lo ofrece a Ren. Ren pasa los dedos por el asa."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "akari",
+            "motsu",
+            "wo"
+          ],
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-lantern",
+            "c2-ren-carry"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/sui-determined.webp",
+          "alt": {
+            "es": "Sui sostiene la mirada de Ren."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato señala el nombre de Mika escrito en la foto. Cuando habla del farol, Ren se gira hacia Sui."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mamoru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-protect-names",
+            "c2-ren-protect-sui-question",
+            "c2-sui-protect-ren",
+            "c2-ren-carry-again"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-protect-whom"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui guarda la foto y Ren se cuelga el farol. Al salir ven el emblema en un letrero al final de la calle."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,26 +1,27 @@
 [
   {
     "id": "time-ni",
+    "brief": {"es": "Pon に después de la hora a la que ocurre una acción."},
+    "title": {
+      "es": "Marcar cuándo con に"
+    },
     "minnaLessons": [
       4
     ],
-    "title": {
-      "es": "Decir cuándo con に y いつ"
-    },
-    "pattern": "Momento に Verbo ・ いつ Verbo？",
+    "pattern": "Hora に Verbo ／ いつ Verbo？",
     "casual": {
-      "es": "Un momento concreto lleva に: 夜に来る («viene por la noche»), 今日の夜に行く («voy esta noche»). Para preguntar «cuándo» se usa いつ, sin に: いつ終わる？ («¿cuándo termina?»). 今日 («hoy») tampoco lleva に."
+      "es": "Pon に después de una hora concreta. Para preguntar cuándo, usa いつ sin に."
     },
     "formal": {
-      "es": "Igual, con el verbo en ます: 夜に行きます, いつ来ますか？"
+      "es": "La hora conserva に con la forma cortés. En una pregunta, いつ来る？ pasa a いつ来ますか？."
     },
     "examples": [
       {
         "tokens": [
           {
-            "surface": "夜",
-            "reading": "よる",
-            "lemmaId": "yoru"
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
           },
           {
             "surface": "に",
@@ -39,47 +40,7 @@
           }
         ],
         "translation": {
-          "es": "Viene por la noche."
-        },
-        "grammarIds": [
-          "time-ni"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "今日",
-            "reading": "きょう",
-            "lemmaId": "kyou"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "夜",
-            "reading": "よる",
-            "lemmaId": "yoru"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "行きます",
-            "reading": "いきます",
-            "lemmaId": "iku"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Voy esta noche."
+          "es": "Vengo a las doce."
         },
         "grammarIds": [
           "time-ni"
@@ -93,9 +54,14 @@
             "lemmaId": "itsu"
           },
           {
-            "surface": "帰る",
-            "reading": "かえる",
-            "lemmaId": "kaeru"
+            "surface": "来ます",
+            "reading": "きます",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
           },
           {
             "surface": "？",
@@ -104,7 +70,7 @@
           }
         ],
         "translation": {
-          "es": "¿Cuándo vuelves?"
+          "es": "¿Cuándo viene?"
         },
         "grammarIds": [
           "time-ni",

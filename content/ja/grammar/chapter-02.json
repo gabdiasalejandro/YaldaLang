@@ -1,0 +1,266 @@
+[
+  {
+    "id": "hours-range",
+    "brief": {"es": "から marca el inicio. まで marca el final."},
+    "title": {
+      "es": "Dar el horario con から y まで"
+    },
+    "minnaLessons": [
+      4
+    ],
+    "pattern": "Inicio から Límite まで",
+    "casual": {
+      "es": "から va después de la hora de inicio. まで va después de la última hora del turno."
+    },
+    "formal": {
+      "es": "Al decir solo el horario puedes cerrar con だ en casual y です al hablar con cortesía."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "まで",
+            "reading": "まで",
+            "lemmaId": "made"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es de las ocho a las doce."
+        },
+        "grammarIds": [
+          "hours-range",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "まで",
+            "reading": "まで",
+            "lemmaId": "made"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es de las ocho a las doce."
+        },
+        "grammarIds": [
+          "hours-range",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subject-ga",
+    "brief": {"es": "Pon が después de lo que realiza la acción. 灯がつく indica que se enciende el farol."},
+    "title": {
+      "es": "Indicar qué cambia con が"
+    },
+    "minnaLessons": [
+      10
+    ],
+    "pattern": "Sujeto が Verbo",
+    "casual": {
+      "es": "En 灯がつく, が señala qué se enciende. Ren usa は cuando ya está hablando del mismo farol."
+    },
+    "formal": {
+      "es": "が no cambia con la forma cortés. 灯がつく pasa a 灯がつきます."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つく",
+            "reading": "つく",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol se enciende."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つきます",
+            "reading": "つきます",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol se enciende."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invitation",
+    "brief": {"es": "食べない？ puede ser una invitación a comer."},
+    "title": {
+      "es": "Invitar a hacer algo juntos"
+    },
+    "minnaLessons": [
+      6
+    ],
+    "pattern": "Verbo-ない？ ／ Verbo-ませんか ／ Verbo-ましょう",
+    "casual": {
+      "es": "En casual se puede invitar con una pregunta en negativo. 食べない？, dicho mientras ofreces comida, significa «¿comemos?»."
+    },
+    "formal": {
+      "es": "食べませんか pregunta con cortesía si les apetece comer. 食べましょう propone empezar juntos."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べない",
+            "reading": "たべない",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Comemos aquí?"
+        },
+        "grammarIds": [
+          "invitation",
+          "place-de",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べましょう",
+            "reading": "たべましょう",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Comamos aquí."
+        },
+        "grammarIds": [
+          "invitation",
+          "place-de"
+        ]
+      }
+    ]
+  }
+]

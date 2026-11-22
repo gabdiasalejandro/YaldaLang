@@ -23,8 +23,8 @@ tramas, líneas cinéticas, onomatopeyas, nodos del camino, íconos y transicion
 |---|---|---|---|
 | Retrato | `characters/` | 640×640 | Busto, fondo geométrico mínimo y nocturno |
 | Nanashi | `monsters/` | 640×640 | Cuerpo entero o busto, centrado, fondo oscuro liso para recortar |
-| Fondo de escena | `scenes/` | 1080×1350 | Sin personajes. Tercio inferior tranquilo, porque ahí va el texto |
-| Viñeta clave | `panels/` | 1080×1350 | Momento cumbre a pantalla completa, encuadre dramático |
+| Fondo de escena | `scenes/` | 1080×1350 | Sin personajes. Elementos clave visibles en un recorte horizontal centrado |
+| Viñeta clave | `panels/` | 1080×1350 | Momento cumbre en el cómic, encuadre dramático conservado completo |
 | Portada de arco | `arcs/` | 1080×600 | Banner horizontal del camino |
 
 ## Rasgos de continuidad
@@ -85,3 +85,15 @@ Marca `[x]` al terminar cada uno.
 - Nanashi: `crowd-*` (arco 3), `small-{a,b,c}` (arco 4), `hound-*` (arco 5), `senna-{disguise,revealed,final}` (arco 6).
 - Fondos: entrada e interior de 裏町, puente sobre el río, azotea de un rascacielos.
 - Viñetas: 2 por arco. Portadas: `arc-3` a `arc-6`.
+
+## Viñetas de los dos primeros capítulos
+
+Estas viñetas se generaron con ImageGen integrado. La pauta común del prompt fue una ilustración
+original de manga nocturno en formato vertical, cel japonés de los años noventa, tinta añil, dos
+tonos de sombra plana y lámparas ámbar. El arte se compone sin rótulos, marco ni globos.
+
+- `panels/arc1-reflection.webp` · Plano medio del cristal del metro. El reflejo de Ren en chaqueta ocre y con radio tiene detrás la silueta de una estudiante sin rostro legible.
+- `panels/arc1-empty-platform.webp` · Contraplano desde el mismo cristal. Ren se vuelve hacia un espacio vacío y Sui se acerca a lo lejos con su impermeable azul y bufanda roja.
+- `panels/arc1-lost-property.webp` · Encuadre de mesa en la taquilla con bufanda azul, llave y reverso de una foto con pictograma abstracto. Se ve la manga ocre de Ren y a Sui tras el mostrador.
+- `panels/arc2-sui-across-gates.webp` · El hombro de Ren en primer plano, Sui agarrada a la barandilla del otro lado y un empleado en sombra al fondo. Fluorescentes apagados.
+- `panels/arc2-sento-map.webp` · Cena cálida en el sentō. Sui señala una interrupción del plano, Ren acerca la foto y Hayato ofrece un cuenco.

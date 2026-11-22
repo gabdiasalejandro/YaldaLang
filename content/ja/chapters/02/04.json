@@ -1,0 +1,407 @@
+{
+  "id": "ja-12",
+  "title": {
+    "es": "El fluorescente"
+  },
+  "goal": {
+    "es": "Sigue lo que pasa bajo la luz eléctrica y distingue el lugar del medio."
+  },
+  "intro": {
+    "es": "Ya es medianoche. El empleado repite los movimientos del principio de su turno."
+  },
+  "vocab": [
+    "de",
+    "taberu",
+    "denki",
+    "tsuku",
+    "ga",
+    "miru"
+  ],
+  "cards": [
+    "taberu",
+    "tsuku",
+    "miru"
+  ],
+  "grammar": [
+    "place-de",
+    "invitation",
+    "subject-ga"
+  ],
+  "story": [
+    {
+      "id": "c2-sui-snack",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べない",
+          "reading": "たべない",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Comemos aquí?"
+      },
+      "grammarIds": [
+        "place-de",
+        "invitation",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-hayato-agree-snack",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べましょう",
+          "reading": "たべましょう",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Comamos aquí."
+      },
+      "grammarIds": [
+        "place-de",
+        "invitation"
+      ]
+    },
+    {
+      "id": "c2-sui-light-out",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Se enciende la luz eléctrica. El farol queda apagado."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c2-ren-shadow",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué es eso?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-ren-use-light",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "見る",
+          "reading": "みる",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Voy a mirar con el farol."
+      },
+      "grammarIds": [
+        "place-de"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-light-means",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "de",
+      "prompt": {
+        "es": "Completa cómo piensa alumbrarse Ren."
+      },
+      "options": [
+        {
+          "es": "に"
+        },
+        {
+          "es": "を"
+        },
+        {
+          "es": "で"
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "灯で indica lo que usará para ver. Aquí で marca el medio."
+      },
+      "lineId": "c2-ren-use-light"
+    },
+    {
+      "id": "c2-dos-luces",
+      "kind": "comprehension",
+      "wordId": "tsuku",
+      "lineId": "c2-sui-light-out",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Qué pasa cuando se encienden los fluorescentes?"
+      },
+      "options": [
+        {
+          "es": "Se encienden las dos luces."
+        },
+        {
+          "es": "El farol se queda apagado."
+        },
+        {
+          "es": "Se enciende el farol y se apaga el fluorescente."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "電気がつく indica que se enciende la luz eléctrica. 灯はつかない aclara qué pasa con el farol."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/station-gates.webp",
+          "alt": {
+            "es": "El fluorescente sigue encendido sobre los torniquetes a medianoche."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato vuelve con Ren y trae onigiri. Sui abre un paquete y señala un sitio al pie de la escalera."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "de",
+            "taberu"
+          ],
+          "grammarIds": [
+            "place-de",
+            "invitation"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-snack",
+            "c2-hayato-agree-snack"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/gate-disguise.webp",
+          "alt": {
+            "es": "El empleado, con uniforme y gorra, tiene las manos juntas junto al torniquete."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado pasa una tarjeta, baja la cabeza y recoge la tarjeta. Lo hace otra vez. Sobre él, el fluorescente parpadea y se enciende con un zumbido. Ren alza su farol hacia la luz."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "denki",
+            "tsuku",
+            "ga"
+          ],
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-light-out"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui baja el interruptor del fluorescente. La mecha chisporrotea y queda a oscuras. Detrás del empleado, la escalera se llena de sombras que se mueven."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-shadow"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-determined.webp",
+          "alt": {
+            "es": "Ren aprieta los labios y alza la mirada."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la escalera se mueve algo. Ren alza el farol para iluminar los escalones. Sui cruza hacia el empleado."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "miru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-use-light"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-light-means"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui mira atrás. Se oye un chasquido y se cierran todos los torniquetes."
+          }
+        }
+      ]
+    }
+  ]
+}

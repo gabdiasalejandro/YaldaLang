@@ -1,8 +1,13 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { catalogSchema, compile, compileArcs } from './compile'
+import pilot from './fixtures/pilot-lexicon.json'
 
 function data(directory: string, file = '01.json'): unknown {
+  if ((directory === 'vocab' || directory === 'grammar') && Object.hasOwn(pilot[directory], file)) {
+    // Old session fixtures retain their original lexical examples while the live course changes.
+    return structuredClone(pilot[directory][file as keyof typeof pilot.vocab])
+  }
   return JSON.parse(readFileSync(`content/ja/${directory}/${file}`, 'utf8'))
 }
 function source() {
@@ -94,7 +99,9 @@ describe('compilación del contenido', () => {
   })
 
   it('compila una lección sin los campos nuevos igual que antes', () => {
-    const [lesson] = compile(source(), audio)
+    const catalog = source()
+    delete catalog.lessons[0]!.scene
+    const [lesson] = compile(catalog, audio)
     expect(Object.keys(lesson!).sort()).toEqual(
       ['cards','exercises','goal','grammar','id','intro','reading','story','title','vocab'])
     for (const line of lesson!.story) {
@@ -214,5 +221,55 @@ describe('arcos', () => {
   it('valida la portada contra la lista de recursos', () => {
     const bad = [{ ...arc(['ja-01'])[0]!, cover: '/arcs/arc-9.webp' }]
     expect(() => compileArcs(bad, lessons(), { images: new Set(['/arcs/arc-1.webp']) })).toThrow('Imagen no registrada: /arcs/arc-9.webp')
+  })
+})
+
+
+describe('sesiones de manga', () => {
+  function chapters() {
+    const records = (directory: string) => readdirSync(`content/ja/${directory}`).sort()
+      .filter(file => file.endsWith('.json'))
+      .flatMap(file => JSON.parse(readFileSync(`content/ja/${directory}/${file}`, 'utf8')) as unknown[])
+    return catalogSchema.parse({
+      lessons: [...records('chapters/01'), ...records('chapters/02')],
+      words: records('vocab'), grammar: records('grammar'), kanji: records('kanji'),
+      characters: records('characters'),
+    })
+  }
+
+  it('compila los capítulos publicados con su clímax y sus actividades de cierre', () => {
+    const lessons = compile(chapters(), audio)
+    const arcs = compileArcs(data('.', 'arcs.json'), lessons)
+    expect(arcs.map(arc => arc.lessons.length)).toEqual([5, 6])
+    for (const arc of arcs) {
+      expect(lessons.find(lesson => lesson.id === arc.lessons.at(-2))?.kind).toBe('episode')
+      expect(lessons.find(lesson => lesson.id === arc.lessons.at(-1))).toMatchObject({
+        kind: 'practice', cards: [], grammar: [],
+      })
+    }
+  })
+
+  it('recupera cada tarjeta de los dos primeros capítulos en una sesión posterior', () => {
+    const lessons = compile(chapters(), audio)
+    for (const [position, lesson] of lessons.entries()) {
+      const laterWords = new Set(lessons.slice(position + 1).flatMap(next =>
+        next.story.flatMap(line => line.tokens.map(token => token.lemmaId))))
+      expect(lesson.cards.filter(id => !laterWords.has(id))).toEqual([])
+    }
+  })
+
+  it('rechaza una intervención situada antes de su introducción', () => {
+    const catalog = chapters()
+    const first = catalog.lessons[0]!
+    const blocks = first.pages!.flatMap(page => page.blocks)
+    const intro = blocks.filter(block => block.kind === 'intro')
+    first.pages = [{ blocks: [...blocks.filter(block => block.kind !== 'intro'), ...intro] }]
+    expect(() => compile(catalog, audio)).toThrow('Lema no introducido')
+  })
+
+  it('rechaza una práctica de cierre con enseñanzas nuevas', () => {
+    const catalog = chapters()
+    catalog.lessons[4]!.vocab = ['palabra-nueva']
+    expect(() => compile(catalog, audio)).toThrow('Práctica con contenido nuevo')
   })
 })

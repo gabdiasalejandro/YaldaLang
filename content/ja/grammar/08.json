@@ -1,21 +1,20 @@
 [
   {
     "id": "verb-dictionary",
-    "minnaLessons": [
-      5
-    ],
+    "brief": {"es": "La forma de diccionario sirve para acciones habituales o futuras en conversación."},
     "title": {
-      "es": "Decir lo que haces: el verbo"
+      "es": "Decir lo que haces"
     },
+    "minnaLessons": [
+      4,
+      6
+    ],
     "pattern": "A は Verbo ／ Verbo-ます",
     "casual": {
-      "es": "El verbo va al final de la frase. La forma de diccionario (行く, 来る, 帰る, 見る, する) sirve en casual para el presente y el futuro: 僕は帰る («me voy a casa»). Como pregunta, sube la voz: 来る？ («¿vienes?»)."
+      "es": "En casual se usa la forma de diccionario al hablar de algo que haces o harás. 帰る expresa volver a casa. 行く indica ir a otro lugar."
     },
     "formal": {
-      "es": "En formal, el verbo termina en ます: 行く → 行きます, 帰る → 帰ります, 見る → 見ます, 来る → 来ます (きます), する → します. Para preguntar, añade か: 分かりますか？"
-    },
-    "anime": {
-      "es": "Al final de la frase oirás よ («te lo digo»), ぞ y ぜ. ぞ y ぜ suenan bruscos y enérgicos: 行くぞ («¡vamos!») es muy de Kai. Reconócelos, pero no los necesitas para hablar."
+      "es": "Al hablar con cortesía, 帰る pasa a 帰ります y 行く a 行きます."
     },
     "examples": [
       {
@@ -51,9 +50,9 @@
       {
         "tokens": [
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "は",
@@ -61,9 +60,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "来ます",
-            "reading": "きます",
-            "lemmaId": "kuru"
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
           },
           {
             "surface": "。",
@@ -72,36 +71,10 @@
           }
         ],
         "translation": {
-          "es": "El maestro viene."
+          "es": "Yo voy."
         },
         "grammarIds": [
           "verb-dictionary"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "分かります",
-            "reading": "わかります",
-            "lemmaId": "wakaru"
-          },
-          {
-            "surface": "か",
-            "reading": "か",
-            "lemmaId": "ka"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Lo entiende?"
-        },
-        "grammarIds": [
-          "verb-dictionary",
-          "question"
         ]
       }
     ]

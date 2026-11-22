@@ -20,19 +20,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "俺",
-            "reading": "おれ",
-            "lemmaId": "ore"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "物",
-            "reading": "もの",
-            "lemmaId": "mono"
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
           },
           {
             "surface": "だ",
@@ -45,44 +35,13 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Esto es mío."
-        },
         "grammarIds": [
           "demonstratives",
-          "possession"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "これ",
-            "reading": "これ",
-            "lemmaId": "kore"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
+          "identity"
         ],
         "translation": {
-          "es": "¿Qué es esto?"
-        },
-        "grammarIds": [
-          "demonstratives",
-          "question"
-        ]
+          "es": "Esto es una foto."
+        }
       }
     ]
   },
@@ -255,9 +214,9 @@
             "lemmaId": "kono"
           },
           {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
           },
           {
             "surface": "は",
@@ -265,67 +224,23 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
           },
           {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Esta persona es el maestro."
-        },
         "grammarIds": [
-          "demonstratives"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "この",
-            "reading": "この",
-            "lemmaId": "kono"
-          },
-          {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "敵",
-            "reading": "てき",
-            "lemmaId": "teki"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
+          "demonstratives",
+          "question"
         ],
         "translation": {
-          "es": "Este monstruo es un enemigo."
-        },
-        "grammarIds": [
-          "demonstratives"
-        ]
+          "es": "¿Qué es esta foto?"
+        }
       }
     ]
   },
@@ -355,47 +270,6 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "人間",
-            "reading": "にんげん",
-            "lemmaId": "ningen"
-          },
-          {
-            "surface": "じゃない",
-            "reading": "じゃない",
-            "lemmaId": "janai"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Esa estudiante no es humana."
-        },
-        "grammarIds": [
-          "demonstratives",
-          "negation"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "その",
-            "reading": "その",
-            "lemmaId": "sono"
-          },
-          {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "誰",
             "reading": "だれ",
             "lemmaId": "dare"
@@ -406,13 +280,13 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¿Quién es esa persona?"
-        },
         "grammarIds": [
           "demonstratives",
           "question"
-        ]
+        ],
+        "translation": {
+          "es": "¿Quién es esa estudiante?"
+        }
       }
     ]
   },

@@ -1,0 +1,306 @@
+{
+  "id": "ja-c1-cierre",
+  "title": {
+    "es": "Devoluciones"
+  },
+  "goal": {
+    "es": "Relaciona lo que encontraron con su dueño y su lugar."
+  },
+  "intro": {
+    "es": "Después del apagón, Ren y Sui llevan los objetos recuperados al mostrador de la escuela."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/school-hallway.webp",
+          "alt": {
+            "es": "Las taquillas del pasillo están vacías y entra algo de luz por las ventanas."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ya pasó el apagón. En el mostrador de objetos perdidos, Hayato deja la llave, la bufanda y la foto del andén. Ren reconoce la bufanda entre lo que soltó el nanashi."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-dev-sui"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-dev-bufanda"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se queda junto al hueco para las llaves. Desde el otro lado del mostrador, Sui le indica dónde dejar la llave que quedó sin reclamar."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-dev-donde",
+            "c1-dev-ahi"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-dev-llave"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Queda la foto. Ren quiere preguntar a quién pertenece antes de archivarla."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-dev-foto"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-dev-dueno"
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-lost-property.webp",
+          "alt": {
+            "es": "Sobre el mostrador quedan la bufanda y la llave. Ren da vuelta a la foto y ve una pegatina de una estación."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Nadie reclama la foto. Ren le da la vuelta y descubre un pictograma de tren bajo un reloj. Reconoce la pegatina de la estación del último turno. Guarda la foto para buscar allí a quien la perdió."
+          }
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "c1-dev-sui",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "possession",
+        "identity"
+      ],
+      "translation": {
+        "es": "Eso es de Sui."
+      }
+    },
+    {
+      "id": "c1-dev-donde",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "location",
+        "question"
+      ],
+      "translation": {
+        "es": "¿Dónde?"
+      }
+    },
+    {
+      "id": "c1-dev-ahi",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "location"
+      ],
+      "translation": {
+        "es": "Es ahí."
+      }
+    },
+    {
+      "id": "c1-dev-foto",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "possession",
+        "question"
+      ],
+      "translation": {
+        "es": "¿De quién es esa foto?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-dev-bufanda",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "no",
+      "prompt": {
+        "es": "Escucha a Ren para averiguar quién puede llevarse la bufanda."
+      },
+      "options": [
+        {
+          "es": "Eso es de Ren."
+        },
+        {
+          "es": "Eso es de Sui."
+        },
+        {
+          "es": "¿De quién es esa foto?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "スイの identifica a Sui como la dueña, aunque la bufanda no se nombra en el diálogo."
+      },
+      "lineId": "c1-dev-sui"
+    },
+    {
+      "id": "c1-dev-llave",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "soko",
+      "prompt": {
+        "es": "El hueco para la llave está al alcance de Ren. Completa lo que le dice Sui."
+      },
+      "options": [
+        {
+          "es": "ここ"
+        },
+        {
+          "es": "そこ"
+        },
+        {
+          "es": "あそこ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Para Sui, el hueco está cerca de Ren. Por eso dice そこ."
+      },
+      "lineId": "c1-dev-ahi"
+    },
+    {
+      "id": "c1-dev-dueno",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "c1-dev-foto",
+      "prompt": {
+        "es": "Pregunta de quién es esa foto."
+      },
+      "feedback": {
+        "es": "その acompaña a 写真 y 誰の pregunta a quién pertenece."
+      },
+      "distractors": [
+        "kono",
+        "doko"
+      ]
+    }
+  ],
+  "reading": [],
+  "kind": "practice"
+}

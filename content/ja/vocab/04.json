@@ -417,19 +417,9 @@
       {
         "tokens": [
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "僕",
-            "reading": "ぼく",
-            "lemmaId": "boku"
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
           },
           {
             "surface": "の",
@@ -437,27 +427,23 @@
             "lemmaId": "no"
           },
           {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
           },
           {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Sui es mi compañera."
-        },
         "grammarIds": [
-          "possession"
-        ]
+          "possession",
+          "question"
+        ],
+        "translation": {
+          "es": "¿La foto de Ren?"
+        }
       }
     ]
   },
@@ -471,16 +457,6 @@
     "examples": [
       {
         "tokens": [
-          {
-            "surface": "俺",
-            "reading": "おれ",
-            "lemmaId": "ore"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
           {
             "surface": "カイ",
             "reading": "カイ",
@@ -497,12 +473,12 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Soy Kai."
-        },
         "grammarIds": [
           "identity"
-        ]
+        ],
+        "translation": {
+          "es": "Es Kai."
+        }
       }
     ]
   }

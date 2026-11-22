@@ -1,18 +1,19 @@
 [
   {
     "id": "object-wo",
+    "brief": {"es": "Pon を después de la cosa o persona que recibe la acción."},
+    "title": {
+      "es": "Indicar a quién o qué afecta una acción"
+    },
     "minnaLessons": [
       6
     ],
-    "title": {
-      "es": "Decir qué haces con を"
-    },
-    "pattern": "A は B を Verbo",
+    "pattern": "B を Verbo",
     "casual": {
-      "es": "を marca lo que recibe la acción y va justo antes del verbo: 灯を持つ («llevo el farol»), スイを守る («protejo a Sui»). Con 誰 queda 誰を助ける？ («¿a quién vas a salvar?»)."
+      "es": "を se pronuncia お y va después de lo que recibe la acción. En 灯を持つ la acción recae en el farol."
     },
     "formal": {
-      "es": "を no cambia; solo cambia el verbo: 灯は名前を守ります («el farol protege los nombres»)."
+      "es": "La partícula se conserva al hablar con cortesía. 灯を持つ pasa a 灯を持ちます."
     },
     "examples": [
       {
@@ -63,24 +64,14 @@
             "lemmaId": "akari"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
             "surface": "を",
             "reading": "を",
             "lemmaId": "wo"
           },
           {
-            "surface": "守ります",
-            "reading": "まもります",
-            "lemmaId": "mamoru"
+            "surface": "持ちます",
+            "reading": "もちます",
+            "lemmaId": "motsu"
           },
           {
             "surface": "。",
@@ -89,41 +80,10 @@
           }
         ],
         "translation": {
-          "es": "El farol protege los nombres."
+          "es": "Llevaré el farol."
         },
         "grammarIds": [
           "object-wo"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "誰",
-            "reading": "だれ",
-            "lemmaId": "dare"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "助ける",
-            "reading": "たすける",
-            "lemmaId": "tasukeru"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿A quién vas a salvar?"
-        },
-        "grammarIds": [
-          "object-wo",
-          "question"
         ]
       }
     ]

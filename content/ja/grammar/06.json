@@ -1,18 +1,19 @@
 [
   {
     "id": "location",
+    "brief": {"es": "ここ es «aquí», そこ es «ahí» y あそこ es «allí». Pregunta con どこ."},
     "minnaLessons": [
       3
     ],
     "title": {
-      "es": "Decir dónde está algo con ここ, そこ, あそこ y どこ"
+      "es": "Ubicar algo o preguntar dónde está"
     },
-    "pattern": "A は ここ／そこ／あそこ だ ・ A は どこ？",
+    "pattern": "ここ／そこ／あそこ ・ どこ？",
     "casual": {
-      "es": "Funcionan como これ, それ y あれ, pero para lugares: ここ («aquí»), そこ («ahí», cerca de quien escucha) y あそこ («allí», lejos de los dos). Para preguntar, どこ («dónde»): 化け物はどこ？ («¿dónde está el monstruo?»). La respuesta es la misma frase con el lugar: あそこだ！"
+      "es": "ここ es «aquí», そこ es «ahí» y あそこ es «allí». Con どこ preguntas en qué lugar está algo."
     },
     "formal": {
-      "es": "Con です: 先生はあそこです («el maestro está allí») y どこですか («¿dónde está?»)."
+      "es": "Para preguntar con cortesía, usa どこですか. Para indicar el lugar, cambia だ por です."
     },
     "examples": [
       {
@@ -38,20 +39,20 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¿Dónde está el monstruo?"
-        },
         "grammarIds": [
           "location",
           "question"
-        ]
+        ],
+        "translation": {
+          "es": "¿Dónde está el monstruo?"
+        }
       },
       {
         "tokens": [
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
             "surface": "は",
@@ -59,9 +60,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "あそこ",
-            "reading": "あそこ",
-            "lemmaId": "asoko"
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
           },
           {
             "surface": "です",
@@ -69,52 +70,23 @@
             "lemmaId": "desu"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "El maestro está allí."
-        },
         "grammarIds": [
-          "location"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "ここ",
-            "reading": "ここ",
-            "lemmaId": "koko"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
+          "location",
+          "question"
         ],
         "translation": {
-          "es": "Sui está aquí."
-        },
-        "grammarIds": [
-          "location"
-        ]
+          "es": "¿Dónde está el monstruo?"
+        }
       }
     ]
   }

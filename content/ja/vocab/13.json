@@ -406,6 +406,10 @@
       {
         "surface": "食べません",
         "reading": "たべません"
+      },
+      {
+        "surface": "食べましょう",
+        "reading": "たべましょう"
       }
     ],
     "examples": [
@@ -443,9 +447,9 @@
       {
         "tokens": [
           {
-            "surface": "皆",
-            "reading": "みんな",
-            "lemmaId": "mina"
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
           },
           {
             "surface": "で",
@@ -453,8 +457,8 @@
             "lemmaId": "de"
           },
           {
-            "surface": "食べます",
-            "reading": "たべます",
+            "surface": "食べる",
+            "reading": "たべる",
             "lemmaId": "taberu"
           },
           {
@@ -464,7 +468,7 @@
           }
         ],
         "translation": {
-          "es": "Comemos todos juntos."
+          "es": "Comemos aquí."
         },
         "grammarIds": [
           "place-de"

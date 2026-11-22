@@ -1,11 +1,11 @@
-import type { Arc, Exercise, Lesson, Word } from "@yalda/shared/content";
+import type { Arc, ComicPage, Exercise, Lesson, Word } from "@yalda/shared/content";
 
 /** Pure course logic for the web app: player steps, the arc path and image fallbacks. */
 
 export type Step =
   | { kind: "goal" }
   | { kind: "word"; word: Word }
-  | { kind: "scene" }
+  | { kind: "scene"; pages?: ComicPage[] }
   | { kind: "grammar"; grammar: Lesson["grammar"][number] }
   | { kind: "reading" }
   | { kind: "exercise"; exercise: Exercise };
@@ -17,6 +17,32 @@ export const isEpisode = (lesson: Pick<Lesson, "kind">) => lesson.kind === "epis
  * An episode teaches nothing new, so it has no word cards and no grammar screens.
  */
 export function lessonSteps(lesson: Lesson): Step[] {
+  if (lesson.pages) {
+    const steps: Step[] = [];
+    const inline = new Set<string>();
+    let pages: ComicPage[] = [];
+    for (const page of lesson.pages) {
+      let blocks: ComicPage["blocks"] = [];
+      for (const block of page.blocks) {
+        if (block.kind !== "exercise") {
+          blocks.push(block);
+          continue;
+        }
+        if (blocks.length) pages.push({ blocks });
+        if (pages.length) steps.push({ kind: "scene", pages });
+        pages = [];
+        blocks = [];
+        inline.add(block.exerciseId);
+        steps.push({ kind: "exercise", exercise: lesson.exercises.find(item => item.id === block.exerciseId)! });
+      }
+      if (blocks.length) pages.push({ blocks });
+    }
+    if (pages.length) steps.push({ kind: "scene", pages });
+    for (const exercise of lesson.exercises) {
+      if (!inline.has(exercise.id)) steps.push({ kind: "exercise", exercise });
+    }
+    return steps;
+  }
   const episode = isEpisode(lesson);
   const steps: Step[] = [{ kind: "goal" }];
   const practice = (after: string) => {

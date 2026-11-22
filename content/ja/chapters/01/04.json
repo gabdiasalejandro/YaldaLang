@@ -1,0 +1,293 @@
+{
+  "id": "ja-e1",
+  "title": {
+    "es": "Apagón en la escuela"
+  },
+  "goal": {
+    "es": "Une lo que viste en la sombra con lo que leíste en la foto."
+  },
+  "intro": {
+    "es": "En el descanso de la escalera se apaga la última luz de la escuela."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/school-hallway.webp",
+          "alt": {
+            "es": "Una puerta de emergencia se distingue al fondo del pasillo sin luz."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui llega al descanso antes que Ren. La figura sale por la puerta de emergencia rumbo a la azotea. Lleva el uniforme de la foto."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-apagon-ahora",
+            "c1-apagon-estudiante",
+            "c1-apagon-no-estudiante"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/monsters/student-revealed.webp",
+          "alt": {
+            "es": "Del uniforme salen brazos demasiado largos y hay un hueco en el lugar de la cara."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-apagon-monstruo"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui levanta la foto del andén. La figura se cubre justo donde debería estar el nombre bordado. Hayato extiende la mano con el farol todavía apagado."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-apagon-nombre",
+            "c1-apagon-mika"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-hayato-binds.webp",
+          "alt": {
+            "es": "Con el farol de papel apagado, Hayato fija al monstruo con hilos rojos que salen de su mano."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando Hayato pronuncia el nombre, los hilos inmovilizan al nanashi. Al deshacerse, deja caer varios objetos. Entre ellos, una llave y una bufanda."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-apagon-dos-pistas"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "c1-apagon-ahora",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "location"
+      ],
+      "translation": {
+        "es": "¡Está allí!"
+      }
+    },
+    {
+      "id": "c1-apagon-estudiante",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ],
+      "translation": {
+        "es": "¿Aquella estudiante?"
+      }
+    },
+    {
+      "id": "c1-apagon-no-estudiante",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "No es estudiante."
+      }
+    },
+    {
+      "id": "c1-apagon-monstruo",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¡Es un monstruo!"
+      }
+    },
+    {
+      "id": "c1-apagon-nombre",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "possession",
+        "identity"
+      ],
+      "translation": {
+        "es": "Es el nombre de Mika."
+      }
+    },
+    {
+      "id": "c1-apagon-mika",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Mika."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-apagon-dos-pistas",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "namae",
+      "prompt": {
+        "es": "¿Qué dos pistas permitieron que Hayato atara a la figura?"
+      },
+      "options": [
+        {
+          "es": "La sombra reveló al monstruo y la foto permitió averiguar su nombre."
+        },
+        {
+          "es": "La figura era una estudiante y el uniforme indicaba dónde estaba Hayato."
+        },
+        {
+          "es": "La radio reveló el nombre y la foto mostró que el monstruo seguía en el andén."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "La sombra llevó a Sui a decir 学生じゃない. El uniforme de la foto llevó a Kai a reconocer a Mika, el nombre que Hayato pronunció con el farol apagado."
+      }
+    }
+  ],
+  "reading": [],
+  "kind": "episode"
+}

@@ -1,0 +1,771 @@
+{
+  "id": "ja-05",
+  "title": {
+    "es": "La foto"
+  },
+  "goal": {
+    "es": "Señala pistas, relaciona un nombre con una cara y pregunta dónde buscar."
+  },
+  "intro": {
+    "es": "En el pasillo, una foto del tablón ofrece una pista sobre la chica del uniforme."
+  },
+  "vocab": [
+    "shashin",
+    "kore",
+    "sore",
+    "are",
+    "kono",
+    "sono",
+    "ano",
+    "kai",
+    "mika",
+    "boku",
+    "no",
+    "namae",
+    "mo",
+    "koko",
+    "soko",
+    "asoko",
+    "doko"
+  ],
+  "cards": [
+    "shashin",
+    "namae"
+  ],
+  "grammar": [
+    "demonstratives",
+    "possession",
+    "additive-mo",
+    "location"
+  ],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/school-hallway.webp",
+          "alt": {
+            "es": "En el pasillo oscuro, las taquillas quedan a un lado y un descanso se abre al fondo."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al llegar al pasillo, Sui saca del bolsillo lo que encontró junto al cristal. Ren se queda en el umbral y lo señala."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "shashin",
+            "kore",
+            "sore",
+            "are",
+            "kono",
+            "sono",
+            "ano"
+          ],
+          "grammarIds": [
+            "demonstratives"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-sore",
+            "c1-foto-kore"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Del otro lado hay una segunda foto en el tablón. Ren distingue el mismo uniforme. Alguien se inclina desde el depósito de agua del patio y lo mira."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-kai-watching.webp",
+          "alt": {
+            "es": "Kai observa desde lo alto del depósito de agua, recortado contra la luna."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kai",
+            "mika"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-are",
+            "c1-foto-kai",
+            "c1-foto-mika"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai baja de un salto. Reconoce a la chica de la foto de Sui antes de tenerla en las manos."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-foto-reconocimiento"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se queda vigilando el umbral. Ren se acerca a Sui y baja la voz."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-confianza",
+            "c1-foto-respuesta"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le muestra la foto a Ren. Como él se agacha para verla, Sui le pregunta si la ha visto antes o si es suya."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "boku",
+            "no",
+            "namae"
+          ],
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-dueno",
+            "c1-foto-boku"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui ladea la foto para aprovechar la luz de la ventana. En el uniforme de la chica distingue unas puntadas con su nombre."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-namae"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se acerca a la foto del tablón. Hay dos tomas del mismo uniforme y en ambas reconoce a Mika."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mo"
+          ],
+          "grammarIds": [
+            "additive-mo"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-tambien"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Un golpe seco interrumpe la conversación. Sui señala el descanso al fondo del pasillo, lejos de los dos."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "koko",
+            "soko",
+            "asoko",
+            "doko"
+          ],
+          "grammarIds": [
+            "location"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-foto-doko",
+            "c1-foto-asoko"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-foto-distancia"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "c1-foto-sore",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ],
+      "translation": {
+        "es": "¿Qué es eso?"
+      }
+    },
+    {
+      "id": "c1-foto-kore",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "identity"
+      ],
+      "translation": {
+        "es": "Esto es una foto."
+      }
+    },
+    {
+      "id": "c1-foto-are",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ],
+      "translation": {
+        "es": "¿Y aquello?"
+      }
+    },
+    {
+      "id": "c1-foto-kai",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Es Kai."
+      }
+    },
+    {
+      "id": "c1-foto-mika",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "identity"
+      ],
+      "translation": {
+        "es": "Esa estudiante es Mika."
+      }
+    },
+    {
+      "id": "c1-foto-confianza",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Kai es de los nuestros?"
+      }
+    },
+    {
+      "id": "c1-foto-respuesta",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "No es un enemigo."
+      }
+    },
+    {
+      "id": "c1-foto-dueno",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "possession",
+        "question"
+      ],
+      "translation": {
+        "es": "¿La foto es de Ren?"
+      }
+    },
+    {
+      "id": "c1-foto-boku",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "possession",
+        "negation"
+      ],
+      "translation": {
+        "es": "Esta foto no es mía."
+      }
+    },
+    {
+      "id": "c1-foto-namae",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "possession",
+        "identity"
+      ],
+      "translation": {
+        "es": "Es el nombre de Mika."
+      }
+    },
+    {
+      "id": "c1-foto-tambien",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "ミカ",
+          "reading": "ミカ",
+          "lemmaId": "mika"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "demonstratives",
+        "additive-mo",
+        "identity"
+      ],
+      "translation": {
+        "es": "Mika también aparece en esta foto."
+      }
+    },
+    {
+      "id": "c1-foto-doko",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "location",
+        "question"
+      ],
+      "translation": {
+        "es": "¿Dónde está el monstruo?"
+      }
+    },
+    {
+      "id": "c1-foto-asoko",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "location"
+      ],
+      "translation": {
+        "es": "Está allí."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-foto-reconocimiento",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "mika",
+      "prompt": {
+        "es": "Escucha a Kai al fijarse en el uniforme de la primera foto. ¿Qué reconoce?"
+      },
+      "options": [
+        {
+          "es": "Esta foto no es mía."
+        },
+        {
+          "es": "Esa estudiante es Mika."
+        },
+        {
+          "es": "Es el nombre de Mika."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Kai usa その学生 para indicar a la estudiante que tiene Sui en la foto. La reconoce antes de leer el nombre."
+      },
+      "lineId": "c1-foto-mika"
+    },
+    {
+      "id": "c1-foto-distancia",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "asoko",
+      "prompt": {
+        "es": "El golpe viene del fondo del pasillo. ¿Qué dice Sui al señalar allí?"
+      },
+      "options": [
+        {
+          "es": "ここ"
+        },
+        {
+          "es": "そこ"
+        },
+        {
+          "es": "あそこ"
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "El descanso queda lejos de los dos. あそこ señala un lugar que no está cerca de ninguno."
+      },
+      "lineId": "c1-foto-asoko"
+    },
+    {
+      "id": "c1-foto-mo-practica",
+      "kind": "cloze",
+      "wordId": "mo",
+      "lineId": "c1-foto-tambien",
+      "prompt": {
+        "es": "Completa la pista que conecta las dos fotos. Mika aparece en esta también."
+      },
+      "options": [
+        {
+          "es": "は"
+        },
+        {
+          "es": "も"
+        },
+        {
+          "es": "の"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "も añade otro caso. Mika también aparece en esta foto."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": []
+}

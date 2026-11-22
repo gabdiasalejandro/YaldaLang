@@ -40,13 +40,18 @@ def generate(language):
         working = Path(temporary)
         words = {word["id"]: word for word in records(content / "vocab")}
         clips = []
-        for lesson in records(content / "lessons"):
+        chapters = sorted(folder for folder in (content / "chapters").iterdir() if folder.is_dir())
+        lessons = [lesson for chapter in chapters for lesson in records(chapter)]
+        card_ids = dict.fromkeys(
+            word_id for lesson in [*lessons, *records(content / "lessons")]
+            for word_id in lesson.get("cards", [])
+        )
+        for lesson in lessons:
             for line in lesson["story"]:
                 clips.append((line["id"], voices[line["speaker"]], line["tokens"], "surface"))
-            for word_id in lesson.get("cards", []):
-                word = words[word_id]
-                # Isolated kanji are ambiguous (人: ひと/じん/にん), so words are read from kana.
-                clips.append((f"word-{word_id}", "narrator", [word], "reading"))
+        for word_id in card_ids:
+            # Isolated kanji are ambiguous (人: ひと/じん/にん), so words are read from kana.
+            clips.append((f"word-{word_id}", "narrator", [words[word_id]], "reading"))
         for line_id, voice, tokens, field in clips:
             if line_id in manifest:
                 raise ValueError(f"ID de audio duplicado: {line_id}")
@@ -56,7 +61,10 @@ def generate(language):
             filename = hashlib.sha256(key.encode()).hexdigest() + ".wav"
             destination = output / filename
             if not has_audio(destination):
-                adapter.generate(text, parameters, working / filename)
+                try:
+                    adapter.generate(text, parameters, working / filename)
+                except (ValueError, RuntimeError) as error:
+                    raise ValueError(f"Audio de {line_id}: {error}") from error
                 (working / filename).replace(destination)
                 print(f"Generado {line_id}: {filename}")
             manifest[line_id] = filename

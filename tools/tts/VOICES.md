@@ -80,8 +80,9 @@ vigentes.
 El modelo recorta la vocal final de cada enunciado. Por eso el adaptador
 sintetiza una oración de relleno (`ね。`) después del texto, corta el clip en
 la pausa anterior al relleno, aplica un fundido de 15 ms y añade silencio al
-final. Como la síntesis es aleatoria, lo reintenta hasta cuatro veces; si sigue sin encontrar esa pausa, la generación falla con un error en lugar de
-guardar un clip cortado.
+final. Como la síntesis es aleatoria, lo intenta hasta cuatro veces. Si el modelo
+une la frase al relleno, intenta de nuevo con una pausa explícita. La generación
+falla con el ID del clip si no encuentra un corte limpio.
 
 | Archivo del modelo | SHA-256 de la versión comprobada |
 | --- | --- |

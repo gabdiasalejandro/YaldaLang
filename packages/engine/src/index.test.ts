@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import { IDBFactory } from 'fake-indexeddb'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { completeLesson, deriveProgress, loadEvents, reviewCard, type Event } from './index'
+import { completeLesson, deriveProgress, loadBookmark, loadEvents, reviewCard, saveBookmark, type Event } from './index'
 
 const lessonId = 'lesson-1'
 const wordIds = ['first', 'second'] as const
@@ -34,6 +34,14 @@ describe('progress storage', () => {
     expect(await loadEvents()).toEqual(history)
   })
 
+  it('stores the last comic panel independently of completion events', async () => {
+    expect(await loadBookmark(lessonId)).toBeUndefined()
+    await saveBookmark(lessonId, { step: 2, panel: '1-3' })
+    const [saved] = await completeLesson(lessonId, ['first'])
+    expect(saved?.payload).toMatchObject({ cards: ['first'] })
+    expect(await loadBookmark(lessonId)).toEqual({ step: 2, panel: '1-3' })
+  })
+
   it('retains both events when saves run concurrently', async () => {
     const saves = await Promise.all([completeLesson(lessonId), reviewCard(wordIds[0], 4)])
     const history = await loadEvents()
@@ -62,6 +70,7 @@ describe('progress derivation', () => {
   it('makes new cards due after completing their lesson', () => {
     expect(deriveProgress([], course, { now: today })).toEqual({
       completed: [],
+      unlocked: [],
       due: [],
       mastered: [],
       streak: 0,
@@ -70,6 +79,7 @@ describe('progress derivation', () => {
     const events = [completion(lessonId, today)]
     expect(deriveProgress(events, course, { now: today })).toEqual({
       completed: [lessonId],
+      unlocked: wordIds,
       due: wordIds,
       mastered: [],
       streak: 1,
@@ -82,6 +92,28 @@ describe('progress derivation', () => {
       completed: ['lesson-2'],
       due: ['third'],
     })
+  })
+
+  it('preserves old cards while new sessions unlock only their explicit snapshots', () => {
+    const revised = [{ id: lessonId, cards: ['new'] }, { id: 'ending', cards: ['new'] }]
+    const freshStart = completion(lessonId, today)
+    freshStart.payload = { lessonId, cards: [] }
+    expect(deriveProgress([freshStart], revised, { now: today }).unlocked).toEqual([])
+    const events = [freshStart, completion(lessonId, today), completion('removed', today)]
+    const legacyCards = new Map([[lessonId, ['first']], ['removed', ['second']]])
+    expect(deriveProgress(events, revised, { now: today, legacyCards }).unlocked).toEqual(wordIds)
+  })
+
+  it('recovers previously deferred cards without crediting new words retroactively', () => {
+    const previous = completion(lessonId, today)
+    previous.payload = { lessonId, cards: [] }
+    const revised = [{ id: lessonId, cards: ['first', 'new'] }]
+    const deferredCards = new Map([[lessonId, ['first']]])
+    expect(deriveProgress([previous], revised, { now: today, deferredCards }).due).toEqual(['first'])
+
+    const revisedCompletion = completion(lessonId, today)
+    revisedCompletion.payload = { lessonId, cards: ['first', 'new'] }
+    expect(deriveProgress([previous, revisedCompletion], revised, { now: today, deferredCards }).due).toEqual(['first', 'new'])
   })
 
   it('replays FSRS reviews chronologically to derive due dates and mastery', () => {

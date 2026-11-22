@@ -1,0 +1,368 @@
+{
+  "id": "ja-02",
+  "title": {
+    "es": "La chica de la azotea"
+  },
+  "goal": {
+    "es": "Cuestiona lo que ves y averigua quién está frente a ti."
+  },
+  "intro": {
+    "es": "El uniforme de la foto lleva a Ren y Sui a la azotea de una escuela cerrada."
+  },
+  "vocab": [
+    "gakusei",
+    "janai",
+    "jaarimasen",
+    "bakemono",
+    "dare",
+    "nani",
+    "ka"
+  ],
+  "cards": [
+    "gakusei",
+    "bakemono"
+  ],
+  "grammar": [
+    "negation",
+    "question"
+  ],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/school-rooftop.webp",
+          "alt": {
+            "es": "La luna ilumina la reja de una azotea escolar."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La azotea tiene la misma reja que aparece en la foto. Del otro lado, alguien le da la espalda a Ren. Lleva el mismo uniforme."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/monsters/student-disguise.webp",
+          "alt": {
+            "es": "Una chica con uniforme está de espaldas. La sombra que proyecta se alarga mucho más de lo que corresponde a su cuerpo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "gakusei"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-azotea-estudiante"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le indica a Ren que mire al suelo. La chica permanece quieta, pero su sombra llega hasta los zapatos de Sui."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "janai",
+            "jaarimasen"
+          ],
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-azotea-sombra"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-azotea-negacion"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La chica gira hacia ellos. En el sitio donde debería estar la cara solo hay un borrón. Ren alcanza a llamar a Hayato por radio."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "bakemono"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-azotea-radio",
+            "c1-azotea-monstruo"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La silueta cruza la puerta cerrada de la azotea y desaparece escaleras abajo. Ren corre tras ella."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "dare",
+            "nani",
+            "ka"
+          ],
+          "grammarIds": [
+            "question"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-azotea-quien",
+            "c1-azotea-que"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-azotea-quien-pregunta"
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "c1-azotea-estudiante",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Es estudiante."
+      }
+    },
+    {
+      "id": "c1-azotea-sombra",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "No es estudiante."
+      }
+    },
+    {
+      "id": "c1-azotea-radio",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "学生",
+          "reading": "がくせい",
+          "lemmaId": "gakusei"
+        },
+        {
+          "surface": "じゃありません",
+          "reading": "じゃありません",
+          "lemmaId": "jaarimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "negation"
+      ],
+      "translation": {
+        "es": "No es estudiante."
+      }
+    },
+    {
+      "id": "c1-azotea-monstruo",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¡Es un monstruo!"
+      }
+    },
+    {
+      "id": "c1-azotea-quien",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Quién es?"
+      }
+    },
+    {
+      "id": "c1-azotea-que",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "question"
+      ],
+      "translation": {
+        "es": "¿Qué es?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-azotea-negacion",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "janai",
+      "prompt": {
+        "es": "Completa lo que dice Sui al ver la sombra moverse sola."
+      },
+      "options": [
+        {
+          "es": "だ"
+        },
+        {
+          "es": "じゃない"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "学生だ afirmaría lo que Ren acaba de decir. Sui usa じゃない para ponerlo en duda."
+      },
+      "lineId": "c1-azotea-sombra"
+    },
+    {
+      "id": "c1-azotea-quien-pregunta",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "dare",
+      "prompt": {
+        "es": "Escucha lo que Ren pregunta tras abrir la puerta. ¿Qué quiere saber?"
+      },
+      "options": [
+        {
+          "es": "¿Qué es?"
+        },
+        {
+          "es": "¿Quién es?"
+        },
+        {
+          "es": "¡Es un monstruo!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren usa 誰 para preguntar quién es la figura. Sui, en cambio, pregunta 何 al ver algo que no reconoce."
+      },
+      "lineId": "c1-azotea-quien"
+    }
+  ],
+  "reading": []
+}

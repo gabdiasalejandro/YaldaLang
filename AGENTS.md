@@ -69,17 +69,19 @@ La arquitectura tiene que soportarlo desde el día uno (ver §6 y §7).
 - **Racha** diaria.
 - Sin medidor de cobertura de anime y sin sistema de "vidas" (no se castiga equivocarse).
 
-### 3.3 Estructura de una lección (5–8 min)
-Detalle y progresión completa en `docs/curriculum.md`.
-0. **Misión:** meta «al terminar podrás…» y la situación de la escena.
-1. **Palabras:** una tarjeta por palabra nueva (4–6), con audio, seguida de un ejercicio rápido.
-2. **Historia:** el diálogo completo en una pantalla, con audio por línea, y una pregunta de escucha.
-3. **Gramática:** una pantalla con el patrón, la forma casual y la formal.
-4. **Práctica:** ejercicios mezclados (completar, armar la oración, escuchar, leer).
-5. **Lectura:** mini-texto que solo usa lo visto.
+### 3.3 Capítulos y sesiones del piloto
+La portada abre el capítulo en la primera sesión pendiente. Una sesión comienza con una viñeta
+y presenta hasta tres tarjetas en contexto. Cada estructura muestra un patrón y una frase
+breve, con ejemplos desplegables. El diálogo
+japonés respeta el orden de introducción de cada lema y forma. Un toque inicia la escucha
+secuencial y cada globo se puede volver a escuchar. Las actividades se intercalan donde aterriza
+la pista o al terminar la escena.
 
-Una sola idea nueva por pantalla. La corrección explica la pista y deja volver a intentarlo.
-Al terminar, las palabras con tarjeta entran al mazo; las palabras de función y los nombres propios no.
+Cada capítulo termina con un clímax y una práctica que continúa la historia. Los dos recuperan
+léxico y gramática ya vistos. La práctica incluye tres actividades con corrección y reintento.
+Las tarjetas pasan al mazo al completar la sesión donde se practican. El mazo conserva las
+tarjetas y los repasos del piloto anterior. El [mapa de capítulos](docs/propuesta-n5-n4.md) incluye la
+progresión y los hitos de comprensión que aún se deben medir con alumnos.
 
 ### 3.4 Tipos de ejercicio (MVP, propuesta)
 - Elegir el significado (ja → es)
@@ -223,8 +225,10 @@ pagos ni planes en el MVP.
   corpus en lecciones o ejemplos.
 
 ### 8.2 Formato del contenido
-- El contenido se escribe en archivos de datos versionados (propuesta: YAML) dentro de
-  `content/ja/`: `lessons/`, `vocab/`, `kanji/`, `grammar/`, `characters/`.
+- El contenido versionado vive en `content/ja/`. Las sesiones activas son JSON en
+  `chapters/<capítulo>/` y se agrupan en `arcs.json`. Las carpetas `vocab/`, `kanji/`,
+  `grammar/` y `characters/` aportan los catálogos. `lessons/` conserva las sesiones anteriores
+  para reproducir qué tarjetas ganaron los usuarios del piloto.
 - Las oraciones se guardan tokenizadas (superficie, lectura y `lemmaId` por token), para no
   depender de un tokenizador en tiempo de ejecución.
 - `tools/content/` compila el contenido a JSON estático para la app y **valida**:
@@ -321,6 +325,8 @@ caches de Python y de build.
 - Clases configurables por profesores y consulta del avance de su alumnado en una fase posterior. El progreso pertenece al alumno. Quedan por definir los permisos y el alcance temporal de la consulta.
 - Ren y Sui protagonizan el piloto. Sus retratos evocan el anime de los noventa con facciones delicadas, expresiones introspectivas, trazo fino y sombras planas. Los perfiles vocales son provisionales.
 - Tipografías y componentes concretos (la dirección visual ya está decidida, ver §12.1).
+- Validar el ritmo de los dos primeros capítulos de manga con alumnos y comprobar los hitos de
+  comprensión de anime a medida que se produzcan los siguientes.
 - Alcance exacto del MVP. Propuesta: el equivalente a MnN 1–10 completo de punta a punta
   (lecciones, flashcards, audio y sync) antes de producir más contenido.
 - Umbral de FSRS para ocultar las ayudas de lectura (provisional: 7 días de estabilidad).

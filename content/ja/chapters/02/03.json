@@ -1,0 +1,384 @@
+{
+  "id": "ja-11",
+  "title": {
+    "es": "Turno de medianoche"
+  },
+  "goal": {
+    "es": "Distingue el destino, la hora de llegada y el horario de un turno."
+  },
+  "intro": {
+    "es": "El emblema de la foto los lleva a una estación con un solo empleado de turno."
+  },
+  "vocab": [
+    "eki",
+    "ni",
+    "he",
+    "hachiji",
+    "juuniji",
+    "kara",
+    "made",
+    "itsu",
+    "kuru"
+  ],
+  "cards": [
+    "eki",
+    "kuru"
+  ],
+  "grammar": [
+    "destination-ni",
+    "hours-range",
+    "time-ni"
+  ],
+  "story": [
+    {
+      "id": "c2-sui-destination",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Vas a la estación?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-ren-destination",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también voy a la estación."
+      },
+      "grammarIds": [
+        "destination-ni",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c2-hayato-hours",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "八時",
+          "reading": "はちじ",
+          "lemmaId": "hachiji"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "まで",
+          "reading": "まで",
+          "lemmaId": "made"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "De las ocho a las doce."
+      },
+      "grammarIds": [
+        "hours-range",
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-sui-arrival-question",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "いつ",
+          "reading": "いつ",
+          "lemmaId": "itsu"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Cuándo vienes?"
+      },
+      "grammarIds": [
+        "time-ni",
+        "question",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c2-ren-arrival",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Vengo a las doce."
+      },
+      "grammarIds": [
+        "time-ni"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-hear-hours",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "made",
+      "prompt": {
+        "es": "Escucha a Hayato. ¿Qué horario lee?"
+      },
+      "options": [
+        {
+          "es": "De las ocho a las doce."
+        },
+        {
+          "es": "De las doce a las ocho."
+        },
+        {
+          "es": "Vengo a las doce."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "La hora antes de から es el inicio del turno. まで lleva la hora límite."
+      },
+      "lineId": "c2-hayato-hours"
+    },
+    {
+      "id": "c2-recupera-inicio-turno",
+      "kind": "cloze",
+      "wordId": "kara",
+      "lineId": "c2-hayato-hours",
+      "prompt": {
+        "es": "Completa el cartel. El turno empieza a las ocho."
+      },
+      "options": [
+        {
+          "es": "から"
+        },
+        {
+          "es": "まで"
+        },
+        {
+          "es": "に"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "から marca el inicio del turno y まで marca hasta qué hora dura."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/street-lamps.webp",
+          "alt": {
+            "es": "Una calle estrecha iluminada por farolas lleva a la entrada de la estación."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La calle desemboca en la entrada señalada en la foto. Sui le hace espacio a Ren para que camine a su lado."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "eki",
+            "ni",
+            "he"
+          ],
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-destination",
+            "c2-ren-destination"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/station-gates.webp",
+          "alt": {
+            "es": "Un fluorescente ilumina los torniquetes y una escalera."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Son las ocho de la noche. Junto a los torniquetes, Hayato le da la vuelta a una tarjeta con las horas del último turno."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hachiji",
+            "juuniji",
+            "kara",
+            "made"
+          ],
+          "grammarIds": [
+            "hours-range"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-hours"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-hear-hours"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se queda observando. Ren y Hayato salen a revisar el otro acceso. Sui le pregunta a Ren cuándo vuelve."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "itsu",
+            "kuru"
+          ],
+          "grammarIds": [
+            "time-ni"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-arrival-question",
+            "c2-ren-arrival"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando Ren regresa a las doce, el empleado sigue en el mismo sitio."
+          }
+        }
+      ]
+    }
+  ]
+}

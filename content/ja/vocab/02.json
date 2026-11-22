@@ -10,16 +10,6 @@
       {
         "tokens": [
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "学生",
             "reading": "がくせい",
             "lemmaId": "gakusei"
@@ -39,42 +29,7 @@
           "identity"
         ],
         "translation": {
-          "es": "Soy estudiante."
-        }
-      },
-      {
-        "tokens": [
-          {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "学生",
-            "reading": "がくせい",
-            "lemmaId": "gakusei"
-          },
-          {
-            "surface": "じゃない",
-            "reading": "じゃない",
-            "lemmaId": "janai"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "grammarIds": [
-          "negation"
-        ],
-        "translation": {
-          "es": "Sui no es estudiante."
+          "es": "Es estudiante."
         }
       }
     ]
@@ -225,21 +180,6 @@
       {
         "tokens": [
           {
-            "surface": "あの",
-            "reading": "あの",
-            "lemmaId": "ano"
-          },
-          {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "化け物",
             "reading": "ばけもの",
             "lemmaId": "bakemono"
@@ -259,25 +199,15 @@
           "identity"
         ],
         "translation": {
-          "es": "¡Aquella persona es un monstruo!"
+          "es": "¡Es un monstruo!"
         }
       },
       {
         "tokens": [
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
           },
           {
             "surface": "じゃない",
@@ -288,13 +218,29 @@
             "surface": "。",
             "reading": "。",
             "lemmaId": "punct"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
         ],
         "grammarIds": [
-          "negation"
+          "negation",
+          "identity"
         ],
         "translation": {
-          "es": "No soy un monstruo."
+          "es": "No es estudiante. Es un monstruo."
         }
       }
     ]

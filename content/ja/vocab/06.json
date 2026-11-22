@@ -96,43 +96,12 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Está ahí."
-        },
         "grammarIds": [
           "location"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "君",
-            "reading": "きみ",
-            "lemmaId": "kimi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "そこ",
-            "reading": "そこ",
-            "lemmaId": "soko"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
         ],
         "translation": {
-          "es": "¿Estás ahí?"
-        },
-        "grammarIds": [
-          "location",
-          "question"
-        ]
+          "es": "Está ahí."
+        }
       }
     ]
   },
@@ -162,25 +131,15 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¡Está allí!"
-        },
         "grammarIds": [
           "location"
-        ]
+        ],
+        "translation": {
+          "es": "¡Está allí!"
+        }
       },
       {
         "tokens": [
-          {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
           {
             "surface": "あそこ",
             "reading": "あそこ",
@@ -197,12 +156,12 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "El maestro está allí."
-        },
         "grammarIds": [
           "location"
-        ]
+        ],
+        "translation": {
+          "es": "Está allí."
+        }
       }
     ]
   },
@@ -237,20 +196,20 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¿Dónde está el monstruo?"
-        },
         "grammarIds": [
           "location",
           "question"
-        ]
+        ],
+        "translation": {
+          "es": "¿Dónde está el monstruo?"
+        }
       },
       {
         "tokens": [
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
             "surface": "は",
@@ -278,13 +237,13 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¿Dónde está el maestro?"
-        },
         "grammarIds": [
           "location",
           "question"
-        ]
+        ],
+        "translation": {
+          "es": "¿Dónde está el monstruo?"
+        }
       }
     ]
   },
@@ -369,9 +328,9 @@
       {
         "tokens": [
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
+            "surface": "ミカ",
+            "reading": "ミカ",
+            "lemmaId": "mika"
           },
           {
             "surface": "の",
@@ -384,19 +343,9 @@
             "lemmaId": "namae"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
             "surface": "。",
@@ -404,25 +353,16 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Me llamo Sui."
-        },
         "grammarIds": [
-          "possession"
-        ]
+          "possession",
+          "identity"
+        ],
+        "translation": {
+          "es": "Es el nombre de Mika."
+        }
       },
       {
         "tokens": [
-          {
-            "surface": "君",
-            "reading": "きみ",
-            "lemmaId": "kimi"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
           {
             "surface": "名前",
             "reading": "なまえ",
@@ -444,13 +384,12 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "¿Cómo te llamas?"
-        },
         "grammarIds": [
-          "possession",
           "question"
-        ]
+        ],
+        "translation": {
+          "es": "¿Qué nombre tiene?"
+        }
       }
     ]
   },
@@ -465,39 +404,14 @@
       {
         "tokens": [
           {
-            "surface": "その",
-            "reading": "その",
-            "lemmaId": "sono"
-          },
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "ミカ",
             "reading": "ミカ",
             "lemmaId": "mika"
           },
           {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
             "surface": "。",
@@ -505,13 +419,12 @@
             "lemmaId": "punct"
           }
         ],
-        "translation": {
-          "es": "Ese nombre es de Mika."
-        },
         "grammarIds": [
-          "demonstratives",
-          "possession"
-        ]
+          "identity"
+        ],
+        "translation": {
+          "es": "Es Mika."
+        }
       }
     ]
   }

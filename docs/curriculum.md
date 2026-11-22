@@ -4,7 +4,7 @@ Objetivo: entender episodios sencillos de anime shōnen lo antes posible. Este d
 cómo se construye cada lección y en qué orden se enseña el japonés de N5 y N4.
 Complementa `AGENTS.md` §2 y §3.
 
-> Estado: **propuesta**. El molde de lección se prueba con la lección 1 antes de producir más.
+> El piloto activo usa el [formato de capítulos de manga](propuesta-n5-n4.md). Esta página conserva el mapa de formas de N5 y N4 y documenta el recorrido del piloto anterior.
 
 ---
 
@@ -25,7 +25,7 @@ Complementa `AGENTS.md` §2 y §3.
 |---|---|---|---|
 | 0 | Meta | Una frase «Al terminar podrás…» y la situación de la escena. | 1 pantalla |
 | 1 | Palabras | Una tarjeta por palabra (kanji con furigana, audio y significado) y justo después un ejercicio rápido con esa palabra. | 4–6 palabras |
-| 2 | Escena | El diálogo completo en una sola pantalla, con audio por línea y la traducción a un toque. Solo usa palabras ya presentadas. Después viene una pregunta de comprensión auditiva. | 3–6 líneas |
+| 2 | Escena | Cómic vertical con viñetas en línea, audio secuencial y traducción desplegable. Solo usa palabras ya presentadas. Después viene una pregunta de comprensión auditiva. | 3–6 líneas |
 | 3 | Gramática | Una sola pantalla: el patrón, la forma casual con su ejemplo y la formal con el suyo. | 1 punto gramatical |
 | 4 | Práctica | Ejercicios mezclados: completar, armar la oración, escuchar, leer. | 3–5 ejercicios |
 | 5 | Lectura | Un mini-texto nuevo hecho solo con lo visto. | 2–4 frases |
@@ -63,7 +63,7 @@ no el orden exacto.
 En el contenido, un episodio es una lección con `"kind": "episode"`: no trae vocabulario, tarjetas
 ni gramática nuevos, tiene de 10 a 15 líneas y el validador aplica i+1 a todas. Los arcos se
 declaran en `content/ja/arcs.json` (título, portada y lecciones en orden). Las escenas pueden
-indicar un fondo (`scene`) y, por línea, la expresión del personaje (`expression`), una viñeta
+indicar una viñeta de localización (`scene`) y, por línea, la expresión del personaje (`expression`), una viñeta
 (`panel`) y un nanashi (`monster`). Los nombres de las imágenes deben estar en
 `docs/design/assets.md`; si el archivo todavía no existe, `pnpm content` solo lo avisa.
 

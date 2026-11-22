@@ -32,6 +32,7 @@ export const glyphs = {
       <path d="M4 9h4l5-4v14l-5-4H4zm12 0a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12" />
     </>
   ),
+  pause: <path d="M9 5v14m6-14v14" />,
   stop: <rect x="5" y="5" width="14" height="14" rx="1" />,
   close: <path d="m6 6 12 12M6 18 18 6" />,
 };

@@ -13,7 +13,6 @@ export function AudioButton({
   autoPlay?: boolean;
   /** Accessible name of the play button; dialogue lines keep the default. */
   label?: string;
-  /** Called each time the clip starts, e.g. to open a key panel at its beat. */
   onPlay?: () => void;
 }) {
   const audio = useRef<HTMLAudioElement>(null);

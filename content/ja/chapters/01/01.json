@@ -1,0 +1,378 @@
+{
+  "id": "ja-01",
+  "title": {
+    "es": "Reflejo"
+  },
+  "goal": {
+    "es": "Distingue quién está de tu lado y quién es una amenaza."
+  },
+  "intro": {
+    "es": "Ren y Sui se buscan en el andén cuando el cristal devuelve un reflejo de más."
+  },
+  "vocab": [
+    "watashi",
+    "wa",
+    "ren",
+    "sui",
+    "da",
+    "desu",
+    "nakama",
+    "teki"
+  ],
+  "cards": [
+    "nakama",
+    "teki"
+  ],
+  "grammar": [
+    "identity"
+  ],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-reflection.webp",
+          "alt": {
+            "es": "En el cristal del andén aparecen Ren con su chaqueta ocre y, detrás de él, la silueta de una estudiante."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren espera a su nueva compañera en el último andén. En el cristal, una estudiante levanta la mano justo detrás de él."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-empty-platform.webp",
+          "alt": {
+            "es": "Ren se gira. El lugar que ocupaba la estudiante está vacío. Sui se acerca desde el fondo del andén."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando se vuelve, no hay nadie en ese punto. Sui se acerca desde el otro extremo y se pone a su lado, con la palma abierta hacia el cristal."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "watashi",
+            "wa",
+            "ren",
+            "sui",
+            "da",
+            "desu",
+            "nakama"
+          ],
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-reflejo-sui",
+            "c1-reflejo-ren",
+            "c1-reflejo-nakama"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-reflejo-quien"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/platform.webp",
+          "alt": {
+            "es": "El andén está vacío y la luz sobre las vías parpadea."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La estudiante del cristal abre la boca al mismo tiempo que Sui. Luego golpea el vidrio desde dentro y Sui retrocede."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "teki"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-reflejo-teki"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c1-reflejo-amenaza"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La radio se activa. Hayato confirma a Sui con quién cuenta en el andén."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c1-reflejo-hayato"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El reflejo desaparece. Junto al cristal queda una foto con el escudo de una escuela. Sui la recoge."
+          }
+        }
+      ]
+    }
+  ],
+  "story": [
+    {
+      "id": "c1-reflejo-sui",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Soy Sui."
+      }
+    },
+    {
+      "id": "c1-reflejo-ren",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Soy Ren."
+      }
+    },
+    {
+      "id": "c1-reflejo-nakama",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Ren es del equipo."
+      }
+    },
+    {
+      "id": "c1-reflejo-teki",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "¡Es un enemigo!"
+      }
+    },
+    {
+      "id": "c1-reflejo-hayato",
+      "speaker": "hayato",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "grammarIds": [
+        "identity"
+      ],
+      "translation": {
+        "es": "Ren es del equipo."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c1-reflejo-quien",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "nakama",
+      "prompt": {
+        "es": "Escucha a Sui cuando se pone al lado de Ren. ¿A quién llama compañero?"
+      },
+      "options": [
+        {
+          "es": "Sui es del equipo."
+        },
+        {
+          "es": "Ren es del equipo."
+        },
+        {
+          "es": "¡Es un enemigo!"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Ren aparece antes de は. Sui lo identifica como 仲間 y se queda a su lado."
+      },
+      "lineId": "c1-reflejo-nakama"
+    },
+    {
+      "id": "c1-reflejo-amenaza",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "teki",
+      "prompt": {
+        "es": "Escucha a Sui cuando el cristal recibe el golpe. ¿Qué descubre?"
+      },
+      "options": [
+        {
+          "es": "¡Es un enemigo!"
+        },
+        {
+          "es": "Ren es del equipo."
+        },
+        {
+          "es": "Soy Sui."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Sui llama 敵 a la figura que golpeó el vidrio. Ha cambiado su forma de verla."
+      },
+      "lineId": "c1-reflejo-teki"
+    }
+  ],
+  "reading": []
+}

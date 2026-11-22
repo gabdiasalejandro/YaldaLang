@@ -1,0 +1,531 @@
+{
+  "id": "ja-c2-cierre",
+  "title": {
+    "es": "Cena en el sentō"
+  },
+  "goal": {
+    "es": "Cruza un destino, un lugar y una hora para ubicar el pasadizo."
+  },
+  "intro": {
+    "es": "Ya en el sentō, Sui despliega un plano mientras Hayato sirve la cena."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c2-hayato-dinner",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "食べません",
+          "reading": "たべません",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Les apetece comer aquí?"
+      },
+      "grammarIds": [
+        "place-de",
+        "invitation",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-ren-dinner",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "食べましょう",
+          "reading": "たべましょう",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Comamos."
+      },
+      "grammarIds": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "c2-sui-where-went",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo voy a la estación."
+      },
+      "grammarIds": [
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c2-hayato-was-there",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見ます",
+          "reading": "みます",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Allí veo al monstruo."
+      },
+      "grammarIds": [
+        "place-de",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c2-ren-time-report",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Vengo a la estación a las doce."
+      },
+      "grammarIds": [
+        "time-ni",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c2-ren-photo",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "写真",
+          "reading": "しゃしん",
+          "lemmaId": "shashin"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es ahí. Esta foto también es de ahí."
+      },
+      "grammarIds": [
+        "location",
+        "demonstratives",
+        "additive-mo",
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-hayato-heading-home",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "帰ります",
+          "reading": "かえります",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Te vas a casa?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "c2-ren-takes-lantern-home",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "neutral",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持ちます",
+          "reading": "もちます",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me llevo el farol."
+      },
+      "grammarIds": [
+        "object-wo",
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-hear-destination",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "eki",
+      "prompt": {
+        "es": "Escucha a Sui. ¿Qué punto marca como su destino?"
+      },
+      "options": [
+        {
+          "es": "Su casa."
+        },
+        {
+          "es": "El sentō."
+        },
+        {
+          "es": "La estación."
+        }
+      ],
+      "answer": 2,
+      "feedback": {
+        "es": "駅へ indica el destino. Sui era quien iba a la estación."
+      },
+      "lineId": "c2-sui-where-went"
+    },
+    {
+      "id": "c2-where-report",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "de",
+      "prompt": {
+        "es": "Completa la frase de Hayato. Señala el lugar donde vio al monstruo."
+      },
+      "options": [
+        {
+          "es": "を"
+        },
+        {
+          "es": "で"
+        },
+        {
+          "es": "へ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "そこで indica el lugar donde Hayato vio al monstruo. Él marca ese sitio junto a los torniquetes."
+      },
+      "lineId": "c2-hayato-was-there"
+    },
+    {
+      "id": "c2-order-time",
+      "after": "practice",
+      "kind": "build",
+      "lineId": "c2-ren-time-report",
+      "distractors": [
+        "hachiji",
+        "he"
+      ],
+      "prompt": {
+        "es": "Ordena el testimonio de Ren. Dice que viene a la estación a las doce."
+      },
+      "feedback": {
+        "es": "十二時に marca la hora y 駅に marca el destino. Los dos complementos se usan con 来る."
+      }
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "Los bancos y faroles del baño público sirven de base al equipo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato sirve la cena. Sui extiende el plano de la estación y toma un lápiz para marcar los torniquetes."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-dinner",
+            "c2-ren-dinner"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/sui-determined.webp",
+          "alt": {
+            "es": "Sui lleva una bufanda roja y sonríe levemente."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui cuenta lo que hizo en presente, como si volviera a cruzar la calle. Hayato señala el lugar donde vio al empleado transformarse. Ren recuerda a qué hora volvió."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-where-went"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-hear-destination"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-was-there"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-where-report"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-time-report"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-order-time"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-sento-map.webp",
+          "alt": {
+            "es": "Ren deja la foto junto al plano. Sui señala el espacio en blanco detrás de los torniquetes."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El lugar y la hora coinciden. Sui marca los escalones por donde escapó el empleado. La línea del tren se corta en ese mismo punto del plano. La foto les permite reconocer el edificio que queda al otro lado."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-photo"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui dobla el plano. Cuando Ren se levanta para irse, Hayato le acerca el farol."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-hayato-heading-home",
+            "c2-ren-takes-lantern-home"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren guarda la foto y sale con el farol. A la mañana siguiente buscarán ese acceso por el otro lado."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5,19 +5,39 @@ import { chromium } from "playwright-core";
 
 const url = process.env.PREVIEW_URL ?? "http://127.0.0.1:4173";
 const lessons = JSON.parse(
-  await readFile(
-    new URL("../../generated/lessons.json", import.meta.url),
-    "utf8",
-  ),
+  await readFile(new URL("../../generated/lessons.json", import.meta.url), "utf8"),
 );
-const arcs = JSON.parse(
+const chapters = JSON.parse(
   await readFile(new URL("../../generated/arcs.json", import.meta.url), "utf8"),
 );
-// Illustrations may still be on their way; the app must fall back for the missing ones.
-const drawn = (path) => !!path && existsSync(new URL("../../apps/web/dist" + path, import.meta.url));
-const isEpisode = (lesson) => lesson.kind === "episode";
-const stepCount = (lesson) =>
-  3 + lesson.exercises.length + (isEpisode(lesson) ? 0 : lesson.cards.length + lesson.grammar.length);
+const hasImage = (path) =>
+  !!path && existsSync(new URL("../../apps/web/dist" + path, import.meta.url));
+const wordFor = (lesson, id) => lesson.vocab.find((word) => word.id === id);
+
+// Read the source in order so a misplaced inline exercise fails the walkthrough.
+function sessionSteps(lesson) {
+  const steps = [];
+  const inline = new Set();
+  let reading = [];
+  for (const block of lesson.pages.flatMap((page) => page.blocks)) {
+    if (block.kind !== "exercise") {
+      reading.push(block);
+      continue;
+    }
+    if (reading.length) steps.push(reading);
+    reading = [];
+    inline.add(block.exerciseId);
+    steps.push(lesson.exercises.find((exercise) => exercise.id === block.exerciseId));
+  }
+  if (reading.length) steps.push(reading);
+  return [...steps, ...lesson.exercises.filter((exercise) => !inline.has(exercise.id))];
+}
+
+assert.equal(chapters.length, 2);
+assert.equal(lessons.length, 11);
+assert.deepEqual(chapters.flatMap((chapter) => chapter.lessons), lessons.map((lesson) => lesson.id));
+assert.ok(lessons.every((lesson) => lesson.pages?.length));
+
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH ?? "/usr/bin/chromium",
 });
@@ -37,221 +57,388 @@ try {
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
   await context.setOffline(true);
   await page.reload();
-  const button = (name) => page.getByRole("button", { name, exact: true });
-  assert.equal(
-    await page.evaluate(
-      () => document.documentElement.scrollWidth <= innerWidth,
-    ),
-    true,
-  );
-  assert.equal(await button("Repasar").isDisabled(), true);
-  // The path is grouped by arc, each with its banner and its lessons in course order.
-  const arcSections = page.locator(".arc");
-  const shownArcs = arcs.filter((arc) => arc.lessons.some((id) => lessons.some((l) => l.id === id)));
-  assert.equal(await arcSections.count(), shownArcs.length);
-  for (const [n, arc] of shownArcs.entries()) {
-    const section = arcSections.nth(n);
-    await section.locator(".arc-banner h2").getByText(arc.title.es, { exact: true }).waitFor();
-    assert.ok((await section.locator(".arc-banner").getAttribute("style")).includes(arc.cover));
-    const titles = await section.locator(".route-row h2").allInnerTexts();
-    const expected = arc.lessons.map((id) => lessons.find((l) => l.id === id)?.title.es).filter(Boolean);
-    assert.deepEqual(titles.slice(0, expected.length), expected);
-  }
-  assert.equal(await page.locator(".route-row.episode").count(), lessons.filter(isEpisode).length);
-  let panelBeats = 0;
-  let deckClips = 0;
+  await page.locator(".arcs").waitFor();
+
+  const button = (name, scope = page) => scope.getByRole("button", { name, exact: true });
+  const viewport = (width) => page.setViewportSize({ width, height: 844 });
+  const fitViewport = () => page.evaluate(() => {
+    const root = document.documentElement;
+    return root.scrollWidth <= root.clientWidth;
+  });
+  const blocksOnPage = () => page.locator(".comic-block");
   const played = new Set();
   const practiced = new Set();
-  const portraits = new Set();
-  const lessonButtons = () => page.locator(".route button.primary, .route button.ghost-button");
-  async function heard() {
-    await page.waitForFunction(() =>
-      [...document.querySelectorAll("audio")].some((a) => a.currentTime > 0),
-    );
-    played.add(
-      await page.evaluate(() =>
-        [...document.querySelectorAll("audio")].find((a) => a.currentTime > 0)?.getAttribute("src"),
-      ),
-    );
-    await page.evaluate(() =>
-      document.querySelectorAll("audio").forEach((a) => {
-        a.pause();
-        a.currentTime = 0;
-      }),
-    );
-  }
-  async function playAudio(scope = page) {
-    await scope.getByRole("button", { name: "Escuchar diálogo" }).first().click();
-    await heard();
-  }
-  async function continueStep() {
-    const finish = button("Completar lección");
-    await ((await finish.count()) ? finish : button("Continuar")).click();
-  }
-  async function practice(lesson, after) {
-    for (const exercise of lesson.exercises.filter((item) => item.after === after)) {
-      await page.getByRole("heading", { name: exercise.prompt.es }).waitFor();
-      if (exercise.kind === "build") {
-        const line = lesson.story.find((l) => l.id === exercise.lineId);
-        assert.equal(await button("Comprobar").isDisabled(), true);
-        for (const token of line.tokens.filter((t) => t.lemmaId !== "punct")) {
-          const tiles = await page.locator(".tiles .tile").evaluateAll((buttons) =>
-            buttons.map((b) => {
-              const copy = b.cloneNode(true);
-              copy.querySelectorAll("rt").forEach((rt) => rt.remove());
-              return { text: copy.textContent, disabled: b.disabled };
-            }),
-          );
-          const n = tiles.findIndex((t) => !t.disabled && t.text === token.surface);
-          assert.notEqual(n, -1, "tile " + token.surface);
-          await page.locator(".tiles .tile").nth(n).click();
-        }
-        await button("Comprobar").click();
-      } else {
-        if (exercise.kind === "listening") await playAudio();
-        if (exercise.kind === "cloze") await page.locator(".blank").waitFor();
-        if (practiced.size === 0) {
-          assert.equal(await button("Continuar").isDisabled(), true);
-          const wrong = (exercise.answer + 1) % exercise.options.length;
-          await button(exercise.options[wrong].es).click();
-          const feedback = page.getByRole("status");
-          await feedback.waitFor();
-          assert.ok((await feedback.innerText()).includes(exercise.feedback.es));
-          assert.equal(await button("Continuar").count(), 0);
-          await button("Volver a elegir").click();
-          await page.getByRole("heading", { name: exercise.prompt.es }).waitFor();
-        }
-        await button(exercise.options[exercise.answer].es).click();
-      }
-      await page.getByText("¡Correcto!", { exact: true }).waitFor();
-      practiced.add(exercise.id);
-      await continueStep();
-    }
-  }
-  async function playLesson(lesson) {
-    await page.getByRole("heading", { name: lesson.title.es }).waitFor();
-    await page.getByText(lesson.goal.es, { exact: true }).last().waitFor();
-    // A regular lesson keeps every section; an episode drops word cards and grammar.
-    assert.equal(await page.locator(".player-header small").innerText(), "1 / " + stepCount(lesson));
-    await button("Continuar").click();
-    if (isEpisode(lesson)) {
-      await page.getByRole("heading", { name: "Escucha la escena" }).waitFor();
-      assert.equal(await page.locator(".word-card").count(), 0);
-    }
-    for (const id of isEpisode(lesson) ? [] : lesson.cards) {
-      const word = lesson.vocab.find((w) => w.id === id);
-      await page.getByRole("heading", { name: "Palabra nueva" }).waitFor();
-      await page.locator(".word-meaning").getByText(word.meaning.es, { exact: true }).waitFor();
-      await heard(); // the word plays on its own when the card appears
-      if (word.kanji.length && id === lessons[0].cards[0]) {
-        await button("Ver ficha del kanji").click();
-        await page.getByRole("dialog").waitFor();
-        await button("Cerrar ficha").click();
-      }
-      await button("Continuar").click();
-      await practice(lesson, "word:" + id);
-    }
-    await page.getByRole("heading", { name: "Escucha la escena" }).waitFor();
-    assert.equal(await page.locator(".scene .dialogue").count(), lesson.story.length);
-    if (lesson.scene) {
-      assert.ok((await page.locator(".story-stage").getAttribute("style")).includes(lesson.scene));
-    }
-    for (const [n, line] of lesson.story.entries()) {
-      const panel = page.locator(".scene .dialogue").nth(n);
-      const shown = await panel.locator(".speaker img").evaluate(async (image) => {
-        await image.decode().catch(() => undefined);
-        return image.naturalWidth ? image.getAttribute("src") : null;
-      });
-      assert.ok(shown, "portrait " + line.portrait);
-      if (drawn(line.portrait)) assert.equal(shown, line.portrait);
-      portraits.add(line.portrait);
-      if (line.monster) {
-        await panel.locator(".nanashi img, .nanashi-fallback").waitFor();
-      }
-      const beat = drawn(line.panel);
-      if (beat) await panel.locator(".panel-beat").waitFor();
-      await playAudio(panel);
-      if (beat) {
-        // Playing the peak line opens its full-screen key panel; continuing returns to the scene.
-        const keyPanel = page.locator("dialog.key-panel");
-        await keyPanel.waitFor();
-        assert.ok(await keyPanel.locator("img").evaluate((img) => img.decode().then(() => img.naturalWidth > 0)));
-        await button("Seguir la escena").click();
-        await keyPanel.waitFor({ state: "detached" });
-        panelBeats++;
-      } else {
-        assert.equal(await panel.locator(".panel-beat").count(), 0);
-      }
-      await panel.locator("summary").click();
-      await panel.getByText(line.translation.es, { exact: true }).waitFor();
-    }
-    await button("Continuar").click();
-    await practice(lesson, "scene");
-    for (const rule of isEpisode(lesson) ? [] : lesson.grammar) {
-      await page.getByText(rule.pattern, { exact: true }).waitFor();
-      await page.getByText(rule.casual.es, { exact: true }).waitFor();
-      await page.getByText(rule.formal.es, { exact: true }).waitFor();
-      if (rule.anime) await page.getByText(rule.anime.es, { exact: true }).waitFor();
-      await button("Continuar").click();
-    }
-    await practice(lesson, "practice");
-    await page.getByRole("heading", { name: "Lee la escena" }).waitFor();
-    assert.equal(await page.locator(".final-reading details").count(), lesson.reading.length);
-    await continueStep();
-    await practice(lesson, "reading");
-    await page.getByRole("heading", { name: "¡Misión cumplida!" }).waitFor();
-  }
+  let panels = 0;
+  let deckClips = 0;
+  let inspectedWord = false;
+
   async function reopen() {
     await page.close();
     page = await context.newPage();
     await page.goto(url);
     await page.locator(".arcs").waitFor();
   }
-  for (const [i, lesson] of lessons.entries()) {
-    // Only the current lesson can be started; later ones stay locked.
-    // Progress loads from IndexedDB after the path first renders, so wait for it to settle.
-    const locked = lessons.length - i - 1;
-    await page
-      .waitForFunction((n) => document.querySelectorAll(".route-row.locked").length === n, locked, { timeout: 5000 })
-      .catch(() => undefined);
-    assert.equal(await page.locator(".route-row.locked").count(), locked);
-    await button("Empezar lección").click();
-    await playLesson(lesson);
-    await reopen();
-    if (i === 0) {
-      const cards = lesson.cards.length;
-      await page.getByText(cards + " repasos pendientes", { exact: true }).waitFor();
-      await button("Repasar").click();
-      for (let n = 0; n < cards; n++) {
-        // Each flashcard plays its word on its own and keeps a button to replay it.
-        assert.equal(await page.locator(".paper audio").count(), 1);
-        await page.locator(".paper").getByRole("button", { name: "Escuchar palabra" }).waitFor();
-        await heard();
-        deckClips++;
-        await button("Mostrar respuesta").click();
-        await button("Bien").click();
+
+  async function checkPath(completed) {
+    await page.waitForFunction(
+      (count) => document.querySelectorAll(".route .ghost-button").length === count,
+      completed,
+    );
+    assert.equal(await page.locator(".route-row.locked").count(), Math.max(0, lessons.length - completed - 1));
+    assert.ok(await fitViewport());
+  }
+
+  async function checkDeck(cardCount, dueCount) {
+    await button("Flashcards").click();
+    const pending = dueCount === 1 ? "1 repaso pendiente" : dueCount + " repasos pendientes";
+    await page.getByRole("heading", { name: pending, exact: true }).waitFor();
+    assert.equal(await page.locator(".word-list button").count(), cardCount);
+    assert.equal(await button("Repasar").isDisabled(), dueCount === 0);
+    await button("Camino").click();
+  }
+
+  async function heard(audio, clip) {
+    await page.waitForFunction(
+      (src) => [...document.querySelectorAll("audio")].some(
+        (element) => element.getAttribute("src") === src && element.currentTime > 0,
+      ),
+      clip,
+    );
+    assert.equal(await audio.getAttribute("src"), clip);
+    played.add(clip);
+    await audio.evaluate((element) => {
+      element.pause();
+      element.currentTime = 0;
+    });
+  }
+
+  async function exerciseStep(lesson, exercise, last) {
+    const next = button(last ? "Terminar sesión" : "Continuar");
+    await page.getByRole("heading", { name: exercise.prompt.es, exact: true }).waitFor();
+    const line = lesson.story.find((item) => item.id === exercise.lineId);
+    if (exercise.kind === "build") {
+      assert.equal(await button("Comprobar").isDisabled(), true);
+      const tiles = page.locator(".tiles .tile");
+      for (const token of line.tokens.filter((item) => item.lemmaId !== "punct")) {
+        const available = await tiles.evaluateAll((buttons) => buttons.map((item) => {
+          const copy = item.cloneNode(true);
+          copy.querySelectorAll("rt").forEach((ruby) => ruby.remove());
+          return item.disabled ? null : copy.textContent;
+        }));
+        const index = available.indexOf(token.surface);
+        assert.notEqual(index, -1, "Falta la pieza " + token.surface);
+        await tiles.nth(index).click();
       }
-      await page.getByRole("heading", { name: "¡Repaso completo!" }).waitFor();
-      await reopen();
-      await page.getByText("0 repasos pendientes", { exact: true }).waitFor();
+      await button("Comprobar").click();
+    } else {
+      if (exercise.kind === "listening" || (exercise.kind === "comprehension" && line)) {
+        const prompt = page.locator(".listen-task");
+        await button("Escuchar diálogo", prompt).click();
+        await heard(prompt.locator("audio"), line.audio);
+      }
+      if (exercise.kind === "cloze") await page.locator(".blank").waitFor();
+      assert.equal(await next.isDisabled(), true);
+      if (practiced.size === 0) {
+        const wrong = (exercise.answer + 1) % exercise.options.length;
+        await button(exercise.options[wrong].es).click();
+        const feedback = page.getByRole("status");
+        await feedback.getByText(exercise.feedback.es, { exact: true }).waitFor();
+        assert.equal(await next.count(), 0);
+        await button("Volver a elegir").click();
+        assert.equal(await next.isDisabled(), true);
+      }
+      await button(exercise.options[exercise.answer].es).click();
+    }
+    const feedback = page.getByRole("status");
+    await feedback.getByText("¡Correcto!", { exact: true }).waitFor();
+    await feedback.getByText(exercise.feedback.es, { exact: true }).waitFor();
+    practiced.add(exercise.id);
+  }
+
+  async function checkArtwork(images) {
+    for (const width of [320, 390, 640]) {
+      await viewport(width);
+      assert.ok(await fitViewport(), "Desbordamiento a " + width + " px");
+      for (const { art, path, wide } of images) {
+        const dimensions = await art.evaluate(async (img) => {
+          await img.decode();
+          const box = img.getBoundingClientRect();
+          const style = getComputedStyle(img);
+          const width = box.width - parseFloat(style.borderLeftWidth) - parseFloat(style.borderRightWidth);
+          const height = box.height - parseFloat(style.borderTopWidth) - parseFloat(style.borderBottomWidth);
+          return {
+            fits: box.left >= 0 && box.right <= document.documentElement.clientWidth,
+            ratio: width / height,
+            outerRatio: box.width / box.height,
+            intrinsicRatio: img.naturalWidth / img.naturalHeight,
+          };
+        });
+        assert.ok(dimensions.fits, path + " se sale a " + width + " px");
+        const difference = wide
+          ? dimensions.outerRatio - 2
+          : dimensions.ratio - dimensions.intrinsicRatio;
+        assert.ok(Math.abs(difference) < 0.01, path + " cambia de proporción a " + width + " px");
+      }
+    }
+    await viewport(390);
+    panels += images.length;
+  }
+
+  async function checkSceneAudio(lines, checkPause) {
+    const audio = page.locator(".story-stage > audio");
+    const control = (name) => button(name, page.locator(".comic-controls"));
+    if (!lines.length) {
+      assert.equal(await control("Escuchar escena").count(), 0);
+      return;
+    }
+    await audio.evaluate((element) => {
+      element.dataset.finished = "[]";
+      element.addEventListener("ended", () => {
+        const clips = JSON.parse(element.dataset.finished);
+        clips.push(element.getAttribute("src"));
+        element.dataset.finished = JSON.stringify(clips);
+      }, true);
+    });
+    await audio.evaluate((element, rate) => { element.playbackRate = rate; }, checkPause ? 0.5 : 4);
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await control("Escuchar escena").click();
+    if (checkPause) {
+      await page.waitForFunction(() => document.querySelector(".story-stage > audio").currentTime > 0);
+      await control("Pausar escena").click();
+      await control("Reanudar escena").waitFor();
+      const position = await audio.evaluate((element) => ({
+        time: element.currentTime,
+        paused: element.paused,
+        src: element.getAttribute("src"),
+      }));
+      assert.ok(position.time > 0 && position.paused);
+      assert.equal(position.src, lines[0].audio);
+      await audio.evaluate((element) => { element.playbackRate = 4; });
+      await control("Reanudar escena").click();
+    }
+    await control("Escuchar escena").waitFor({ timeout: 60000 });
+    const clips = JSON.parse(await audio.getAttribute("data-finished"));
+    assert.deepEqual(clips, lines.map((line) => line.audio));
+    clips.forEach((clip) => played.add(clip));
+    assert.equal(await page.locator(".scene [data-speaking=true]").count(), 0);
+    if (checkPause) {
+      await button("Escuchar diálogo", page.locator(".scene .dialogue").first()).click();
+      await heard(audio, lines[0].audio);
     }
   }
-  assert.equal(await lessonButtons().count(), lessons.length);
-  const allLines = lessons.flatMap((l) => l.story);
-  const allCards = lessons.flatMap((l) => l.cards.map((id) => l.vocab.find((w) => w.id === id)));
-  assert.deepEqual(played, new Set([...allLines.map((l) => l.audio), ...allCards.map((w) => w.audio)]));
-  assert.deepEqual(portraits, new Set(allLines.map((line) => line.portrait)));
-  assert.deepEqual(practiced, new Set(lessons.flatMap((l) => l.exercises.map((e) => e.id))));
-  await button("Flashcards").click();
-  assert.equal(await page.locator(".word-list button").count(), allCards.length);
-  assert.equal(deckClips, lessons[0].cards.length);
-  assert.equal(panelBeats, lessons.flatMap((l) => l.story).filter((line) => drawn(line.panel)).length);
-  assert.ok(panelBeats > 0 || !lessons.some((l) => l.story.some((line) => line.panel)), "no key panel was shown");
+
+  async function readingStep(lesson, blocks, checkPause) {
+    await page.getByRole("heading", { name: lesson.title.es, exact: true }).waitFor();
+    assert.equal(await page.locator(".word-card, dialog.key-panel").count(), 0);
+    assert.equal(await blocksOnPage().count(), blocks.length);
+    const images = [];
+    const lines = [];
+    for (const [index, block] of blocks.entries()) {
+      const comic = blocksOnPage().nth(index);
+      if (block.kind === "panel") {
+        if (hasImage(block.image)) {
+          const art = comic.getByRole("img", { name: block.alt.es, exact: true });
+          assert.equal(await art.getAttribute("src"), block.image);
+          images.push({ art, path: block.image, wide: block.fit === "wide" });
+        } else {
+          await comic.getByText(block.alt.es, { exact: true }).waitFor();
+        }
+      } else if (block.kind === "caption") {
+        await comic.getByText(block.text.es, { exact: true }).waitFor();
+      } else if (block.kind === "intro") {
+        const words = block.wordIds.filter((id) => lesson.cards.includes(id));
+        assert.equal(await comic.locator(".comic-term").count(), words.length);
+        for (const [n, id] of words.entries()) {
+          const word = wordFor(lesson, id);
+          const term = comic.locator(".comic-term").nth(n);
+          const detail = term.locator(".comic-term-word");
+          await detail.getByText(word.meaning.es, { exact: true }).waitFor();
+          if (word.audio) {
+            const audio = term.locator("audio");
+            assert.ok(await audio.evaluate((element) => element.paused));
+            await button("Escuchar palabra", term).click();
+            await heard(audio, word.audio);
+          }
+          if (word.kanji.length && !inspectedWord) {
+            await detail.click();
+            const dialog = page.getByRole("dialog", { name: "Ficha de palabra" });
+            await dialog.getByText(word.meaning.es, { exact: true }).waitFor();
+            await button("Cerrar ficha", dialog).click();
+            inspectedWord = true;
+          }
+        }
+        for (const id of block.grammarIds) {
+          const grammar = lesson.grammar.find((item) => item.id === id);
+          const note = comic.locator(".comic-grammar").filter({ hasText: grammar.title.es });
+          await note.getByText(grammar.pattern, { exact: true }).waitFor();
+          await note.getByText(grammar.brief.es, { exact: true }).waitFor();
+          assert.equal(await note.locator("details").getAttribute("open"), null);
+          await note.locator("summary").click();
+          await note.getByText(grammar.casual.es, { exact: false }).waitFor();
+          await note.getByText(grammar.formal.es, { exact: false }).waitFor();
+          if (grammar.anime) await note.getByText(grammar.anime.es, { exact: true }).waitFor();
+          await note.locator("summary").click();
+        }
+      } else if (block.kind === "dialogue") {
+        const dialogue = comic.locator(".dialogue");
+        assert.equal(await dialogue.count(), block.lineIds.length);
+        for (const [n, id] of block.lineIds.entries()) {
+          const line = lesson.story.find((item) => item.id === id);
+          lines.push(line);
+          const panel = dialogue.nth(n);
+          await panel.locator(".speaker").getByText(line.speaker, { exact: true }).waitFor();
+          const portrait = panel.locator(".speaker img");
+          if (hasImage(line.portrait)) {
+            assert.equal(await portrait.getAttribute("src"), line.portrait);
+            await portrait.evaluate((image) => image.decode());
+          } else {
+            await panel.locator(".speaker img, .portrait-fallback").waitFor();
+          }
+          if (hasImage(line.panel)) {
+            const art = panel.locator(".comic-art.beat");
+            assert.equal(await art.getAttribute("src"), line.panel);
+            images.push({ art, path: line.panel, wide: false });
+          } else if (line.monster) {
+            await panel.locator(".nanashi img, .nanashi-fallback").waitFor();
+          }
+          await panel.locator("summary").click();
+          await panel.getByText(line.translation.es, { exact: true }).waitFor();
+          await panel.locator("summary").click();
+        }
+      }
+    }
+    await checkArtwork(images);
+    await checkSceneAudio(lines, checkPause);
+  }
+
+  async function resumeReading(chapter, lesson) {
+    await page.getByRole("heading", { name: lesson.title.es, exact: true }).waitFor();
+    const anchor = blocksOnPage().nth(2);
+    const anchorId = await anchor.getAttribute("id");
+    const atAnchor = () => page.waitForFunction((id) => {
+      const element = document.getElementById(id);
+      if (!element) return false;
+      const top = element.getBoundingClientRect().top;
+      const margin = parseFloat(getComputedStyle(element).scrollMarginTop);
+      return scrollY > 0 && top >= 0 && Math.abs(top - margin) < 80;
+    }, anchorId);
+    await anchor.evaluate((element) => element.scrollIntoView());
+    await atAnchor();
+    await button("Volver al camino").click();
+    await reopen();
+    await checkPath(1);
+    await button("Retomar capítulo", chapter()).click();
+    await page.getByRole("heading", { name: lesson.title.es, exact: true }).waitFor();
+    await atAnchor();
+  }
+
+  async function reviewCards(count, start = "Repasar") {
+    await button(start).click();
+    for (let i = 0; i < count; i++) {
+      await button("Mostrar respuesta").waitFor();
+      const audio = page.locator(".paper audio");
+      await heard(audio, await audio.getAttribute("src"));
+      await button("Mostrar respuesta").click();
+      await button("Bien").click();
+      deckClips++;
+    }
+    await page.getByRole("heading", { name: "¡Repaso completo!" }).waitFor();
+  }
+
+  const sections = page.locator(".arc");
+  assert.equal(await sections.count(), chapters.length);
+  for (const [index, chapter] of chapters.entries()) {
+    const section = sections.nth(index);
+    const banner = section.locator(".arc-banner");
+    await banner.getByRole("heading", { name: chapter.title.es, exact: true }).waitFor();
+    assert.ok((await banner.getAttribute("style")).includes(chapter.cover));
+    const titles = chapter.lessons.map((id) => lessons.find((lesson) => lesson.id === id).title.es);
+    assert.deepEqual(await section.locator(".route-row h2").allInnerTexts(), titles);
+  }
+  assert.equal(await page.locator(".route-row.episode").count(), lessons.filter((lesson) => lesson.kind === "episode").length);
+  assert.equal(await button("Abrir capítulo").count(), 1);
+  await checkPath(0);
+  await checkDeck(0, 0);
+
+  const unlocked = new Set();
+  const due = new Set();
+  let completed = 0;
+  for (const [chapterIndex, chapter] of chapters.entries()) {
+    const section = () => page.locator(".arc").nth(chapterIndex);
+    await button("Abrir capítulo", section()).click();
+    for (const [sessionIndex, id] of chapter.lessons.entries()) {
+      const lesson = lessons.find((item) => item.id === id);
+      const steps = sessionSteps(lesson);
+      if (completed === 1) await resumeReading(section, lesson);
+      for (const [index, step] of steps.entries()) {
+        const last = index === steps.length - 1;
+        assert.equal(await page.locator(".guided .player-header strong").innerText(), "Sesión " + String(sessionIndex + 1).padStart(2, "0"));
+        assert.equal(await page.locator(".guided .player-header small").innerText(), (index + 1) + " / " + steps.length);
+        if (Array.isArray(step)) {
+          await readingStep(lesson, step, completed === 0 && index === 0);
+        } else {
+          if (completed === 1 && index === 1) {
+            await button("Volver al camino").click();
+            await reopen();
+            await button("Retomar capítulo", section()).click();
+          }
+          await exerciseStep(lesson, step, last);
+        }
+        await button(last ? "Terminar sesión" : "Continuar").click();
+      }
+      completed++;
+      await page.getByRole("heading", { name: "¡Misión cumplida!" }).waitFor();
+      const earned = lesson.cards.filter(id => !unlocked.has(id));
+      earned.forEach(id => { unlocked.add(id); due.add(id); });
+      const lastInChapter = sessionIndex + 1 === chapter.lessons.length;
+      const outcome = earned.length
+        ? earned.length + (earned.length === 1 ? " palabra nueva en tu mazo" : " palabras nuevas en tu mazo")
+        : lastInChapter ? "Terminaste el capítulo." : "Terminaste esta parte del capítulo.";
+      await page.getByText(outcome, { exact: true }).waitFor();
+      if (completed === 1) {
+        await reviewCards(earned.length, "Repasar palabras nuevas");
+        earned.forEach(id => due.delete(id));
+        assert.equal(await button("Seguir leyendo").count(), 1);
+        await reopen();
+        await checkPath(completed);
+        await checkDeck(unlocked.size, due.size);
+        await button("Repetir lección", section()).click();
+        await page.getByRole("heading", { name: lesson.title.es, exact: true }).waitFor();
+        await button("Volver al camino").click();
+        await button("Retomar capítulo", section()).click();
+      } else if (lastInChapter) {
+        await reopen();
+        await checkPath(completed);
+        await checkDeck(unlocked.size, due.size);
+        if (chapterIndex === 0) {
+          await reviewCards(due.size);
+          due.clear();
+          await reopen();
+          await checkDeck(unlocked.size, due.size);
+        }
+      } else if (sessionIndex === chapter.lessons.length - 2) {
+        await button("Volver al camino").first().click();
+        await checkPath(completed);
+        await checkDeck(unlocked.size, due.size);
+        await button("Retomar capítulo", section()).click();
+      } else {
+        await button("Seguir leyendo").click();
+      }
+    }
+  }
+
+  const allCards = lessons.flatMap((lesson) => lesson.cards.map((id) => wordFor(lesson, id)));
+  const allLines = lessons.flatMap((lesson) => lesson.story);
+  assert.deepEqual(played, new Set([...allLines.map((line) => line.audio), ...allCards.map((word) => word.audio)]));
+  assert.deepEqual(practiced, new Set(lessons.flatMap((lesson) => lesson.exercises.map((exercise) => exercise.id))));
+  assert.equal(await button("Volver a leer capítulo").count(), chapters.length);
+  assert.ok(inspectedWord);
+  assert.ok(panels > 0);
   assert.deepEqual(errors, []);
   console.log(
-    "Offline mobile course: " + lessons.length + " lessons, " + played.size + " audio clips, " +
-      practiced.size + " exercises, " + allCards.length + " cards, " + arcs.length + " arcs and " +
-      panelBeats + " key panels passed.",
+    "Lectura móvil sin conexión: " + chapters.length + " capítulos, " + completed +
+      " sesiones, " + panels + " viñetas, " + played.size + " audios, " +
+      practiced.size + " ejercicios y " + deckClips + " tarjetas repasadas.",
   );
 } finally {
   await browser.close();

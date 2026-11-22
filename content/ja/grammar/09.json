@@ -1,18 +1,21 @@
 [
   {
     "id": "verb-negative",
-    "minnaLessons": [
-      5
-    ],
+    "brief": {"es": "行く es «voy». 行かない es «no voy»."},
     "title": {
-      "es": "Decir lo que no haces con ない"
+      "es": "Negar una acción con ない"
     },
+    "minnaLessons": [
+      4,
+      5,
+      6
+    ],
     "pattern": "Verbo-ない ／ Verbo-ません",
     "casual": {
-      "es": "Para negar un verbo en casual se usa ない: 帰る → 帰らない, 行く → 行かない, 分かる → 分からない. Los verbos en 〜る como できる o やめる solo cambian る por ない. 来る → 来ない (こない) y する → しない son irregulares."
+      "es": "行く pasa a 行かない, «no voy». 帰る pasa a 帰らない, «no vuelvo a casa»."
     },
     "formal": {
-      "es": "En formal, ます pasa a ません: 帰ります → 帰りません, 知りません («no lo sé»)."
+      "es": "Con cortesía se cambia ます por ません. 行きます pasa a 行きません y 帰ります a 帰りません."
     },
     "examples": [
       {
@@ -28,8 +31,38 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "帰らない",
-            "reading": "かえらない",
+            "surface": "行かない",
+            "reading": "いかない",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo no voy."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰りません",
+            "reading": "かえりません",
             "lemmaId": "kaeru"
           },
           {
@@ -40,66 +73,6 @@
         ],
         "translation": {
           "es": "No me voy a casa."
-        },
-        "grammarIds": [
-          "verb-negative"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "知りません",
-            "reading": "しりません",
-            "lemmaId": "shiru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "No lo sé."
-        },
-        "grammarIds": [
-          "verb-negative"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "来ない",
-            "reading": "こない",
-            "lemmaId": "kuru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Sui no viene."
         },
         "grammarIds": [
           "verb-negative"

@@ -32,6 +32,8 @@ TAIL_SILENCE_SECONDS = 0.45
 # after the real text, so the real last vowel is not final, and the clip is cut in the pause
 # before the filler.
 END_FILLER = "ね。"
+# OpenJTalk sometimes joins the filler to short vocabulary clips through a period.
+FILLER_SEPARATORS = ("", "……")
 SILENCE_LEVEL = 400
 MIN_PAUSE_SECONDS = 0.06
 MAX_FILLER_SECONDS = 0.6
@@ -127,22 +129,20 @@ class JapanesePiper:
                 raise ValueError(f"Piper produjo un formato inesperado para {source.name}")
             return array("h", audio.readframes(audio.getnframes())), audio.getframerate()
 
+    def synthesize_trimmed(self, text, parameters, source):
+        # Synthesis is random (noise_scale). Retry before strengthening the sentence break.
+        for separator in FILLER_SEPARATORS:
+            for _ in range(SYNTHESIS_ATTEMPTS):
+                samples, model_rate = self.synthesize(text + separator, parameters, source)
+                if not any(samples):
+                    raise ValueError("Piper produjo audio vacío")
+                cut = cut_before_filler(samples, model_rate)
+                if cut is not None:
+                    return samples[:cut], model_rate
+        raise ValueError("No se encontró la pausa antes del relleno")
+
     def generate(self, text, parameters, destination):
-        source = destination.with_name("piper.wav")
-        # Synthesis is random (noise_scale), so a missing pause is retried a few times.
-        for _ in range(SYNTHESIS_ATTEMPTS):
-            samples, model_rate = self.synthesize(text, parameters, source)
-            if not any(samples):
-                raise ValueError(f"Piper produjo audio vacío para {destination.name}")
-            cut = cut_before_filler(samples, model_rate)
-            if cut is not None:
-                break
-        else:
-            raise ValueError(
-                f"No se encontró la pausa antes del relleno en {destination.name} "
-                f"tras {SYNTHESIS_ATTEMPTS} intentos"
-            )
-        samples = samples[:cut]
+        samples, model_rate = self.synthesize_trimmed(text, parameters, destination.with_name("piper.wav"))
         fade_out(samples, round(model_rate * FADE_SECONDS))
         sample_rate = round(model_rate * parameters["pitch_ratio"])
         lead = bytes(round(sample_rate * LEAD_SILENCE_SECONDS) * 2)

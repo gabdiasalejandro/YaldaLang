@@ -98,12 +98,12 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 | 6 | La sombra de la ciudad | Prueba suprema, recompensa y regreso | Sen'na sobre los rascacielos. Ren descubre que solo se ata con su primer nombre robado. Lo ata, devuelve nombres y el de Sui vuelve. Oye por primera vez el nombre de su hermano. Cierre: la silueta de Nazukeoya mira desde un puente. | 還す · R6 · R7 |
 
 Hilo de la temporada completa: los nanashi se multiplican porque Nazukeoya les da nombres. El
-hermano de Ren es la pieza del giro de N4. Hiruta sigue libre.
+hermano de Ren es la pieza del giro de N4. Hiruta sigue libre. La [propuesta de historia N4](propuesta-n5-n4.md#n4--el-puente-de-los-nombres) desarrolla ese giro y cierra el conflicto.
 
 ## 5. Tono de las escenas
 
 - Vida diaria y misión mezcladas: comer ramen después de una caza es parte de la historia.
-- Las escenas memorables tienen una viñeta clave a pantalla completa en su punto más alto
+- Las escenas memorables tienen una viñeta clave dentro del cómic en su punto más alto
   (ver `docs/design/assets.md`).
 - El diálogo siempre respeta i+1. La épica sale del ritmo, del audio y de la imagen, no de un
   vocabulario que todavía no se ha enseñado.

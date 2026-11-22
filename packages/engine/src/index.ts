@@ -3,7 +3,7 @@ import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
 export type Rating = 1 | 2 | 3 | 4
 
 type EventData =
-  | { type: 'lesson-completed'; payload: { lessonId: string } }
+  | { type: 'lesson-completed'; payload: { lessonId: string; cards?: readonly string[] } }
   | { type: 'card-reviewed'; payload: { cardId: string; rating: Rating } }
 
 export type Event = EventData & {
@@ -14,6 +14,8 @@ export type Event = EventData & {
 
 export interface ProgressOptions {
   now?: Date
+  legacyCards?: ReadonlyMap<string, readonly string[]>
+  deferredCards?: ReadonlyMap<string, readonly string[]>
   /** FSRS stability (days) from which a word counts as mastered and its reading aid hides. */
   masteryStabilityDays?: number
 }
@@ -92,9 +94,40 @@ async function appendEvent(data: EventData): Promise<Event[]> {
   }
 }
 
-export function completeLesson(lessonId: string): Promise<Event[]> {
-  return appendEvent({ type: 'lesson-completed', payload: { lessonId } })
+export function completeLesson(lessonId: string, cards?: readonly string[]): Promise<Event[]> {
+  return appendEvent({
+    type: 'lesson-completed',
+    payload: cards === undefined ? { lessonId } : { lessonId, cards },
+  })
 }
+
+export interface ReadingBookmark {
+  step: number
+  panel?: string
+}
+
+export async function loadBookmark(lessonId: string): Promise<ReadingBookmark | undefined> {
+  const database = await openDatabase()
+  try {
+    const metadata = database.transaction('metadata').objectStore('metadata')
+    return await requestResult(metadata.get(`reading:${lessonId}`))
+  } finally {
+    database.close()
+  }
+}
+
+export async function saveBookmark(lessonId: string, bookmark: ReadingBookmark): Promise<void> {
+  const database = await openDatabase()
+  try {
+    const transaction = database.transaction('metadata', 'readwrite')
+    const completed = transactionComplete(transaction)
+    const write = transaction.objectStore('metadata').put(bookmark, `reading:${lessonId}`)
+    await Promise.all([requestResult(write), completed])
+  } finally {
+    database.close()
+  }
+}
+
 
 export function reviewCard(cardId: string, rating: Rating): Promise<Event[]> {
   return appendEvent({ type: 'card-reviewed', payload: { cardId, rating } })
@@ -123,19 +156,28 @@ export interface CourseLesson {
 export function deriveProgress(
   events: readonly Event[],
   lessons: readonly CourseLesson[],
-  { now = new Date(), masteryStabilityDays = defaultMasteryStabilityDays }: ProgressOptions = {},
-): { completed: string[]; due: string[]; mastered: string[]; streak: number } {
+  { now = new Date(), masteryStabilityDays = defaultMasteryStabilityDays, legacyCards, deferredCards }: ProgressOptions = {},
+): { completed: string[]; unlocked: string[]; due: string[]; mastered: string[]; streak: number } {
   const completedLessons = new Set<string>()
   const cards = new Map<string, Card>()
   const activeDays = new Set<string>()
-  const courseWords = new Set(lessons.flatMap((lesson) => lesson.cards))
+  const currentCards = new Map(lessons.map(lesson => [lesson.id, lesson.cards]))
+  const courseWords = new Set([...currentCards.values(), ...(legacyCards?.values() ?? [])].flat())
+  const unlockedCards = new Set<string>()
 
   for (const event of [...events].sort(compareEvents)) {
     const occurredAt = new Date(event.occurredAt)
     activeDays.add(occurredAt.toDateString())
 
     if (event.type === 'lesson-completed') {
-      completedLessons.add(event.payload.lessonId)
+      const { lessonId, cards: snapshot } = event.payload
+      completedLessons.add(lessonId)
+      const earned = snapshot === undefined
+        ? legacyCards?.get(lessonId) ?? currentCards.get(lessonId) ?? []
+        : snapshot.length === 0 ? deferredCards?.get(lessonId) ?? snapshot : snapshot
+      for (const id of earned) {
+        if (courseWords.has(id)) unlockedCards.add(id)
+      }
       continue
     }
 
@@ -147,21 +189,10 @@ export function deriveProgress(
   }
 
   const completed = lessons.filter((lesson) => completedLessons.has(lesson.id)).map((lesson) => lesson.id)
-  const due: string[] = []
-  const mastered: string[] = []
-  for (const lesson of lessons) {
-    for (const wordId of lesson.cards) {
-      const card = cards.get(wordId)
-      if (completedLessons.has(lesson.id) && (!card || card.due <= now)) {
-        due.push(wordId)
-      }
-      if (card && card.stability >= masteryStabilityDays) {
-        mastered.push(wordId)
-      }
-    }
-  }
-
-  return { completed, due, mastered, streak: deriveStreak(activeDays, now) }
+  const unlocked = [...courseWords].filter(id => unlockedCards.has(id))
+  const due = unlocked.filter(id => !cards.has(id) || cards.get(id)!.due <= now)
+  const mastered = [...cards].filter(([, card]) => card.stability >= masteryStabilityDays).map(([id]) => id)
+  return { completed, unlocked, due, mastered, streak: deriveStreak(activeDays, now) }
 }
 
 export * from './readingAid'

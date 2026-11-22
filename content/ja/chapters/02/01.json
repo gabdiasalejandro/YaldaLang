@@ -1,0 +1,346 @@
+{
+  "id": "ja-08",
+  "title": {
+    "es": "Volver o seguir"
+  },
+  "goal": {
+    "es": "Entiende si alguien va a ir, se vuelve a casa o cambia de idea."
+  },
+  "intro": {
+    "es": "La pegatina de la foto apunta a otra estación. Ren llega a la esquina y se detiene."
+  },
+  "vocab": [
+    "kaeru",
+    "iku"
+  ],
+  "cards": [
+    "kaeru",
+    "iku"
+  ],
+  "grammar": [
+    "verb-dictionary",
+    "verb-negative"
+  ],
+  "story": [
+    {
+      "id": "c2-ren-leave",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me voy a casa."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c2-sui-go",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo voy."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c2-hayato-go",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "行きます",
+          "reading": "いきます",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también voy."
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c2-ren-stay-behind",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行かない",
+          "reading": "いかない",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no voy."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c2-hayato-stay",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "帰りません",
+          "reading": "かえりません",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no me voy a casa."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c2-ren-change-mind",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No me voy a casa."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-hear-decision",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "kaeru",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué decide cuando ve la foto?"
+      },
+      "options": [
+        {
+          "es": "Me voy a casa."
+        },
+        {
+          "es": "No me voy a casa."
+        },
+        {
+          "es": "Yo no voy."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "帰らない es la forma negativa de 帰る. Ren deja de apartarse del grupo."
+      },
+      "lineId": "c2-ren-change-mind"
+    },
+    {
+      "id": "c2-recupera-no-voy",
+      "kind": "build",
+      "lineId": "c2-ren-stay-behind",
+      "distractors": [
+        "kaeru",
+        "mo"
+      ],
+      "prompt": {
+        "es": "Arma la primera respuesta de Ren a la propuesta de Sui."
+      },
+      "feedback": {
+        "es": "行かない es la forma casual de decir «no voy»."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/street-lamps.webp",
+          "alt": {
+            "es": "El camino se bifurca al fondo de una calle de Tokio iluminada por farolas."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren da la vuelta hacia casa. Sui se queda bajo la farola con la foto y señala el otro extremo de la calle."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kaeru",
+            "iku"
+          ],
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-leave",
+            "c2-sui-go",
+            "c2-hayato-go"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren baja la mirada y aprieta los labios."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le acerca la foto. En la pegatina del reverso hay el mismo emblema que en la estación."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [],
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-stay-behind",
+            "c2-hayato-stay",
+            "c2-ren-change-mind"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-hear-decision"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren devuelve la foto a Sui y camina a su lado. Hayato los espera frente a un baño público cerrado."
+          }
+        }
+      ]
+    }
+  ]
+}

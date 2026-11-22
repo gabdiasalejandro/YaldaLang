@@ -379,34 +379,9 @@
       {
         "tokens": [
           {
-            "surface": "電気",
-            "reading": "でんき",
-            "lemmaId": "denki"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "中",
-            "reading": "なか",
-            "lemmaId": "naka"
-          },
-          {
-            "surface": "で",
-            "reading": "で",
-            "lemmaId": "de"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "灯",
-            "reading": "あかり",
-            "lemmaId": "akari"
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
           },
           {
             "surface": "は",
@@ -414,9 +389,14 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "つかない",
-            "reading": "つかない",
-            "lemmaId": "tsuku"
+            "surface": "電気",
+            "reading": "でんき",
+            "lemmaId": "denki"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
           },
           {
             "surface": "。",
@@ -425,11 +405,11 @@
           }
         ],
         "translation": {
-          "es": "Con la luz eléctrica, el farol no se enciende."
+          "es": "Esa es la luz eléctrica."
         },
         "grammarIds": [
-          "place-de",
-          "verb-negative"
+          "demonstratives",
+          "identity"
         ]
       }
     ]
@@ -539,9 +519,9 @@
             "lemmaId": "de"
           },
           {
-            "surface": "待つ",
-            "reading": "まつ",
-            "lemmaId": "matsu"
+            "surface": "食べる",
+            "reading": "たべる",
+            "lemmaId": "taberu"
           },
           {
             "surface": "。",
@@ -550,7 +530,7 @@
           }
         ],
         "translation": {
-          "es": "Espero aquí."
+          "es": "Comemos aquí."
         },
         "grammarIds": [
           "place-de"

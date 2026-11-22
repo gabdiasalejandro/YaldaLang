@@ -1,18 +1,19 @@
 [
   {
     "id": "destination-ni",
-    "minnaLessons": [
-      5
-    ],
+    "brief": {"es": "Pon に o へ después del lugar al que vas."},
     "title": {
       "es": "Decir adónde vas con に y へ"
     },
-    "pattern": "A は B に／へ 行く・来る・帰る",
+    "minnaLessons": [
+      5
+    ],
+    "pattern": "Destino に／へ 行く",
     "casual": {
-      "es": "Con 行く, 来る y 帰る, el destino lleva に: 駅に行く («voy a la estación»), 家に帰る («vuelvo a casa»). へ (se pronuncia え) marca la dirección y casi siempre puede ir en su lugar: 駅へ行く."
+      "es": "Con 行く, tanto に como へ pueden marcar el destino. へ se pronuncia え cuando funciona como partícula."
     },
     "formal": {
-      "es": "Las partículas no cambian; solo el verbo: 家へ帰ります («vuelvo a casa»), 駅に行きます."
+      "es": "El destino conserva su partícula con la forma cortés 行きます."
     },
     "examples": [
       {
@@ -48,9 +49,9 @@
       {
         "tokens": [
           {
-            "surface": "家",
-            "reading": "いえ",
-            "lemmaId": "ie"
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
           },
           {
             "surface": "へ",
@@ -58,9 +59,9 @@
             "lemmaId": "he"
           },
           {
-            "surface": "帰ります",
-            "reading": "かえります",
-            "lemmaId": "kaeru"
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
           },
           {
             "surface": "。",
@@ -69,41 +70,10 @@
           }
         ],
         "translation": {
-          "es": "Vuelvo a casa."
+          "es": "Voy a la estación."
         },
         "grammarIds": [
           "destination-ni"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "学校",
-            "reading": "がっこう",
-            "lemmaId": "gakkou"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "来ない",
-            "reading": "こない",
-            "lemmaId": "kuru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "No viene a la escuela."
-        },
-        "grammarIds": [
-          "destination-ni",
-          "verb-negative"
         ]
       }
     ]

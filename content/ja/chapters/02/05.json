@@ -1,0 +1,452 @@
+{
+  "id": "ja-e2",
+  "title": {
+    "es": "El empleado del torniquete"
+  },
+  "goal": {
+    "es": "Ata las pistas del fluorescente y de la promesa de Ren."
+  },
+  "intro": {
+    "es": "Sui quedó del otro lado de los torniquetes y el empleado se acerca a ella."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c2-sui-trapped",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren! ¡Aquí!"
+      },
+      "grammarIds": [
+        "location"
+      ]
+    },
+    {
+      "id": "c2-sui-enemy",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "敵",
+          "reading": "てき",
+          "lemmaId": "teki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ese es el enemigo!"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-ren-doubt",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol no se enciende."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c2-ren-crosses",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Voy a cruzar. Protegeré a Sui."
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c2-sui-flare",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡El farol se enciende!"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c2-sui-real-light",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No es la luz eléctrica. Es el farol."
+      },
+      "grammarIds": [
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-ren-monster",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es un monstruo."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c2-sui-together",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también voy."
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c2-hear-resolve",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mamoru",
+      "prompt": {
+        "es": "¿Qué cambia cuando el farol prende de verdad?"
+      },
+      "options": [
+        {
+          "es": "Sui enciende el fluorescente."
+        },
+        {
+          "es": "Ren decide cruzar para proteger a Sui."
+        },
+        {
+          "es": "El empleado vuelve a pasar su tarjeta."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "El fluorescente ya estaba apagado. スイを守る acompaña el paso de Ren hacia Sui, y ahí prende el farol."
+      },
+      "lineId": "c2-ren-crosses"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-sui-across-gates.webp",
+          "alt": {
+            "es": "Sui se sujeta al torniquete cerrado en la penumbra. Ren está de este lado, y una silueta se acerca por detrás de ella."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El fluorescente sigue apagado. La mano de Sui sobresale entre las barras. Ren retrocede. La mecha sigue a oscuras."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-trapped",
+            "c2-sui-enemy",
+            "c2-ren-doubt"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se suelta para esquivar al empleado. Ren apoya el pie en la barra del torniquete y esta vez se impulsa hacia ella."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-crosses"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-first-light.webp",
+          "alt": {
+            "es": "Una llama roja acaba de prender en el farol que Ren sostiene con las dos manos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-sui-flare",
+            "c2-sui-real-light"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/gate-revealed.webp",
+          "alt": {
+            "es": "El empleado desenmascarado tiene muchos brazos de papel y una gorra suspendida donde debería estar su rostro."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la luz roja, el uniforme se deshace en tiras. Ren interpone el farol y Sui se desliza junto a él."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c2-ren-monster",
+            "c2-sui-together"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c2-hear-resolve"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La criatura se repliega por un pasadizo tras el torniquete. Sui alcanza a ver los escalones al otro lado antes de que la barra vuelva a bajar."
+          }
+        }
+      ]
+    }
+  ]
+}

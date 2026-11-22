@@ -1,8 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   completeLesson,
   deriveProgress,
   loadEvents,
+  loadBookmark,
+  saveBookmark,
+  type ReadingBookmark,
   reviewCard,
 } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
@@ -10,6 +13,8 @@ import { KanjiNotes } from "@yalda/lang-ja";
 import type { Arc, Lesson, Sentence, Word } from "@yalda/shared/content";
 import source from "../../../generated/lessons.json";
 import arcSource from "../../../generated/arcs.json";
+import legacy from "../../../generated/legacy-deck.json";
+import deferredCardSource from "../../../content/ja/pilot-deferred-cards.json";
 import { AudioButton } from "./AudioButton";
 import { arcPath, isEpisode } from "./course";
 import { imageVar } from "./Scene";
@@ -22,10 +27,14 @@ import "./styles.css";
 
 const lessons = source as Lesson[];
 const arcs = arcSource as Arc[];
-const lookup = new Map(lessons.flatMap((l) => l.vocab).map((word) => [word.id, word]));
+const lookup = new Map<string, Word>(legacy.words.map(word => [word.id, word]));
+for (const word of lessons.flatMap(lesson => lesson.vocab)) {
+  lookup.set(word.id, { ...word, audio: word.audio ?? lookup.get(word.id)?.audio });
+}
+const deferredCards = new Map<string, readonly string[]>(Object.entries(deferredCardSource));
+const legacyCards = new Map<string, readonly string[]>(legacy.lessons.map(lesson => [lesson.id, lesson.cards]));
 // Only words with a card enter the deck; function words and names do not.
 const course = lessons.map((l) => ({ id: l.id, cards: l.cards }));
-const cardsOf = (l: Lesson) => l.cards.map((id) => lookup.get(id)!);
 type Screen = "home" | "deck" | "lesson" | "review" | "done";
 type Rating = 1 | 2 | 3 | 4;
 const mainPages = ["home", "deck"] as const;
@@ -56,6 +65,7 @@ function WordDetail({ word, close }: { word: Word; close: () => void }) {
         <ReadingWord token={wordToken(word)} showAid interactive={false} />
       </h2>
       <p>{word.meaning.es}</p>
+      {word.audio && <AudioButton src={word.audio} label={m.listenWord} />}
       <KanjiNotes word={word} />
       {word.examples.map((example, i) => (
         <div key={i} className="detail-example">
@@ -81,7 +91,8 @@ export default function App() {
   const [revealed, setRevealed] = useState(false);
   const [combo, setCombo] = useState(0);
   const [busy, setBusy] = useState(false);
-  const [learned, setLearned] = useState(0);
+  const [learned, setLearned] = useState<string[]>([]);
+  const [reviewFromSession, setReviewFromSession] = useState(false);
   const saving = useRef(false);
   const home = screen === "home" || screen === "deck";
   useEffect(() => {
@@ -112,13 +123,23 @@ export default function App() {
       document.removeEventListener("visibilitychange", refreshVisible);
     };
   }, [home, retry]);
-  const progress = deriveProgress(events, course);
+  const progress = deriveProgress(events, course, { legacyCards, deferredCards });
   const done = new Set(progress.completed);
+  const revised = new Set(events.flatMap(event =>
+    event.type === "lesson-completed" && event.payload.cards !== undefined ? [event.payload.lessonId] : []));
   // The next lesson to study is the first one not completed yet; later ones stay locked.
   const path = arcPath(arcs, lessons, done);
-  const deck = lessons.filter((l) => done.has(l.id)).flatMap(cardsOf);
+  const deck = progress.unlocked.map(id => lookup.get(id)!);
   const [active, setActive] = useState(0);
+  const [bookmark, setBookmark] = useState<ReadingBookmark>();
+  const opening = useRef(false);
   const lesson = lessons[active]!;
+  const chapter = arcs.find(arc => arc.lessons.includes(lesson.id))!;
+  const positionInChapter = chapter.lessons.indexOf(lesson.id);
+  const nextLesson = chapter.lessons[positionInChapter + 1];
+  const savePosition = useCallback((next: ReadingBookmark) => {
+    void saveBookmark(lesson.id, next).catch(() => undefined);
+  }, [lesson.id]);
   const go = (page: Screen) => {
     if (page === "done") sfx.complete();
     setScreen(page);
@@ -127,9 +148,24 @@ export default function App() {
     if (ready) setError(false);
     window.scrollTo(0, 0);
   };
+  async function openSession(index: number, resume: boolean) {
+    if (opening.current) return;
+    opening.current = true;
+    try {
+      const saved = resume ? await loadBookmark(lessons[index]!.id).catch(() => undefined) : undefined;
+      setBookmark(saved);
+      setActive(index);
+      go("lesson");
+    } finally {
+      opening.current = false;
+    }
+  }
   const leave = () => go("home");
-  const startReview = () => {
-    setQueue([...progress.due]);
+  const startReview = (newCards?: string[]) => {
+    const due = newCards ? newCards.filter(id => progress.due.includes(id)) : progress.due;
+    if (!due.length) return;
+    setQueue(due);
+    setReviewFromSession(newCards !== undefined);
     setCombo(0);
     go("review");
   };
@@ -147,8 +183,9 @@ export default function App() {
           setRevealed(false);
         } else go("done");
       } else {
-        setEvents(await completeLesson(lesson.id));
-        setLearned(lesson.cards.length);
+        setEvents(await completeLesson(lesson.id, lesson.cards));
+        setLearned(lesson.cards.filter(id => !progress.unlocked.includes(id)));
+        void saveBookmark(lesson.id, { step: 0 }).catch(() => undefined);
         setQueue([]);
         go("done");
       }
@@ -173,7 +210,7 @@ export default function App() {
     <button
       className="amber-button"
       disabled={!ready || !progress.due.length}
-      onClick={startReview}
+      onClick={() => startReview()}
     >
       {m.review}
       <Glyph icon={glyphs.arrow} />
@@ -205,13 +242,27 @@ export default function App() {
                 <h1 className="page-title">{m.course}</h1>
                 <div className="board">
                   <div className="arcs">
-                    {path.map(({ arc, number, nodes, done: finishedInArc }) => (
+                    {path.map(({ arc, number, nodes, done: finishedInArc }) => {
+                      const available = nodes.filter(node => node.state !== "locked");
+                      const unread = available.find(node => !revised.has(node.lesson.id));
+                      const start = unread ?? available[0];
+                      return (
                       <section key={arc.id} className="arc">
                         <header className="hero arc-banner" style={imageVar("--cover", arc.cover)}>
                           <City />
                           <div className="hero-content">
-                            <label>{m.arc(number)}</label>
+                            <label>{m.chapter(number)}</label>
                             <h2>{arc.title.es}</h2>
+                            {start && (
+                              <button
+                                className="primary chapter-open"
+                                disabled={!ready}
+                                onClick={() => void openSession(start.index, !!unread)}
+                              >
+                                {unread ? (revised.has(nodes[0]!.lesson.id) ? m.resumeChapter : m.openChapter) : m.replayChapter}
+                                <Glyph icon={glyphs.arrow} />
+                              </button>
+                            )}
                           </div>
                         </header>
                         <div className="arc-progress">
@@ -224,6 +275,7 @@ export default function App() {
                             const finished = state === "done";
                             const locked = state === "locked";
                             const episode = isEpisode(l);
+                            const practice = l.kind === "practice";
                             return (
                               <div
                                 key={l.id}
@@ -247,37 +299,22 @@ export default function App() {
                                 <article className={state === "current" ? "mission" : "mission compact"}>
                                   <div className="row">
                                     <label className="cyan">
-                                      {(episode ? m.episodeStatus : String)(
-                                        finished ? m.completed : locked ? m.locked : m.next,
-                                      )}
+                                      {practice ? m.closingPractice : episode ? m.climax
+                                        : finished ? m.completed : locked ? m.locked : m.next}
                                     </label>
                                     <small>
-                                      <Glyph icon={glyphs.timer} /> {m.duration}
+                                      <Glyph icon={glyphs.timer} /> {episode ? m.climaxTime : m.sessionTime}
                                     </small>
                                   </div>
                                   <h2>{l.title.es}</h2>
                                   <p>{l.goal.es}</p>
-                                  {episode ? (
-                                    <p className="episode-info">{m.episodeInfo}</p>
-                                  ) : (
-                                    <div className="chips">
-                                      {cardsOf(l).map((w) => (
-                                        <button key={w.id} lang="ja" onClick={() => setWordDetail(w)}>
-                                          {w.surface}
-                                        </button>
-                                      ))}
-                                    </div>
-                                  )}
-                                  {!locked && (
+                                  {finished && (
                                     <button
-                                      className={finished ? "ghost-button" : "primary"}
+                                      className="ghost-button"
                                       disabled={!ready}
-                                      onClick={() => {
-                                        setActive(i);
-                                        go("lesson");
-                                      }}
+                                      onClick={() => void openSession(i, false)}
                                     >
-                                      {finished ? m.replay : m.start}
+                                      {m.replay}
                                       <Glyph icon={glyphs.arrow} />
                                     </button>
                                   )}
@@ -287,7 +324,8 @@ export default function App() {
                           })}
                         </div>
                       </section>
-                    ))}
+                      );
+                    })}
                     <div className="route-row">
                       <span className="node future">
                         <Glyph icon={glyphs.cards} />
@@ -305,7 +343,7 @@ export default function App() {
                     <h2>{m.deck}</h2>
                     <strong>{m.pending(progress.due.length)}</strong>
                     <p>
-                      {deck.length ? m.learned(deck.length) : m.empty}
+                      {deck.length ? m.learned(deck.length) : m.cardsAfterSession}
                     </p>
                     {reviewButton}
                   </aside>
@@ -319,7 +357,7 @@ export default function App() {
                   <h2>{m.pending(progress.due.length)}</h2>
                   <p>
                     {!deck.length
-                      ? m.empty
+                      ? m.cardsAfterSession
                       : progress.due.length
                         ? m.reviewInfo
                         : m.caughtUp}
@@ -356,7 +394,9 @@ export default function App() {
         <LessonPlayer
           key={lesson.id}
           lesson={lesson}
-          number={active + 1}
+          number={positionInChapter + 1}
+          bookmark={bookmark}
+          savePosition={savePosition}
           renderSentence={text}
           openWord={setWordDetail}
           findWord={(id) => lookup.get(id)}
@@ -377,9 +417,7 @@ export default function App() {
             </button>
             <strong>
               {screen === "done" && queue.length === 0
-                ? isEpisode(lesson)
-                  ? m.episode
-                  : m.lesson(active + 1)
+                ? m.session(positionInChapter + 1)
                 : m.cards}
             </strong>
             <small>
@@ -447,21 +485,27 @@ export default function App() {
                 <Glyph icon={glyphs.check} />
               </div>
               <label>
-                {queue.length ? m.cards : isEpisode(lesson) ? m.episode : m.lesson(active + 1)}
+                {queue.length ? m.cards : chapter.title.es}
               </label>
               <h1>{queue.length ? m.reviewDone : m.done}</h1>
               <p>
                 {queue.length
                   ? m.reviewed(queue.length)
-                  : isEpisode(lesson)
-                    ? m.episodeDone
-                    : m.newCards(learned)}
+                  : learned.length
+                    ? m.newCards(learned.length)
+                    : lesson.kind === "practice" ? m.chapterDone : m.sessionDone}
               </p>
               <strong className="streak">{m.streak(progress.streak)}</strong>
-              <button className="primary" onClick={leave}>
-                {m.back}
+              <button className="primary" onClick={() => {
+                if (!nextLesson || (queue.length && !reviewFromSession)) leave();
+                else void openSession(lessons.findIndex(item => item.id === nextLesson), !revised.has(nextLesson));
+              }}>
+                {nextLesson && (!queue.length || reviewFromSession) ? m.nextSession : m.back}
                 <Glyph icon={glyphs.arrow} />
               </button>
+              {!queue.length && learned.some(id => progress.due.includes(id)) && (
+                <button className="ghost-button" onClick={() => startReview(learned)}>{m.reviewNew}</button>
+              )}
             </section>
           )}
         </main>

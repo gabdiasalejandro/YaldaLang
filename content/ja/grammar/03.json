@@ -1,39 +1,27 @@
 [
   {
     "id": "question",
+    "brief": {"es": "誰 pregunta por una persona y 何 por una cosa."},
     "minnaLessons": [
       1
     ],
     "title": {
-      "es": "Hacer preguntas"
+      "es": "Preguntar quién o qué"
     },
-    "pattern": "A は B？ ／ B ですか",
+    "pattern": "誰？ ／ 何？ ／ B ですか",
     "casual": {
-      "es": "En casual, la pregunta es la misma frase sin だ y con entonación ascendente: 君は敵？ («¿eres un enemigo?»). Con 誰 («quién») y 何 («qué») funciona igual: 君は誰？"
+      "es": "En conversación casual basta con subir la voz al final. 誰 pregunta por alguien y 何 por algo."
     },
     "formal": {
-      "es": "En formal se añade か después de です: 仲間ですか («¿es usted de los nuestros?»). か marca la pregunta."
-    },
-    "anime": {
-      "es": "誰だ！ y お前は誰だ！ («¡¿quién eres?!») son clásicos del anime. Suenan bruscos y amenazantes: con desconocidos usa 誰ですか."
+      "es": "Añade ですか. 誰ですか es «¿quién es?», y 何ですか se pronuncia なんですか."
     },
     "examples": [
       {
         "tokens": [
           {
-            "surface": "君",
-            "reading": "きみ",
-            "lemmaId": "kimi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "敵",
-            "reading": "てき",
-            "lemmaId": "teki"
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
           },
           {
             "surface": "？",
@@ -45,25 +33,15 @@
           "question"
         ],
         "translation": {
-          "es": "¿Eres un enemigo?"
+          "es": "¿Quién es?"
         }
       },
       {
         "tokens": [
           {
-            "surface": "君",
-            "reading": "きみ",
-            "lemmaId": "kimi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "敵",
-            "reading": "てき",
-            "lemmaId": "teki"
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
           },
           {
             "surface": "です",
@@ -85,7 +63,7 @@
           "question"
         ],
         "translation": {
-          "es": "¿Es usted un enemigo?"
+          "es": "¿Quién es?"
         }
       }
     ]

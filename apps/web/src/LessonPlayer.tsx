@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import type { ReadingBookmark } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
 import { isPunctuation } from "@yalda/shared/tokens";
 import type {
@@ -9,7 +10,7 @@ import type {
   Word,
 } from "@yalda/shared/content";
 import { AudioButton } from "./AudioButton";
-import { isEpisode, lessonSteps, type Step } from "./course";
+import { lessonSteps, type Step } from "./course";
 import { StoryScene } from "./Scene";
 import { Glyph, glyphs } from "./Icon";
 import { ReadingWord, wordToken } from "./ReadingText";
@@ -51,12 +52,15 @@ type Props = {
   leave: () => void;
   finish: () => void;
   busy: boolean;
+  bookmark?: ReadingBookmark;
+  savePosition: (bookmark: ReadingBookmark) => void;
 };
 
-function ChoicePrompt({ exercise, lesson }: { exercise: ChoiceExercise; lesson: Lesson }) {
-  const word = lesson.vocab.find((item) => item.id === exercise.wordId)!;
+function ChoicePrompt({ exercise, lesson, findWord }: {
+  exercise: ChoiceExercise; lesson: Lesson; findWord: Props["findWord"];
+}) {
   const line = lesson.story.find((item) => item.id === exercise.lineId);
-  if (exercise.kind === "listening" && line) {
+  if ((exercise.kind === "listening" || exercise.kind === "comprehension") && line) {
     return (
       <div className="listen-task">
         <AudioButton src={line.audio} />
@@ -82,6 +86,8 @@ function ChoicePrompt({ exercise, lesson }: { exercise: ChoiceExercise; lesson: 
       </div>
     );
   }
+  if (exercise.kind === "comprehension") return null;
+  const word = findWord(exercise.wordId)!;
   return (
     <div className="target-word">
       {/* The reading quiz asks for the reading, so its aid never shows. */}
@@ -99,9 +105,14 @@ export function LessonPlayer({
   leave,
   finish,
   busy,
+  bookmark,
+  savePosition,
 }: Props) {
   const [steps] = useState(() => lessonSteps(lesson));
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(() =>
+    bookmark && Number.isInteger(bookmark.step) && bookmark.step >= 0 && bookmark.step < steps.length
+      ? bookmark.step : 0);
+  const initial = useRef(bookmark);
   const [choice, setChoice] = useState<number | null>(null);
   const [built, setBuilt] = useState<number[]>([]);
   const [checked, setChecked] = useState(false);
@@ -126,16 +137,40 @@ export function LessonPlayer({
       : step.kind === "word"
         ? m.newWord
         : step.kind === "scene"
-          ? m.sceneTitle
+          ? step.pages ? lesson.title.es : m.sceneTitle
           : step.kind === "grammar"
             ? step.grammar.title.es
             : step.kind === "reading"
               ? m.readFinal
               : step.exercise.prompt.es;
   useEffect(() => {
-    window.scrollTo(0, 0);
+    const restore = initial.current;
+    initial.current = undefined;
+    const panel = restore?.step === index ? restore.panel : undefined;
+    const anchor = panel && document.getElementById("comic-" + panel);
+    if (anchor) anchor.scrollIntoView();
+    else window.scrollTo(0, 0);
     titleRef.current?.focus({ preventScroll: true });
-  }, [index]);
+    if (!lesson.pages) return;
+    const panels = [...document.querySelectorAll<HTMLElement>("[data-comic-anchor]")];
+    const visiblePanel = () => {
+      const toolbar = document.querySelector(".comic-controls");
+      const offset = toolbar ? Math.min(toolbar.getBoundingClientRect().bottom, 135) : 74;
+      return panels.find(element => element.getBoundingClientRect().bottom > offset)?.dataset.comicAnchor;
+    };
+    let lastPanel: string | undefined;
+    function remember() {
+      const panel = visiblePanel();
+      if (panel !== lastPanel) {
+        lastPanel = panel;
+        savePosition({ step: index, panel });
+      }
+    }
+    lastPanel = visiblePanel();
+    savePosition({ step: index, panel: lastPanel });
+    window.addEventListener("scroll", remember, { passive: true });
+    return () => window.removeEventListener("scroll", remember);
+  }, [index, lesson.pages, savePosition]);
   function reset() {
     setChoice(null);
     setBuilt([]);
@@ -160,12 +195,12 @@ export function LessonPlayer({
     else move(index + 1);
   }
   return (
-    <main className="player guided">
+    <main className={"player guided" + (lesson.pages ? " comic-player" : "")}>
       <header className="player-header">
         <button className="icon" aria-label={m.back} disabled={busy} onClick={leave}>
           <Glyph icon={glyphs.close} />
         </button>
-        <strong>{isEpisode(lesson) ? m.episode : m.lesson(number)}</strong>
+        <strong>{lesson.pages ? m.session(number) : m.lesson(number)}</strong>
         <small>{m.step(index + 1, steps.length)}</small>
       </header>
       <progress
@@ -183,7 +218,7 @@ export function LessonPlayer({
           <>
             <p className="goal panel">{lesson.goal.es}</p>
             <p className="scene-intro">{lesson.intro.es}</p>
-            {isEpisode(lesson) || !lesson.cards.length ? (
+            {lesson.kind === "episode" || !lesson.cards.length ? (
               <p className="coach">{m.episodeInfo}</p>
             ) : (
               <>
@@ -215,7 +250,7 @@ export function LessonPlayer({
             )}
           </section>
         )}
-        {step.kind === "scene" && <StoryScene lesson={lesson} renderSentence={renderSentence} />}
+        {step.kind === "scene" && <StoryScene lesson={lesson} pages={step.pages} renderSentence={renderSentence} openWord={openWord} />}
         {step.kind === "grammar" && (
           <>
             <p className="pattern" lang="ja">
@@ -239,9 +274,11 @@ export function LessonPlayer({
         )}
         {choiceTask && (
           <>
-            <div className="task-prompt">
-              <ChoicePrompt exercise={choiceTask} lesson={lesson} />
-            </div>
+            {(choiceTask.kind !== "comprehension" || choiceTask.lineId) && (
+              <div className="task-prompt">
+                <ChoicePrompt exercise={choiceTask} lesson={lesson} findWord={findWord} />
+              </div>
+            )}
             <div className="choices">
               {choiceTask.options.map((option, i) => (
                 <button
@@ -351,7 +388,7 @@ export function LessonPlayer({
             : incorrect
               ? m.retryChoice
               : last
-                ? m.finish
+                ? lesson.pages ? m.finishSession : m.finish
                 : m.nextStep}
           <Glyph icon={last && !incorrect ? glyphs.check : glyphs.arrow} />
         </button>
