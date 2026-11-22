@@ -1,0 +1,636 @@
+[
+  {
+    "id": "kinou",
+    "surface": "昨日",
+    "reading": "きのう",
+    "meaning": {
+      "es": "ayer"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行った",
+            "reading": "いった",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ayer fui a la estación."
+        },
+        "grammarIds": [
+          "past-verb",
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "帰った",
+            "reading": "かえった",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ayer volví a las ocho."
+        },
+        "grammarIds": [
+          "past-verb",
+          "time-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hai",
+    "surface": "はい",
+    "reading": "はい",
+    "meaning": {
+      "es": "sí (respuesta educada); de acuerdo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "はい",
+            "reading": "はい",
+            "lemmaId": "hai"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, voy."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "はい",
+            "reading": "はい",
+            "lemmaId": "hai"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分かりました",
+            "reading": "わかりました",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, entendido."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sugoi",
+    "surface": "すごい",
+    "reading": "すごい",
+    "meaning": {
+      "es": "increíble, tremendo"
+    },
+    "forms": [
+      {
+        "surface": "すごかった",
+        "reading": "すごかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "すごい",
+            "reading": "すごい",
+            "lemmaId": "sugoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui es increíble."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "すごかった",
+            "reading": "すごかった",
+            "lemmaId": "sugoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Fue increíble."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iya",
+    "surface": "いや",
+    "reading": "いや",
+    "meaning": {
+      "es": "no (negación casual); bueno, no"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "いや",
+            "reading": "いや",
+            "lemmaId": "iya"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行かない",
+            "reading": "いかない",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No, no voy."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いや",
+            "reading": "いや",
+            "lemmaId": "iya"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "できなかった",
+            "reading": "できなかった",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No, no pude."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tsuyoi",
+    "surface": "強い",
+    "reading": "つよい",
+    "meaning": {
+      "es": "fuerte"
+    },
+    "forms": [
+      {
+        "surface": "強く",
+        "reading": "つよく"
+      },
+      {
+        "surface": "強くない",
+        "reading": "つよくない"
+      },
+      {
+        "surface": "強かった",
+        "reading": "つよかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un monstruo fuerte."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "強く",
+            "reading": "つよく",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "なる",
+            "reading": "なる",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren se hará fuerte."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naru",
+    "surface": "なる",
+    "reading": "なる",
+    "meaning": {
+      "es": "hacerse, volverse, llegar a ser"
+    },
+    "forms": [
+      {
+        "surface": "なった",
+        "reading": "なった"
+      },
+      {
+        "surface": "ならない",
+        "reading": "ならない"
+      },
+      {
+        "surface": "なります",
+        "reading": "なります"
+      },
+      {
+        "surface": "なりました",
+        "reading": "なりました"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "強く",
+            "reading": "つよく",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "なる",
+            "reading": "なる",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me haré fuerte."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "なる",
+            "reading": "なる",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Se pondrá bien."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ganbaru",
+    "surface": "頑張る",
+    "reading": "がんばる",
+    "meaning": {
+      "es": "esforzarse, dar lo mejor de uno"
+    },
+    "forms": [
+      {
+        "surface": "頑張った",
+        "reading": "がんばった"
+      },
+      {
+        "surface": "頑張らない",
+        "reading": "がんばらない"
+      },
+      {
+        "surface": "頑張ります",
+        "reading": "がんばります"
+      },
+      {
+        "surface": "頑張りました",
+        "reading": "がんばりました"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "頑張る",
+            "reading": "がんばる",
+            "lemmaId": "ganbaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo me voy a esforzar."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "頑張った",
+            "reading": "がんばった",
+            "lemmaId": "ganbaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos se esforzaron."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haa",
+    "surface": "はあ",
+    "reading": "はあ",
+    "meaning": {
+      "es": "uf, ah (suspiro de cansancio o de alivio)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "はあ",
+            "reading": "はあ",
+            "lemmaId": "haa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "できなかった",
+            "reading": "できなかった",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Uf, no pude."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "はあ",
+            "reading": "はあ",
+            "lemmaId": "haa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Uf, estoy bien."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  }
+]

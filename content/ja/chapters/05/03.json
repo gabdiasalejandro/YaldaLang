@@ -1,0 +1,492 @@
+{
+  "id": "ja-c5-03",
+  "title": {
+    "es": "Más fuerte"
+  },
+  "goal": {
+    "es": "Distingue ser fuerte de hacerse fuerte."
+  },
+  "intro": {
+    "es": "Ren quiere atrapar al siguiente pequeño a toda costa. Hayato le pide que respire."
+  },
+  "vocab": [
+    "naru",
+    "ganbaru",
+    "tsuyoi",
+    "haa"
+  ],
+  "cards": [
+    "naru",
+    "ganbaru",
+    "tsuyoi"
+  ],
+  "grammar": [
+    "become"
+  ],
+  "story": [
+    {
+      "id": "c5-ren-my-turn",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ahora voy yo!"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c5-ren-its-strong",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "はあ",
+          "reading": "はあ",
+          "lemmaId": "haa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できなかった",
+          "reading": "できなかった",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uf, no pude. ¡Es fuerte!"
+      },
+      "grammarIds": [
+        "past-verb",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c5-hayato-not-strong",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "強くない",
+          "reading": "つよくない",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El bicho no es fuerte."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c5-ren-me",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強くない",
+          "reading": "つよくない",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¿El que no es fuerte soy yo?"
+      },
+      "grammarIds": [
+        "adjectives",
+        "subject-ga",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-hayato-will-become",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Te harás fuerte, Ren. Pero no ahora."
+      },
+      "grammarIds": [
+        "become",
+        "negation"
+      ]
+    },
+    {
+      "id": "c5-ren-already-fine",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ya estoy bien!"
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c5-hayato-not-yet",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todavía no."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c5-ren-will-try",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "頑張る",
+          "reading": "がんばる",
+          "lemmaId": "ganbaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Me esforzaré! ¡Me haré fuerte!"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "become"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c5-hayato-advice",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "naru",
+      "prompt": {
+        "es": "Interpreta el consejo de Hayato. ¿Qué le dice a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que ya es tan fuerte como el nanashi."
+        },
+        {
+          "es": "Que se hará fuerte, pero todavía no lo es."
+        },
+        {
+          "es": "Que el nanashi se hará más fuerte."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "強くなる: «hacerse fuerte», un cambio. 強い solo describe cómo es alguien ahora. 今じゃない: no ahora."
+      },
+      "lineId": "c5-hayato-will-become"
+    },
+    {
+      "id": "c5-become-cloze",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "naru",
+      "prompt": {
+        "es": "Completa la promesa de Ren. Habla de un cambio: quiere llegar a ser fuerte."
+      },
+      "options": [
+        {
+          "es": "いる"
+        },
+        {
+          "es": "なる"
+        },
+        {
+          "es": "ある"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "強くなる: 強い cambia い por く delante de なる. いる y ある hablan de dónde está algo."
+      },
+      "lineId": "c5-ren-will-try"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-determined.webp",
+          "alt": {
+            "es": "Ren, con la mandíbula tensa y la mirada decidida, listo para saltar."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Antes de que Hayato diga nada, Ren salta sobre el siguiente pequeño."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "naru",
+            "ganbaru",
+            "tsuyoi",
+            "haa"
+          ],
+          "grammarIds": [
+            "become"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-ren-my-turn"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El borrón se le escurre por debajo del farol y se mete en una tubería. Ren se queda jadeando."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-ren-its-strong",
+            "c5-hayato-not-strong",
+            "c5-ren-me"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato le pone una mano en el hombro y le pide que respire."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-will-become"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-hayato-advice"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-ren-already-fine",
+            "c5-hayato-not-yet",
+            "c5-ren-will-try"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-become-cloze"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren respira hondo. Dentro de la tubería, algo pequeño se mueve."
+          }
+        }
+      ]
+    }
+  ]
+}

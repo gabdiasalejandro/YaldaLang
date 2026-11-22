@@ -1,0 +1,577 @@
+{
+  "id": "ja-c5-01",
+  "title": {
+    "es": "El informe"
+  },
+  "goal": {
+    "es": "Cuenta lo que pasó ayer y di qué ya ocurrió y qué todavía no."
+  },
+  "intro": {
+    "es": "Antes de entrenar, Hayato quiere saber con exactitud qué pasó ayer en la plaza."
+  },
+  "vocab": [
+    "kinou",
+    "mou",
+    "mada",
+    "hai"
+  ],
+  "cards": [
+    "kinou",
+    "mou",
+    "mada"
+  ],
+  "grammar": [
+    "past-verb"
+  ],
+  "story": [
+    {
+      "id": "c5-hayato-what-did",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿qué hicieron ayer?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-ren-went-fumi",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "はい",
+          "reading": "はい",
+          "lemmaId": "hai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行きました",
+          "reading": "いきました",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Ayer fuimos a casa de Fumi."
+      },
+      "grammarIds": [
+        "past-verb",
+        "destination-ni",
+        "possession"
+      ]
+    },
+    {
+      "id": "c5-hayato-fumi-there",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Estaba Fumi?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "existence",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-ren-not-there",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "いませんでした",
+          "reading": "いませんでした",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No estaba."
+      },
+      "grammarIds": [
+        "past-verb",
+        "existence"
+      ]
+    },
+    {
+      "id": "c5-hayato-that-man",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y aquel hombre?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-ren-already-gone",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "行きました",
+          "reading": "いきました",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya se había ido."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5-hayato-name",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y su nombre?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c5-ren-not-yet",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "分かりません",
+          "reading": "わかりません",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todavía no lo sabemos."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c5-sui-kai-knew",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "分かった",
+          "reading": "わかった",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? Kai sí lo reconoció."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5-kai-not-now",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ahora no lo digo."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c5-build-report",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c5-ren-went-fumi",
+      "prompt": {
+        "es": "Reconstruye la primera parte del informe de Ren: adónde fueron ayer."
+      },
+      "feedback": {
+        "es": "昨日、フミの家に行きました: ayer, a casa de Fumi. ました es el pasado formal de 行きます."
+      },
+      "distractors": [
+        "wo",
+        "ga"
+      ]
+    },
+    {
+      "id": "c5-already-gone",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "mou",
+      "prompt": {
+        "es": "Completa la respuesta de Ren. Cuando llegaron a la casa, el hombre ya no estaba."
+      },
+      "options": [
+        {
+          "es": "まだ"
+        },
+        {
+          "es": "もう"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "もう行きました: «ya se había ido». まだ con negativo diría «todavía no»."
+      },
+      "lineId": "c5-ren-already-gone"
+    },
+    {
+      "id": "c5-missing-name",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mada",
+      "prompt": {
+        "es": "Decide: ¿qué le falta al informe de Ren?"
+      },
+      "options": [
+        {
+          "es": "El nombre del hombre: Kai lo reconoció, pero no lo dice."
+        },
+        {
+          "es": "Dónde estaba Fumi: Ren la vio en la plaza."
+        },
+        {
+          "es": "A qué hora volvieron a la base."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "まだ分かりません: Ren todavía no sabe el nombre. カイは分かった: Kai sí lo reconoció, pero 今は言わない."
+      },
+      "lineId": "c5-kai-not-now"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "El sentō cerrado que sirve de base, con bancos de madera, un mural de montaña descolorido y faroles colgados."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la mañana siguiente, Hayato espera en la base con una taza de té entre las manos. Antes de entrenar, quiere el informe completo."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kinou",
+            "mou",
+            "mada",
+            "hai"
+          ],
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-what-did",
+            "c5-ren-went-fumi"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-build-report"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-fumi-there",
+            "c5-ren-not-there"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-serious.webp",
+          "alt": {
+            "es": "Hayato escucha el informe con gesto serio."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-that-man",
+            "c5-ren-already-gone"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-already-gone"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-name",
+            "c5-ren-not-yet"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui mira a Kai, que se ha quedado callado junto a la puerta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-sui-kai-knew",
+            "c5-kai-not-now"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-missing-name"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato deja la taza. Si Kai no quiere hablar, primero entrenarán. Se levanta y va hacia la sala de calderas."
+          }
+        }
+      ]
+    }
+  ]
+}

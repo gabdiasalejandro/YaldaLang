@@ -1,0 +1,522 @@
+{
+  "id": "ja-c5-cierre",
+  "kind": "practice",
+  "title": {
+    "es": "La sala de calderas"
+  },
+  "goal": {
+    "es": "Reconstruye en pasado lo que pasó ayer y hoy, y completa el informe."
+  },
+  "intro": {
+    "es": "Por la noche, en la base, Ren repasa en voz alta el informe para Hayato."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c5c-ren-yesterday",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ayer fuimos a casa de Fumi."
+      },
+      "grammarIds": [
+        "past-verb",
+        "destination-ni",
+        "possession"
+      ]
+    },
+    {
+      "id": "c5c-ren-man-gone",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "いなかった",
+          "reading": "いなかった",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquel hombre ya no estaba."
+      },
+      "grammarIds": [
+        "past-verb",
+        "existence",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c5c-sui-could",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "できなかった",
+          "reading": "できなかった",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo pude. Kai no pudo."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5c-kai-strong",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "強かった",
+          "reading": "つよかった",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Oye, yo también fui fuerte!"
+      },
+      "grammarIds": [
+        "past-adjective",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c5c-hayato-all-stronger",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todos se han hecho más fuertes."
+      },
+      "grammarIds": [
+        "become",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5c-hayato-here",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí había un nanashi."
+      },
+      "grammarIds": [
+        "existence",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5c-sui-what-kind",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "どんな",
+          "reading": "どんな",
+          "lemmaId": "donna"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué clase de nanashi?"
+      },
+      "grammarIds": [
+        "donna",
+        "question"
+      ]
+    },
+    {
+      "id": "c5c-hayato-strong-one",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uno fuerte."
+      },
+      "grammarIds": [
+        "adjectives",
+        "rough-speech"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c5c-first-fact",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kinou",
+      "prompt": {
+        "es": "Primer hecho del informe. ¿Qué encontraron ayer en casa de Fumi?"
+      },
+      "options": [
+        {
+          "es": "Al hombre amable, esperando dentro."
+        },
+        {
+          "es": "Nada: el hombre ya se había ido."
+        },
+        {
+          "es": "A Fumi, dormida en la mesa."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "昨日 marca que pasó ayer. もういなかった: «ya no estaba»."
+      },
+      "lineId": "c5c-ren-man-gone"
+    },
+    {
+      "id": "c5c-missing-fact",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "dekiru",
+      "prompt": {
+        "es": "Ren solo cuenta lo que hicieron Sui y Kai. ¿Qué hecho falta en el informe?"
+      },
+      "options": [
+        {
+          "es": "Que Ren atrapó al último pequeño esperando su turno."
+        },
+        {
+          "es": "Que Kai atrapó a dos pequeños."
+        },
+        {
+          "es": "Que Fumi volvió a su casa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Sui pudo y Kai no (できた／できなかった). Falta lo de Ren: esperó y atrapó al último."
+      },
+      "lineId": "c5c-kai-strong"
+    },
+    {
+      "id": "c5c-build-stronger",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c5c-hayato-all-stronger",
+      "prompt": {
+        "es": "Reconstruye la conclusión de Hayato sobre el entrenamiento."
+      },
+      "feedback": {
+        "es": "皆、強くなった: 強い cambia a 強く delante de なる, y なった es su pasado."
+      },
+      "distractors": [
+        "iru",
+        "ii"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-sento-map.webp",
+          "alt": {
+            "es": "Cena en el sentō: Sui señala un punto del plano del barrio, Ren se inclina para mirarlo y Hayato ofrece un cuenco."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Por la noche, el equipo cena en la base. Ren repasa en voz alta el informe para Hayato."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5c-ren-yesterday",
+            "c5c-ren-man-gone"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5c-first-fact"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5c-sui-could",
+            "c5c-kai-strong"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5c-missing-fact"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren añade lo que falta: él atrapó al último. Kai resopla, pero no lo niega."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5c-hayato-all-stronger"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5c-build-stronger"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato marca con tinta roja un punto del plano, junto al río. Ahí, hace unos días, una patrulla vio al sabueso de Sen'na."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5c-hayato-here",
+            "c5c-sui-what-kind",
+            "c5c-hayato-strong-one"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mañana saldrán a cazar de verdad."
+          }
+        }
+      ]
+    }
+  ]
+}

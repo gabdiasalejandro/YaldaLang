@@ -121,3 +121,12 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes
 - [ ] `arcs/arc-4.webp`: portada. Yū, con gorra, señala con su linterna de juguete una puerta entreabierta en la plaza olvidada. Ren, Sui y Kai lo siguen con el farol.
 - [ ] `characters/yuu.webp`: Yū, niño de unos 9 años con gorra y una linterna de juguete, que señala algo fuera de cuadro. Retrato del reparto y viñeta de apertura de c4-02.
 - [ ] `panels/ch04-empty-house.webp`: mesa vacía en una casa a oscuras, con la marca de un papel arrancado y una nota doblada al lado.
+
+## Capítulo 5 · Lo que pasó ayer
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/base-sento.webp`,
+`characters/hayato-serious.webp`, `characters/ren-determined.webp` y `panels/arc2-sento-map.webp`.
+
+- [ ] `arcs/arc-5.webp`: portada. La sala de calderas del sentō, con una caja de madera abierta y tres borrones de tinta que saltan hacia las tuberías. Hayato observa; Ren, Sui y Kai se preparan con el farol.
+- [ ] `monsters/small-a.webp`: borrón de tinta del tamaño de un gato, con un hueco en lugar de cara, que salta de una caja de madera abierta.
+- [ ] `panels/ch05-boiler-chase.webp`: dos borrones corren por las tuberías de la sala de calderas. Sui alza el farol y Ren espera detrás de ella.

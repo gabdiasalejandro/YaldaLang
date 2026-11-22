@@ -154,6 +154,24 @@ tuberías. Sui alza el farol y Ren espera su turno. Pregunta: ¿quién atrapó a
 hechos en pasado (verbo y adjetivo) y decide cuál falta en el informe. Hayato marca en el plano dónde vieron al
 sabueso de Sen'na.
 
+**Producido (2026-11-22).** 5 sesiones y 9 tarjetas, en `content/ja/chapters/05/`. Diferencias con la tabla:
+
+- Sin cambios de lema. Las doce superficies (もう, まだ, 昨日, はい, やる, できる, すごい, いや, なる, 頑張る, 強い y
+  はあ) dan el lema del CSV con fugashi + unidic-lite. No entra ningún nombre propio nuevo.
+- c5-01 usa el pasado formal (行きました, いませんでした, 分かりません) en el informe de Ren a Hayato, y el casual en el
+  resto del capítulo. El pasado se registra como `forms` de las entradas existentes (`suru`, `iku`, `kaeru`,
+  `wakaru`, `iru`, `da`, `ii`, `dekiru`).
+- Las reapariciones previstas para este capítulo están en c5-01 (えっ, 分かる), c5-02 (いい con よかった／よくなかった,
+  する con どうした) y c5-03 (今). Dentro del capítulo: もう (c5-03, cierre), まだ (c5-03, e5), 昨日 (cierre),
+  はい (e5), やる (c5-03, e5), できる (e5, cierre), すごい (e5), いや (e5, cierre), なる (cierre), 頑張る (e5),
+  強い (cierre) y はあ (e5).
+- Se reescribió el primer ejemplo de `yaru` (usaba 俺 y 一人): ahora es 僕がやる。
+- Imágenes nuevas: `arcs/arc-5.webp`, `monsters/small-a.webp` (viñeta de c5-02 y globo de Kai) y
+  `panels/ch05-boiler-chase.webp`. Se reutilizan `scenes/base-sento.webp`, `characters/hayato-serious.webp`,
+  `characters/ren-determined.webp` y `panels/arc2-sento-map.webp`.
+- Solo hablan Ren, Sui, Kai y Hayato, con sus voces existentes.
+- Benchmark acumulado tras `arc-5`: MHA E2 contenido 29.5 %, JJK E2 contenido 29.1 %.
+
 ## 6. Capítulo 6 · El precio del hilo (`arc-6`, troncal)
 
 **Historia.** En su primera caza tras el entrenamiento, Ren dice un nombre equivocado y el nanashi crece (R4).

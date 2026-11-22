@@ -1,0 +1,530 @@
+{
+  "id": "ja-c5-02",
+  "title": {
+    "es": "Los pequeños"
+  },
+  "goal": {
+    "es": "Di quién pudo hacer algo y cuenta qué tal le fue."
+  },
+  "intro": {
+    "es": "En la sala de calderas, Hayato abre una caja de madera. Dentro hay nanashi pequeños para entrenar."
+  },
+  "vocab": [
+    "yaru",
+    "dekiru",
+    "sugoi",
+    "iya"
+  ],
+  "cards": [
+    "yaru",
+    "dekiru",
+    "sugoi"
+  ],
+  "grammar": [
+    "past-adjective"
+  ],
+  "story": [
+    {
+      "id": "c5-kai-me-first",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Voy yo!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ],
+      "monster": "/monsters/small-a.webp"
+    },
+    {
+      "id": "c5-sui-did-you",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Lo atrapaste?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-kai-couldnt",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できなかった",
+          "reading": "できなかった",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No, no pude."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c5-hayato-sui-try",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿lo intentas tú?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "c5-sui-will-do",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo intento."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c5-ren-she-did",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "すごい",
+          "reading": "すごい",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Lo logró! ¡Sui, increíble!"
+      },
+      "grammarIds": [
+        "past-verb",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c5-hayato-kai-what",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, ¿qué te pasó?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "dou-question"
+      ]
+    },
+    {
+      "id": "c5-kai-it-was-tough",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "すごかった",
+          "reading": "すごかった",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Es que el bicho era tremendo!"
+      },
+      "grammarIds": [
+        "past-adjective",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c5-hayato-verdict",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "よくなかった",
+          "reading": "よくなかった",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "よかった",
+          "reading": "よかった",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, no estuvo bien. Sui, bien."
+      },
+      "grammarIds": [
+        "past-adjective"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c5-who-caught",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "dekiru",
+      "prompt": {
+        "es": "Decide: ¿quién atrapó a un pequeño?"
+      },
+      "options": [
+        {
+          "es": "Kai, al primer intento."
+        },
+        {
+          "es": "Sui, con el farol."
+        },
+        {
+          "es": "Nadie: todos se escaparon."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Kai: いや、できなかった. De Sui, Ren dice できた: ella sí pudo."
+      },
+      "lineId": "c5-ren-she-did"
+    },
+    {
+      "id": "c5-kai-excuse",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sugoi",
+      "prompt": {
+        "es": "Interpreta la respuesta de Kai. ¿Qué excusa pone?"
+      },
+      "options": [
+        {
+          "es": "Que el nanashi era tremendo."
+        },
+        {
+          "es": "Que Sui le quitó el farol."
+        },
+        {
+          "es": "Que todavía no había empezado."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "化け物がすごかった: «el bicho era tremendo». すごかった es el pasado de すごい."
+      },
+      "lineId": "c5-kai-it-was-tough"
+    },
+    {
+      "id": "c5-verdict",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sugoi",
+      "prompt": {
+        "es": "Reconstruye la valoración de Hayato. ¿Qué tal le fue a cada uno?"
+      },
+      "options": [
+        {
+          "es": "A Kai le fue bien y a Sui mal."
+        },
+        {
+          "es": "A Kai no le fue bien y a Sui sí."
+        },
+        {
+          "es": "A los dos les fue bien."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "よくなかった es el pasado negativo de いい y よかった, el afirmativo. Kai, mal; Sui, bien."
+      },
+      "lineId": "c5-hayato-verdict"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/small-a.webp",
+          "alt": {
+            "es": "Un borrón de tinta del tamaño de un gato, con un hueco en lugar de cara, salta fuera de una caja de madera abierta."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato abre la caja de madera. Tres borrones del tamaño de un gato saltan fuera y se esconden entre las tuberías."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yaru",
+            "dekiru",
+            "sugoi",
+            "iya"
+          ],
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-kai-me-first"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se lanza sobre el más cercano con las manos desnudas. El borrón se le escurre entre los dedos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-sui-did-you",
+            "c5-kai-couldnt"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato le tiende un farol a Sui."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-sui-try",
+            "c5-sui-will-do"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui alza el farol sin moverse. Los hilos rojos envuelven al borrón más pequeño, que se queda quieto en el aire."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-ren-she-did"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-who-caught"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-kai-what",
+            "c5-kai-it-was-tough"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-kai-excuse"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c5-hayato-verdict"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c5-verdict"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se cruza de brazos. Quedan dos pequeños sueltos en la sala."
+          }
+        }
+      ]
+    }
+  ]
+}

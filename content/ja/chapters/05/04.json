@@ -1,0 +1,436 @@
+{
+  "id": "ja-e5",
+  "kind": "episode",
+  "title": {
+    "es": "La caja abierta"
+  },
+  "goal": {
+    "es": "Sigue la caza en la sala de calderas y descubre quién atrapa al último pequeño."
+  },
+  "intro": {
+    "es": "Los dos pequeños que quedan corren por las tuberías. Sui alza el farol y Ren espera su turno."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e5-kai-two",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "おい",
+          "reading": "おい",
+          "lemmaId": "oi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "二つ",
+          "reading": "ふたつ",
+          "lemmaId": "futatsu"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Eh! ¡Hay dos!"
+      },
+      "grammarIds": [
+        "existence",
+        "counters",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "e5-sui-one-mine",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Uno es mío!"
+      },
+      "grammarIds": [
+        "counters",
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e5-ren-me-too",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Yo también!"
+      },
+      "grammarIds": [
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "e5-hayato-not-yet",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No, Ren. Todavía no."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e5-ren-ok",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "はあ",
+          "reading": "はあ",
+          "lemmaId": "haa"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "はい",
+          "reading": "はい",
+          "lemmaId": "hai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "やらない",
+          "reading": "やらない",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uf. Vale, todavía no lo hago."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "e5-ren-now",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ahora!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e5-kai-wow",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "すごい",
+          "reading": "すごい",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, increíble! ¡Lo lograste!"
+      },
+      "grammarIds": [
+        "adjectives",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "e5-hayato-tried",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "頑張った",
+          "reading": "がんばった",
+          "lemmaId": "ganbaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Te esforzaste."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e5-who-last",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "dekiru",
+      "prompt": {
+        "es": "¿Quién atrapó al último pequeño y cómo lo hizo?"
+      },
+      "options": [
+        {
+          "es": "Ren: esperó junto a la tubería hasta que el pequeño salió."
+        },
+        {
+          "es": "Kai: saltó sobre la caja con las manos desnudas."
+        },
+        {
+          "es": "Sui: atrapó a los dos con el mismo farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Hayato le dice まだだ y Ren espera: まだやらない. Cuando el pequeño asoma, 今だ. Kai lo confirma: できた."
+      },
+      "lineId": "e5-kai-wow"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch05-boiler-chase.webp",
+          "alt": {
+            "es": "En la sala de calderas, dos borrones de tinta corren por las tuberías. Sui alza el farol rojo y Ren espera detrás de ella."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai tropieza con la caja vacía. Los dos pequeños que quedaban salen disparados por las tuberías."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e5-kai-two",
+            "e5-sui-one-mine",
+            "e5-ren-me-too"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui alza el farol. Los hilos rojos atrapan a uno en el codo de una tubería. Ren da un paso, pero Hayato lo detiene con el brazo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e5-hayato-not-yet",
+            "e5-ren-ok"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se agacha junto a la boca de la tubería con el farol bajo. Espera en silencio. Al rato, el último pequeño asoma la cabeza."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e5-ren-now"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza el farol justo cuando sale. Los hilos rojos lo atan antes de que vuelva a esconderse."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e5-kai-wow",
+            "e5-hayato-tried"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e5-who-last"
+        }
+      ]
+    }
+  ]
+}
