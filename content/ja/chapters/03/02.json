@@ -1,0 +1,425 @@
+{
+  "id": "ja-c3-02",
+  "title": {
+    "es": "Dos caras iguales"
+  },
+  "goal": {
+    "es": "Describe a una persona y busca la que es distinta."
+  },
+  "intro": {
+    "es": "Al otro lado del muro hay una plaza olvidada. Toda la gente tiene la misma cara."
+  },
+  "vocab": [
+    "ii",
+    "kosei",
+    "daijoubu",
+    "sou"
+  ],
+  "cards": [
+    "ii",
+    "kosei",
+    "daijoubu"
+  ],
+  "grammar": [
+    "adjectives"
+  ],
+  "story": [
+    {
+      "id": "c3-sui-no-faces",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "個性",
+          "reading": "こせい",
+          "lemmaId": "kosei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hay gente, pero nadie tiene rasgos propios."
+      },
+      "grammarIds": [
+        "existence"
+      ],
+      "monster": "/monsters/crowd-disguise.webp"
+    },
+    {
+      "id": "c3-ren-sui-ok",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿estás bien?"
+      },
+      "grammarIds": [
+        "adjectives",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-sui-ok",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Estoy bien."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c3-sui-that-one",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "個性",
+          "reading": "こせい",
+          "lemmaId": "kosei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aquella persona sí tiene rasgos propios!"
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-ren-sou",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "そう",
+          "reading": "そう",
+          "lemmaId": "sou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es verdad. Aquella persona está bien."
+      },
+      "grammarIds": [
+        "adjectives",
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-kai-not-good",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "よくない",
+          "reading": "よくない",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este lugar no es bueno."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-hear-ok",
+      "after": "scene",
+      "kind": "listening",
+      "wordId": "daijoubu",
+      "prompt": {
+        "es": "Escucha a Ren. ¿Qué le pregunta a Sui?"
+      },
+      "options": [
+        {
+          "es": "Sui, ¿qué hay aquí?"
+        },
+        {
+          "es": "Sui, ¿estás bien?"
+        },
+        {
+          "es": "Sui, ¿quién es?"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "大丈夫？ con entonación de pregunta sirve para preguntar si alguien está bien."
+      },
+      "lineId": "c3-ren-sui-ok"
+    },
+    {
+      "id": "c3-which-woman",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kosei",
+      "prompt": {
+        "es": "Pista: ¿cuál de las dos descripciones corresponde a la mujer en la que se fija Sui?"
+      },
+      "options": [
+        {
+          "es": "Tiene la misma cara que los demás."
+        },
+        {
+          "es": "Tiene una cara propia y una lámpara de aceite."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "個性がある: la mujer conserva lo que la distingue. Todos los demás comparten una sola cara."
+      },
+      "lineId": "c3-sui-that-one"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/urami-plaza.webp",
+          "alt": {
+            "es": "Una plaza olvidada con persianas bajadas, cables cruzados y un pasaje bajo un puente al fondo."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La rendija da a una plaza que no sale en ningún plano. Hay decenas de personas inmóviles, de espaldas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ii",
+            "kosei",
+            "daijoubu",
+            "sou"
+          ],
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Las personas se giran a la vez. Todas tienen la misma cara."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-no-faces",
+            "c3-ren-sui-ok",
+            "c3-sui-ok"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-hear-ok"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/crowd-disguise.webp",
+          "alt": {
+            "es": "Un grupo de vecinos con exactamente la misma cara mira al frente, inmóvil."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui recorre las caras una a una. Detrás de una persiana entreabierta, una mujer mayor sostiene una lámpara de aceite. Su cara es distinta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-that-one",
+            "c3-ren-sou"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-which-woman"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se pone de espaldas al equipo y vigila a la multitud."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-kai-not-good"
+          ]
+        }
+      ]
+    }
+  ]
+}

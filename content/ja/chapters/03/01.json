@@ -1,0 +1,366 @@
+{
+  "id": "ja-c3-01",
+  "title": {
+    "es": "La salida tapada"
+  },
+  "goal": {
+    "es": "Distingue si al otro lado hay algo o hay alguien."
+  },
+  "intro": {
+    "es": "El hueco del plano lleva a un muro de azulejos detrás de los torniquetes. Sui apoya la oreja."
+  },
+  "vocab": [
+    "iru",
+    "aru",
+    "hito",
+    "att"
+  ],
+  "cards": [
+    "iru",
+    "hito",
+    "aru"
+  ],
+  "grammar": [
+    "existence"
+  ],
+  "story": [
+    {
+      "id": "c3-sui-what-here",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué hay aquí?"
+      },
+      "grammarIds": [
+        "existence",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-ren-nothing",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No hay nada."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-sui-someone",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あっ",
+          "reading": "あっ",
+          "lemmaId": "att"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Aquí hay alguien!"
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-ren-nobody",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí no hay nadie."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-kai-there-is",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí hay alguien. Voy a pasar."
+      },
+      "grammarIds": [
+        "existence",
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-where-ni",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "ni",
+      "prompt": {
+        "es": "Completa la pregunta de Sui. Señala el lugar donde busca algo."
+      },
+      "options": [
+        {
+          "es": "に"
+        },
+        {
+          "es": "を"
+        },
+        {
+          "es": "で"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ここに marca el lugar donde hay algo. で marca dónde ocurre una acción, y ある no es una acción."
+      },
+      "lineId": "c3-sui-what-here"
+    },
+    {
+      "id": "c3-thing-or-someone",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "iru",
+      "prompt": {
+        "es": "Completa lo que dice Sui. Detrás del muro se oyen pasos."
+      },
+      "options": [
+        {
+          "es": "ある"
+        },
+        {
+          "es": "いる"
+        },
+        {
+          "es": "来る"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Unos pasos son de alguien, y para personas se usa いる. ある sirve para cosas."
+      },
+      "lineId": "c3-sui-someone"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/station-gates.webp",
+          "alt": {
+            "es": "El vestíbulo de la estación de noche, con los torniquetes y un solo fluorescente encendido."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren despliega el plano bajo el único fluorescente. Detrás de los torniquetes, la línea del tren termina en un muro de azulejos."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "iru",
+            "aru",
+            "hito",
+            "att"
+          ],
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-what-here",
+            "c3-ren-nothing"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-where-ni"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch03-sealed-exit.webp",
+          "alt": {
+            "es": "Sui apoya la oreja en un muro de azulejos detrás de los torniquetes. Ren sostiene el plano con el hueco en blanco."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui pega la oreja a los azulejos. Del otro lado se oyen pasos lentos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-someone"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-thing-or-someone"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren no oye nada. Kai empuja un azulejo suelto y aparece una rendija de luz amarilla."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-ren-nobody",
+            "c3-kai-there-is"
+          ]
+        }
+      ]
+    }
+  ]
+}

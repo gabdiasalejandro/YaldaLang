@@ -20,6 +20,8 @@ VOICE_PROFILES = {
     "kai": {"model": "tsukuyomi", "length_scale": 0.85, "pitch_ratio": 0.70, "noise_scale": 0.6},
     # Hayato: the lowest voice, calm, flat and a bit slower than the others.
     "hayato": {"model": "tsukuyomi", "length_scale": 0.84, "pitch_ratio": 0.60, "noise_scale": 0.3},
+    # Fumi: older neighbour, a little lower than Sui, slow and steady.
+    "fumi": {"model": "tsukuyomi", "length_scale": 1.12, "pitch_ratio": 0.88, "noise_scale": 0.5},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

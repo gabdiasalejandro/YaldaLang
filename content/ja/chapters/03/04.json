@@ -1,0 +1,478 @@
+{
+  "id": "ja-c3-04",
+  "title": {
+    "es": "Lo que repite la multitud"
+  },
+  "goal": {
+    "es": "Reconstruye por qué la multitud repite lo que oye."
+  },
+  "intro": {
+    "es": "Ren intenta hablar con la multitud. Fumi lo observa desde la persiana."
+  },
+  "vocab": [
+    "suru",
+    "iu"
+  ],
+  "cards": [
+    "suru",
+    "iu"
+  ],
+  "grammar": [
+    "reason-kara"
+  ],
+  "story": [
+    {
+      "id": "c3-ren-i-am",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy Ren."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-sui-what-do",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué están haciendo?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-fumi-why",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言う",
+          "reading": "いう",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Como no tienen nombre, dicen el nombre de los demás."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "existence",
+        "possession"
+      ]
+    },
+    {
+      "id": "c3-sui-dislike-them",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "嫌い",
+          "reading": "きらい",
+          "lemmaId": "kirai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi, ¿te disgusta esa gente?"
+      },
+      "grammarIds": [
+        "like-dislike",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-fumi-likes-them",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "嫌い",
+          "reading": "きらい",
+          "lemmaId": "kirai"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "好き",
+          "reading": "すき",
+          "lemmaId": "suki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No me disgustan. Les tengo cariño."
+      },
+      "grammarIds": [
+        "like-dislike",
+        "negation"
+      ]
+    },
+    {
+      "id": "c3-kai-dont-say",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, el nombre no se dice."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c3-ren-wont-say",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Entendido. No lo diré."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-why-echo",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "iu",
+      "prompt": {
+        "es": "¿Por qué la multitud repite «僕はレンだ»?"
+      },
+      "options": [
+        {
+          "es": "Porque conocen a Ren."
+        },
+        {
+          "es": "Porque no tienen nombre propio."
+        },
+        {
+          "es": "Porque Fumi se lo pide."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "名前がないから: から da el motivo. Sin nombre propio, repiten el de quien habla."
+      },
+      "lineId": "c3-fumi-why"
+    },
+    {
+      "id": "c3-build-why",
+      "kind": "build",
+      "lineId": "c3-fumi-why",
+      "distractors": [
+        "he",
+        "de"
+      ],
+      "prompt": {
+        "es": "Arma la explicación de Fumi sobre la multitud."
+      },
+      "feedback": {
+        "es": "名前がないから va primero: es el motivo. Después viene lo que hacen, 人の名前を言う."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/crowd-disguise.webp",
+          "alt": {
+            "es": "La multitud de caras iguales rodea a Ren en silencio."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren da un paso hacia la multitud y se presenta."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "suru",
+            "iu"
+          ],
+          "grammarIds": [
+            "reason-kara"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-ren-i-am"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Decenas de bocas repiten a la vez «僕はレンだ». Ren retrocede."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-what-do",
+            "c3-fumi-why"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-why-echo"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi mira a sus vecinos con tristeza. Antes los saludaba por su nombre."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-dislike-them",
+            "c3-fumi-likes-them"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-angry.webp",
+          "alt": {
+            "es": "Kai aprieta los dientes y agarra a Ren del hombro."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai tira de Ren hacia atrás antes de que la multitud repita algo más."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-kai-dont-say",
+            "c3-ren-wont-say"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-build-why"
+        }
+      ]
+    }
+  ]
+}

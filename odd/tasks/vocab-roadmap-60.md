@@ -21,8 +21,9 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
 ## Tasks
 
 - [x] T0 (S3,S10,S11) infra: same-ratio panel placeholder in reader, `docs/imagenes-pendientes.md`, per-block results table in `docs/roadmap-anime.md`, baseline benchmark, verify audio/benchmark toolchain — route: delegated (sonnet), reason: user-requested delegation / context backstop. Evidence: pnpm check exit 0 (55 tests); baseline content MHA 9.2 % / JJK 9.2 %; no component test infra (placeholder checked by typecheck/build only).
-- [ ] T1 (S1,S2,S4) block 1 plan: assign CSV 1-64 to ch03-10 with story beats and image reuse — delegated (opus)
+- [x] T1 (S1,S2,S4) block 1 plan: assign CSV 1-64 to ch03-10 with story beats and image reuse — delegated (opus). Output `docs/bloques/bloque-1.md` (commit ad47a8d). Swaps: P21→P65, P25→P66, P35(様)→P67 (様 moves to block 2); pulled in P68,P72,P115,P134 (block 2 must skip them). 61/64 of range planned; 42 new images, 14 reused.
 - [ ] T2 (S6-S11) block 1 chapters ch03-10, one writer per chapter, sequential (i+1 dependency) — delegated (opus)
+  - [x] ch03: 7 sessions, 13 cards, 8 pending images; cumulative content MHA 20.4 % / JJK 19.5 %; build.ts now treats missing cast portrait as pending (Risk item 6: untested path)
 - [ ] T3 (S3,S4) block 1 benchmark + record — delegated (sonnet)
 - [ ] T4..T11 blocks 2-5 (plan / chapters / benchmark), same pattern
 
@@ -30,4 +31,6 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
 
 - L1 (2026-11-22, user request verbatim): see conversation; requirements quoted as S1-S11. Additional instruction: "vas a ser el agente encargado de esto, no te llenes el contexto y delega a otros agentes (opus, haiku o sonnet), segun lvl de dificultad para que no te llenes tú el contexto"
 - L2 (2026-11-22): user: "sí, commitea base y ve haciendo tus commits periódicos por hitos conforme vayas avanzando" → baseline commit `0d23711`.
+- L2b (2026-11-22): user: "Ah, si quieres instalar modelos nuevos, está bien, nada más avisas" → writers may install new Piper models (recorded in VOICES.md, reported to user).
+- L2c (2026-11-22): user: "Tmb puede ser con licencia que permita distribución no comercial, a lo mejor acaba siendo una app libre para aprender sin ánimo de lucro. solo que quede documentado" → non-commercial licenses allowed; VOICES.md must flag commercial yes/no per voice.
 - L3: mapping evidence: missing image file only warns (build.ts:49-58); image path must be in backticks in docs/design/assets.md (compile.ts:14-24); ComicImage falls back to plain caption, not same ratio (Scene.tsx:36-58,185-193); max 3 cards per comic session; chapter ends episode + practice (3 exercises); `pnpm audio` before `pnpm content`; benchmark reads generated/lessons.json.

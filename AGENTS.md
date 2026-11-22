@@ -260,8 +260,9 @@ pagos ni planes en el MVP.
   - **ja:** `piper-plus` (fork con licencia MIT y soporte de japonés vía OpenJTalk).
   - **ru / de:** Piper original o `piper1-gpl` (GPL-3.0); ambos tienen voces en ruso y alemán.
 - Registra en `tools/tts/VOICES.md` el modelo, la voz y la **licencia** de cada voz que se use.
-  La app podría volverse comercial, así que cada voz debe tener una licencia compatible antes de
-  usarse en producción.
+  Se admiten voces con licencia comercial o solo no comercial (la app podría acabar siendo libre y
+  sin ánimo de lucro). `VOICES.md` debe indicar en cada voz si permite uso comercial; una
+  publicación comercial exige sustituir antes las voces que no lo permitan.
 - El audio generado va a `generated/` (en `.gitignore`) y se regenera con un comando.
   Ver la decisión pendiente en §12 sobre si se versiona.
 

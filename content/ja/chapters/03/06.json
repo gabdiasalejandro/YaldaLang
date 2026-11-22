@@ -1,0 +1,524 @@
+{
+  "id": "ja-e3",
+  "title": {
+    "es": "Calle cerrada"
+  },
+  "goal": {
+    "es": "Explica por qué hicieron falta dos faroles."
+  },
+  "intro": {
+    "es": "Las dos figuras cierran la plaza. Fumi conoce un pasaje."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c3-sui-monster-there",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あっ",
+          "reading": "あっ",
+          "lemmaId": "att"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Allí hay un monstruo!"
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-fumi-station",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Por allí se llega a la estación!"
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-ren-no-names",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No digo ningún nombre. Sostengo el farol."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c3-kai-one-here",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Uno está aquí!"
+      },
+      "grammarIds": [
+        "counters",
+        "location"
+      ]
+    },
+    {
+      "id": "c3-ren-one-there",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Y el otro, allí!"
+      },
+      "grammarIds": [
+        "counters",
+        "location"
+      ]
+    },
+    {
+      "id": "c3-sui-people-ok",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡La gente está bien!"
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c3-kai-two-so-ok",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "二つ",
+          "reading": "ふたつ",
+          "lemmaId": "futatsu"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Como hay dos faroles, todo va bien."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "counters",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c3-sui-faces-back",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "個性",
+          "reading": "こせい",
+          "lemmaId": "kosei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aquella persona también vuelve a tener rasgos propios!"
+      },
+      "grammarIds": [
+        "existence",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-why-two",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "futatsu",
+      "prompt": {
+        "es": "¿Por qué hicieron falta dos faroles?"
+      },
+      "options": [
+        {
+          "es": "Porque había dos nanashi y un farol solo ata a uno a la vez."
+        },
+        {
+          "es": "Porque el farol de Ren no se encendía."
+        },
+        {
+          "es": "Porque Fumi tenía miedo de la luz eléctrica."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Contaron dos nanashi y cada farol ata a uno solo. 灯が二つあるから: con dos faroles, cada uno cubre su lado."
+      },
+      "lineId": "c3-kai-two-so-ok"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/urami-plaza.webp",
+          "alt": {
+            "es": "La plaza olvidada, ahora vacía de gente, con el pasaje bajo el puente al fondo."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La multitud se dispersa. Las dos figuras se estiran hasta tapar las salidas de la plaza."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-monster-there"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/monsters/crowd-revealed.webp",
+          "alt": {
+            "es": "Dos figuras alargadas sin rostro se separan de la multitud bajo la luz roja de los faroles."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi levanta la lámpara y señala un pasaje estrecho entre dos persianas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-station",
+            "c3-ren-no-names"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-angry.webp",
+          "alt": {
+            "es": "Kai grita con los dientes apretados mientras sujeta su farol encendido."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los hilos rojos de Kai atan a la figura de la persiana. Los de Ren, a la del pasaje."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-kai-one-here",
+            "c3-ren-one-there"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mientras los faroles sujetan a las figuras, Fumi guía a la gente hacia el pasaje."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-people-ok",
+            "c3-kai-two-so-ok"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-why-two"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Las dos figuras se deshacen en trazos de tinta. En la plaza, algunas caras empiezan a ser distintas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-faces-back"
+          ]
+        }
+      ]
+    }
+  ]
+}

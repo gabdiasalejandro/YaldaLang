@@ -79,6 +79,20 @@ faroles y depende de dos pistas: R3 y el recuento.
 descripción (adjetivo), una ubicación (に いる) y un recuento (二つ). Fumi entrega a Sui el croquis del paso bajo
 el río. En un portal, alguien con abrigo marrón escucha quién lo tiene.
 
+**Producido (2026-11-22).** 7 sesiones y 13 tarjetas, en `content/ja/chapters/03/`. Diferencias con la tabla:
+
+- c3-01 completa に con «ここに» en lugar de «壁の向こう», para no añadir 壁 ni 向こう.
+- 裏町 no entra como palabra. Las leyendas en español nombran la plaza.
+- Reapariciones reales: ある en c3-02 (ない), 良い en c3-cierre, そう y する en c3-05, 好き y 嫌い en c3-04, 個性 en e3.
+  どう reaparece en c4-01, como estaba previsto.
+- c3-04 reutiliza `characters/kai-angry.webp` como segunda viñeta. El clímax tiene 8 líneas.
+- `characters/fumi.webp` es la viñeta de c3-03 y también el retrato de Fumi en el reparto. `tools/content/build.ts`
+  trata un retrato del reparto que aún no existe como ilustración pendiente. Un archivo vacío sigue siendo un error.
+- Fumi usa el perfil de voz `fumi` (Tsukuyomi-chan, ver `tools/tts/VOICES.md`).
+- Se reescribió el segundo ejemplo de `iu` (usaba 先生). Se ampliaron las acepciones de `kara` (motivo) y `ni`
+  (lugar donde algo está).
+- Benchmark acumulado tras `arc-3`: MHA E2 contenido 20.4 %, JJK E2 contenido 19.5 %.
+
 ## 4. Capítulo 4 · Testigos de la plaza (`arc-4`, misión breve)
 
 **Historia.** A la noche siguiente vuelven a 裏町 para hablar con los vecinos que recuperaron su cara. Cada uno

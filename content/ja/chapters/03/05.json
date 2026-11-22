@@ -1,0 +1,460 @@
+{
+  "id": "ja-c3-05",
+  "title": {
+    "es": "Dos faroles"
+  },
+  "goal": {
+    "es": "Cuenta faroles y nanashi para decidir quién cubre cada lado."
+  },
+  "intro": {
+    "es": "Dos figuras se separan de la multitud. Ren y Kai alzan sus faroles."
+  },
+  "vocab": [
+    "hitotsu",
+    "futatsu"
+  ],
+  "cards": [
+    "hitotsu",
+    "futatsu"
+  ],
+  "grammar": [
+    "counters"
+  ],
+  "story": [
+    {
+      "id": "c3-sui-there-too",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Allí también hay uno!"
+      },
+      "grammarIds": [
+        "existence",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c3-ren-one-lantern",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Solo tengo un farol."
+      },
+      "grammarIds": [
+        "counters",
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-kai-two-lanterns",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "二つ",
+          "reading": "ふたつ",
+          "lemmaId": "futatsu"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hay dos faroles."
+      },
+      "grammarIds": [
+        "counters",
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-kai-one-each",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Con un farol, solo un monstruo."
+      },
+      "grammarIds": [
+        "counters",
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-ren-sou-true",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "そう",
+          "reading": "そう",
+          "lemmaId": "sou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es verdad."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-sui-what-now",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y qué hacemos?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-ren-cover",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo voy allí. Kai, tú aquí."
+      },
+      "grammarIds": [
+        "location",
+        "identity"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-count-lanterns",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "futatsu",
+      "prompt": {
+        "es": "¿Cuántos faroles tienen Ren y Kai entre los dos?"
+      },
+      "options": [
+        {
+          "es": "Uno."
+        },
+        {
+          "es": "Dos."
+        },
+        {
+          "es": "Ninguno."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "灯は二つある: el de Ren y el de Kai."
+      },
+      "lineId": "c3-kai-two-lanterns"
+    },
+    {
+      "id": "c3-who-covers",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hitotsu",
+      "prompt": {
+        "es": "¿Por qué Ren y Kai se separan?"
+      },
+      "options": [
+        {
+          "es": "Cada farol solo ata a un nanashi a la vez."
+        },
+        {
+          "es": "El farol de Ren no se enciende."
+        },
+        {
+          "es": "Fumi les pide que se vayan."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "一つの灯で、化け物は一つ: con dos nanashi, cada farol se encarga de uno."
+      },
+      "lineId": "c3-ren-cover"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch03-two-lanterns.webp",
+          "alt": {
+            "es": "Ren y Kai alzan dos faroles rojos. Los hilos de luz solo envuelven a una de las dos figuras sin rostro."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Dos figuras alargadas se desprenden de la multitud. Los hilos rojos del farol de Ren solo alcanzan a una."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hitotsu",
+            "futatsu"
+          ],
+          "grammarIds": [
+            "counters"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-there-too",
+            "c3-ren-one-lantern",
+            "c3-kai-two-lanterns"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-count-lanterns"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se desata el farol abollado de la espalda y lo enciende."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-kai-one-each",
+            "c3-ren-sou-true",
+            "c3-sui-what-now",
+            "c3-ren-cover"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-who-covers"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren corre hacia el pasaje del fondo. Kai se queda junto a la persiana de Fumi."
+          }
+        }
+      ]
+    }
+  ]
+}

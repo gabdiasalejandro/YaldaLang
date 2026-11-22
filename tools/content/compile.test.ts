@@ -231,7 +231,8 @@ describe('sesiones de manga', () => {
       .filter(file => file.endsWith('.json'))
       .flatMap(file => JSON.parse(readFileSync(`content/ja/${directory}/${file}`, 'utf8')) as unknown[])
     return catalogSchema.parse({
-      lessons: [...records('chapters/01'), ...records('chapters/02')],
+      lessons: readdirSync('content/ja/chapters', { withFileTypes: true }).filter(entry => entry.isDirectory())
+        .map(entry => entry.name).sort().flatMap(name => records(`chapters/${name}`)),
       words: records('vocab'), grammar: records('grammar'), kanji: records('kanji'),
       characters: records('characters'),
     })
@@ -240,7 +241,8 @@ describe('sesiones de manga', () => {
   it('compila los capítulos publicados con su clímax y sus actividades de cierre', () => {
     const lessons = compile(chapters(), audio)
     const arcs = compileArcs(data('.', 'arcs.json'), lessons)
-    expect(arcs.map(arc => arc.lessons.length)).toEqual([5, 6])
+    expect(arcs.slice(0, 3).map(arc => arc.lessons.length)).toEqual([5, 6, 7])
+    expect(arcs.flatMap(arc => arc.lessons)).toHaveLength(lessons.length)
     for (const arc of arcs) {
       expect(lessons.find(lesson => lesson.id === arc.lessons.at(-2))?.kind).toBe('episode')
       expect(lessons.find(lesson => lesson.id === arc.lessons.at(-1))).toMatchObject({
@@ -249,7 +251,7 @@ describe('sesiones de manga', () => {
     }
   })
 
-  it('recupera cada tarjeta de los dos primeros capítulos en una sesión posterior', () => {
+  it('recupera cada tarjeta de los capítulos en una sesión posterior', () => {
     const lessons = compile(chapters(), audio)
     for (const [position, lesson] of lessons.entries()) {
       const laterWords = new Set(lessons.slice(position + 1).flatMap(next =>

@@ -1,0 +1,426 @@
+{
+  "id": "ja-c3-cierre",
+  "title": {
+    "es": "El mapa de la vecina"
+  },
+  "goal": {
+    "es": "Cruza una descripción, un lugar y un recuento."
+  },
+  "intro": {
+    "es": "La plaza está en calma. Fumi sale de su casa con un papel doblado."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c3-fumi-good-people",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren y Sui son buena gente."
+      },
+      "grammarIds": [
+        "adjectives",
+        "additive-mo",
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-fumi-take-this",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿te llevas esto?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "question"
+      ]
+    },
+    {
+      "id": "c3-sui-takes",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "持ちます",
+          "reading": "もちます",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me lo llevo."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c3-fumi-where",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Los monstruos están en la estación."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-kai-count",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "二つ",
+          "reading": "ふたつ",
+          "lemmaId": "futatsu"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tenemos dos faroles."
+      },
+      "grammarIds": [
+        "counters",
+        "existence"
+      ]
+    },
+    {
+      "id": "c3-ren-someone-there",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Allí hay alguien."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-fumi-opinion",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ii",
+      "prompt": {
+        "es": "¿Qué piensa Fumi de Ren y Sui?"
+      },
+      "options": [
+        {
+          "es": "Que no tienen rasgos propios."
+        },
+        {
+          "es": "Que son buena gente."
+        },
+        {
+          "es": "Que no son de fiar."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "いい人だ: Fumi los describe con いい. Por eso le confía el croquis a Sui."
+      },
+      "lineId": "c3-fumi-good-people"
+    },
+    {
+      "id": "c3-where-nanashi",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "iru",
+      "prompt": {
+        "es": "Completa lo que dice Fumi sobre los nanashi."
+      },
+      "options": [
+        {
+          "es": "ある"
+        },
+        {
+          "es": "いる"
+        },
+        {
+          "es": "行く"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Los nanashi son seres, así que se usa いる. 駅に marca dónde están."
+      },
+      "lineId": "c3-fumi-where"
+    },
+    {
+      "id": "c3-build-count",
+      "kind": "build",
+      "lineId": "c3-kai-count",
+      "distractors": [
+        "hitotsu",
+        "ni"
+      ],
+      "prompt": {
+        "es": "Ordena lo que dice Kai. Cuenta los faroles del equipo."
+      },
+      "feedback": {
+        "es": "灯は va primero y 二つ va delante de ある. El número sigue a lo que se cuenta."
+      },
+      "after": "practice"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch03-fumi-map.webp",
+          "alt": {
+            "es": "Fumi le da un croquis doblado a Sui. En un portal oscuro asoma el borde de un abrigo marrón."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi alisa el delantal y mira a Ren y a Sui."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-good-people"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-fumi-opinion"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Saca del bolsillo un papel doblado: un croquis a mano de un paso que baja hacia el río."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-take-this",
+            "c3-sui-takes"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi señala en el croquis el camino de vuelta a la estación, donde aparecieron los primeros nanashi."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-where"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-where-nanashi"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-kai-count"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-build-count"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren nota que alguien escucha desde el portal de enfrente."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-ren-someone-there"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando Ren levanta el farol, el portal está vacío. Solo queda el roce de un abrigo marrón al doblar la esquina."
+          }
+        }
+      ]
+    }
+  ]
+}

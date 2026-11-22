@@ -1,0 +1,477 @@
+{
+  "id": "ja-c3-03",
+  "title": {
+    "es": "La vecina de la plaza"
+  },
+  "goal": {
+    "es": "Decide si confiar en alguien por lo que le gusta y lo que no."
+  },
+  "intro": {
+    "es": "La mujer de la lámpara abre la persiana. Mira el farol de Ren con atención."
+  },
+  "vocab": [
+    "fumi",
+    "suki",
+    "kirai",
+    "wakaru",
+    "dou"
+  ],
+  "cards": [
+    "suki",
+    "kirai",
+    "wakaru"
+  ],
+  "grammar": [
+    "like-dislike",
+    "dou-question"
+  ],
+  "story": [
+    {
+      "id": "c3-fumi-who",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién es?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c3-sui-introduces",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy Sui. Él es Ren."
+      },
+      "grammarIds": [
+        "identity",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c3-fumi-name",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo soy Fumi."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c3-fumi-dislikes-light",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "嫌い",
+          "reading": "きらい",
+          "lemmaId": "kirai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "好き",
+          "reading": "すき",
+          "lemmaId": "suki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La luz eléctrica no me gusta. Me gustan los faroles."
+      },
+      "grammarIds": [
+        "like-dislike"
+      ]
+    },
+    {
+      "id": "c3-ren-how-here",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y qué tal este lugar?"
+      },
+      "grammarIds": [
+        "dou-question"
+      ]
+    },
+    {
+      "id": "c3-fumi-dont-know",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No lo sé. No sé sus nombres."
+      },
+      "grammarIds": [
+        "like-dislike"
+      ]
+    },
+    {
+      "id": "c3-sui-trust",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi es de fiar."
+      },
+      "grammarIds": [
+        "adjectives",
+        "identity"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c3-trust-fumi",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kirai",
+      "prompt": {
+        "es": "¿Por qué el equipo decide confiar en Fumi?"
+      },
+      "options": [
+        {
+          "es": "Le gusta la luz eléctrica, como a la gente de la plaza."
+        },
+        {
+          "es": "Le disgusta la luz eléctrica y le gustan los faroles."
+        },
+        {
+          "es": "Sabe los nombres de todos."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "電気は嫌いだ y 灯が好きだ. El farol solo prende donde la ciudad olvida y la luz eléctrica lo apaga, así que Fumi está del lado del farol."
+      },
+      "lineId": "c3-fumi-dislikes-light"
+    },
+    {
+      "id": "c3-fumi-names",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "wakaru",
+      "prompt": {
+        "es": "¿Qué no sabe Fumi de la gente de la plaza?"
+      },
+      "options": [
+        {
+          "es": "Sus nombres."
+        },
+        {
+          "es": "Dónde viven."
+        },
+        {
+          "es": "Qué comen."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名前が分からない: Fumi ya no recuerda cómo se llaman. Es la primera pista de que alguien les quitó el nombre."
+      },
+      "lineId": "c3-fumi-dont-know"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/fumi.webp",
+          "alt": {
+            "es": "Fumi, una mujer mayor con delantal, se asoma tras una persiana con una lámpara de aceite y mira con desconfianza."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La mujer levanta la lámpara hasta la cara de Ren y luego hasta la de Sui."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "fumi",
+            "suki",
+            "kirai",
+            "wakaru",
+            "dou"
+          ],
+          "grammarIds": [
+            "like-dislike",
+            "dou-question"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-who",
+            "c3-sui-introduces",
+            "c3-fumi-name"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren saca el farol. Fumi aparta la mirada del poste de luz que parpadea en la esquina y se acerca al papel rojo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-fumi-dislikes-light"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-trust-fumi"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-ren-how-here",
+            "c3-fumi-dont-know"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c3-fumi-names"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi sube la persiana del todo y les deja pasar."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c3-sui-trust"
+          ]
+        }
+      ]
+    }
+  ]
+}

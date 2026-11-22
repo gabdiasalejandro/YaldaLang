@@ -97,3 +97,17 @@ tonos de sombra plana y lámparas ámbar. El arte se compone sin rótulos, marco
 - `panels/arc1-lost-property.webp` · Encuadre de mesa en la taquilla con bufanda azul, llave y reverso de una foto con pictograma abstracto. Se ve la manga ocre de Ren y a Sui tras el mostrador.
 - `panels/arc2-sui-across-gates.webp` · El hombro de Ren en primer plano, Sui agarrada a la barandilla del otro lado y un empleado en sombra al fondo. Fluorescentes apagados.
 - `panels/arc2-sento-map.webp` · Cena cálida en el sentō. Sui señala una interrupción del plano, Ren acerca la foto y Hayato ofrece un cuenco.
+
+## Capítulo 3 · La plaza de las caras iguales
+
+Pendientes de generar. Mientras tanto el lector muestra un recuadro con las mismas proporciones y la
+descripción de la acción (ver `docs/imagenes-pendientes.md`).
+
+- [ ] `arcs/arc-3.webp`: portada. La plaza olvidada de noche, con la multitud de caras iguales de espaldas y dos faroles rojos encendidos al fondo.
+- [ ] `characters/fumi.webp`: Fumi, mujer mayor con delantal y pañuelo, sostiene una lámpara de aceite y mira con desconfianza tras una persiana entreabierta. Retrato del reparto y viñeta de apertura de c3-03.
+- [ ] `scenes/urami-plaza.webp`: plaza olvidada con persianas bajadas, cables cruzados, un poste de luz que parpadea y un pasaje bajo un puente al fondo. Sin personajes.
+- [ ] `monsters/crowd-disguise.webp`: grupo de vecinos inmóviles en la plaza, todos con exactamente la misma cara inexpresiva.
+- [ ] `monsters/crowd-revealed.webp`: dos figuras alargadas sin rostro que se separan de la multitud, con contornos rojos bajo la luz de los faroles.
+- [ ] `panels/ch03-sealed-exit.webp`: Sui apoya la oreja en un muro de azulejos detrás de los torniquetes. Ren, a su lado, sostiene el plano con un hueco en blanco.
+- [ ] `panels/ch03-two-lanterns.webp`: Ren y Kai alzan dos faroles rojos. Los hilos de luz solo envuelven a una de las dos figuras sin rostro.
+- [ ] `panels/ch03-fumi-map.webp`: Fumi da un croquis doblado a Sui. En un portal oscuro al fondo asoma el borde de un abrigo marrón.

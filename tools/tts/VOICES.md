@@ -13,11 +13,15 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `sui` | Sui | Tsukuyomi-chan | 1.25 | 1.0 |
 | `kai` | Kai (rival brusco) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.6 | 0.85 | 0.70 |
 | `hayato` | Hayato (mentor tranquilo) | Tsukuyomi-chan con el tono más bajo y `noise_scale` 0.3 | 0.84 | 0.60 |
+| `fumi` | Fumi (vecina mayor, pausada) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.5 | 1.12 | 0.88 |
 | `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
 para Ren por su calidad) y Tsukuyomi-chan. El modelo multilingüe `base` clona
 voces a partir de un audio de referencia y no trae voces listas.
+
+Fumi también usa Tsukuyomi-chan (ya instalado; no se descargó ningún modelo nuevo). Su tono queda
+entre el de Sui y el de Ren, con un ritmo pausado (1.27), y sus licencias son las de Tsukuyomi-chan.
 
 Kai y Hayato también usan Tsukuyomi-chan. CSS10 se probó para ellos, pero no
 hace una pausa fiable antes de la oración de relleno (ver abajo) y la generación

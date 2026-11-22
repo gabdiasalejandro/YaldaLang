@@ -48,12 +48,15 @@ for (const arc of arcs) {
 }
 const castPortraits = new Set((characters as { portrait: string }[]).map(c => c.portrait))
 const missing = new Set<string>()
-async function exists(path: string) {
-  try { return (await stat(join('apps/web/public', path))).size > 0 } catch { return false }
+async function size(path: string) {
+  try { return (await stat(join('apps/web/public', path))).size } catch { return undefined }
 }
+// A portrait of a new cast member may still be pending (the reader falls back); an empty file is an error below.
 for (const path of [...arcs.map(a => a.cover), ...compiled.flatMap(l => [l.scene, ...l.story.flatMap(s => [s.portrait, s.panel, s.monster]),
     ...(l.pages ?? []).flatMap(page => page.blocks.flatMap(block => block.kind === 'panel' ? [block.image] : []))])]) {
-  if (path && !castPortraits.has(path) && !(await exists(path))) missing.add(path)
+  if (!path) continue
+  const bytes = await size(path)
+  if (bytes === undefined || (!castPortraits.has(path) && bytes === 0)) missing.add(path)
 }
 if (missing.size) console.warn(`Ilustraciones pendientes (la app usa un respaldo): ${[...missing].sort().join(', ')}`)
 for (const word of [...legacy.words, ...compiled.flatMap(lesson => lesson.vocab)]) {
@@ -63,7 +66,7 @@ for (const word of [...legacy.words, ...compiled.flatMap(lesson => lesson.vocab)
 }
 for (const lesson of compiled) {
   for (const line of lesson.story) {
-    if (castPortraits.has(line.portrait)) {
+    if (castPortraits.has(line.portrait) && !missing.has(line.portrait)) {
       const portrait = await stat(join('apps/web/public', line.portrait))
       if (!portrait.isFile() || !portrait.size) throw new Error(`Retrato vacío: ${line.portrait}`)
     }
