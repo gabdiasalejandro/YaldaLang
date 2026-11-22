@@ -26,3 +26,20 @@ Los tres próximos capítulos troncales siguen la plaza de las caras iguales, el
 - Las escenas troncales conservan su clímax y su práctica de cierre. Los encargos cortos permiten aumentar el vocabulario sin alargar el mismo episodio ni repetir el mismo ejercicio.
 - Al cerrar cada bloque se mide el **contenido realmente compilado** con `benchmark.py`. El inventario ordenado se puede regenerar con `roadmap.py`. Los lemas programados son un presupuesto y el resultado del compilador es el que cuenta como avance.
 - Se conserva la meta de comprensión de **seis de diez hechos** del episodio con subtítulos japoneses al cerrar N5. Esa meta se evalúa con alumnos. Los capítulos 3–5 de N5 siguen siendo el primer corte gramatical y el programa posterior amplía el vocabulario para el 60 % léxico. [Protocolo de prueba](../tools/corpus/README.md#prueba-con-personas)
+
+## Resultados por bloque
+
+Cada fila se completa al cerrar el bloque con `tools/corpus/benchmark.py` sobre el contenido compilado (MHA E2 y JJK E2, cifras acumuladas). Las filas «Contenido» son el porcentaje de apariciones de palabras de contenido.
+
+| Bloque | Capítulos | Lemas compilados | Lemas del CSV (`tools/corpus/roadmap-60.csv`) | MHA E2 contenido % | JJK E2 contenido % | Fecha | Notas |
+|---|---|---|---|---|---|---|---|
+| 0 (piloto) | 1-2 | 57 | n/a (piloto previo al CSV) | 9,2 | 9,2 | 2026-11-22 | Línea base: arc-2 del benchmark; total 35,3 % MHA y 34,6 % JJK. |
+| 1 | 3-10 | | prioridad 1-64 | | | | |
+| 2 | 11-18 | | prioridad 65-128 | | | | |
+| 3 | 19-26 | | prioridad 129-192 | | | | |
+| 4 | 27-34 | | prioridad 193-256 | | | | |
+| 5 | 35-42 | | prioridad 257-314 | | | | |
+
+Regla: si se cambia un lema por razones del guion, se vuelve a ejecutar `roadmap.py` y `benchmark.py` y se ajustan los bloques siguientes.
+
+La comprensión de la trama es una evaluación separada de esta cobertura léxica: se mide con personas según la prueba descrita en `tools/corpus/README.md`, no con estas cifras.

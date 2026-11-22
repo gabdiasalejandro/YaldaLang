@@ -1417,6 +1417,30 @@ dialog p {
   aspect-ratio: 2 / 1;
   object-fit: cover;
 }
+.comic-art.beat {
+  aspect-ratio: 4 / 5;
+}
+.comic-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  height: auto;
+  border-style: dashed;
+  border-color: var(--amber);
+  color: var(--paper);
+  overflow: hidden;
+}
+.comic-placeholder-tag {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.comic-placeholder figcaption {
+  margin: 0;
+}
 .comic-bubble {
   justify-self: start;
   width: fit-content;

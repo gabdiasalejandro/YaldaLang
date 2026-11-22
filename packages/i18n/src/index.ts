@@ -69,6 +69,7 @@ export const es = {
   audioStop: "Detener audio",
   listenWord: "Escuchar palabra",
   keyPanel: "Viñeta clave de la escena",
+  imagePending: "Ilustración pendiente",
   listenScene: "Escuchar escena",
   pauseScene: "Pausar escena",
   resumeScene: "Reanudar escena",

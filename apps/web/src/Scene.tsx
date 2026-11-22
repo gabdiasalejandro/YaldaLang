@@ -45,7 +45,14 @@ function ComicImage({
   alt?: string;
 }) {
   const [failed, setFailed] = useState(false);
-  if (failed) return fallback;
+  if (failed && (fallback || !alt)) return fallback;
+  if (failed)
+    return (
+      <figure className={"comic-art comic-placeholder " + (keyArt ? "beat" : "setting")} role="img" aria-label={alt}>
+        <span className="comic-placeholder-tag">{m.imagePending}</span>
+        <figcaption>{alt}</figcaption>
+      </figure>
+    );
   return (
     <img
       className={"comic-art " + (keyArt ? "beat" : "setting")}
@@ -188,7 +195,6 @@ export function StoryScene({
             src={block.image}
             keyArt={block.fit !== "wide"}
             alt={block.alt.es}
-            fallback={<p className="comic-caption">{block.alt.es}</p>}
           />
         );
       case "caption":
