@@ -1,0 +1,11 @@
+{
+  "name": "@yalda/lang-ja",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "react": "^19.0.0",
+    "@yalda/shared": "workspace:*",
+    "@yalda/i18n": "workspace:*"
+  },
+  "exports": "./src/index.ts"
+}
