@@ -22,6 +22,8 @@ VOICE_PROFILES = {
     "hayato": {"model": "tsukuyomi", "length_scale": 0.84, "pitch_ratio": 0.60, "noise_scale": 0.3},
     # Fumi: older neighbour, a little lower than Sui, slow and steady.
     "fumi": {"model": "tsukuyomi", "length_scale": 1.12, "pitch_ratio": 0.88, "noise_scale": 0.5},
+    # Yū: a boy of about nine, higher than Sui and lively (more variation).
+    "yuu": {"model": "tsukuyomi", "length_scale": 1.4, "pitch_ratio": 1.12, "noise_scale": 0.7},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 
@@ -133,9 +135,14 @@ class JapanesePiper:
 
     def synthesize_trimmed(self, text, parameters, source):
         # Synthesis is random (noise_scale). Retry before strengthening the sentence break.
-        for separator in FILLER_SEPARATORS:
+        # Some short words (まえ。) always run into the filler after a period; an exclamation
+        # mark ends them with a clean pause, so it is the last resort for a final period.
+        texts = [text + separator for separator in FILLER_SEPARATORS]
+        if text.endswith("。"):
+            texts.append(text[:-1] + "！")
+        for candidate in texts:
             for _ in range(SYNTHESIS_ATTEMPTS):
-                samples, model_rate = self.synthesize(text + separator, parameters, source)
+                samples, model_rate = self.synthesize(candidate, parameters, source)
                 if not any(samples):
                     raise ValueError("Piper produjo audio vacío")
                 cut = cut_before_filler(samples, model_rate)

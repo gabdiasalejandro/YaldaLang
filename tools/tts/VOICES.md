@@ -14,11 +14,15 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `kai` | Kai (rival brusco) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.6 | 0.85 | 0.70 |
 | `hayato` | Hayato (mentor tranquilo) | Tsukuyomi-chan con el tono más bajo y `noise_scale` 0.3 | 0.84 | 0.60 |
 | `fumi` | Fumi (vecina mayor, pausada) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.5 | 1.12 | 0.88 |
+| `yuu` | Yū (niño de unos 9 años, vivo) | Tsukuyomi-chan con el tono subido y `noise_scale` 0.7 | 1.4 | 1.12 |
 | `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
 para Ren por su calidad) y Tsukuyomi-chan. El modelo multilingüe `base` clona
 voces a partir de un audio de referencia y no trae voces listas.
+
+Yū también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo). Es la voz más aguda del reparto, con
+un ritmo efectivo de 1.25 y más variación. Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
 
 Fumi también usa Tsukuyomi-chan (ya instalado; no se descargó ningún modelo nuevo). Su tono queda
 entre el de Sui y el de Ren, con un ritmo pausado (1.27), y sus licencias son las de Tsukuyomi-chan.
@@ -86,7 +90,9 @@ sintetiza una oración de relleno (`ね。`) después del texto, corta el clip e
 la pausa anterior al relleno, aplica un fundido de 15 ms y añade silencio al
 final. Como la síntesis es aleatoria, lo intenta hasta cuatro veces. Si el modelo
 une la frase al relleno, intenta de nuevo con una pausa explícita. La generación
-falla con el ID del clip si no encuentra un corte limpio.
+falla con el ID del clip si no encuentra un corte limpio. Algunas palabras cortas (まえ) se funden
+siempre con el relleno tras un punto; como último recurso, el punto final se cambia por «！», que deja
+una pausa limpia. El nombre del archivo no cambia, porque el hash usa el texto original.
 
 | Archivo del modelo | SHA-256 de la versión comprobada |
 | --- | --- |

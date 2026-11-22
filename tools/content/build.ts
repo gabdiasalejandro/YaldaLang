@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { z } from 'zod'
 import { kanjiSchema, wordSource } from '../../packages/shared/src/content'
 import { compile, compileArcs, compileLegacyDeck } from './compile'
+import { imageStatus } from './images'
 
 async function readDirectory(directory: string) {
   const root = join('content/ja', directory)
@@ -51,12 +52,13 @@ const missing = new Set<string>()
 async function size(path: string) {
   try { return (await stat(join('apps/web/public', path))).size } catch { return undefined }
 }
-// A portrait of a new cast member may still be pending (the reader falls back); an empty file is an error below.
+// A missing illustration is pending (the reader falls back); an empty cast portrait is an error (see images.ts).
 for (const path of [...arcs.map(a => a.cover), ...compiled.flatMap(l => [l.scene, ...l.story.flatMap(s => [s.portrait, s.panel, s.monster]),
     ...(l.pages ?? []).flatMap(page => page.blocks.flatMap(block => block.kind === 'panel' ? [block.image] : []))])]) {
   if (!path) continue
-  const bytes = await size(path)
-  if (bytes === undefined || (!castPortraits.has(path) && bytes === 0)) missing.add(path)
+  const status = imageStatus(await size(path), castPortraits.has(path))
+  if (status === 'empty-portrait') throw new Error(`Retrato vacío: ${path}`)
+  if (status === 'pending') missing.add(path)
 }
 if (missing.size) console.warn(`Ilustraciones pendientes (la app usa un respaldo): ${[...missing].sort().join(', ')}`)
 for (const word of [...legacy.words, ...compiled.flatMap(lesson => lesson.vocab)]) {
@@ -66,10 +68,6 @@ for (const word of [...legacy.words, ...compiled.flatMap(lesson => lesson.vocab)
 }
 for (const lesson of compiled) {
   for (const line of lesson.story) {
-    if (castPortraits.has(line.portrait) && !missing.has(line.portrait)) {
-      const portrait = await stat(join('apps/web/public', line.portrait))
-      if (!portrait.isFile() || !portrait.size) throw new Error(`Retrato vacío: ${line.portrait}`)
-    }
     const file = await stat(join('generated', line.audio))
     if (!file.isFile() || !file.size) throw new Error(`Audio vacío: ${line.id}`)
   }

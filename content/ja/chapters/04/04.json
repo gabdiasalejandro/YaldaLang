@@ -1,0 +1,368 @@
+{
+  "id": "ja-c4-04",
+  "title": {
+    "es": "Ahora no"
+  },
+  "goal": {
+    "es": "Reconstruye quién vio al hombre y decide qué hacer ahora."
+  },
+  "intro": {
+    "es": "Kai sube a lo alto del barrio para buscar al hombre amable."
+  },
+  "vocab": [
+    "ima",
+    "hontou",
+    "oi",
+    "sonna"
+  ],
+  "cards": [
+    "ima",
+    "hontou"
+  ],
+  "grammar": [
+    "rough-speech"
+  ],
+  "story": [
+    {
+      "id": "c4-kai-someone-there",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "おい",
+          "reading": "おい",
+          "lemmaId": "oi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Eh! ¡Allí hay alguien!"
+      },
+      "grammarIds": [
+        "existence",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c4-ren-really",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿De verdad?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c4-kai-going-now",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "De verdad. ¡Voy ahora mismo!"
+      },
+      "grammarIds": [
+        "identity",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c4-sui-not-now",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行かない",
+          "reading": "いかない",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Como Fumi no está, ahora no vamos."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c4-kai-no-way",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "そんな",
+          "reading": "そんな",
+          "lemmaId": "sonna"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No puede ser!"
+      },
+      "grammarIds": [
+        "rough-speech"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c4-who-first",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ima",
+      "prompt": {
+        "es": "Reconstruye: ¿quién vio primero al hombre amable?"
+      },
+      "options": [
+        {
+          "es": "Yū, delante de la casa de Fumi."
+        },
+        {
+          "es": "Kai, desde el depósito de agua."
+        },
+        {
+          "es": "Ren, en la estación."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Yū lo vio antes del ataque delante de la casa (家の前). Kai solo lo ve ahora (今), cuando ya se va."
+      }
+    },
+    {
+      "id": "c4-why-not-now",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ima",
+      "prompt": {
+        "es": "Decide: ¿por qué Sui no deja que Kai lo siga ahora?"
+      },
+      "options": [
+        {
+          "es": "Porque Fumi ha desaparecido."
+        },
+        {
+          "es": "Porque el hombre es un nanashi."
+        },
+        {
+          "es": "Porque Kai no tiene farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "フミがいないから、今は行かない: primero hay que encontrar a Fumi."
+      },
+      "lineId": "c4-sui-not-now"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-kai-watching.webp",
+          "alt": {
+            "es": "Kai en lo alto de un depósito de agua, a contraluz de la luna, mirando hacia la plaza."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai sube al depósito de agua. Abajo, un hombre de abrigo marrón sale del barrio por el pasaje del puente."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ima",
+            "hontou",
+            "oi",
+            "sonna"
+          ],
+          "grammarIds": [
+            "rough-speech"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-kai-someone-there",
+            "c4-ren-really",
+            "c4-kai-going-now"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-who-first"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui agarra a Kai de la manga antes de que salte."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-not-now"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-why-not-now"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-kai-no-way"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El abrigo marrón desaparece bajo el puente. Kai baja del depósito sin decir nada más."
+          }
+        }
+      ]
+    }
+  ]
+}

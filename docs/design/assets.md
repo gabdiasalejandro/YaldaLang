@@ -111,3 +111,13 @@ descripción de la acción (ver `docs/imagenes-pendientes.md`).
 - [ ] `panels/ch03-sealed-exit.webp`: Sui apoya la oreja en un muro de azulejos detrás de los torniquetes. Ren, a su lado, sostiene el plano con un hueco en blanco.
 - [ ] `panels/ch03-two-lanterns.webp`: Ren y Kai alzan dos faroles rojos. Los hilos de luz solo envuelven a una de las dos figuras sin rostro.
 - [ ] `panels/ch03-fumi-map.webp`: Fumi da un croquis doblado a Sui. En un portal oscuro al fondo asoma el borde de un abrigo marrón.
+
+## Capítulo 4 · Testigos de la plaza
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/urami-plaza.webp`,
+`characters/sui-determined.webp`, `panels/arc1-kai-watching.webp`, `panels/ch03-fumi-map.webp`,
+`characters/kai-angry.webp` y `scenes/base-sento.webp`.
+
+- [ ] `arcs/arc-4.webp`: portada. Yū, con gorra, señala con su linterna de juguete una puerta entreabierta en la plaza olvidada. Ren, Sui y Kai lo siguen con el farol.
+- [ ] `characters/yuu.webp`: Yū, niño de unos 9 años con gorra y una linterna de juguete, que señala algo fuera de cuadro. Retrato del reparto y viñeta de apertura de c4-02.
+- [ ] `panels/ch04-empty-house.webp`: mesa vacía en una casa a oscuras, con la marca de un papel arrancado y una nota doblada al lado.

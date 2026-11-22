@@ -1,0 +1,395 @@
+{
+  "id": "ja-c4-02",
+  "title": {
+    "es": "Delante de la casa"
+  },
+  "goal": {
+    "es": "Sitúa a alguien delante o dentro de un lugar."
+  },
+  "intro": {
+    "es": "Un niño del barrio dice que vio al hombre amable. Lo lleva hasta la casa de Fumi."
+  },
+  "vocab": [
+    "yuu",
+    "ie",
+    "mae",
+    "naka"
+  ],
+  "cards": [
+    "ie",
+    "mae",
+    "naka"
+  ],
+  "grammar": [
+    "position"
+  ],
+  "story": [
+    {
+      "id": "c4-yuu-name",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Soy Yū!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c4-sui-where",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yū, ¿dónde?"
+      },
+      "grammarIds": [
+        "location",
+        "question"
+      ]
+    },
+    {
+      "id": "c4-yuu-in-front",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aquí! ¡Delante de la casa de Fumi!"
+      },
+      "grammarIds": [
+        "location",
+        "position"
+      ]
+    },
+    {
+      "id": "c4-ren-who-inside",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién hay dentro?"
+      },
+      "grammarIds": [
+        "position",
+        "existence",
+        "question"
+      ]
+    },
+    {
+      "id": "c4-yuu-dont-know",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No lo sé."
+      },
+      "grammarIds": [
+        "like-dislike"
+      ]
+    },
+    {
+      "id": "c4-kai-go-in",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Entro."
+      },
+      "grammarIds": [
+        "destination-ni"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c4-front-or-inside",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "mae",
+      "prompt": {
+        "es": "Completa lo que dice Yū. Se pone justo donde estaba el hombre, ante la puerta."
+      },
+      "options": [
+        {
+          "es": "中"
+        },
+        {
+          "es": "前"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "家の前: «delante de la casa». Yū está fuera, ante la puerta; 中 sería «dentro»."
+      },
+      "lineId": "c4-yuu-in-front"
+    },
+    {
+      "id": "c4-where-man",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mae",
+      "prompt": {
+        "es": "Decide: ¿dónde vio Yū al hombre amable?"
+      },
+      "options": [
+        {
+          "es": "Dentro de la casa de Fumi."
+        },
+        {
+          "es": "Delante de la casa de Fumi."
+        },
+        {
+          "es": "En la estación."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "フミの家の前: el hombre esperaba fuera, delante de la puerta. Nadie lo vio entrar."
+      },
+      "lineId": "c4-yuu-in-front"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/yuu.webp",
+          "alt": {
+            "es": "Yū, un niño de unos nueve años con gorra, sostiene una linterna de juguete y señala algo fuera de cuadro."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Un niño con gorra corre hacia Sui y le apunta a la cara con una linterna de juguete."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yuu",
+            "ie",
+            "mae",
+            "naka"
+          ],
+          "grammarIds": [
+            "position"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-yuu-name"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le pregunta dónde vio al hombre amable. Yū echa a correr por un callejón y se planta ante una puerta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-where",
+            "c4-yuu-in-front"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-front-or-inside"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Es la puerta de Fumi. Está entreabierta y dentro no hay luz."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-ren-who-inside",
+            "c4-yuu-dont-know"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-where-man"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-kai-go-in"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai empuja la puerta y entra el primero."
+          }
+        }
+      ]
+    }
+  ]
+}

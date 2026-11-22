@@ -1,0 +1,455 @@
+{
+  "id": "ja-e4",
+  "title": {
+    "es": "La copia"
+  },
+  "goal": {
+    "es": "Descubre qué se llevó el hombre amable."
+  },
+  "intro": {
+    "es": "De vuelta en la plaza, Yū ve el croquis que Fumi le dio a Sui."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e4-yuu-this",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あっ",
+          "reading": "あっ",
+          "lemmaId": "att"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Es esto!"
+      },
+      "grammarIds": [
+        "identity",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "e4-yuu-he-has-it",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aquel hombre también tiene uno de estos!"
+      },
+      "grammarIds": [
+        "existence",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "e4-sui-really",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¿De verdad?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "e4-yuu-true",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡De verdad!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e4-ren-know",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, ¿sabes quién es?"
+      },
+      "grammarIds": [
+        "like-dislike",
+        "question"
+      ]
+    },
+    {
+      "id": "e4-kai-yes",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ああ",
+          "reading": "ああ",
+          "lemmaId": "aa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, lo sé. Es un mal tipo."
+      },
+      "grammarIds": [
+        "like-dislike",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "e4-kai-no-name",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "おい",
+          "reading": "おい",
+          "lemmaId": "oi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Escuchen todos. Ahora no voy a decir el nombre."
+      },
+      "grammarIds": [
+        "rough-speech",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "e4-sui-no-way",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "そんな",
+          "reading": "そんな",
+          "lemmaId": "sonna"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No puede ser!"
+      },
+      "grammarIds": [
+        "rough-speech"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e4-kai-knows",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yatsu",
+      "prompt": {
+        "es": "¿Qué sabe Kai del hombre amable?"
+      },
+      "options": [
+        {
+          "es": "Lo reconoce, pero no quiere decir su nombre."
+        },
+        {
+          "es": "No tiene ni idea de quién es."
+        },
+        {
+          "es": "Cree que es un nanashi."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ああ、分かる y 今は名前を言わない: Kai sabe quién es, pero se calla el nombre. En este mundo, decir un nombre tiene consecuencias."
+      },
+      "lineId": "e4-kai-no-name"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch03-fumi-map.webp",
+          "alt": {
+            "es": "El croquis a mano de Fumi, con el paso que baja hacia el río. En un portal oscuro asoma el borde de un abrigo marrón."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui despliega el croquis de Fumi para buscar por dónde salió el hombre. Yū abre mucho los ojos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e4-yuu-this",
+            "e4-yuu-he-has-it",
+            "e4-sui-really",
+            "e4-yuu-true"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El hombre amable llevaba bajo el brazo una copia del mismo croquis: la del papel arrancado en casa de Fumi."
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-angry.webp",
+          "alt": {
+            "es": "Kai aprieta los dientes con la mirada fija en el croquis."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e4-ren-know",
+            "e4-kai-yes",
+            "e4-kai-no-name"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e4-kai-knows"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e4-sui-no-way"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai dobla el croquis y se lo devuelve a Sui. Ya sabe adónde va el hombre: al paso del río."
+          }
+        }
+      ]
+    }
+  ]
+}

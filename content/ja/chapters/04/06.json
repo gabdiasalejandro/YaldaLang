@@ -1,0 +1,499 @@
+{
+  "id": "ja-c4-cierre",
+  "title": {
+    "es": "Tres testimonios"
+  },
+  "goal": {
+    "es": "Compara tres testimonios y decide a quién creer."
+  },
+  "intro": {
+    "es": "En la base, Fumi espera junto a Hayato. Está a salvo."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c4c-sui-fumi-ok",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Fumi! ¿Estás bien?"
+      },
+      "grammarIds": [
+        "adjectives",
+        "question"
+      ]
+    },
+    {
+      "id": "c4c-fumi-ok",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ああ",
+          "reading": "ああ",
+          "lemmaId": "aa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ah, estoy bien."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c4c-hayato-what-kind",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "どんな",
+          "reading": "どんな",
+          "lemmaId": "donna"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué tipo de persona es?"
+      },
+      "grammarIds": [
+        "donna",
+        "question"
+      ]
+    },
+    {
+      "id": "c4c-fumi-testimony",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "呪い",
+          "reading": "のろい",
+          "lemmaId": "noroi"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Parece buena persona. No es una maldición. Es humano."
+      },
+      "grammarIds": [
+        "donna",
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "c4c-ren-front",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Estaba delante de la casa de Fumi. No dentro."
+      },
+      "grammarIds": [
+        "position",
+        "negation"
+      ]
+    },
+    {
+      "id": "c4c-kai-bad",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En realidad es un mal tipo."
+      },
+      "grammarIds": [
+        "adjectives",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c4c-hayato-not-now",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "行かない",
+          "reading": "いかない",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todos: ahora no vamos."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c4c-first-testimony",
+      "after": "practice",
+      "kind": "comprehension",
+      "wordId": "donna",
+      "prompt": {
+        "es": "Primer testimonio, el de Fumi. ¿Cómo describe al hombre?"
+      },
+      "options": [
+        {
+          "es": "Amable, con cara propia: un humano."
+        },
+        {
+          "es": "Una figura sin rostro."
+        },
+        {
+          "es": "Un niño con gorra."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "いい人だ。人間だ: parecía amable y era una persona de verdad, no un nanashi."
+      },
+      "lineId": "c4c-fumi-testimony"
+    },
+    {
+      "id": "c4c-second-testimony",
+      "after": "practice",
+      "kind": "cloze",
+      "wordId": "mae",
+      "prompt": {
+        "es": "Segundo testimonio, el de Yū. Completa dónde estaba el hombre."
+      },
+      "options": [
+        {
+          "es": "中"
+        },
+        {
+          "es": "前"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "フミの家の前: estaba delante de la casa, no dentro (中じゃない)."
+      },
+      "lineId": "c4c-ren-front"
+    },
+    {
+      "id": "c4c-whom-to-believe",
+      "after": "practice",
+      "kind": "comprehension",
+      "wordId": "yatsu",
+      "prompt": {
+        "es": "Tercer testimonio, el de Kai. ¿A quién hay que creer sobre cómo es el hombre?"
+      },
+      "options": [
+        {
+          "es": "A Fumi: es buena persona."
+        },
+        {
+          "es": "A Kai: parece amable, pero es un mal tipo."
+        },
+        {
+          "es": "A Yū: es un nanashi."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "Los tres testimonios encajan: parecía いい人, esperó delante de la casa y se llevó el croquis. Kai lo conoce: 悪い奴だ."
+      },
+      "lineId": "c4c-kai-bad"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "El sentō cerrado que sirve de base, con bancos de madera, un mural de montaña descolorido y faroles colgados."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la base, Fumi está sentada junto a Hayato con su lámpara. Vino a avisar en cuanto vio que faltaba el papel."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4c-sui-fumi-ok",
+            "c4c-fumi-ok"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui pone en la mesa lo que saben: el testimonio de Fumi, el de Yū y lo que vio Kai."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4c-hayato-what-kind",
+            "c4c-fumi-testimony"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4c-first-testimony"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4c-ren-front"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4c-second-testimony"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4c-kai-bad"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4c-whom-to-believe"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato mira el croquis y luego a Ren. Si el hombre se lleva nombres, el equipo todavía no está listo para seguirlo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4c-hayato-not-now"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato abre una caja de madera en la sala de calderas. Mañana empieza el entrenamiento."
+          }
+        }
+      ]
+    }
+  ]
+}

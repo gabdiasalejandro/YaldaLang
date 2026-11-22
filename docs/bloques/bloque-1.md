@@ -116,6 +116,23 @@ el hombre amable llevaba el croquis bajo el brazo. Kai lo reconoce por la descri
 (どんな人), los sitúa (前／中) y decide a quién creer. Fumi aparece a salvo en la base. Hayato decide entrenar al
 equipo antes de seguir al hombre.
 
+**Producido (2026-11-22).** 6 sesiones y 9 tarjetas, en `content/ja/chapters/04/`. Diferencias con la tabla:
+
+- Para no pasar de cuatro entradas por sesión (tres tarjetas como máximo), las palabras se reparten así: c4-01 皆, 人間,
+  ああ y どんな; c4-02 ユウ, 家, 前 y 中; c4-03 悪い, 奴, 呪い y えっ; c4-04 今, 本当, おい y そんな. 本当 pasa de c4-02 a
+  c4-04, えっ de c4-02 a c4-03 y おい y そんな de c4-03 a c4-04.
+- Entra 家 (`ie`, id heredado; adelanto P235) para situar al hombre «delante de la casa de Fumi» (家の前). どんな entra
+  como palabra de función con el punto `donna`.
+- La nota de anime es el punto `rough-speech` (おい, 奴, そんな), en c4-04. c4-03 no tiene punto gramatical nuevo.
+- Fumi está en la plaza en c4-01, vuelve a su casa y desaparece; su nota dice «呪いじゃない。人間だ。悪い奴だ».
+  Reaparece a salvo en la base en c4-cierre.
+- Reapariciones dentro del capítulo: 皆 (e4, cierre), 人間 (c4-03, cierre), ああ (e4, cierre), どんな (cierre), 家, 前 y
+  中 (cierre), 悪い y 奴 (e4, cierre), 呪い (cierre), えっ, 本当, おい, 今 y そんな (e4). どう (cap. 3) reaparece en c4-01.
+- Ningún ejemplo heredado (`mina`, `ningen`, `ie`, `naka`, `hontou`, `ima`) rompía i+1; no se reescribió ninguno.
+- Imágenes nuevas: `arcs/arc-4.webp`, `characters/yuu.webp` (viñeta de c4-02 y retrato) y `panels/ch04-empty-house.webp`.
+- Yū usa el perfil de voz `yuu` (Tsukuyomi-chan, ver `tools/tts/VOICES.md`). En `benchmark.py`, ユウ se tokeniza
+  como el préstamo ユー («you»).
+
 ## 5. Capítulo 5 · Lo que pasó ayer (`arc-5`, entrenamiento)
 
 **Historia.** Antes de entrenar, Ren tiene que contarle a Hayato con exactitud lo que pasó ayer. Después, en la
@@ -341,8 +358,8 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 26 | 分かる | 分かる | c3-03 | T (`wakaru`) |
 | 27 | 未だ | まだ | c5-01 | T (`mada`) |
 | 28 | 物 | 物 | c9-01 | T (`mono`) |
-| 29 | えっ | えっ | c4-02 | F |
-| 30 | そんな | そんな | c4-03 | F |
+| 29 | えっ | えっ | c4-03 | F |
+| 30 | そんな | そんな | c4-04 | F + `rough-speech` |
 | 31 | 一 | 一つ | c3-05 | T |
 | 32 | 助ける | 助ける | c7-03 | T (`tasukeru`) |
 | 33 | 呉れる | くれる | c7-03 | T |
@@ -356,7 +373,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 41 | 時間 | 時間 | c10-01 | T (`jikan`) |
 | 42 | んー | んー | c10-01 | F |
 | 43 | 方 | 方 | c6-01 | F + `comparison` |
-| 44 | 本当 | 本当 | c4-02 | T (`hontou`) |
+| 44 | 本当 | 本当 | c4-04 | T (`hontou`) |
 | 45 | 気 | 気 | c7-01 | T (気をつける) |
 | 46 | 体 | 体 | c8-02 | T |
 | 47 | 前 | 前 | c4-02 | T |
@@ -375,7 +392,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 60 | 悪い | 悪い | c4-03 | T |
 | 61 | 殺す | 殺す | c8-02 | T |
 | 62 | 頑張る | 頑張る | c5-03 | T |
-| 63 | おい | おい | c4-03 | F |
+| 63 | おい | おい | c4-04 | F + `rough-speech` |
 | 64 | 凄い | すごい | c5-02 | T |
 
 ## 13. Sustituciones y adelantos (para recalcular, S4)
@@ -387,7 +404,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-02 |
 
 Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P115 中
-(c4-02) y P134 欲しい (c6-03). El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
+(c4-02), P134 欲しい (c6-03) y P235 家 (c4-02, añadido al producir el capítulo 4). El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
 つける, 走る, 入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルタ, センナ, ナオ) y 裏町 van

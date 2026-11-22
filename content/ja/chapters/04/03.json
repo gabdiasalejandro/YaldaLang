@@ -1,0 +1,382 @@
+{
+  "id": "ja-c4-03",
+  "title": {
+    "es": "Un tipo amable"
+  },
+  "goal": {
+    "es": "Interpreta una nota y decide si fue una maldición o una persona."
+  },
+  "intro": {
+    "es": "La casa de Fumi está abierta y vacía. Sobre la mesa queda una nota doblada."
+  },
+  "vocab": [
+    "warui",
+    "yatsu",
+    "noroi",
+    "ett"
+  ],
+  "cards": [
+    "warui",
+    "yatsu",
+    "noroi"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c4-sui-no-fumi",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi no está."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    },
+    {
+      "id": "c4-sui-note-human",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "呪い",
+          "reading": "のろい",
+          "lemmaId": "noroi"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "«No es una maldición. Es una persona»."
+      },
+      "grammarIds": [
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "c4-sui-note-bad",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "«No es buena persona. Es un mal tipo»."
+      },
+      "grammarIds": [
+        "negation",
+        "adjectives",
+        "identity"
+      ]
+    },
+    {
+      "id": "c4-yuu-surprised",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¿No era buena persona?"
+      },
+      "grammarIds": [
+        "negation",
+        "question"
+      ]
+    },
+    {
+      "id": "c4-ren-lantern-off",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "呪い",
+          "reading": "のろい",
+          "lemmaId": "noroi"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Como no es una maldición, el farol no se enciende."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "negation",
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c4-read-note",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yatsu",
+      "prompt": {
+        "es": "Interpreta la nota de Fumi. ¿Quién arrancó el papel de la mesa?"
+      },
+      "options": [
+        {
+          "es": "Una maldición, un 呪い."
+        },
+        {
+          "es": "Una persona: un mal tipo que parecía amable."
+        },
+        {
+          "es": "Los vecinos de la plaza."
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "呪いじゃない。人間だ。悪い奴だ: para Fumi no fue nada sobrenatural, sino un hombre que fingía ser amable."
+      },
+      "lineId": "c4-sui-note-bad"
+    },
+    {
+      "id": "c4-build-lantern",
+      "kind": "build",
+      "lineId": "c4-ren-lantern-off",
+      "distractors": [
+        "ga",
+        "wo"
+      ],
+      "prompt": {
+        "es": "Reconstruye la conclusión de Ren sobre el farol apagado."
+      },
+      "feedback": {
+        "es": "Primero el motivo con から (呪いじゃないから) y después el resultado (灯はつかない)."
+      },
+      "after": "scene"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch04-empty-house.webp",
+          "alt": {
+            "es": "Una mesa vacía en una casa a oscuras. Se ve la marca de un papel arrancado y, al lado, una nota doblada."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La casa está vacía. En la mesa hay una marca donde estaba un papel y una nota escrita con la letra de Fumi."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "warui",
+            "yatsu",
+            "noroi",
+            "ett"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-no-fumi"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui desdobla la nota y la lee en voz alta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-note-human",
+            "c4-sui-note-bad"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-read-note"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-yuu-surprised"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza el farol en la habitación. Sigue apagado: por aquí no ha pasado ningún nanashi."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-ren-lantern-off"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-build-lantern"
+        }
+      ]
+    }
+  ]
+}

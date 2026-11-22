@@ -1,0 +1,710 @@
+[
+  {
+    "id": "donna",
+    "surface": "どんな",
+    "reading": "どんな",
+    "meaning": {
+      "es": "qué tipo de, cómo es"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "どんな",
+            "reading": "どんな",
+            "lemmaId": "donna"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tipo de persona?"
+        },
+        "grammarIds": [
+          "donna",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "どんな",
+            "reading": "どんな",
+            "lemmaId": "donna"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "好き",
+            "reading": "すき",
+            "lemmaId": "suki"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué faroles te gustan?"
+        },
+        "grammarIds": [
+          "donna",
+          "like-dislike",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aa",
+    "surface": "ああ",
+    "reading": "ああ",
+    "meaning": {
+      "es": "ah; sí (al asentir o recordar)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ああ",
+            "reading": "ああ",
+            "lemmaId": "aa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "そう",
+            "reading": "そう",
+            "lemmaId": "sou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ah, sí, así es."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yuu",
+    "surface": "ユウ",
+    "reading": "ユウ",
+    "meaning": {
+      "es": "Yū"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ユウ",
+            "reading": "ユウ",
+            "lemmaId": "yuu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Yū."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mae",
+    "surface": "前",
+    "reading": "まえ",
+    "meaning": {
+      "es": "delante, parte de delante"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay alguien delante de la estación."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Delante de la casa hay un farol."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ett",
+    "surface": "えっ",
+    "reading": "えっ",
+    "meaning": {
+      "es": "¿eh? (sorpresa o incredulidad)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "えっ",
+            "reading": "えっ",
+            "lemmaId": "ett"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Eh? ¿Quién?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "えっ",
+            "reading": "えっ",
+            "lemmaId": "ett"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Eh? ¿Un monstruo?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "warui",
+    "surface": "悪い",
+    "reading": "わるい",
+    "meaning": {
+      "es": "malo"
+    },
+    "forms": [
+      {
+        "surface": "悪くない",
+        "reading": "わるくない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "悪い",
+            "reading": "わるい",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una mala persona."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "悪くない",
+            "reading": "わるくない",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este farol no está mal."
+        },
+        "grammarIds": [
+          "adjectives",
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yatsu",
+    "surface": "奴",
+    "reading": "やつ",
+    "meaning": {
+      "es": "tipo, ese (informal, a menudo despectivo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "悪い",
+            "reading": "わるい",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un mal tipo."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es buen tipo."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "noroi",
+    "surface": "呪い",
+    "reading": "のろい",
+    "meaning": {
+      "es": "maldición"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "呪い",
+            "reading": "のろい",
+            "lemmaId": "noroi"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es una maldición."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "呪い",
+            "reading": "のろい",
+            "lemmaId": "noroi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es una maldición."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oi",
+    "surface": "おい",
+    "reading": "おい",
+    "meaning": {
+      "es": "¡eh!, ¡oye! (llamada brusca)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "おい",
+            "reading": "おい",
+            "lemmaId": "oi"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Eh, Ren! ¡Ahora!"
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sonna",
+    "surface": "そんな",
+    "reading": "そんな",
+    "meaning": {
+      "es": "así, semejante; ¡no puede ser!"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "そんな",
+            "reading": "そんな",
+            "lemmaId": "sonna"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "嫌い",
+            "reading": "きらい",
+            "lemmaId": "kirai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No me gustan los tipos así."
+        },
+        "grammarIds": [
+          "rough-speech",
+          "like-dislike"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "そんな",
+            "reading": "そんな",
+            "lemmaId": "sonna"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es esa clase de persona."
+        },
+        "grammarIds": [
+          "rough-speech",
+          "negation"
+        ]
+      }
+    ]
+  }
+]

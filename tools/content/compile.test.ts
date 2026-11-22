@@ -241,7 +241,7 @@ describe('sesiones de manga', () => {
   it('compila los capítulos publicados con su clímax y sus actividades de cierre', () => {
     const lessons = compile(chapters(), audio)
     const arcs = compileArcs(data('.', 'arcs.json'), lessons)
-    expect(arcs.slice(0, 3).map(arc => arc.lessons.length)).toEqual([5, 6, 7])
+    expect(arcs.slice(0, 4).map(arc => arc.lessons.length)).toEqual([5, 6, 7, 6])
     expect(arcs.flatMap(arc => arc.lessons)).toHaveLength(lessons.length)
     for (const arc of arcs) {
       expect(lessons.find(lesson => lesson.id === arc.lessons.at(-2))?.kind).toBe('episode')

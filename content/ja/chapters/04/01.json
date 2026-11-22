@@ -1,0 +1,476 @@
+{
+  "id": "ja-c4-01",
+  "title": {
+    "es": "Los que volvieron"
+  },
+  "goal": {
+    "es": "Pregunta cómo es alguien y distingue a un humano de un nanashi."
+  },
+  "intro": {
+    "es": "A la noche siguiente, el equipo vuelve a la plaza. Los vecinos han recuperado sus caras."
+  },
+  "vocab": [
+    "mina",
+    "ningen",
+    "aa",
+    "donna"
+  ],
+  "cards": [
+    "mina",
+    "ningen"
+  ],
+  "grammar": [
+    "donna"
+  ],
+  "story": [
+    {
+      "id": "c4-sui-how-fumi",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi, ¿qué tal estás?"
+      },
+      "grammarIds": [
+        "dou-question"
+      ]
+    },
+    {
+      "id": "c4-fumi-all-ok",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ああ",
+          "reading": "ああ",
+          "lemmaId": "aa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ah, bien. Todos están bien también."
+      },
+      "grammarIds": [
+        "adjectives",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c4-sui-what-kind",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "どんな",
+          "reading": "どんな",
+          "lemmaId": "donna"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué tipo de persona?"
+      },
+      "grammarIds": [
+        "donna",
+        "question"
+      ]
+    },
+    {
+      "id": "c4-fumi-good-person",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Una buena persona."
+      },
+      "grammarIds": [
+        "donna",
+        "identity"
+      ]
+    },
+    {
+      "id": "c4-ren-not-monster",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Humano? ¿No era un monstruo?"
+      },
+      "grammarIds": [
+        "negation",
+        "question"
+      ]
+    },
+    {
+      "id": "c4-fumi-human",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "個性",
+          "reading": "こせい",
+          "lemmaId": "kosei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Humano. Tenía rasgos propios."
+      },
+      "grammarIds": [
+        "identity",
+        "existence"
+      ]
+    },
+    {
+      "id": "c4-kai-all-like",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "好き",
+          "reading": "すき",
+          "lemmaId": "suki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "A todos les gusta la gente amable."
+      },
+      "grammarIds": [
+        "like-dislike",
+        "adjectives"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c4-ask-kind",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "donna",
+      "prompt": {
+        "es": "Completa la pregunta de Sui. Quiere que Fumi describa al desconocido."
+      },
+      "options": [
+        {
+          "es": "どう"
+        },
+        {
+          "es": "どんな"
+        },
+        {
+          "es": "どこ"
+        }
+      ],
+      "answer": 1,
+      "feedback": {
+        "es": "どんな va delante de 人 y pide una descripción: «¿qué tipo de persona?». どこ preguntaría dónde."
+      },
+      "lineId": "c4-sui-what-kind"
+    },
+    {
+      "id": "c4-human-clue",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ningen",
+      "prompt": {
+        "es": "Pista: ¿por qué Fumi está segura de que el desconocido era un 人間 y no un nanashi?"
+      },
+      "options": [
+        {
+          "es": "Tenía rasgos propios en la cara."
+        },
+        {
+          "es": "Llevaba un farol encendido."
+        },
+        {
+          "es": "Dijo su nombre en voz alta."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "個性がある: tenía una cara propia. Los nanashi no tienen rostro definido, así que era una persona."
+      },
+      "lineId": "c4-fumi-human"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/urami-plaza.webp",
+          "alt": {
+            "es": "La plaza olvidada de noche, con las persianas a medio subir y vecinos con caras distintas que salen a la calle."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la noche siguiente, Ren, Sui y Kai vuelven a la plaza. Fumi los recibe con su lámpara."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mina",
+            "ningen",
+            "aa",
+            "donna"
+          ],
+          "grammarIds": [
+            "donna"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-how-fumi",
+            "c4-fumi-all-ok"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi cuenta que, antes del ataque, un desconocido cruzó la plaza y saludó a todos los vecinos."
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/sui-determined.webp",
+          "alt": {
+            "es": "Sui escucha a Fumi con decisión, con la bufanda roja movida por el viento."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-sui-what-kind"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-ask-kind"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-fumi-good-person",
+            "c4-ren-not-monster",
+            "c4-fumi-human"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c4-human-clue"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai escucha apoyado en una persiana. No le gusta lo que oye."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c4-kai-all-like"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi recoge la lámpara y vuelve a su casa a buscar algo."
+          }
+        }
+      ]
+    }
+  ]
+}
