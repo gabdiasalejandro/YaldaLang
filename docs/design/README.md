@@ -64,3 +64,19 @@ Los nombres アオイ y レン son de relleno: los personajes siguen pendientes 
 - Sin tramas, sin sombras duras y sin rotaciones.
 - Esquinas de 12 px, botones de 52–64 px de alto y feedback en una barra inferior de color.
 - Toque mínimo de 44 px en todo.
+
+## Retratos del piloto
+
+Ren y Sui comparten el andén nocturno de la primera escena. Cada intervención lleva el retrato del personaje junto a su nombre. Los archivos WebP son locales para que la escena siga disponible sin conexión.
+
+| Personaje | Retrato | Rasgos de continuidad |
+|---|---|---|
+| Ren | [ren.webp](../../apps/web/public/characters/ren.webp) | Mechón claro, chaqueta ámbar y radio al hombro. |
+| Sui | [sui.webp](../../apps/web/public/characters/sui.webp) | Melena corta con trenza lateral, impermeable azul y bufanda roja. |
+
+Indicaciones de edición para el generador integrado de imágenes.
+
+> Rediseño original para YaldaLang tomando como referencia el tono íntimo y contemplativo de Evangelion y la animación japonesa en cel de los años noventa. Imagen de referencia = personaje a rediseñar. Un solo personaje original en un retrato cuadrado de busto en el andén nocturno de Tokio. Anatomía juvenil delicada, silueta esbelta, hombros estrechos, ojos expresivos de iris gris con un solo reflejo discreto, trazo fino en tinta añil, 2 tonos de sombra plana, paleta gris lavanda, azul apagado y luz cálida de farola. Fondo geométrico mínimo. Sencillo y legible en móvil. Evitar reproducir personajes, uniformes o iconografía de la serie. Sin letras.
+
+- Ren: recrear completamente su rostro y silueta. Amable, sensible, rostro fino, nariz pequeña, cejas suaves ligeramente levantadas, boca cerrada con sonrisa apenas perceptible. Cabello oscuro suave de mechones largos que caen hacia la frente, pequeño mechón claro. Actitud un poco tímida, barbilla baja y mirada atenta hacia la derecha. Chaqueta liviana ocre desaturada con cuello doblado blando y pequeña radio discreta. Nada de pose heroica ni sonrisa desafiante.
+- Sui: rostro ovalado delicado y expresivo, cejas finas, párpados relajados, mirada pensativa hacia la izquierda, boca pequeña entreabierta como si acabara de reconocer a alguien. Melena oscura ligera hasta la mandíbula, trenza lateral fina, bufanda rojo teja, impermeable azul de hombros suaves. Brisa leve, escena quieta.

@@ -1,0 +1,87 @@
+# Ilustraciones
+
+Lista de imágenes rasterizadas que necesita la app. La historia y los personajes están en
+`docs/world.md`. El estilo base y los retratos existentes están en `docs/design/README.md`
+(sección «Retratos del piloto»).
+
+Lo que **no** va aquí porque se hace en SVG o CSS: el farol como objeto e ícono, su resplandor,
+tramas, líneas cinéticas, onomatopeyas, nodos del camino, íconos y transiciones.
+
+## Reglas para todas las imágenes
+
+- **Estilo:** animación en cel de los años noventa, trazo fino en tinta añil, 2 tonos de sombra
+  plana, paleta nocturna (gris lavanda, azul tinta apagado, luz cálida de farola). El rojo del
+  farol de papel es el único acento saturado.
+- **Original:** no reproducir personajes, uniformes, símbolos ni escenarios de ninguna serie.
+  **Sin texto ni letras** dentro de la imagen.
+- **Formato:** WebP, calidad ≈ 82, idealmente menos de 200 KB por archivo (la app los guarda para
+  usarlos sin conexión).
+- **Ruta:** `apps/web/public/<carpeta>/<archivo>.webp`.
+- **Continuidad:** usar los retratos existentes como referencia del estilo y de los rasgos.
+
+| Tipo | Carpeta | Tamaño | Composición |
+|---|---|---|---|
+| Retrato | `characters/` | 640×640 | Busto, fondo geométrico mínimo y nocturno |
+| Nanashi | `monsters/` | 640×640 | Cuerpo entero o busto, centrado, fondo oscuro liso para recortar |
+| Fondo de escena | `scenes/` | 1080×1350 | Sin personajes. Tercio inferior tranquilo, porque ahí va el texto |
+| Viñeta clave | `panels/` | 1080×1350 | Momento cumbre a pantalla completa, encuadre dramático |
+| Portada de arco | `arcs/` | 1080×600 | Banner horizontal del camino |
+
+## Rasgos de continuidad
+
+| Personaje | Rasgos |
+|---|---|
+| Ren | Rostro fino, cabello oscuro suave con un mechón claro, chaqueta ocre desaturada, pequeña radio al hombro. Amable y tímido. |
+| Sui | Melena oscura hasta la mandíbula, trenza lateral fina, impermeable azul, bufanda rojo teja. Directa y valiente. |
+| Kai | Alto, de unos 17 años, laterales rapados y flequillo largo, chaqueta negra con cuello alto, farol rojo abollado y atado a la espalda, cicatriz pequeña en la ceja. Mirada desafiante. |
+| Hayato | Unos 40 años, traje gris gastado sin corbata, camisa abierta en el cuello, ojeras, pelo corto con canas. Mirada serena. Lleva el farol apagado colgado del cinturón. |
+| Farol de tōmori | Farol de papel rojo plegable (tipo chōchin), estructura de bambú oscuro, sin letras ni emblemas. |
+| Nanashi | Nunca tienen rostro definido en la forma real: borrones, trazos repetidos o huecos donde va la cara. Bajo la luz del farol se ven con contornos rojos. |
+
+## Arcos 1 y 2 (prioridad)
+
+Marca `[x]` al terminar cada uno.
+
+### Retratos
+- [x] `characters/ren-determined.webp`: Ren con la mandíbula apretada y la mirada al frente, iluminado por luz roja desde abajo.
+- [x] `characters/ren-shaken.webp`: Ren con los ojos abiertos, sudor y la mirada baja. Duda.
+- [x] `characters/sui-determined.webp`: Sui sonriendo de lado, con la bufanda movida por el viento.
+- [x] `characters/sui-shaken.webp`: Sui asustada, conteniendo el miedo.
+- [x] `characters/kai-neutral.webp`: Kai indiferente, con las manos en los bolsillos.
+- [x] `characters/kai-smirk.webp`: Kai con una sonrisa burlona.
+- [x] `characters/kai-angry.webp`: Kai gritando, con los dientes apretados.
+- [x] `characters/hayato-calm.webp`: Hayato con una media sonrisa cansada.
+- [x] `characters/hayato-serious.webp`: Hayato con una mirada fija que impone sin violencia.
+
+`ren.webp` y `sui.webp` ya existen y cuentan como su expresión neutral. No los reemplaces.
+
+### Nanashi
+- [x] `monsters/student-disguise.webp`: estudiante de preparatoria de espaldas en la azotea, con un uniforme genérico original. Algo se siente mal: su sombra no coincide con su cuerpo.
+- [x] `monsters/student-revealed.webp`: la misma figura bajo luz roja. El uniforme se deshace en trazos de tinta, tiene brazos demasiado largos y un hueco donde debería estar la cara.
+- [x] `monsters/gate-disguise.webp`: empleado de estación con gorra, inmóvil junto a un torniquete, con la sonrisa congelada.
+- [x] `monsters/gate-revealed.webp`: el empleado convertido en una figura alargada hecha de boletos y tarjetas, con muchas manos que perforan boletos.
+
+### Fondos de escena
+- [x] `scenes/platform.webp`: andén de metro vacío a medianoche, con una lámpara parpadeante y vías que se pierden en la oscuridad.
+- [x] `scenes/school-rooftop.webp`: azotea de escuela con reja metálica, luna velada y la ciudad al fondo.
+- [x] `scenes/school-hallway.webp`: pasillo de escuela de noche, con taquillas y luz de luna por las ventanas.
+- [x] `scenes/street-lamps.webp`: calle residencial estrecha con farolas ámbar, máquinas expendedoras y cables.
+- [x] `scenes/base-sento.webp`: interior de un sentō cerrado convertido en base, con bancos de madera, mural de montaña descolorido y faroles colgados.
+- [x] `scenes/station-gates.webp`: vestíbulo de estación con torniquetes, luces fluorescentes apagadas salvo una.
+
+### Viñetas clave
+- [x] `panels/arc1-hayato-binds.webp`: Hayato, de espaldas y con el farol apagado, extiende una mano hacia el nanashi de la azotea, que queda inmóvil bajo hilos rojos.
+- [x] `panels/arc1-kai-watching.webp`: Kai en lo alto de un depósito de agua, a contraluz de la luna, mirando hacia abajo.
+- [x] `panels/arc2-first-light.webp`: primer plano de las manos de Ren encendiendo el farol. La luz roja ilumina su cara y la oscuridad retrocede.
+- [x] `panels/arc2-gate-revealed.webp`: vestíbulo de la estación con el nanashi de boletos alzándose y Ren y Sui pequeños en primer plano.
+
+### Portadas de arco
+- [x] `arcs/arc-1.webp`: «Primera misión». Ren y Sui de espaldas en el andén y una sombra al fondo.
+- [x] `arcs/arc-2.webp`: «Patrulla nocturna». Ren, Sui y Kai caminando por una calle con farolas, con el farol rojo encendido.
+
+## Arcos 3 a 6 (después)
+
+- Retratos: `hiruta-{smile,scared}`, `nazukeoya` (silueta a contraluz, sin rostro, con un hilo rojo entre los dedos), `kai-…` adicionales según haga falta.
+- Nanashi: `crowd-*` (arco 3), `small-{a,b,c}` (arco 4), `hound-*` (arco 5), `senna-{disguise,revealed,final}` (arco 6).
+- Fondos: entrada e interior de 裏町, puente sobre el río, azotea de un rascacielos.
+- Viñetas: 2 por arco. Portadas: `arc-3` a `arc-6`.

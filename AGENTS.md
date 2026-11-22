@@ -70,12 +70,16 @@ La arquitectura tiene que soportarlo desde el día uno (ver §6 y §7).
 - Sin medidor de cobertura de anime y sin sistema de "vidas" (no se castiga equivocarse).
 
 ### 3.3 Estructura de una lección (5–8 min)
-1. **Historia:** diálogo corto de los personajes, con audio. Sirve de presentación de las palabras y la estructura nuevas.
-2. **Gramática:** explicación breve de la estructura (casual primero, formal después).
-3. **Práctica:** ejercicios rápidos.
-4. **Lectura:** mini-texto que solo usa lo visto.
+Detalle y progresión completa en `docs/curriculum.md`.
+0. **Misión:** meta «al terminar podrás…» y la situación de la escena.
+1. **Palabras:** una tarjeta por palabra nueva (4–6), con audio, seguida de un ejercicio rápido.
+2. **Historia:** el diálogo completo en una pantalla, con audio por línea, y una pregunta de escucha.
+3. **Gramática:** una pantalla con el patrón, la forma casual y la formal.
+4. **Práctica:** ejercicios mezclados (completar, armar la oración, escuchar, leer).
+5. **Lectura:** mini-texto que solo usa lo visto.
 
-Al terminar, las palabras nuevas entran al mazo de flashcards.
+Una sola idea nueva por pantalla. La corrección explica la pista y deja volver a intentarlo.
+Al terminar, las palabras con tarjeta entran al mazo; las palabras de función y los nombres propios no.
 
 ### 3.4 Tipos de ejercicio (MVP, propuesta)
 - Elegir el significado (ja → es)
@@ -137,9 +141,13 @@ El backend tiene que ser **pequeño**. No hay que invertir en él más allá de 
 El motor maneja el concepto genérico de **ayuda de lectura**: una ayuda visual sobre una palabra
 que se muestra mientras el usuario no la domina y se oculta cuando sí.
 
-- El motor decide *cuándo* mostrarla según el estado FSRS de la palabra (propuesta: se oculta
-  cuando la tarjeta supera un umbral de estabilidad configurable). El usuario puede tocar una
-  palabra para ver la ayuda temporalmente.
+- El motor decide *cuándo* mostrarla según el estado FSRS de la palabra: se oculta cuando la
+  estabilidad de su tarjeta alcanza un umbral configurable (`masteryStabilityDays`, por ahora
+  7 días). El usuario puede tocar una palabra para ver la ayuda durante 2,5 s.
+- Las palabras sin tarjeta (palabras de función, nombres propios) nunca se dominan, así que
+  conservan su ayuda. Un token cuya superficie es igual a su lectura no lleva ayuda.
+- El motor define la interfaz `ReadingAid` (`needsAid` y `render`) y el paquete de idioma la
+  implementa. En la web, todo texto tokenizado pasa por un solo componente (`ReadingText`).
 - Cada idioma define *qué* es la ayuda:
   - **ja:** furigana
   - **ru:** marca de acento tónico (за́мок / замо́к)
@@ -204,7 +212,7 @@ pagos ni planes en el MVP.
 
 ### 8.1 Corpus de referencia (NO forma parte del repo)
 - En `references/` hay diálogos de referencia en PDF: 5 episodios de My Hero Academia,
-  5 episodios de Jujutsu Kaisen y la película Jujutsu Kaisen 0.
+  4 episodios de Jujutsu Kaisen (falta el tercero de los cinco previstos) y la película Jujutsu Kaisen 0.
 - **`references/` tiene que estar en `.gitignore`.** Nunca se commitea, nunca se copia al build y
   nunca se muestra en la app.
 - Uso: un script en `tools/corpus/` extrae el texto, lo tokeniza (propuesta: SudachiPy o fugashi +
@@ -300,13 +308,22 @@ caches de Python y de build.
 
 ---
 
+### Comandos disponibles
+- Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
+- En un checkout nuevo, preparar Piper Plus como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` antes de compilar contenido.
+- `pnpm dev` inicia la web. `pnpm content` valida y genera la lección. `pnpm check` ejecuta lint, pruebas, typecheck y build.
+- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada.
+- El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
+
 ## 12. Decisiones pendientes
 
-- Personajes concretos de la historia original (el mundo ya está decidido, ver §12.1).
+- Examen diagnóstico futuro para recomendar por dónde empezar. Quedan por definir las habilidades evaluadas, la puntuación y cómo se refleja el resultado en el camino y en el mazo.
+- Clases configurables por profesores y consulta del avance de su alumnado en una fase posterior. El progreso pertenece al alumno. Quedan por definir los permisos y el alcance temporal de la consulta.
+- Ren y Sui protagonizan el piloto. Sus retratos evocan el anime de los noventa con facciones delicadas, expresiones introspectivas, trazo fino y sombras planas. Los perfiles vocales son provisionales.
 - Tipografías y componentes concretos (la dirección visual ya está decidida, ver §12.1).
 - Alcance exacto del MVP. Propuesta: el equivalente a MnN 1–10 completo de punta a punta
   (lecciones, flashcards, audio y sync) antes de producir más contenido.
-- Umbral de FSRS para ocultar las ayudas de lectura.
+- Umbral de FSRS para ocultar las ayudas de lectura (provisional: 7 días de estabilidad).
 - Voces concretas de Piper por personaje y su licencia.
 - Si el audio generado se versiona, se guarda en almacenamiento de objetos o se regenera en CI.
 - Si es comercial o no (por ahora: MVP, pero sin decisiones que lo impidan).
@@ -317,6 +334,8 @@ caches de Python y de build.
 - **Nombre:** YaldaLang.
 - **Mundo y tono:** cazadores urbanos en un Tokio moderno, con criaturas ocultas y un equipo
   pequeño que las caza. Tono algo oscuro (estilo JJK) que mezcla la vida diaria con misiones.
+  Biblia del mundo, sistema del farol e historia de N5 en `docs/world.md`; ilustraciones en
+  `docs/design/assets.md`.
 - **Dirección visual de la navegación: manga nocturno.** Base de tinta con tramas, viñetas y líneas
   cinéticas sobre un azul tinta oscuro (no negro puro). Colores de ciudad apagados (ámbar de farola,
   rojo de linterna, verde de semáforo) y neón cian/magenta muy sutil, reservado para elementos
