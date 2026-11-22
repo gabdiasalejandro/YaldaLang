@@ -20,9 +20,9 @@ La cobertura solo cuenta si el lema aparece en el `vocab` de una sesión compila
 | Id de ejercicio | `c<N>-<slug>` (`c2-light-means`) | `c3-count-lanterns` |
 | Id de palabra | romaji en minúsculas (`nakama`, `kaeru`, `hachiji`). Las palabras de función también tienen entrada (`wa`, `ga`). La puntuación usa `punct`. | Reutilizar el id heredado si existe en `content/ja/vocab/NN.json` (`suru`, `iu`, `hito`, `ningen`, `mina`, `ima`, `mou`, `mada`, `dekiru`, `yaru`, `tsukau`, `tasukeru`, `matsu`, `yameru`, `chikara`, `hontou`, `mono`, `jikan`, `wakaru`, `daijoubu`, `naka`). Las palabras nuevas van en `vocab/chapter-0N.json`. |
 | Id de gramática | inglés en kebab-case (`verb-dictionary`, `object-wo`, `place-de`) en `grammar/chapter-0N.json` | Ids propuestos en cada capítulo |
-| Kanji | `kanji/chapter-0N.json`, una ficha por símbolo nuevo de cada `surface` | Los nombres propios nuevos van en katakana (フミ, ユウ, ヒルタ, センナ, ナオ) para no necesitar fichas |
+| Kanji | `kanji/chapter-0N.json`, una ficha por símbolo nuevo de cada `surface` | Los nombres propios nuevos van en katakana (フミ, ユウ, ヒルコ, センナ, ナオ) para no necesitar fichas |
 | Arco | `arcs.json`: `arc-N`, portada `/arcs/arc-N.webp` | `arc-3` … `arc-10` |
-| Personajes | `characters/cast.json`; la expresión no neutral usa `/characters/<id>-<expresión>.webp` | Nuevos: `fumi`, `yuu`, `hiruta`, `senna`. Solo se admiten las expresiones `neutral`, `determined`, `shaken`, `smirk`, `angry`, `calm` y `serious`. |
+| Personajes | `characters/cast.json`; la expresión no neutral usa `/characters/<id>-<expresión>.webp` | Nuevos: `fumi`, `yuu`, `hiruko`, `senna`. Solo se admiten las expresiones `neutral`, `determined`, `shaken`, `smirk`, `angry`, `calm` y `serious`. |
 
 Reglas del compilador que condicionan el guion:
 
@@ -49,7 +49,7 @@ gramática o el guion y está fuera del rango 1–64 · **adelanto** = lema del 
 | Lemas que funcionan como gramática | 事 (ことができる), 方 (〜の方が), 為 (〜のため), みたい (N みたい) | F con su punto gramatical | Es más útil aprenderlos dentro de su patrón. Una tarjeta suelta de «こと» no ayuda a repasar. |
 | Interjecciones | あっ, うう, ああ, えっ, はっ, んー, うわ, くっ, はあ, おい, まあ, いや (否), はい | F con glosa y nota de uso | Son parte de la escucha coloquial. Se introducen en `vocab` (por eso cuentan) y aparecen en globos y clímax. |
 | Adverbios y demostrativos de reacción | そう, どう, そんな | F junto a su pregunta o respuesta | Se comportan como los interrogativos del piloto (何, 誰), que tampoco tienen tarjeta. |
-| Palabras de un solo episodio | 個性, 呪い, 呪術, ヒーロー | T con acepción explícita en una escena original | 個性 = «rasgo propio» (la plaza sin caras). 呪い = «maldición», como Fumi llama al robo de nombres. 呪術 = «brujería de amuletos» que vende Hiruta, opuesta al farol. ヒーロー = «héroe», como Yū llama a Ren. |
+| Palabras de un solo episodio | 個性, 呪い, 呪術, ヒーロー | T con acepción explícita en una escena original | 個性 = «rasgo propio» (la plaza sin caras). 呪い = «maldición», como Fumi llama al robo de nombres. 呪術 = «brujería de amuletos» que vende Hiruko, opuesta al farol. ヒーロー = «héroe», como Yū llama a Ren. |
 | Nombres propios del corpus | オール, マイト | Fuera del curso | Forman el nombre de un personaje de la serie. Se sustituyen (§13). |
 
 ## 3. Capítulo 3 · La plaza de las caras iguales (`arc-3`, troncal)
@@ -175,7 +175,7 @@ sabueso de Sen'na.
 ## 6. Capítulo 6 · El precio del hilo (`arc-6`, troncal)
 
 **Historia.** En su primera caza tras el entrenamiento, Ren dice un nombre equivocado y el nanashi crece (R4).
-Hiruta aparece con datos sobre Sen'na y amuletos de 呪術. Hayato enseña el lazo y, al nombrar, pierde la voz
+Hiruko aparece con datos sobre Sen'na y amuletos de 呪術. Hayato enseña el lazo y, al nombrar, pierde la voz
 (R5).
 
 **Gramática.** `comparison` A は B より／B の方が (MnN 12) · `superlative` 一番 (MnN 12) · `want-tai` 〜たい (MnN 13)
@@ -185,20 +185,47 @@ Hiruta aparece con datos sobre Sen'na y amuletos de 呪術. Hayato enseña el la
 |---|---|---|---|---|---|
 | `ja-c6-01` El error exacto | [R] `scenes/street-lamps.webp` → [N] `panels/ch06-wrong-name.webp` · Tras el nombre equivocado, el nanashi se hincha y tapa el callejón. | T 力 (P34), T 一番 (extra), F 方 (P43), F うわ (P51) | `comparison`, `superlative` | Decidir por qué ahora es más fuerte (R4) comparando antes y después. | 力: c6-03, c10-02 · 一番: c6-cierre · 方: c6-cierre · うわ: e6 |
 | `ja-c6-02` Perdón | [R] `characters/ren-shaken.webp` · Kai se levanta con el brazo herido. Ren se disculpa. | T ごめん (P66, sustituto), F うう (P10) | — | Interpretar la respuesta de Kai (¿acepta la disculpa?). | ごめん: c8-02, c9-01 · うう: e6 |
-| `ja-c6-03` La oferta de Hiruta | [N] `characters/hiruta.webp` → [N] `panels/ch06-hiruta-offer.webp` · Hiruta abre el abrigo, lleno de amuletos de papel, y enseña una ficha con la silueta de Sen'na. | T 呪術 (P17), T 使う (P54), T ほしい (adelanto P134), F ため (P57 為) | `want-tai`, `want-hoshii`, `for-tame` | Decidir si aceptan la oferta comparando lo que quiere Hiruta y lo que quiere el equipo. | 呪術: e6, c8-03 · 使う: c7-01, c10-03 · ほしい: c6-cierre, c8-03 · ため: c8-02 |
+| `ja-c6-03` La oferta de Hiruko | [N] `characters/hiruko.webp` → [N] `panels/ch06-hiruko-offer.webp` · Hiruko abre el abrigo, lleno de amuletos de papel, y enseña una ficha con la silueta de Sen'na. | T 呪術 (P17), T 使う (P54), T ほしい (adelanto P134), F ため (P57 為) | `want-tai`, `want-hoshii`, `for-tame` | Decidir si aceptan la oferta comparando lo que quiere Hiruko y lo que quiere el equipo. | 呪術: e6, c8-03 · 使う: c7-01, c10-03 · ほしい: c6-cierre, c8-03 · ため: c8-02 |
 | `ja-c6-04` El lazo | [R] `scenes/base-sento.webp` → [N] `panels/ch06-hayato-thread.webp` · Hayato ata un hilo rojo a la muñeca de un desconocido. | T 結ぶ (extra), T 声 (extra) | — | Interpretar por qué Hayato no responde (R5). | 結ぶ: e6, e8 · 声: c9-02, c10-02 |
 
 **Clímax `ja-e6` · Sin voz.** [R] `panels/arc1-hayato-binds.webp` → [R] `characters/hayato-serious.webp`. Hayato
 nombra al nanashi crecido y se queda sin voz. Ren repite el nombre exacto por él. La comprensión depende de R4 y de
 R5.
 
-**Práctica `ja-c6-cierre` · Lo que quiere cada uno.** [R] `characters/hiruta.webp`. El lector identifica quién
-quiere qué (〜たい／ほしい), compara dos ofertas (より／一番) y decide. Hiruta se ofrece a llevarlos a la guarida del
+**Práctica `ja-c6-cierre` · Lo que quiere cada uno.** [R] `characters/hiruko.webp`. El lector identifica quién
+quiere qué (〜たい／ほしい), compara dos ofertas (より／一番) y decide. Hiruko se ofrece a llevarlos a la guarida del
 sabueso. Kai no se fía.
+
+**Producido (2026-11-22).** 7 sesiones y 9 tarjetas, en `content/ja/chapters/06/`. Diferencias con la tabla:
+
+- **Nombre del personaje: Hiruta → Hiruko (ヒルコ, 蛭子).** ヒルタ se tokeniza como ヒル («hill») + た (auxiliar de
+  pasado), que suma aciertos falsos al benchmark. ヒルコ da un solo nombre propio de persona y conserva la idea de
+  la sanguijuela (蛭). Se renombró en este plan, en `docs/world.md` y en `docs/propuesta-n5-n4.md`. Las rutas
+  posteriores pasan a `characters/hiruko-smirk.webp` y `characters/hiruko-shaken.webp`.
+- **Adelanto P79 違う** (`chigau`, T) en c6-01, para que Sui diga 違う！ y Hayato formule R4 (違う名前は、化け物の
+  力になる). El bloque 2 debe saltarlo.
+- Cinco sesiones de presentación en lugar de cuatro, con cuatro entradas como máximo: c6-01 違う, 力, ハルカ y うわ;
+  c6-02 より, 方 y 一番 (`comparison`, `superlative`); c6-03 ごめん, うう y ヒルコ; c6-04 呪術, 使う y ほしい
+  (`want-hoshii`, `want-tai`); c6-05 結ぶ, 声, ため y ハルミ (`for-tame`). より entra como palabra de función.
+- El nombre robado es ハルミ y Ren dice por error ハルカ (los dos se tokenizan como nombres propios de persona). Así
+  R4 depende de una sola letra de una placa medio borrada.
+- Hiruko no muestra a Sen'na en japonés: センナ se tokeniza como la planta «sen», así que la ficha solo aparece en
+  las leyendas.
+- Reapariciones previstas para este capítulo: 昨日 (c6-02), すごい, いや, はい, 悪い y 奴 (c6-03), 皆, 呪い y そんな
+  (c6-04), なる y 強い (c6-01). Dentro del capítulo: 違う (cierre), 力, うわ, うう, 声, ため y ハルミ (e6), ハルカ
+  (c6-05, e6), 一番, 方, より, 呪術, ほしい y 結ぶ (cierre), 使う (c6-05), ヒルコ (c6-04, cierre), ごめん (e6).
+- Se reescribió el primer ejemplo de `chikara` (usaba お前): ahora es 化け物の力だ。 Formas nuevas en entradas
+  heredadas: 使いたい, 守りたい, 行きたい y じゃなかった.
+- Imágenes nuevas: `arcs/arc-6.webp`, `panels/ch06-wrong-name.webp`, `characters/hiruko.webp` (viñeta de c6-03 y de
+  la práctica, y retrato), `panels/ch06-hiruko-offer.webp` y `panels/ch06-hayato-thread.webp`. Se reutilizan
+  `scenes/street-lamps.webp`, `characters/sui-shaken.webp`, `characters/ren-shaken.webp`,
+  `panels/arc1-hayato-binds.webp` y `characters/hayato-serious.webp`.
+- Hiruko usa el perfil de voz `hiruko` (Tsukuyomi-chan, ver `tools/tts/VOICES.md`). No se instaló ningún modelo.
+- Benchmark acumulado tras `arc-6`: MHA E2 contenido 33.9 %, JJK E2 contenido 31.7 %.
 
 ## 7. Capítulo 7 · Tras el sabueso (`arc-7`, misión breve)
 
-**Historia.** Con la pista de Hiruta, el equipo rastrea al sabueso por las callejuelas junto al río. El sabueso
+**Historia.** Con la pista de Hiruko, el equipo rastrea al sabueso por las callejuelas junto al río. El sabueso
 persigue a Yū. Ren se interpone y Yū lo llama héroe.
 
 **Gramática.** `te-request` 〜て／〜てください (MnN 14) · `te-iru` 〜ている／〜てる (MnN 14–15) · `kureru-request` 〜てくれ
@@ -215,11 +242,11 @@ farol de Ren muestra la forma real del sabueso, que huye por el río.
 
 **Práctica `ja-c7-cierre` · Lo que hacía Yū.** [R] `characters/yuu.webp`. El lector reconstruye qué estaba haciendo
 cada uno (〜ていた en globos ya vistos), ordena dos instrucciones y elige una respuesta. A Yū se le cae una tarjeta de
-Hiruta con la dirección de un túnel.
+Hiruko con la dirección de un túnel.
 
 ## 8. Capítulo 8 · La puerta del túnel (`arc-8`, troncal)
 
-**Historia.** Hiruta los lleva a la puerta del túnel bajo el río y les dice qué pueden tocar. Es una trampa: el
+**Historia.** Hiruko los lleva a la puerta del túnel bajo el río y les dice qué pueden tocar. Es una trampa: el
 sabueso ataca, Sui pierde parte de su nombre y Ren ata su primer lazo para protegerla. El sabueso escapa hacia las
 torres.
 
@@ -229,14 +256,14 @@ torres.
 | Sesión | Viñeta de apertura y acción | Palabras nuevas | Formas | Ejercicios | Reaparición |
 |---|---|---|---|---|---|
 | `ja-c8-01` Se puede pasar | [N] `scenes/tunnel-gate.webp` · Una reja oxidada bajo el puente da a un pasaje que baja a oscuras. | T 入る (extra), T 駄目 (adelanto P72), T 出る (P24) | `permission`, `prohibition` | Decidir por qué puerta se puede entrar y por cuál salir. | 入る: c8-cierre · 駄目: e8 · 出る: c8-cierre, c10-03 |
-| `ja-c8-02` No mates | [N] `characters/hiruta-smirk.webp` · Hiruta propone matar al sabueso. Sui se niega, porque los tōmori devuelven nombres. | T 殺す (P61), T 死ぬ (P16), T 体 (P46) | `naide` | Elegir la respuesta de Sui (殺さないで) e interpretar la ética del farol. | 殺す: e8 · 死ぬ: e8, c10-02 · 体: c8-cierre, c9-01 |
-| `ja-c8-03` El motivo | [N] `panels/ch08-tunnel-trap.webp` · La reja se cierra detrás. Hiruta sonríe al otro lado. | T 訳 (P55, «motivo»), T 返す (extra), F くっ (P52) | — | Reconstruir el motivo de Hiruta (訳). | 訳: c9-02 · 返す: e8, c10-03 · くっ: e8 |
+| `ja-c8-02` No mates | [N] `characters/hiruko-smirk.webp` · Hiruko propone matar al sabueso. Sui se niega, porque los tōmori devuelven nombres. | T 殺す (P61), T 死ぬ (P16), T 体 (P46) | `naide` | Elegir la respuesta de Sui (殺さないで) e interpretar la ética del farol. | 殺す: e8 · 死ぬ: e8, c10-02 · 体: c8-cierre, c9-01 |
+| `ja-c8-03` El motivo | [N] `panels/ch08-tunnel-trap.webp` · La reja se cierra detrás. Hiruko sonríe al otro lado. | T 訳 (P55, «motivo»), T 返す (extra), F くっ (P52) | — | Reconstruir el motivo de Hiruko (訳). | 訳: c9-02 · 返す: e8, c10-03 · くっ: e8 |
 
 **Clímax `ja-e8` · El nombre de Sui.** [N] `panels/ch08-sui-fading.webp` → [N] `panels/ch08-first-knot.webp`. El
 rostro de Sui se emborrona. Ren le ata un hilo rojo a la muñeca (結ぶ) y le pide 死なないで. El sabueso escapa.
 
-**Práctica `ja-c8-cierre` · Evacuación.** [R] `scenes/tunnel-gate.webp` → [N] `characters/hiruta-shaken.webp`. El
-lector ordena instrucciones, decide qué puerta usar y reconstruye una acción en pasado. Hiruta huye y Sui deja un
+**Práctica `ja-c8-cierre` · Evacuación.** [R] `scenes/tunnel-gate.webp` → [N] `characters/hiruko-shaken.webp`. El
+lector ordena instrucciones, decide qué puerta usar y reconstruye una acción en pasado. Hiruko huye y Sui deja un
 recuerdo en el sentō.
 
 ## 9. Capítulo 9 · El recuerdo de Sui (`arc-9`, troncal)
@@ -296,9 +323,9 @@ Las proporciones son las de `docs/design/assets.md`: `panels/` y `scenes/` 1080�
 | `arcs/arc-3.webp` … `arcs/arc-10.webp` (8) | Portadas | Una por capítulo: plaza, testigos, calderas, hilo rojo, río, túnel, cinta de Sui y torres. |
 | `characters/fumi.webp` | c3-03 | Mujer mayor con delantal y una lámpara de aceite, que mira con desconfianza tras una persiana. |
 | `characters/yuu.webp` | c4-02 | Niño de unos 9 años con gorra y una linterna de juguete, que señala algo fuera de cuadro. |
-| `characters/hiruta.webp` | c6-03 | Hombre delgado de abrigo marrón con sonrisa servil y las manos juntas. |
-| `characters/hiruta-smirk.webp` | c8-02 | Hiruta con sonrisa torcida, mirando por encima del hombro. |
-| `characters/hiruta-shaken.webp` | c8-cierre | Hiruta sudando y retrocediendo, con el abrigo abierto. |
+| `characters/hiruko.webp` | c6-03, c6-cierre | Hombre delgado de abrigo marrón con sonrisa servil y las manos juntas. |
+| `characters/hiruko-smirk.webp` | c8-02 | Hiruko con sonrisa torcida, mirando por encima del hombro. |
+| `characters/hiruko-shaken.webp` | c8-cierre | Hiruko sudando y retrocediendo, con el abrigo abierto. |
 | `characters/senna.webp` | Retrato de hablante en e10 | Silueta femenina sin rostro con muchas bocas sombreadas en el contorno. |
 | `monsters/crowd-disguise.webp` | c3-02, c3-04 | Grupo de vecinos con la misma cara, inmóviles en la plaza. |
 | `monsters/crowd-revealed.webp` | e3 | Dos figuras alargadas sin rostro que se separan de la multitud bajo luz roja. |
@@ -317,10 +344,10 @@ Las proporciones son las de `docs/design/assets.md`: `panels/` y `scenes/` 1080�
 | `panels/ch04-empty-house.webp` | c4-03 | Mesa vacía con la marca de un papel arrancado y una nota doblada. |
 | `panels/ch05-boiler-chase.webp` | e5 | Tres borrones corren por las tuberías. Sui alza el farol. |
 | `panels/ch06-wrong-name.webp` | c6-01 | Un nanashi se hincha hasta tapar el callejón y Ren retrocede. |
-| `panels/ch06-hiruta-offer.webp` | c6-03 | Hiruta abre el abrigo lleno de amuletos de papel y muestra una ficha con una silueta. |
-| `panels/ch06-hayato-thread.webp` | c6-04 | Hayato ata un hilo rojo a la muñeca de un desconocido. |
+| `panels/ch06-hiruko-offer.webp` | c6-04 | Hiruko abre el abrigo lleno de amuletos de papel y muestra una ficha con una silueta. |
+| `panels/ch06-hayato-thread.webp` | c6-05 | Hayato ata un hilo rojo a la muñeca de un desconocido. |
 | `panels/ch07-rescue.webp` | c7-03 | Ren se interpone con el farol entre el sabueso y Yū, acorralado contra la barandilla. |
-| `panels/ch08-tunnel-trap.webp` | c8-03 | La reja se cierra detrás del equipo. Hiruta sonríe al otro lado. |
+| `panels/ch08-tunnel-trap.webp` | c8-03 | La reja se cierra detrás del equipo. Hiruko sonríe al otro lado. |
 | `panels/ch08-sui-fading.webp` | e8 | Primer plano de Sui con el rostro emborronado por trazos de tinta. |
 | `panels/ch08-first-knot.webp` | e8 | Manos de Ren atando un hilo rojo a la muñeca de Sui. |
 | `panels/ch09-sui-memento.webp` | c9-01 | Sui sostiene una cinta de pelo vieja junto a su bufanda roja. |
@@ -338,7 +365,7 @@ Las proporciones son las de `docs/design/assets.md`: `panels/` y `scenes/` 1080�
 
 **Recuento.** Hay 42 imágenes nuevas: 8 portadas, 6 retratos, 7 nanashi, 4 fondos y 17 viñetas. Se reutilizan 14
 imágenes existentes. Además, varias imágenes nuevas se usan en más de una sesión (`urami-plaza`,
-`crowd-disguise`, `ch03-fumi-map`, `tunnel-gate`, `ch09-radio-voices`, `fumi`, `yuu` y `hiruta`). Para recortar
+`crowd-disguise`, `ch03-fumi-map`, `tunnel-gate`, `ch09-radio-voices`, `fumi`, `yuu` y `hiruko`). Para recortar
 encargos, las tres misiones breves (4, 5 y 7) pueden reutilizar la portada de su capítulo troncal. Así quedarían 39.
 
 ## 12. Tabla de lemas 1–64
@@ -357,14 +384,14 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 7 | あっ | あっ | c3-01 | F |
 | 8 | 呪い | 呪い | c4-03 | T (acepción «maldición») |
 | 9 | ヒーロー | ヒーロー | c7-03 | T |
-| 10 | うう | うう | c6-02 | F |
+| 10 | うう | うう | c6-03 | F |
 | 11 | そう | そう | c3-02 | F |
 | 12 | 人 | 人 | c3-01 | T (`hito`) |
 | 13 | 個性 | 個性 | c3-02 | T (acepción «rasgo propio») |
 | 14 | どう | どう | c3-03 | F |
 | 15 | ああ | ああ | c4-01 | F |
 | 16 | 死ぬ | 死ぬ | c8-02 | T |
-| 17 | 呪術 | 呪術 | c6-03 | T (acepción «brujería de amuletos») |
+| 17 | 呪術 | 呪術 | c6-04 | T (acepción «brujería de amuletos») |
 | 18 | 遣る | やる | c5-02 | T (`yaru`) |
 | 19 | 出来る | できる | c5-02 | T (`dekiru`) |
 | 20 | 今 | 今 | c4-04 | T (`ima`) |
@@ -390,7 +417,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 40 | 年 | 年 | c9-03 | T |
 | 41 | 時間 | 時間 | c10-01 | T (`jikan`) |
 | 42 | んー | んー | c10-01 | F |
-| 43 | 方 | 方 | c6-01 | F + `comparison` |
+| 43 | 方 | 方 | c6-02 | F + `comparison` |
 | 44 | 本当 | 本当 | c4-04 | T (`hontou`) |
 | 45 | 気 | 気 | c7-01 | T (気をつける) |
 | 46 | 体 | 体 | c8-02 | T |
@@ -401,10 +428,10 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 51 | うわ | うわ | c6-01 | F |
 | 52 | くっ | くっ | c8-03 | F |
 | 53 | まあ | まあ | c9-02 | F |
-| 54 | 使う | 使う | c6-03 | T (`tsukau`) |
+| 54 | 使う | 使う | c6-04 | T (`tsukau`) |
 | 55 | 訳 | 訳 | c8-03 | T (acepción «motivo») |
 | 56 | ポイント | ポイント | c10-02 | T |
-| 57 | 為 | ため | c6-03 | F + `for-tame` |
+| 57 | 為 | ため | c6-05 | F + `for-tame` |
 | 58 | はあ | はあ | c5-03 | F |
 | 59 | 後 | 後 | c10-02 | T (後で) |
 | 60 | 悪い | 悪い | c4-03 | T |
@@ -418,14 +445,14 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | Fuera | Motivo | Entra | Sesión |
 |---|---|---|---|
 | P21 オール | Forma parte del nombre de un personaje de la serie. No tiene un uso original natural. | P65 大丈夫 (`daijoubu`) | c3-02 |
-| P25 マイト | Mismo motivo. | P66 御免 (ごめん) | c6-02 |
+| P25 マイト | Mismo motivo. | P66 御免 (ごめん) | c6-03 |
 | P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-02 |
 
-Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P115 中
-(c4-02), P134 欲しい (c6-03) y P235 家 (c4-02, añadido al producir el capítulo 4). El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
+Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P79 違う (c6-01, añadido al producir el capítulo 6), P115 中
+(c4-02), P134 欲しい (c6-04) y P235 家 (c4-02, añadido al producir el capítulo 4). El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
-つける, 走る, 入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルタ, センナ, ナオ) y 裏町 van
+つける, 走る, 入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
 como F, sin tarjeta.
 
 **Recuento.** 61 lemas del rango 1–64, 3 sustitutos y 4 adelantos: 68 lemas del CSV en este bloque. Hay 44
@@ -442,10 +469,10 @@ capítulos 7–10 tienen menos porque los clímax ocupan más espacio.
   antes de escribir el capítulo, sobre todo いや→否, ため→為, 後 y un `surface` como 一つ.
 - **Ejemplos heredados.** Las 21 entradas reutilizadas de `vocab/NN.json` tienen ejemplos que no cumplen i+1 en
   su nuevo punto de entrada. Reescribirlos también cambia lo que muestran sus tarjetas en el mazo heredado.
-- **Voces.** Fumi, Yū, Hiruta y Sen'na necesitan una voz de Piper Plus con licencia registrada en
+- **Voces.** Fumi, Yū, Hiruko y Sen'na necesitan una voz de Piper Plus con licencia registrada en
   `tools/tts/VOICES.md`. Sen'na habla con varias voces, así que puede reutilizar las del reparto con un efecto.
 - **Tono.** 殺す, 死ぬ y 呪術 acercan el registro a la serie de referencia. Este plan los encuadra en la ética del farol,
-  que devuelve nombres y no mata, y los presenta como amuletos de Hiruta, sin sistema de energía.
+  que devuelve nombres y no mata, y los presenta como amuletos de Hiruko, sin sistema de energía.
 - **Carga de los capítulos 3–5.** Tienen varias sesiones con 3 tarjetas y 1–2 interjecciones. Si el piloto con alumnos
   muestra saturación, se puede mover una interjección a la sesión siguiente sin afectar a la cobertura del bloque.
 - **Orden de MnN.** El pasado (MnN 19–20) va antes de la comparación (MnN 12–13), como en la propuesta. 〜てくれ,

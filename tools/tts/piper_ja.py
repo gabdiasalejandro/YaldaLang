@@ -24,6 +24,8 @@ VOICE_PROFILES = {
     "fumi": {"model": "tsukuyomi", "length_scale": 1.12, "pitch_ratio": 0.88, "noise_scale": 0.5},
     # Yū: a boy of about nine, higher than Sui and lively (more variation).
     "yuu": {"model": "tsukuyomi", "length_scale": 1.4, "pitch_ratio": 1.12, "noise_scale": 0.7},
+    # Hiruko: oily, unctuous adult man; between Kai and Hayato in pitch, unhurried, very uneven.
+    "hiruko": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.66, "noise_scale": 0.8},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

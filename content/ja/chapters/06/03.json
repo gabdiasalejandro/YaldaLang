@@ -1,0 +1,461 @@
+{
+  "id": "ja-c6-03",
+  "title": {
+    "es": "Perdón"
+  },
+  "goal": {
+    "es": "Pide perdón y entiende si la otra persona lo acepta."
+  },
+  "intro": {
+    "es": "Kai empuja a Ren y recibe el golpe en el brazo. Después, alguien aplaude en la oscuridad."
+  },
+  "vocab": [
+    "gomen",
+    "uu",
+    "hiruko"
+  ],
+  "cards": [
+    "gomen"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c6-kai-ugh",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "うう",
+          "reading": "うう",
+          "lemmaId": "uu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uuh… estoy bien."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c6-ren-sorry",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Kai, perdón! Es culpa mía."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c6-kai-fine",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No, está bien."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c6-hiruko-wow",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すごい",
+          "reading": "すごい",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "すごい",
+          "reading": "すごい",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Increíble, increíble."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c6-kai-hey",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "おい",
+          "reading": "おい",
+          "lemmaId": "oi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Eh, Hiruko!"
+      },
+      "grammarIds": [
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c6-ren-who",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién es?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c6-kai-bad-guy",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es Hiruko. Un mal tipo."
+      },
+      "grammarIds": [
+        "identity",
+        "adjectives",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c6-hiruko-intro",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "はい",
+          "reading": "はい",
+          "lemmaId": "hai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, soy Hiruko."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6-accept",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "gomen",
+      "prompt": {
+        "es": "Interpreta la respuesta de Kai. ¿Acepta la disculpa de Ren?"
+      },
+      "options": [
+        {
+          "es": "Sí: le dice que no pasa nada."
+        },
+        {
+          "es": "No: le dice que Ren es el más culpable."
+        },
+        {
+          "es": "No contesta y se va."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "いや、いい: «no, está bien». Aquí いや no rechaza la disculpa, sino la culpa."
+      },
+      "lineId": "c6-kai-fine"
+    },
+    {
+      "id": "c6-who-man",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hiruko",
+      "prompt": {
+        "es": "Reconstruye: ¿quién es el hombre del abrigo marrón?"
+      },
+      "options": [
+        {
+          "es": "Hiruko, el hombre que Kai reconoció y no quiso nombrar."
+        },
+        {
+          "es": "Un vecino de la plaza que busca a Fumi."
+        },
+        {
+          "es": "El nanashi del callejón con otra cara."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Kai lo llama por su nombre: ヒルコだ。悪い奴だ. Después de lo de casa de Fumi, Kai lo reconoció, pero entonces no dijo su nombre."
+      },
+      "lineId": "c6-hiruko-intro"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren, con los ojos muy abiertos y sudor en la frente, mira a Kai herido."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai aparta a Ren de un empujón y el brazo de tinta le golpea a él. Cae de rodillas, sujetándose el brazo."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "gomen",
+            "uu"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-kai-ugh",
+            "c6-ren-sorry",
+            "c6-kai-fine"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-accept"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El nanashi se mete por una alcantarilla y desaparece. Desde la sombra de un portal llegan unos aplausos lentos."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko.webp",
+          "alt": {
+            "es": "Un hombre delgado con abrigo marrón, sonrisa servil y las manos juntas, sale de la sombra de un portal."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hiruko"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hiruko-wow",
+            "c6-kai-hey",
+            "c6-ren-who",
+            "c6-kai-bad-guy",
+            "c6-hiruko-intro"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-who-man"
+        }
+      ]
+    }
+  ]
+}

@@ -26,6 +26,7 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
   - [x] ch03: 7 sessions, 13 cards, 8 pending images; cumulative content MHA 20.4 % / JJK 19.5 %; build.ts now treats missing cast portrait as pending (Risk item 6: untested path → pinned in ch04 by tools/content/images.test.ts)
   - [x] ch04: 6 sessions, ~10 cards, 3 pending images; cumulative content MHA 24.6 % / JJK 25.3 %; pulled P235 家 (block 2 skips it); note: name ユウ tokenizes as ユー (possible false hits); piper_ja.py retry 。→！ fallback untested (Risk item 6)
   - [x] ch05: 5 sessions, 9 cards, 3 pending images; cumulative content MHA 29.5 % / JJK 29.1 %; old `yaru` example rewritten; Risk: none
+  - [x] ch06: 7 sessions, 9 cards, 5 pending images; cumulative content MHA 33.9 % / JJK 31.7 %; villain renamed Hiruta→Hiruko (tokenization); pulled P79 違う (block 2 skips); old `chikara` example rewritten; Risk: none
 - [ ] T3 (S3,S4) block 1 benchmark + record — delegated (sonnet)
 - [ ] T4..T11 blocks 2-5 (plan / chapters / benchmark), same pattern
 

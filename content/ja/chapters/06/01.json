@@ -1,0 +1,439 @@
+{
+  "id": "ja-c6-01",
+  "title": {
+    "es": "El nombre equivocado"
+  },
+  "goal": {
+    "es": "Di que algo no es así y entiende qué le da fuerza a un nanashi."
+  },
+  "intro": {
+    "es": "Primera caza después del entrenamiento. Un nanashi se ha quedado con el nombre de una mujer y Ren tiene que decirlo."
+  },
+  "vocab": [
+    "chigau",
+    "chikara",
+    "haruka",
+    "uwa"
+  ],
+  "cards": [
+    "chigau",
+    "chikara"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c6-hayato-name",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿el nombre?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c6-ren-haruka",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ハルカ",
+          "reading": "ハルカ",
+          "lemmaId": "haruka"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Haruka!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c6-ren-whoa",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "うわ",
+          "reading": "うわ",
+          "lemmaId": "uwa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Uah, qué fuerte!"
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c6-sui-wrong",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ハルカ",
+          "reading": "ハルカ",
+          "lemmaId": "haruka"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No! ¡No es Haruka!"
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "id": "c6-kai-stronger",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡El bicho se ha hecho más fuerte!"
+      },
+      "grammarIds": [
+        "become",
+        "past-verb",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c6-hayato-rule",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Un nombre equivocado se convierte en la fuerza del nanashi."
+      },
+      "grammarIds": [
+        "become",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6-what-happened",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "haruka",
+      "prompt": {
+        "es": "Decide: ¿qué pasó cuando Ren dijo «ハルカ»?"
+      },
+      "options": [
+        {
+          "es": "El nombre era otro y el nanashi se hizo más grande."
+        },
+        {
+          "es": "El nombre era el exacto y los hilos lo ataron."
+        },
+        {
+          "es": "El nanashi huyó por el callejón."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "違う、ハルカじゃない: Haruka no era el nombre. Los hilos se rompen y el nanashi crece."
+      },
+      "lineId": "c6-sui-wrong"
+    },
+    {
+      "id": "c6-rule",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "chikara",
+      "prompt": {
+        "es": "Interpreta la regla de Hayato. ¿Por qué el nanashi es ahora más fuerte?"
+      },
+      "options": [
+        {
+          "es": "Porque un nombre equivocado le da fuerza."
+        },
+        {
+          "es": "Porque el farol de Ren estaba apagado."
+        },
+        {
+          "es": "Porque Kai lo atacó con las manos."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "違う名前は、化け物の力になる: el nombre equivocado se vuelve la fuerza (力) del nanashi. Por eso hay que decir el nombre exacto."
+      },
+      "lineId": "c6-hayato-rule"
+    },
+    {
+      "id": "c6-build-rule",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c6-hayato-rule",
+      "prompt": {
+        "es": "Reconstruye la regla de Hayato."
+      },
+      "feedback": {
+        "es": "違う名前 es «un nombre equivocado». 力になる: «se convierte en fuerza»."
+      },
+      "distractors": [
+        "wo",
+        "ii"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/street-lamps.webp",
+          "alt": {
+            "es": "Una calle estrecha de noche, con farolas ámbar, máquinas expendedoras y cables cruzados."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Primera caza después del entrenamiento. En un callejón, un nanashi se ha quedado con el nombre de una mujer. En el suelo hay una placa con el nombre medio borrado: solo se lee «ハル…». Hayato observa desde atrás, con el farol apagado."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "chigau",
+            "chikara",
+            "haruka",
+            "uwa"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hayato-name"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza el farol. La última letra de la placa está borrada, así que adivina."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-ren-haruka"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/ch06-wrong-name.webp",
+          "alt": {
+            "es": "Los hilos rojos se rompen. El nanashi se hincha hasta tapar el callejón y Ren retrocede con el farol en alto."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-ren-whoa",
+            "c6-sui-wrong"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-what-happened"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-kai-stronger"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato no se mueve. Mira la placa y habla bajo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hayato-rule"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-rule"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-build-rule"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El nanashi avanza un paso. Sui tira de Ren hacia la entrada del callejón."
+          }
+        }
+      ]
+    }
+  ]
+}

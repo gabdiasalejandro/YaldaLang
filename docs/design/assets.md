@@ -35,6 +35,7 @@ tramas, líneas cinéticas, onomatopeyas, nodos del camino, íconos y transicion
 | Sui | Melena oscura hasta la mandíbula, trenza lateral fina, impermeable azul, bufanda rojo teja. Directa y valiente. |
 | Kai | Alto, de unos 17 años, laterales rapados y flequillo largo, chaqueta negra con cuello alto, farol rojo abollado y atado a la espalda, cicatriz pequeña en la ceja. Mirada desafiante. |
 | Hayato | Unos 40 años, traje gris gastado sin corbata, camisa abierta en el cuello, ojeras, pelo corto con canas. Mirada serena. Lleva el farol apagado colgado del cinturón. |
+| Hiruko | Hombre delgado de unos 45 años, abrigo marrón largo con el forro lleno de amuletos de papel, pelo negro engominado hacia atrás, sonrisa servil y manos juntas. Ex-tōmori sin farol. |
 | Farol de tōmori | Farol de papel rojo plegable (tipo chōchin), estructura de bambú oscuro, sin letras ni emblemas. |
 | Nanashi | Nunca tienen rostro definido en la forma real: borrones, trazos repetidos o huecos donde va la cara. Bajo la luz del farol se ven con contornos rojos. |
 
@@ -81,7 +82,7 @@ Marca `[x]` al terminar cada uno.
 
 ## Arcos 3 a 6 (después)
 
-- Retratos: `hiruta-{smile,scared}`, `nazukeoya` (silueta a contraluz, sin rostro, con un hilo rojo entre los dedos), `kai-…` adicionales según haga falta.
+- Retratos: `hiruko-{smirk,shaken}`, `nazukeoya` (silueta a contraluz, sin rostro, con un hilo rojo entre los dedos), `kai-…` adicionales según haga falta.
 - Nanashi: `crowd-*` (arco 3), `small-{a,b,c}` (arco 4), `hound-*` (arco 5), `senna-{disguise,revealed,final}` (arco 6).
 - Fondos: entrada e interior de 裏町, puente sobre el río, azotea de un rascacielos.
 - Viñetas: 2 por arco. Portadas: `arc-3` a `arc-6`.
@@ -130,3 +131,15 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes
 - [ ] `arcs/arc-5.webp`: portada. La sala de calderas del sentō, con una caja de madera abierta y tres borrones de tinta que saltan hacia las tuberías. Hayato observa; Ren, Sui y Kai se preparan con el farol.
 - [ ] `monsters/small-a.webp`: borrón de tinta del tamaño de un gato, con un hueco en lugar de cara, que salta de una caja de madera abierta.
 - [ ] `panels/ch05-boiler-chase.webp`: dos borrones corren por las tuberías de la sala de calderas. Sui alza el farol y Ren espera detrás de ella.
+
+## Capítulo 6 · El precio del hilo
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/street-lamps.webp`,
+`characters/sui-shaken.webp`, `characters/ren-shaken.webp`, `panels/arc1-hayato-binds.webp` y
+`characters/hayato-serious.webp`.
+
+- [ ] `arcs/arc-6.webp`: portada. Hayato ata un hilo rojo a la muñeca de un oficinista en un callejón con farolas; detrás, un nanashi hinchado llena el callejón. Ren, Sui y Kai miran; Hiruko observa desde un portal.
+- [ ] `panels/ch06-wrong-name.webp`: los hilos rojos se rompen y un nanashi se hincha hasta tapar el callejón. Ren retrocede con el farol en alto; en el suelo, una placa con un nombre medio borrado.
+- [ ] `characters/hiruko.webp`: Hiruko, hombre delgado con abrigo marrón, sonrisa servil y las manos juntas. Retrato del reparto y viñeta de c6-03 y de la práctica.
+- [ ] `panels/ch06-hiruko-offer.webp`: Hiruko abre el abrigo lleno de amuletos de papel y muestra entre los dedos una ficha con la silueta de una mujer.
+- [ ] `panels/ch06-hayato-thread.webp`: Hayato ata un hilo rojo a la muñeca de un oficinista asustado; detrás, la tinta del nanashi sube por una alcantarilla.

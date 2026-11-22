@@ -72,7 +72,7 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 | **Sui (スイ)** | Compañera | Casual, directa, usa 私 | Valiente e intuitiva, detecta a los nanashi. Heredó un farol que guarda un secreto. |
 | **Kai (カイ)** | Rival y luego aliado | Brusco: 俺, お前, 〜だろ | Tōmori de otra célula. Caza solo porque perdió a su equipo. |
 | **Hayato (隼人先生)** | Mentor | Formal y tranquilo | El tōmori más fuerte que conocen. Casi nunca enciende su farol. |
-| **Hiruta (蛭田)** | Detestable | Servil con los fuertes, cruel con los débiles | Ex-tōmori que vende nombres y datos. Traiciona y escapa. |
+| **Hiruko (蛭子)** | Detestable | Servil con los fuertes, cruel con los débiles | Ex-tōmori que vende nombres y datos. Traiciona y escapa. |
 | **千名 (Sen'na)** | Villano principal de N5 | Habla con muchas voces | Nanashi que ha comido miles de nombres, entre ellos el del hermano de Ren. |
 | **名付け親 (Nazukeoya)** | Villano en las sombras | Pocas palabras, siempre formales | Solo aparece como silueta o voz. Les da nombres a los nanashi a propósito. |
 
@@ -84,7 +84,7 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 - Ata su lazo (結ぶ) a un desconocido sin dudarlo, aunque eso lo exponga.
 - Nombra a los nanashi sin encender el farol, porque nunca duda de quién es (R2 llevada al
   extremo). Nadie comenta que lo hizo.
-- Nunca humilla a Kai ni a Hiruta. Contrasta con Hiruta, que solo es «fuerte» contra los débiles.
+- Nunca humilla a Kai ni a Hiruko. Contrasta con Hiruko, que solo es «fuerte» contra los débiles.
 
 ## 4. Historia de N5: viaje del héroe de Ren
 
@@ -93,12 +93,12 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 | 1 | Primera misión | Mundo ordinario y llamada | Ren y Sui se conocen en el andén. En una escuela vacía descubren a una «estudiante» que es un nanashi. Desde la azotea los observa Kai. Hayato llega y ata al nanashi sin farol. En el episodio, emboscada en el andén: Kai ayuda a regañadientes y Hayato advierte que ese nanashi no estaba solo. | Se ve 名指す hecho por Hayato. |
 | 2 | Patrulla nocturna | Rechazo y cruce del umbral | Ren duda si quedarse. En la base (un 銭湯 cerrado), Hayato le entrega un farol. Primera patrulla por una estación donde un empleado nunca termina su turno. El farol de Ren se apaga cuando duda y vuelve a encenderse cuando decide proteger a Sui. | 灯す · R1 · R2 |
 | 3 | El barrio oculto | Pruebas, aliados y enemigos | Entran a 裏町, un barrio que la ciudad olvidó. Una multitud comparte una sola cara. Kai y Ren chocan y tienen que cooperar. | R3 |
-| 4 | Entrenamiento | Encuentro con el mentor | Hayato los entrena con nanashi pequeños. Aparece Hiruta vendiendo información sobre Sen'na. Ren se equivoca de nombre y el nanashi crece. Hayato ata su lazo a Ren y recibe el golpe. | 名指す · R4 · R5 · 結ぶ |
-| 5 | Cazadores | Acercamiento a la cueva | Misión siguiendo al sabueso de Sen'na. Hiruta los vende, Sui pierde parte de su nombre y Hiruta escapa. Ren ata su primer lazo a Sui. | 結ぶ aplicado |
+| 4 | Entrenamiento | Encuentro con el mentor | Hayato los entrena con nanashi pequeños. Aparece Hiruko vendiendo información sobre Sen'na. Ren se equivoca de nombre y el nanashi crece. Hayato ata su lazo a Ren y recibe el golpe. | 名指す · R4 · R5 · 結ぶ |
+| 5 | Cazadores | Acercamiento a la cueva | Misión siguiendo al sabueso de Sen'na. Hiruko los vende, Sui pierde parte de su nombre y Hiruko escapa. Ren ata su primer lazo a Sui. | 結ぶ aplicado |
 | 6 | La sombra de la ciudad | Prueba suprema, recompensa y regreso | Sen'na sobre los rascacielos. Ren descubre que solo se ata con su primer nombre robado. Lo ata, devuelve nombres y el de Sui vuelve. Oye por primera vez el nombre de su hermano. Cierre: la silueta de Nazukeoya mira desde un puente. | 還す · R6 · R7 |
 
 Hilo de la temporada completa: los nanashi se multiplican porque Nazukeoya les da nombres. El
-hermano de Ren es la pieza del giro de N4. Hiruta sigue libre. La [propuesta de historia N4](propuesta-n5-n4.md#n4--el-puente-de-los-nombres) desarrolla ese giro y cierra el conflicto.
+hermano de Ren es la pieza del giro de N4. Hiruko sigue libre. La [propuesta de historia N4](propuesta-n5-n4.md#n4--el-puente-de-los-nombres) desarrolla ese giro y cierra el conflicto.
 
 ## 5. Tono de las escenas
 

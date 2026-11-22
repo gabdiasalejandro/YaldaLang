@@ -1,0 +1,524 @@
+{
+  "id": "ja-c6-04",
+  "title": {
+    "es": "La oferta de Hiruko"
+  },
+  "goal": {
+    "es": "Di qué quieres tener y qué quieres hacer, y compara lo que quiere cada uno."
+  },
+  "intro": {
+    "es": "Hiruko abre el abrigo. Vende amuletos y nombres, y quiere algo a cambio."
+  },
+  "vocab": [
+    "jujutsu",
+    "tsukau",
+    "hoshii"
+  ],
+  "cards": [
+    "jujutsu",
+    "tsukau",
+    "hoshii"
+  ],
+  "grammar": [
+    "want-hoshii",
+    "want-tai"
+  ],
+  "story": [
+    {
+      "id": "c6-hiruko-offer",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Brujería de amuletos. ¿Quieren el nombre del nanashi?"
+      },
+      "grammarIds": [
+        "identity",
+        "want-hoshii",
+        "question"
+      ]
+    },
+    {
+      "id": "c6-ren-want",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Sí, lo quiero!"
+      },
+      "grammarIds": [
+        "want-hoshii"
+      ]
+    },
+    {
+      "id": "c6-kai-curse",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "呪い",
+          "reading": "のろい",
+          "lemmaId": "noroi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Brujería? ¡Eso es una maldición!"
+      },
+      "grammarIds": [
+        "question",
+        "identity"
+      ]
+    },
+    {
+      "id": "c6-hiruko-wants",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使いたい",
+          "reading": "つかいたい",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo quiero usar un farol."
+      },
+      "grammarIds": [
+        "want-tai",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c6-sui-protect",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守りたい",
+          "reading": "まもりたい",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo quiero proteger el nombre de todos."
+      },
+      "grammarIds": [
+        "want-tai",
+        "possession",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c6-kai-not-use",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "そんな",
+          "reading": "そんな",
+          "lemmaId": "sonna"
+        },
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "使わない",
+          "reading": "つかわない",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No vamos a usar esa brujería!"
+      },
+      "grammarIds": [
+        "verb-negative",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c6-hayato-no",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "使わない",
+          "reading": "つかわない",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No. El farol no se presta."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6-hiruko-price",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tsukau",
+      "prompt": {
+        "es": "Interpreta: ¿qué pide Hiruko a cambio del nombre?"
+      },
+      "options": [
+        {
+          "es": "Usar un farol de tōmori."
+        },
+        {
+          "es": "Que Ren le diga su propio nombre."
+        },
+        {
+          "es": "Un amuleto de papel de Sui."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯を使いたいです: «quiero usar un farol». たい dice lo que alguien quiere hacer."
+      },
+      "lineId": "c6-hiruko-wants"
+    },
+    {
+      "id": "c6-build-want",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c6-sui-protect",
+      "prompt": {
+        "es": "Reconstruye lo que quiere Sui."
+      },
+      "feedback": {
+        "es": "守りたい: 守ります sin ます, más たい. «Quiero proteger»."
+      },
+      "distractors": [
+        "ga",
+        "hoshii"
+      ]
+    },
+    {
+      "id": "c6-decide",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hoshii",
+      "prompt": {
+        "es": "Decide: ¿aceptan la oferta de Hiruko?"
+      },
+      "options": [
+        {
+          "es": "No: Hiruko quiere un farol y el equipo quiere proteger nombres."
+        },
+        {
+          "es": "Sí: Ren quiere el nombre y Hiruko se lo da gratis."
+        },
+        {
+          "es": "Sí: Kai quiere usar la brujería de Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Hiruko: 灯を使いたい. Sui: 皆の名前を守りたい. Kai: そんな呪術、使わない. Y Hayato dice いや."
+      },
+      "lineId": "c6-hayato-no"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch06-hiruko-offer.webp",
+          "alt": {
+            "es": "Hiruko abre su abrigo marrón: por dentro cuelgan decenas de amuletos de papel. Entre los dedos sostiene una ficha con la silueta de una mujer."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko abre el abrigo. Por dentro cuelgan decenas de amuletos de papel. Dice que conoce el nombre exacto del nanashi del callejón."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "jujutsu",
+            "tsukau",
+            "hoshii"
+          ],
+          "grammarIds": [
+            "want-hoshii",
+            "want-tai"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hiruko-offer",
+            "c6-ren-want",
+            "c6-kai-curse"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko sonríe y señala el farol de Ren."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hiruko-wants"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-hiruko-price"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se pone delante de Ren."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-sui-protect"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-build-want"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-kai-not-use"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato, que ha escuchado en silencio, niega con la cabeza."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hayato-no"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-decide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko hace una reverencia exagerada, deja una tarjeta sobre una máquina expendedora y se aleja silbando."
+          }
+        }
+      ]
+    }
+  ]
+}

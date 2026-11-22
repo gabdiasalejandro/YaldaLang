@@ -1,0 +1,844 @@
+[
+  {
+    "id": "chigau",
+    "surface": "違う",
+    "reading": "ちがう",
+    "meaning": {
+      "es": "ser distinto; no ser así, estar equivocado"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "違う",
+            "reading": "ちがう",
+            "lemmaId": "chigau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No. No es Ren."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "違う",
+            "reading": "ちがう",
+            "lemmaId": "chigau"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un nombre equivocado."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haruka",
+    "surface": "ハルカ",
+    "reading": "ハルカ",
+    "meaning": {
+      "es": "Haruka (nombre de mujer)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ハルカ",
+            "reading": "ハルカ",
+            "lemmaId": "haruka"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es Haruka."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uwa",
+    "surface": "うわ",
+    "reading": "うわ",
+    "meaning": {
+      "es": "¡uah!, ¡uf! (susto o asombro)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "うわ",
+            "reading": "うわ",
+            "lemmaId": "uwa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Uah, qué fuerte!"
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yori",
+    "surface": "より",
+    "reading": "より",
+    "meaning": {
+      "es": "que (en una comparación: «más… que»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "より",
+            "reading": "より",
+            "lemmaId": "yori"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es más fuerte que ayer."
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hou",
+    "surface": "方",
+    "reading": "ほう",
+    "meaning": {
+      "es": "lado, opción (en 〜の方が: «es más…»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "方",
+            "reading": "ほう",
+            "lemmaId": "hou"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ahora es más fuerte."
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ichiban",
+    "surface": "一番",
+    "reading": "いちばん",
+    "meaning": {
+      "es": "el más, el número uno"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "一番",
+            "reading": "いちばん",
+            "lemmaId": "ichiban"
+          },
+          {
+            "surface": "すごい",
+            "reading": "すごい",
+            "lemmaId": "sugoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui es la más increíble."
+        },
+        "grammarIds": [
+          "superlative",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gomen",
+    "surface": "ごめん",
+    "reading": "ごめん",
+    "meaning": {
+      "es": "perdón, lo siento (casual)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ごめん",
+            "reading": "ごめん",
+            "lemmaId": "gomen"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "悪い",
+            "reading": "わるい",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Perdón, es culpa mía."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uu",
+    "surface": "うう",
+    "reading": "うう",
+    "meaning": {
+      "es": "uuh (quejido de dolor o de pena)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "うう",
+            "reading": "うう",
+            "lemmaId": "uu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Uuh… estoy bien."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hiruko",
+    "surface": "ヒルコ",
+    "reading": "ヒルコ",
+    "meaning": {
+      "es": "Hiruko"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ヒルコ",
+            "reading": "ヒルコ",
+            "lemmaId": "hiruko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "悪い",
+            "reading": "わるい",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hiruko es un mal tipo."
+        },
+        "grammarIds": [
+          "adjectives",
+          "rough-speech"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jujutsu",
+    "surface": "呪術",
+    "reading": "じゅじゅつ",
+    "meaning": {
+      "es": "brujería (de amuletos de papel)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "呪術",
+            "reading": "じゅじゅつ",
+            "lemmaId": "jujutsu"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "使う",
+            "reading": "つかう",
+            "lemmaId": "tsukau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Usa brujería."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "呪術",
+            "reading": "じゅじゅつ",
+            "lemmaId": "jujutsu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "呪い",
+            "reading": "のろい",
+            "lemmaId": "noroi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La brujería es una maldición."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hoshii",
+    "surface": "ほしい",
+    "reading": "ほしい",
+    "meaning": {
+      "es": "querer (tener algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ほしい",
+            "reading": "ほしい",
+            "lemmaId": "hoshii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero un farol."
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ほしい",
+            "reading": "ほしい",
+            "lemmaId": "hoshii"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quiere un nombre?"
+        },
+        "grammarIds": [
+          "want-hoshii",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "musubu",
+    "surface": "結ぶ",
+    "reading": "むすぶ",
+    "meaning": {
+      "es": "atar (el lazo de hilo rojo)"
+    },
+    "forms": [
+      {
+        "surface": "結びたい",
+        "reading": "むすびたい"
+      },
+      {
+        "surface": "結んだ",
+        "reading": "むすんだ"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "ため",
+            "reading": "ため",
+            "lemmaId": "tame"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "結ぶ",
+            "reading": "むすぶ",
+            "lemmaId": "musubu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo ato por esta persona."
+        },
+        "grammarIds": [
+          "for-tame",
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koe",
+    "surface": "声",
+    "reading": "こえ",
+    "meaning": {
+      "es": "voz"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "使う",
+            "reading": "つかう",
+            "lemmaId": "tsukau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol usa la voz."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ない",
+            "reading": "ない",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No tiene voz."
+        },
+        "grammarIds": [
+          "existence",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tame",
+    "surface": "ため",
+    "reading": "ため",
+    "meaning": {
+      "es": "por, para (el bien de alguien o algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "ため",
+            "reading": "ため",
+            "lemmaId": "tame"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "やる",
+            "reading": "やる",
+            "lemmaId": "yaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo hago por Sui."
+        },
+        "grammarIds": [
+          "for-tame",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harumi",
+    "surface": "ハルミ",
+    "reading": "ハルミ",
+    "meaning": {
+      "es": "Harumi (nombre de mujer)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ハルミ",
+            "reading": "ハルミ",
+            "lemmaId": "harumi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Se llama Harumi."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+]

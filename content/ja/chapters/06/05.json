@@ -1,0 +1,395 @@
+{
+  "id": "ja-c6-05",
+  "title": {
+    "es": "El lazo"
+  },
+  "goal": {
+    "es": "Entiende por quién hace algo Hayato y qué precio paga."
+  },
+  "intro": {
+    "es": "Un oficinista entra en el callejón. El nanashi sale de la alcantarilla detrás de él."
+  },
+  "vocab": [
+    "musubu",
+    "koe",
+    "tame",
+    "harumi"
+  ],
+  "cards": [
+    "musubu",
+    "koe"
+  ],
+  "grammar": [
+    "for-tame"
+  ],
+  "story": [
+    {
+      "id": "c6-ren-tie",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "結ぶ",
+          "reading": "むすぶ",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Lo atas?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "c6-hayato-for",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "結ぶ",
+          "reading": "むすぶ",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo ato por esta persona."
+      },
+      "grammarIds": [
+        "for-tame",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c6-sui-coming",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Viene el nanashi!"
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c6-hayato-harumi",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "ハルカ",
+          "reading": "ハルカ",
+          "lemmaId": "haruka"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ハルミ",
+          "reading": "ハルミ",
+          "lemmaId": "harumi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No es Haruka. Es Harumi."
+      },
+      "grammarIds": [
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "c6-hayato-voice",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El farol usa la voz."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c6-ren-voice",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿La voz?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6-why-tie",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "musubu",
+      "prompt": {
+        "es": "Interpreta: ¿por qué ata Hayato el hilo al oficinista?"
+      },
+      "options": [
+        {
+          "es": "Para protegerlo: ahora el nanashi va a por Hayato."
+        },
+        {
+          "es": "Para atar al nanashi al oficinista."
+        },
+        {
+          "es": "Para que el oficinista se lleve el farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "この人のために、結ぶ: lo hace por esa persona. El precio es que el nanashi ve ahora el nombre de Hayato."
+      },
+      "lineId": "c6-sui-coming"
+    },
+    {
+      "id": "c6-exact-name",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "harumi",
+      "prompt": {
+        "es": "Decide: ¿qué nombre hay que decir para atar al nanashi?"
+      },
+      "options": [
+        {
+          "es": "ハルミ"
+        },
+        {
+          "es": "ハルカ"
+        },
+        {
+          "es": "ヒルコ"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ハルカじゃない。ハルミだ. Un nombre parecido no basta: tiene que ser el exacto."
+      },
+      "lineId": "c6-hayato-harumi"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch06-hayato-thread.webp",
+          "alt": {
+            "es": "Hayato ata un hilo rojo a la muñeca de un oficinista asustado. Detrás, la tinta del nanashi sube por la alcantarilla."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Un oficinista entra en el callejón con la corbata suelta. Detrás de él, la tinta del nanashi sube por la alcantarilla. Hayato se adelanta y le ata un hilo rojo a la muñeca."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "musubu",
+            "koe",
+            "tame",
+            "harumi"
+          ],
+          "grammarIds": [
+            "for-tame"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-ren-tie",
+            "c6-hayato-for"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El hilo brilla. El nanashi se aparta del oficinista y se vuelve hacia Hayato: ahora es su nombre el que está a la vista."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-sui-coming"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-why-tie"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato recoge la placa del suelo y la acerca a la luz de la farola. Bajo la mancha se adivina el final del nombre."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hayato-harumi"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-exact-name"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-hayato-voice",
+            "c6-ren-voice"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato no contesta. Mira al nanashi, que ya casi lo alcanza."
+          }
+        }
+      ]
+    }
+  ]
+}

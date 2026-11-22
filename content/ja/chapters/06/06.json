@@ -1,0 +1,457 @@
+{
+  "id": "ja-e6",
+  "kind": "episode",
+  "title": {
+    "es": "Sin voz"
+  },
+  "goal": {
+    "es": "Sigue la caza del callejón y descubre por qué Ren tiene que decir el nombre."
+  },
+  "intro": {
+    "es": "El nanashi se lanza contra Hayato. Él lo nombra sin encender el farol."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e6-hayato-harumi",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "ハルミ",
+          "reading": "ハルミ",
+          "lemmaId": "harumi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Harumi."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e6-kai-still",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "うう",
+          "reading": "うう",
+          "lemmaId": "uu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Uuh, todavía es fuerte!"
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "e6-sui-no-voice",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No tiene voz!"
+      },
+      "grammarIds": [
+        "existence",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "e6-kai-power",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "うわ",
+          "reading": "うわ",
+          "lemmaId": "uwa"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Uah! ¡El nanashi tiene mucha fuerza!"
+      },
+      "grammarIds": [
+        "possession",
+        "subject-ga",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "e6-ren-for-harumi",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ハルミ",
+          "reading": "ハルミ",
+          "lemmaId": "harumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Lo hago yo, por Harumi!"
+      },
+      "grammarIds": [
+        "for-tame",
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e6-ren-name",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ハルミ",
+          "reading": "ハルミ",
+          "lemmaId": "harumi"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Harumi!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e6-kai-did",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, lo lograste."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "e6-ren-sorry",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ハルカ",
+          "reading": "ハルカ",
+          "lemmaId": "haruka"
+        },
+        {
+          "surface": "じゃなかった",
+          "reading": "じゃなかった",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Perdón. No era Haruka."
+      },
+      "grammarIds": [
+        "past-adjective"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e6-why-ren",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "koe",
+      "prompt": {
+        "es": "¿Por qué tuvo que decir Ren el nombre, y no Hayato?"
+      },
+      "options": [
+        {
+          "es": "Hayato se quedó sin voz al nombrarlo, y el nanashi era demasiado fuerte para un solo intento."
+        },
+        {
+          "es": "Hayato no sabía el nombre exacto."
+        },
+        {
+          "es": "Kai le pidió a Ren que lo hiciera."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Después de ハルミ, 声がない: el farol usa la voz. Y el nombre equivocado había hecho fuerte al nanashi: まだ強い."
+      },
+      "lineId": "e6-ren-name"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc1-hayato-binds.webp",
+          "alt": {
+            "es": "Hayato, de espaldas y con el farol apagado, extiende la mano: unos hilos rojos rodean al nanashi."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato no enciende el farol. Extiende la mano hacia el nanashi y dice el nombre en voz baja."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e6-hayato-harumi"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los hilos rojos envuelven al nanashi, pero tiemblan: el nombre equivocado de antes lo ha hecho demasiado grande. Hayato abre la boca para repetirlo. No sale nada."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e6-kai-still",
+            "e6-sui-no-voice",
+            "e6-kai-power"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-serious.webp",
+          "alt": {
+            "es": "Hayato, sin voz, mira fijamente a Ren."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato mira a Ren. No dice nada, pero Ren entiende."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e6-ren-for-harumi"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza su farol y lee la placa con cuidado, letra por letra."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e6-ren-name"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los hilos de Ren se suman a los de Hayato. El nanashi se encoge hasta quedarse quieto. En la placa, la tinta vuelve: ハルミ."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e6-kai-did",
+            "e6-ren-sorry"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e6-why-ren"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato le pone una mano en la cabeza a Ren. Sigue sin poder hablar."
+          }
+        }
+      ]
+    }
+  ]
+}

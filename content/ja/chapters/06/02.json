@@ -1,0 +1,380 @@
+{
+  "id": "ja-c6-02",
+  "title": {
+    "es": "Más fuerte que ayer"
+  },
+  "goal": {
+    "es": "Compara cómo era el nanashi antes y cómo es ahora."
+  },
+  "intro": {
+    "es": "El equipo retrocede hasta la entrada del callejón. Sui compara al nanashi hinchado con los que ya han visto."
+  },
+  "vocab": [
+    "yori",
+    "hou",
+    "ichiban"
+  ],
+  "cards": [
+    "ichiban"
+  ],
+  "grammar": [
+    "comparison",
+    "superlative"
+  ],
+  "story": [
+    {
+      "id": "c6-sui-than-yesterday",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "より",
+          "reading": "より",
+          "lemmaId": "yori"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es más fuerte que el bicho de ayer."
+      },
+      "grammarIds": [
+        "comparison",
+        "possession"
+      ]
+    },
+    {
+      "id": "c6-ren-now-stronger",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "方",
+          "reading": "ほう",
+          "lemmaId": "hou"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Ahora es más fuerte?"
+      },
+      "grammarIds": [
+        "comparison",
+        "question"
+      ]
+    },
+    {
+      "id": "c6-hayato-strongest",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "ああ",
+          "reading": "ああ",
+          "lemmaId": "aa"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "一番",
+          "reading": "いちばん",
+          "lemmaId": "ichiban"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. De todos los nanashi que han visto, ese es el más fuerte."
+      },
+      "grammarIds": [
+        "superlative",
+        "demonstratives",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c6-ren-my-fault",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "一番",
+          "reading": "いちばん",
+          "lemmaId": "ichiban"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El que tiene más culpa soy yo."
+      },
+      "grammarIds": [
+        "superlative",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6-than-cloze",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "yori",
+      "prompt": {
+        "es": "Completa la comparación de Sui. Compara al nanashi con el de ayer."
+      },
+      "options": [
+        {
+          "es": "より"
+        },
+        {
+          "es": "から"
+        },
+        {
+          "es": "まで"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "B より強い: «más fuerte que B». から y まで marcan desde dónde y hasta dónde."
+      },
+      "lineId": "c6-sui-than-yesterday"
+    },
+    {
+      "id": "c6-compare",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ichiban",
+      "prompt": {
+        "es": "Decide: según el equipo, ¿cómo es el nanashi ahora?"
+      },
+      "options": [
+        {
+          "es": "Más fuerte que el de ayer: el más fuerte que han visto."
+        },
+        {
+          "es": "Más débil que antes, porque Ren dijo un nombre."
+        },
+        {
+          "es": "Igual de fuerte que el de la sala de calderas."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "昨日の化け物より強い y 一番強い: más fuerte que el de ayer y el más fuerte de todos."
+      },
+      "lineId": "c6-ren-my-fault"
+    },
+    {
+      "id": "c6-build-fault",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c6-ren-my-fault",
+      "prompt": {
+        "es": "Reconstruye lo que dice Ren de sí mismo."
+      },
+      "feedback": {
+        "es": "僕が一番悪い: «el que tiene más culpa soy yo». 一番 va delante del adjetivo."
+      },
+      "distractors": [
+        "wo",
+        "yori"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/sui-shaken.webp",
+          "alt": {
+            "es": "Sui, pálida, contiene el miedo mientras mira al nanashi que llena el callejón."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Desde la entrada del callejón, Sui compara al nanashi con el de la sala de calderas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yori",
+            "hou",
+            "ichiban"
+          ],
+          "grammarIds": [
+            "comparison",
+            "superlative"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-sui-than-yesterday"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-than-cloze"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-ren-now-stronger",
+            "c6-hayato-strongest"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren baja el farol. Sabe por qué el nanashi ha crecido."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6-ren-my-fault"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-compare"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6-build-fault"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Antes de que nadie conteste, el nanashi lanza un brazo de tinta hacia Ren."
+          }
+        }
+      ]
+    }
+  ]
+}

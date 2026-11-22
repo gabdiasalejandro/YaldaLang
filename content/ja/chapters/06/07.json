@@ -1,0 +1,536 @@
+{
+  "id": "ja-c6-cierre",
+  "kind": "practice",
+  "title": {
+    "es": "Lo que quiere cada uno"
+  },
+  "goal": {
+    "es": "Distingue lo que quiere cada uno, compara dos ofertas y decide en quién confiar."
+  },
+  "intro": {
+    "es": "Hiruko vuelve a salir de la sombra con una oferta nueva."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c6c-hiruko-stronger",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "方",
+          "reading": "ほう",
+          "lemmaId": "hou"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "より",
+          "reading": "より",
+          "lemmaId": "yori"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mi brujería es más fuerte que el farol. ¿La quieren?"
+      },
+      "grammarIds": [
+        "comparison",
+        "possession",
+        "want-hoshii",
+        "question"
+      ]
+    },
+    {
+      "id": "c6c-sui-lantern",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "方",
+          "reading": "ほう",
+          "lemmaId": "hou"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No. El farol es mejor."
+      },
+      "grammarIds": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "c6c-hiruko-lair",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "分かります",
+          "reading": "わかります",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行きたい",
+          "reading": "いきたい",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo sé dónde vive ese nanashi. ¿Quieren ir?"
+      },
+      "grammarIds": [
+        "possession",
+        "want-tai",
+        "question"
+      ]
+    },
+    {
+      "id": "c6c-ren-go",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "行きたい",
+          "reading": "いきたい",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Quiero ir. Por todos."
+      },
+      "grammarIds": [
+        "want-tai",
+        "for-tame"
+      ]
+    },
+    {
+      "id": "c6c-ren-tie",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "結びたい",
+          "reading": "むすびたい",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también quiero aprender a atar el lazo."
+      },
+      "grammarIds": [
+        "want-tai",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c6c-kai-worst",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "一番",
+          "reading": "いちばん",
+          "lemmaId": "ichiban"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hiruko es el peor tipo de todos."
+      },
+      "grammarIds": [
+        "superlative",
+        "rough-speech"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c6c-compare",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hou",
+      "prompt": {
+        "es": "Compara las dos ofertas. ¿Qué dice cada uno?"
+      },
+      "options": [
+        {
+          "es": "Hiruko dice que su brujería es más fuerte; Sui prefiere el farol."
+        },
+        {
+          "es": "Hiruko dice que el farol es más fuerte; Sui quiere la brujería."
+        },
+        {
+          "es": "Los dos dicen que la brujería es lo mejor."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "の方が marca el lado que gana: 私の呪術の方が強い, dice Hiruko. 灯の方がいい, responde Sui."
+      },
+      "lineId": "c6c-sui-lantern"
+    },
+    {
+      "id": "c6c-who-wants",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "musubu",
+      "prompt": {
+        "es": "Identifica qué quiere cada uno."
+      },
+      "options": [
+        {
+          "es": "Hiruko quiere usar un farol; Ren quiere ir a la guarida y atar el lazo."
+        },
+        {
+          "es": "Hiruko quiere el nombre de Ren; Ren quiere la brujería de Hiruko."
+        },
+        {
+          "es": "Hiruko quiere volver a la plaza; Ren quiere quedarse en la base."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Antes, Hiruko: 灯を使いたいです. Ahora, Ren: 行きたい y 僕も結びたい. たい dice lo que alguien quiere hacer."
+      },
+      "lineId": "c6c-ren-tie"
+    },
+    {
+      "id": "c6c-trust",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ichiban",
+      "prompt": {
+        "es": "Decide: ¿qué piensa Kai de la oferta de Hiruko?"
+      },
+      "options": [
+        {
+          "es": "No se fía: para él, Hiruko es el peor de todos."
+        },
+        {
+          "es": "Le parece la mejor oferta de la noche."
+        },
+        {
+          "es": "Quiere ir a solas con Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "一番悪い奴: «el peor tipo». Kai no se fía, aunque Ren quiere ir."
+      },
+      "lineId": "c6c-kai-worst"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko.webp",
+          "alt": {
+            "es": "Hiruko, con su sonrisa servil y las manos juntas, vuelve a salir de la sombra."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la calle de al lado, una mujer se detiene: acaba de recordar que se llama Harumi. Hayato se sienta en el bordillo, sin voz. Entonces Hiruko vuelve a salir de la sombra."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6c-hiruko-stronger",
+            "c6c-sui-lantern"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6c-compare"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko saca la ficha con la silueta de una mujer. Dice que sabe dónde se esconde el sabueso de Sen'na."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6c-hiruko-lair"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren mira el hilo rojo que todavía brilla en la muñeca del oficinista."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6c-ren-go",
+            "c6c-ren-tie"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6c-who-wants"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c6c-kai-worst"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c6c-trust"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato, sin voz, asiente despacio. Irán con Hiruko, pero Kai no le quitará los ojos de encima."
+          }
+        }
+      ]
+    }
+  ]
+}
