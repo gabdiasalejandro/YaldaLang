@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import { IDBFactory } from 'fake-indexeddb'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { completeLesson, deriveProgress, loadBookmark, loadEvents, reviewCard, saveBookmark, type Event } from './index'
+import { completeLesson, deriveProgress, loadBookmark, loadEvents, masteryThreshold, reviewCard, saveBookmark, type Event } from './index'
 
 const lessonId = 'lesson-1'
 const wordIds = ['first', 'second'] as const
@@ -72,6 +72,8 @@ describe('progress derivation', () => {
       completed: [],
       unlocked: [],
       due: [],
+      practice: [],
+      mastery: {},
       mastered: [],
       streak: 0,
     })
@@ -81,6 +83,8 @@ describe('progress derivation', () => {
       completed: [lessonId],
       unlocked: wordIds,
       due: wordIds,
+      practice: wordIds,
+      mastery: { first: 0, second: 0 },
       mastered: [],
       streak: 1,
     })
@@ -140,6 +144,74 @@ describe('progress derivation', () => {
     expect(deriveProgress(events, course, {
       now: new Date(2028, 0, 1),
     }).due).toEqual(wordIds)
+  })
+
+  it('offers every unlocked card for extra practice, soonest due first', () => {
+    const review = (cardId: string, rating: 1 | 4): Event => ({
+      id: randomUUID(),
+      deviceId,
+      occurredAt: today.toISOString(),
+      type: 'card-reviewed',
+      payload: { cardId, rating },
+    })
+    const events = [completion(lessonId, today), review('first', 4), review('second', 1)]
+    const progress = deriveProgress(events, course, { now: today })
+
+    expect(progress.due).toEqual([])
+    expect(progress.practice).toEqual(['second', 'first'])
+  })
+
+  it('masters a word from a recalled card plus enough story appearances', () => {
+    const story = [{ id: lessonId, cards: wordIds, exposures: { first: 8, particle: 30 } }]
+    const reviewedAt = new Date(2026, 10, 20, 12)
+    const events: Event[] = [completion(lessonId, reviewedAt), ...wordIds.map(cardId => ({
+      id: randomUUID(),
+      deviceId,
+      occurredAt: reviewedAt.toISOString(),
+      type: 'card-reviewed' as const,
+      payload: { cardId, rating: 3 as const },
+    }))]
+    const progress = deriveProgress(events, story, { now: today })
+
+    expect(progress.mastery.first).toBeGreaterThanOrEqual(masteryThreshold)
+    expect(progress.mastery.second).toBeLessThan(masteryThreshold)
+    expect(progress.mastered).toEqual(['first'])
+    // Words without a card never master, however often they appear.
+    expect(progress.mastery.particle).toBeUndefined()
+    // Appearances alone, without a recalled card, are not enough.
+    const unreviewed = deriveProgress([completion(lessonId, today)], story, { now: today })
+    expect(unreviewed.mastery.first).toBeLessThan(masteryThreshold)
+  })
+
+  it('counts story appearances only from completed sessions', () => {
+    const story = [
+      { id: lessonId, cards: wordIds, exposures: { first: 2 } },
+      { id: 'lesson-2', cards: ['third'], exposures: { first: 6 } },
+    ]
+    const early = deriveProgress([completion(lessonId, today)], story, { now: today })
+    const later = deriveProgress([completion(lessonId, today), completion('lesson-2', today)], story, { now: today })
+    expect(later.mastery.first).toBeGreaterThan(early.mastery.first!)
+  })
+
+  it('rotates extra practice: cards reviewed today go after the rest', () => {
+    const three = [{ id: lessonId, cards: ['first', 'second', 'third'] }]
+    const review = (cardId: string, at: Date, rating: 1 | 4 = 4): Event => ({
+      id: randomUUID(),
+      deviceId,
+      occurredAt: at.toISOString(),
+      type: 'card-reviewed',
+      payload: { cardId, rating },
+    })
+    const yesterday = new Date(2026, 10, 20, 12)
+    const events = [
+      completion(lessonId, yesterday),
+      ...['first', 'second', 'third'].map(id => review(id, yesterday)),
+      review('first', today, 1),
+    ]
+    const progress = deriveProgress(events, three, { now: new Date(2026, 10, 21, 12, 0, 30) })
+
+    expect(progress.due).toEqual([])
+    expect(progress.practice.at(-1)).toBe('first')
   })
 
   it('keeps the streak open through today and breaks it at a missed day', () => {

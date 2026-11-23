@@ -34,10 +34,19 @@ for (const word of lessons.flatMap(lesson => lesson.vocab)) {
 const deferredCards = new Map<string, readonly string[]>(Object.entries(deferredCardSource));
 const legacyCards = new Map<string, readonly string[]>(legacy.lessons.map(lesson => [lesson.id, lesson.cards]));
 // Only words with a card enter the deck; function words and names do not.
-const course = lessons.map((l) => ({ id: l.id, cards: l.cards }));
+// Story appearances add to a word's mastery once its session is completed.
+const course = lessons.map((l) => {
+  const exposures: Record<string, number> = {};
+  for (const token of l.story.flatMap(line => line.tokens)) {
+    exposures[token.lemmaId] = (exposures[token.lemmaId] ?? 0) + 1;
+  }
+  return { id: l.id, cards: l.cards, exposures };
+});
 type Screen = "home" | "deck" | "lesson" | "review" | "done";
 type Rating = 1 | 2 | 3 | 4;
 const mainPages = ["home", "deck"] as const;
+/** Cards per extra-practice round once nothing is due. */
+const practiceRound = 10;
 
 function WordDetail({ word, close }: { word: Word; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -162,7 +171,9 @@ export default function App() {
   }
   const leave = () => go("home");
   const startReview = (newCards?: string[]) => {
-    const due = newCards ? newCards.filter(id => progress.due.includes(id)) : progress.due;
+    const due = newCards
+      ? newCards.filter(id => progress.due.includes(id))
+      : progress.due.length ? progress.due : progress.practice.slice(0, practiceRound);
     if (!due.length) return;
     setQueue(due);
     setReviewFromSession(newCards !== undefined);
@@ -178,7 +189,10 @@ export default function App() {
       if (rating) {
         setEvents(await reviewCard(queue[index]!, rating));
         setCombo(rating > 1 ? combo + 1 : 0);
-        if (index + 1 < queue.length) {
+        // A forgotten card comes back at the end of the round.
+        const next = rating === 1 ? [...queue, queue[index]!] : queue;
+        setQueue(next);
+        if (index + 1 < next.length) {
           setIndex(index + 1);
           setRevealed(false);
         } else go("done");
@@ -209,10 +223,10 @@ export default function App() {
   const reviewButton = (
     <button
       className="amber-button"
-      disabled={!ready || !progress.due.length}
+      disabled={!ready || !deck.length}
       onClick={() => startReview()}
     >
-      {m.review}
+      {progress.due.length || !deck.length ? m.review : m.practiceMore}
       <Glyph icon={glyphs.arrow} />
     </button>
   );
@@ -429,7 +443,8 @@ export default function App() {
               <label>{m.cards}</label>
               <h1>{m.reviewPrompt}</h1>
               <section className="paper">
-                {card.audio && (
+                {/* The reading stays hidden until the reveal, so recall comes before the audio. */}
+                {revealed && card.audio && (
                   <AudioButton key={card.id} src={card.audio} autoPlay label={m.listenWord} />
                 )}
                 <button
@@ -440,7 +455,7 @@ export default function App() {
                 >
                   <ReadingWord
                     token={wordToken(card)}
-                    showAid={revealed || undefined}
+                    showAid={revealed}
                     interactive={false}
                   />
                 </button>
@@ -503,6 +518,9 @@ export default function App() {
                 {nextLesson && (!queue.length || reviewFromSession) ? m.nextSession : m.back}
                 <Glyph icon={glyphs.arrow} />
               </button>
+              {!!queue.length && !reviewFromSession && (
+                <button className="ghost-button" onClick={() => startReview()}>{m.practiceMore}</button>
+              )}
               {!queue.length && learned.some(id => progress.due.includes(id)) && (
                 <button className="ghost-button" onClick={() => startReview(learned)}>{m.reviewNew}</button>
               )}

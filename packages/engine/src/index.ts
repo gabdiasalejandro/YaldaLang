@@ -16,13 +16,20 @@ export interface ProgressOptions {
   now?: Date
   legacyCards?: ReadonlyMap<string, readonly string[]>
   deferredCards?: ReadonlyMap<string, readonly string[]>
-  /** FSRS stability (days) from which a word counts as mastered and its reading aid hides. */
+  /** FSRS stability (days) at which a card earns all of its mastery points. */
   masteryStabilityDays?: number
 }
 
 const databaseName = 'yaldalang-progress'
 const scheduler = fsrs({ enable_fuzz: false })
 export const defaultMasteryStabilityDays = 7
+/** Score (0-100) from which a word counts as mastered and its reading aid hides. */
+export const masteryThreshold = 60
+/** Points a card earns once its FSRS stability reaches `masteryStabilityDays`. */
+const cardPoints = 60
+/** Points earned from story appearances in completed sessions, reached at `storyExposures`. */
+const storyPoints = 40
+const storyExposures = 8
 
 function requestResult<T>(request: IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
@@ -151,19 +158,36 @@ export interface CourseLesson {
   id: string
   /** Word ids that become flashcards once the lesson is completed. */
   cards: readonly string[]
+  /** Times each word id appears in the lesson's story; counted once the lesson is completed. */
+  exposures?: Readonly<Record<string, number>>
 }
 
 export function deriveProgress(
   events: readonly Event[],
   lessons: readonly CourseLesson[],
   { now = new Date(), masteryStabilityDays = defaultMasteryStabilityDays, legacyCards, deferredCards }: ProgressOptions = {},
-): { completed: string[]; unlocked: string[]; due: string[]; mastered: string[]; streak: number } {
+): {
+  completed: string[]
+  unlocked: string[]
+  due: string[]
+  /**
+   * Every unlocked card for practice beyond the due ones: weakest first, and cards
+   * reviewed today last so successive rounds rotate through the deck.
+   */
+  practice: string[]
+  /** Mastery score (0-100) of each card word: recall strength plus story appearances. */
+  mastery: Record<string, number>
+  /** Card words whose score reached `masteryThreshold`. */
+  mastered: string[]
+  streak: number
+} {
   const completedLessons = new Set<string>()
   const cards = new Map<string, Card>()
   const activeDays = new Set<string>()
   const currentCards = new Map(lessons.map(lesson => [lesson.id, lesson.cards]))
   const courseWords = new Set([...currentCards.values(), ...(legacyCards?.values() ?? [])].flat())
   const unlockedCards = new Set<string>()
+  const lastReviewed = new Map<string, Date>()
 
   for (const event of [...events].sort(compareEvents)) {
     const occurredAt = new Date(event.occurredAt)
@@ -185,14 +209,35 @@ export function deriveProgress(
     if (courseWords.has(cardId)) {
       const card = cards.get(cardId) ?? createEmptyCard<Card>(occurredAt)
       cards.set(cardId, scheduler.next(card, occurredAt, rating).card)
+      lastReviewed.set(cardId, occurredAt)
     }
   }
 
   const completed = lessons.filter((lesson) => completedLessons.has(lesson.id)).map((lesson) => lesson.id)
   const unlocked = [...courseWords].filter(id => unlockedCards.has(id))
   const due = unlocked.filter(id => !cards.has(id) || cards.get(id)!.due <= now)
-  const mastered = [...cards].filter(([, card]) => card.stability >= masteryStabilityDays).map(([id]) => id)
-  return { completed, unlocked, due, mastered, streak: deriveStreak(activeDays, now) }
+  const exposures = new Map<string, number>()
+  for (const lesson of lessons) {
+    if (!completedLessons.has(lesson.id)) continue
+    for (const [id, count] of Object.entries(lesson.exposures ?? {})) {
+      exposures.set(id, (exposures.get(id) ?? 0) + count)
+    }
+  }
+  const mastery: Record<string, number> = {}
+  for (const id of unlocked) {
+    const stability = cards.get(id)?.stability ?? 0
+    mastery[id] = Math.round(
+      Math.min(stability / masteryStabilityDays, 1) * cardPoints +
+      Math.min((exposures.get(id) ?? 0) / storyExposures, 1) * storyPoints)
+  }
+  const today = now.toDateString()
+  const seenToday = (id: string) => lastReviewed.get(id)?.toDateString() === today
+  const practice = [...unlocked].sort((first, second) =>
+    Number(seenToday(first)) - Number(seenToday(second)) ||
+    mastery[first]! - mastery[second]! ||
+    (lastReviewed.get(first)?.getTime() ?? 0) - (lastReviewed.get(second)?.getTime() ?? 0))
+  const mastered = unlocked.filter(id => mastery[id]! >= masteryThreshold)
+  return { completed, unlocked, due, practice, mastery, mastered, streak: deriveStreak(activeDays, now) }
 }
 
 export * from './readingAid'

@@ -143,9 +143,15 @@ El backend tiene que ser **pequeño**. No hay que invertir en él más allá de 
 El motor maneja el concepto genérico de **ayuda de lectura**: una ayuda visual sobre una palabra
 que se muestra mientras el usuario no la domina y se oculta cuando sí.
 
-- El motor decide *cuándo* mostrarla según el estado FSRS de la palabra: se oculta cuando la
-  estabilidad de su tarjeta alcanza un umbral configurable (`masteryStabilityDays`, por ahora
-  7 días). El usuario puede tocar una palabra para ver la ayuda durante 2,5 s.
+- El motor decide *cuándo* mostrarla según el **puntaje de dominio** (0–100) de la palabra:
+  hasta 60 puntos por la estabilidad FSRS de su tarjeta (completos a los `masteryStabilityDays`,
+  por ahora 7 días) y hasta 40 por sus apariciones en la historia de sesiones completadas
+  (completos a las 8 apariciones). La ayuda se oculta desde 60 puntos, así que las apariciones
+  solas nunca bastan: hace falta haber recordado la tarjeta. El usuario puede tocar una palabra
+  para ver la ayuda durante 2,5 s.
+- Las flashcards no muestran la ayuda ni reproducen el audio hasta revelar la respuesta.
+- «Practicar más» ofrece rondas de 10 tarjetas aunque no haya repasos pendientes: primero las de
+  menor puntaje y al final las ya repasadas ese día, para que las rondas roten por el mazo.
 - Las palabras sin tarjeta (palabras de función, nombres propios) nunca se dominan, así que
   conservan su ayuda. Un token cuya superficie es igual a su lectura no lleva ayuda.
 - El motor define la interfaz `ReadingAid` (`needsAid` y `render`) y el paquete de idioma la
@@ -331,7 +337,7 @@ caches de Python y de build.
   comprensión de anime a medida que se produzcan los siguientes.
 - Alcance exacto del MVP. Propuesta: el equivalente a MnN 1–10 completo de punta a punta
   (lecciones, flashcards, audio y sync) antes de producir más contenido.
-- Umbral de FSRS para ocultar las ayudas de lectura (provisional: 7 días de estabilidad).
+- Pesos y umbral del puntaje de dominio para ocultar las ayudas de lectura (provisional: 60/40, umbral 60, ver §5.3).
 - Voces concretas de Piper por personaje y su licencia.
 - Si el audio generado se versiona, se guarda en almacenamiento de objetos o se regenera en CI.
 - Si es comercial o no (por ahora: MVP, pero sin decisiones que lo impidan).

@@ -97,7 +97,8 @@ export const es = {
   readTip:
     "Lee las frases por tu cuenta. Toca una palabra si necesitas una pista o despliega su traducción.",
   examples: "Ejemplos",
-  reviewPrompt: "Recuerda el significado",
+  reviewPrompt: "Recuerda la lectura y el significado",
+  practiceMore: "Practicar más",
   lesson: (n: number) => "Lección " + String(n).padStart(2, "0"),
   percentage: (value: number) => value + "%",
   step: (i: number, n: number) => i + " / " + n,
