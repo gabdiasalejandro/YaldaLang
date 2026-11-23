@@ -344,6 +344,31 @@ algo que solo sabía el hermano de Ren. Sui le recuerda lo que dijo Hayato sobre
 Fumi (って), identifica dos recuerdos mediante relativas y decide adónde ir. Fumi confirma que la voz sale de las
 torres.
 
+**Producido (2026-11-22).** 5 sesiones y 5 tarjetas, en `content/ja/chapters/09/`. Diferencias con la tabla:
+
+- Sin cambios de lema ni adelantos. Las superficies 物, 覚える, 思う, まあ, 年, 兄, みたい, と, って y 十 dan el lema
+  esperado con fugashi + unidic-lite; 十年前 se tokeniza como 十 + 年 + 前. 覚える, 兄 y 十 no están en el CSV (extra).
+- Entradas por sesión: c9-01 物 y 覚える (`casual-style`, `relative-clause`); c9-02 思う, と, って y まあ (`to-omou`,
+  `quote-tte`); c9-03 兄, 十, 年 y みたい (`mitai`). と, って, まあ, 十 y みたい entran como palabras de función. 年 se
+  enseña con la lectura ねん («año» al contar), y 前 conserva su acepción; 〜前 «hace» se explica en el ejercicio.
+- Las voces de la radio son un hablante nuevo, `radio` («Radio»), con el perfil de voz `radio` (Tsukuyomi-chan, ver
+  `tools/tts/VOICES.md`) y el retrato pendiente `characters/radio.webp`. Así no se nombra a Sen'na antes del capítulo
+  10 y el retrato de Fumi no aparece en frases que ella no dijo. No se instaló ningún modelo. Hayato sigue sin voz: su
+  aviso llega como nota que lee Kai (c9-01) y como recuerdo de Sui (e9).
+- La pista de c9-02 es el registro: la radio dice 助けてくれ, que Fumi nunca usaría. En e9 la voz sabe que a Ren no le
+  gustaba la luz eléctrica; Sui lo frena con 化け物は人の声を使うって言っていた y 行かないで. En el cierre, Fumi
+  confirma que no habló (言わなかった), identifica la cinta (スイの名前を覚えている物だと思う) y señala las torres.
+- Reapariciones previstas para este capítulo: 人間, 体 y ごめん (c9-01), 本当, なる, 訳, くれる y 声 (c9-02), 前
+  (c9-03). Dentro del capítulo: 物 (cierre), 覚える (c9-03, e9, cierre), 思う (e9, cierre), 兄, 十, 年 y みたい (e9),
+  と, って y まあ (e9, cierre).
+- Se reescribió el segundo ejemplo de `mono` (usaba 君): ahora es それは、誰の物？ Formas nuevas en entradas
+  heredadas: 言った, 言っていた, 言わなかった, 言いました, いなく, 悪かった, 来て y 行かないで.
+- Imágenes nuevas: `arcs/arc-9.webp`, `panels/ch09-sui-memento.webp`, `panels/ch09-radio-voices.webp` (c9-03 y e9) y
+  `characters/radio.webp`. Se reutilizan `characters/ren-shaken.webp`, `characters/sui-shaken.webp` y
+  `characters/fumi.webp`.
+- Benchmark acumulado tras `arc-9`: MHA E2 contenido 41.4 %, JJK E2 contenido 37.2 %. Quedan para el capítulo 10 los
+  lemas P4 事, P41 時間, P42 んー, P56 ポイント y P59 後 (P21, P25 y P35 están sustituidos).
+
 ## 10. Capítulo 10 · La voz del techo (`arc-10`, troncal)
 
 **Historia.** En la azotea de una torre, Sen'na habla con mil voces. El equipo coordina el ataque para el instante
@@ -509,7 +534,7 @@ Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c
 (c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P162 入る (c8-01, añadido al producir el capítulo 8), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
-入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
+入る, 返す, 覚える, 兄, 十, と, って y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
 como F, sin tarjeta.
 
 **Recuento.** 61 lemas del rango 1–64, 3 sustitutos y 4 adelantos: 68 lemas del CSV en este bloque. Hay 44

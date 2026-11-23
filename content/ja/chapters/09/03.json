@@ -1,0 +1,465 @@
+{
+  "id": "ja-c9-03",
+  "title": {
+    "es": "Como mi hermano"
+  },
+  "goal": {
+    "es": "Interpreta si la voz es la del hermano de Ren o solo se le parece."
+  },
+  "intro": {
+    "es": "De patrulla, la radio vuelve a sonar."
+  },
+  "vocab": [
+    "ani",
+    "juu",
+    "toshi",
+    "mitai"
+  ],
+  "cards": [
+    "ani",
+    "toshi"
+  ],
+  "grammar": [
+    "mitai"
+  ],
+  "story": [
+    {
+      "id": "c9-radio-me",
+      "speaker": "radio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, soy yo. ¿Te acuerdas?"
+      },
+      "grammarIds": [
+        "identity",
+        "te-iru",
+        "question"
+      ]
+    },
+    {
+      "id": "c9-ren-like-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "みたい",
+          "reading": "みたい",
+          "lemmaId": "mitai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Parece la voz de mi hermano."
+      },
+      "grammarIds": [
+        "mitai",
+        "possession"
+      ]
+    },
+    {
+      "id": "c9-sui-brother",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Tu hermano? ¿El hermano de Ren?"
+      },
+      "grammarIds": [
+        "question",
+        "possession"
+      ]
+    },
+    {
+      "id": "c9-ren-ten-years",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "lemmaId": "juu"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "lemmaId": "toshi"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いなく",
+          "reading": "いなく",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mi hermano desapareció hace diez años."
+      },
+      "grammarIds": [
+        "become",
+        "past-verb",
+        "time-ni"
+      ]
+    },
+    {
+      "id": "c9-radio-come",
+      "speaker": "radio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ven a la estación."
+      },
+      "grammarIds": [
+        "te-request",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c9-kai-not-him",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "みたいな",
+          "reading": "みたいな",
+          "lemmaId": "mitai"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es una voz como la de tu hermano. No es tu hermano de verdad."
+      },
+      "grammarIds": [
+        "mitai",
+        "negation"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c9-ten-years",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "toshi",
+      "prompt": {
+        "es": "Reconstruye: ¿cuándo desapareció el hermano de Ren?"
+      },
+      "options": [
+        {
+          "es": "Hace diez años."
+        },
+        {
+          "es": "Ayer, en el túnel."
+        },
+        {
+          "es": "Hace un año."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "十年前に: «hace diez años». 年 cuenta años y 前 detrás de un tiempo es «hace». いなくなった: «dejó de estar»."
+      },
+      "lineId": "c9-ren-ten-years"
+    },
+    {
+      "id": "c9-brother-or-not",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mitai",
+      "prompt": {
+        "es": "Interpreta: ¿qué cree Kai de la voz?"
+      },
+      "options": [
+        {
+          "es": "Que se parece a la del hermano, pero no es él."
+        },
+        {
+          "es": "Que es el hermano de Ren."
+        },
+        {
+          "es": "Que es otra vez la voz de Fumi."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "兄みたいな声: «una voz como la de tu hermano». みたい dice que se parece, no que lo sea. Kai lo deja claro: 本当の兄じゃない."
+      },
+      "lineId": "c9-kai-not-him"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch09-radio-voices.webp",
+          "alt": {
+            "es": "En una calle de noche, la radio del hombro de Ren suelta una estática dibujada con muchas bocas. Ren se queda inmóvil, con los ojos muy abiertos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la noche siguiente, de patrulla. La radio crepita otra vez. Ahora habla la voz de un chico mayor, y Ren se para en seco."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-radio-me"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ani",
+            "juu",
+            "toshi",
+            "mitai"
+          ],
+          "grammarIds": [
+            "mitai"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-ren-like-brother",
+            "c9-sui-brother",
+            "c9-ren-ten-years"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-ten-years"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren da un paso hacia la estación. Kai le cierra el paso con el brazo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-radio-come",
+            "c9-kai-not-him"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-brother-or-not"
+        }
+      ]
+    }
+  ]
+}

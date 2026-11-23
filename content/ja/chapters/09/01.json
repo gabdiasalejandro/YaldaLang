@@ -1,0 +1,497 @@
+{
+  "id": "ja-c9-01",
+  "title": {
+    "es": "Lo que recuerda"
+  },
+  "goal": {
+    "es": "Identifica el objeto que todavía recuerda el nombre de Sui."
+  },
+  "intro": {
+    "es": "A la mañana siguiente, en el sentō."
+  },
+  "vocab": [
+    "mono",
+    "oboeru"
+  ],
+  "cards": [
+    "mono",
+    "oboeru"
+  ],
+  "grammar": [
+    "casual-style",
+    "relative-clause"
+  ],
+  "story": [
+    {
+      "id": "c9-kai-body",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "体",
+          "reading": "からだ",
+          "lemmaId": "karada"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿estás bien?"
+      },
+      "grammarIds": [
+        "adjectives",
+        "question"
+      ]
+    },
+    {
+      "id": "c9-sui-unknown",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "体",
+          "reading": "からだ",
+          "lemmaId": "karada"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El cuerpo, bien. El nombre… no lo sé."
+      },
+      "grammarIds": [
+        "adjectives",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c9-ren-sorry",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "悪かった",
+          "reading": "わるかった",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo siento. Fue culpa mía."
+      },
+      "grammarIds": [
+        "past-adjective"
+      ]
+    },
+    {
+      "id": "c9-sui-ribbon",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "覚えていない",
+          "reading": "おぼえていない",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto es algo que no recuerdo."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "casual-style",
+        "identity"
+      ]
+    },
+    {
+      "id": "c9-kai-note",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "lemmaId": "ningen"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "覚えていない",
+          "reading": "おぼえていない",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La gente no lo recuerda. Las cosas, sí."
+      },
+      "grammarIds": [
+        "te-iru",
+        "verb-negative",
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c9-ren-object",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Hay algo que recuerda el nombre de Sui!"
+      },
+      "grammarIds": [
+        "relative-clause",
+        "existence"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c9-which-object",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mono",
+      "prompt": {
+        "es": "Identifica: ¿qué es la cinta de pelo para Sui?"
+      },
+      "options": [
+        {
+          "es": "Una cosa que Sui no recuerda."
+        },
+        {
+          "es": "Una cosa que Sui recuerda bien."
+        },
+        {
+          "es": "Una cosa de Ren."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "スイが覚えていない物: la frase スイが覚えていない va delante de 物 y lo describe, «la cosa que Sui no recuerda»."
+      },
+      "lineId": "c9-sui-ribbon"
+    },
+    {
+      "id": "c9-hayato-note",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "oboeru",
+      "prompt": {
+        "es": "Interpreta la nota de Hayato: ¿quién recuerda todavía el nombre de Sui?"
+      },
+      "options": [
+        {
+          "es": "Las cosas que eran suyas."
+        },
+        {
+          "es": "La gente del barrio."
+        },
+        {
+          "es": "El nanashi del túnel."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "人間は覚えていない。物は覚えている: la gente lo olvida, pero los objetos lo guardan. Es la pista para devolverle el nombre."
+      },
+      "lineId": "c9-kai-note"
+    },
+    {
+      "id": "c9-build-object",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c9-ren-object",
+      "prompt": {
+        "es": "Reconstruye lo que descubre Ren."
+      },
+      "feedback": {
+        "es": "スイの名前を覚えている物: toda la frase describe a 物. «Una cosa que recuerda el nombre de Sui»."
+      },
+      "distractors": [
+        "iru",
+        "wa"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch09-sui-memento.webp",
+          "alt": {
+            "es": "En un banco del sentō, Sui sostiene una cinta de pelo vieja y descolorida junto a su bufanda roja. La mira sin reconocerla."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la mañana siguiente, en el sentō. Sui no ha dormido. Tiene en las manos la cinta de pelo que dejó en el banco."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-kai-body",
+            "c9-sui-unknown",
+            "c9-ren-sorry"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mono",
+            "oboeru"
+          ],
+          "grammarIds": [
+            "casual-style",
+            "relative-clause"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-sui-ribbon"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-which-object"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato, todavía sin voz, escribe una nota y se la da a Kai. Kai la lee en voz alta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-kai-note",
+            "c9-ren-object"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-hayato-note"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-build-object"
+        }
+      ]
+    }
+  ]
+}

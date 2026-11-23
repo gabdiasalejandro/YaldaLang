@@ -1,0 +1,651 @@
+{
+  "id": "ja-c9-cierre",
+  "title": {
+    "es": "¿Quién lo dijo?"
+  },
+  "goal": {
+    "es": "Verifica qué dijo de verdad Fumi, identifica qué recuerda cada uno y decide adónde ir."
+  },
+  "intro": {
+    "es": "Fumi llega al sentō."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c9c-ren-asks",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi, ¿ayer pediste ayuda por la radio?"
+      },
+      "grammarIds": [
+        "quote-tte",
+        "past-verb",
+        "question"
+      ]
+    },
+    {
+      "id": "c9c-fumi-no",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "言わなかった",
+          "reading": "いわなかった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No, no dije nada. Ayer estuve en casa."
+      },
+      "grammarIds": [
+        "past-verb",
+        "existence"
+      ]
+    },
+    {
+      "id": "c9c-sui-this",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi, ¿sabes qué es esto?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "c9c-fumi-ribbon",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Creo que es algo que recuerda tu nombre, Sui."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "to-omou"
+      ]
+    },
+    {
+      "id": "c9c-kai-two",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "覚えていない",
+          "reading": "おぼえていない",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es algo que Sui no recuerda. Y es algo que recuerda a Sui."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "identity"
+      ]
+    },
+    {
+      "id": "c9c-fumi-there",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esa voz viene de allí."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "identity"
+      ]
+    },
+    {
+      "id": "c9c-ren-go",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "行きたい",
+          "reading": "いきたい",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Quiero ir. No por la voz de mi hermano. Por el nombre de Sui."
+      },
+      "grammarIds": [
+        "want-tai",
+        "for-tame",
+        "negation"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c9c-verify",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tte",
+      "prompt": {
+        "es": "Verifica: ¿Fumi pidió ayuda por la radio?"
+      },
+      "options": [
+        {
+          "es": "No. Estuvo en casa; la voz era falsa."
+        },
+        {
+          "es": "Sí, desde la estación."
+        },
+        {
+          "es": "Sí, pero no se acuerda."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "言わなかった: «no lo dije». 昨日は家にいた: estuvo en casa. La voz de la radio no era suya."
+      },
+      "lineId": "c9c-fumi-no"
+    },
+    {
+      "id": "c9c-two-memories",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mono",
+      "prompt": {
+        "es": "Identifica: ¿qué dice Kai de la cinta?"
+      },
+      "options": [
+        {
+          "es": "Sui no la recuerda, pero la cinta sí recuerda a Sui."
+        },
+        {
+          "es": "Sui la recuerda, pero la cinta no."
+        },
+        {
+          "es": "Es de Fumi y recuerda a Fumi."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "スイが覚えていない物: Sui no la recuerda. スイを覚えている物: la cinta la recuerda a ella. Con eso se puede devolver un nombre."
+      },
+      "lineId": "c9c-kai-two"
+    },
+    {
+      "id": "c9c-decide",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tame",
+      "prompt": {
+        "es": "Decide: ¿adónde va el equipo y por qué?"
+      },
+      "options": [
+        {
+          "es": "A las torres, para recuperar el nombre de Sui."
+        },
+        {
+          "es": "A la estación, para buscar al hermano de Ren."
+        },
+        {
+          "es": "A casa de Fumi, para descansar."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あの声は、あそこだ: Fumi señala las torres. スイの名前のためだ: Ren va por Sui, no por la voz de su hermano."
+      },
+      "lineId": "c9c-ren-go"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/fumi.webp",
+          "alt": {
+            "es": "Fumi, con su lámpara de aceite, se asoma a la puerta del sentō con cara de desconfianza."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la mañana siguiente, Fumi llega al sentō con su lámpara de aceite. Ren le pregunta por la voz de la radio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9c-ren-asks",
+            "c9c-fumi-no"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9c-verify"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le enseña la cinta de pelo. Fumi la sostiene con cuidado junto a la lámpara."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9c-sui-this",
+            "c9c-fumi-ribbon",
+            "c9c-kai-two"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9c-two-memories"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Fumi abre la persiana y señala por la ventana las torres del centro, que parpadean sobre la ciudad."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9c-fumi-there",
+            "c9c-ren-go"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9c-decide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato asiente sin decir nada. Esa noche subirán a la torre más alta."
+          }
+        }
+      ]
+    }
+  ]
+}

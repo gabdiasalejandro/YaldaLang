@@ -29,6 +29,7 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
   - [x] ch06: 7 sessions, 9 cards, 5 pending images; cumulative content MHA 33.9 % / JJK 31.7 %; villain renamed Hiruta→Hiruko (tokenization); pulled P79 違う (block 2 skips); old `chikara` example rewritten; Risk: none
   - [x] ch07: 6 sessions, 7 cards, 5 pending images; cumulative content MHA 38.6 % / JJK 33.0 %; pulled P141, P143, P275 (later blocks skip); 気 not a card (single-mora TTS limit); old tasukeru/matsu examples rewritten; Risk: none
   - [x] ch08: 6 sessions, 8 cards, 7 pending images; cumulative content MHA 40.2 % / JJK 35.1 %; pulled P162 入る; Risk: none
+  - [x] ch09: 5 sessions, 5 cards, 4 pending images; cumulative content MHA 41.4 % / JJK 37.2 %; new speaker `radio`; still missing 1-64: P4, P41, P42, P56, P59; Risk: none
 - [ ] T3 (S3,S4) block 1 benchmark + record — delegated (sonnet)
 - [ ] T4..T11 blocks 2-5 (plan / chapters / benchmark), same pattern
 

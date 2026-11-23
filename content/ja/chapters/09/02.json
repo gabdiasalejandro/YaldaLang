@@ -1,0 +1,549 @@
+{
+  "id": "ja-c9-02",
+  "title": {
+    "es": "Voces en la radio"
+  },
+  "goal": {
+    "es": "Decide quién dijo qué y qué cree cada uno de la voz de la radio."
+  },
+  "intro": {
+    "es": "Esa noche, la radio de Ren se enciende sola."
+  },
+  "vocab": [
+    "omou",
+    "to",
+    "tte",
+    "maa"
+  ],
+  "cards": [
+    "omou"
+  ],
+  "grammar": [
+    "to-omou",
+    "quote-tte"
+  ],
+  "story": [
+    {
+      "id": "c9-radio-fumi",
+      "speaker": "radio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, ayúdame! ¡Estoy en la estación!"
+      },
+      "grammarIds": [
+        "kureru-request",
+        "existence"
+      ]
+    },
+    {
+      "id": "c9-ren-fumi-voice",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¡Es la voz de Fumi!"
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c9-sui-really",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿De verdad?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c9-kai-never-says",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言わない",
+          "reading": "いわない",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi nunca diría «ayúdame» así."
+      },
+      "grammarIds": [
+        "quote-tte",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c9-sui-not-fumi",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo tampoco creo que sea la voz de Fumi."
+      },
+      "grammarIds": [
+        "to-omou",
+        "additive-mo",
+        "negation"
+      ]
+    },
+    {
+      "id": "c9-ren-maybe",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "まあ",
+          "reading": "まあ",
+          "lemmaId": "maa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "そう",
+          "reading": "そう",
+          "lemmaId": "sou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Bueno… supongo que tienen razón."
+      },
+      "grammarIds": [
+        "to-omou"
+      ]
+    },
+    {
+      "id": "c9-kai-why",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "訳",
+          "reading": "わけ",
+          "lemmaId": "wake"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Por qué un nanashi se convierte en la voz de alguien?"
+      },
+      "grammarIds": [
+        "relative-clause",
+        "become",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c9-who-said",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tte",
+      "prompt": {
+        "es": "Decide: según Kai, ¿por qué esa voz no es de Fumi?"
+      },
+      "options": [
+        {
+          "es": "Fumi no pediría ayuda con esas palabras."
+        },
+        {
+          "es": "Fumi está en la estación."
+        },
+        {
+          "es": "Fumi no tiene radio."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "助けてくれって言わない: って cita las palabras. 〜てくれ es brusco; Fumi habla con calma. La voz copia a Fumi, pero no su forma de hablar."
+      },
+      "lineId": "c9-kai-never-says"
+    },
+    {
+      "id": "c9-what-sui-thinks",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "omou",
+      "prompt": {
+        "es": "Interpreta: ¿qué cree Sui?"
+      },
+      "options": [
+        {
+          "es": "Que no es la voz de Fumi."
+        },
+        {
+          "es": "Que Fumi está en peligro."
+        },
+        {
+          "es": "Que la radio está rota."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "フミの声じゃないと思う: «creo que no es la voz de Fumi». と思う da la opinión de quien habla."
+      },
+      "lineId": "c9-sui-not-fumi"
+    },
+    {
+      "id": "c9-build-think",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c9-sui-not-fumi",
+      "prompt": {
+        "es": "Reconstruye lo que cree Sui."
+      },
+      "feedback": {
+        "es": "私も、フミの声じゃないと思う: la opinión (フミの声じゃない) va en forma simple delante de と思う."
+      },
+      "distractors": [
+        "wa",
+        "ga"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren, pálido, gira la cabeza hacia la pequeña radio de su hombro, que crepita en la oscuridad."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Esa noche, en el sentō, la radio del hombro de Ren crepita sola. Entre la estática sale una voz que conocen."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-radio-fumi",
+            "c9-ren-fumi-voice",
+            "c9-sui-really"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "omou",
+            "to",
+            "tte",
+            "maa"
+          ],
+          "grammarIds": [
+            "to-omou",
+            "quote-tte"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-kai-never-says",
+            "c9-sui-not-fumi"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-who-said"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren aprieta la radio, como si así pudiera oír mejor. La estática se apaga."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c9-ren-maybe",
+            "c9-kai-why"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-what-sui-thinks"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c9-build-think"
+        }
+      ]
+    }
+  ]
+}

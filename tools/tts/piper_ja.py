@@ -26,6 +26,8 @@ VOICE_PROFILES = {
     "yuu": {"model": "tsukuyomi", "length_scale": 1.4, "pitch_ratio": 1.12, "noise_scale": 0.7},
     # Hiruko: oily, unctuous adult man; between Kai and Hayato in pitch, unhurried, very uneven.
     "hiruko": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.66, "noise_scale": 0.8},
+    # Radio: the voices of Sen'na that imitate people the team knows; flat and noisy.
+    "radio": {"model": "tsukuyomi", "length_scale": 1.0, "pitch_ratio": 0.84, "noise_scale": 0.9},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

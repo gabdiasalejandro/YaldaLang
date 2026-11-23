@@ -167,3 +167,13 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `monste
 - [ ] `panels/ch08-sui-fading.webp`: primer plano de Sui en el túnel con media cara borrada por trazos de tinta.
 - [ ] `panels/ch08-first-knot.webp`: las manos de Ren atan un hilo rojo que sale del farol a la muñeca de Sui.
 - [ ] `characters/hiruko-shaken.webp`: Hiruko sudando y retrocediendo, con el abrigo abierto y los amuletos revueltos. Viñeta de la práctica y retrato de sus globos con esa expresión.
+
+## Capítulo 9 · El recuerdo de Sui
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `characters/ren-shaken.webp`,
+`characters/sui-shaken.webp` y `characters/fumi.webp`.
+
+- [ ] `arcs/arc-9.webp`: portada. Sui sostiene una cinta de pelo vieja en el sentō; detrás, por la ventana, las torres del centro parpadean y la radio de Ren crepita.
+- [ ] `panels/ch09-sui-memento.webp`: Sui, sentada en un banco del sentō, sostiene una cinta de pelo vieja junto a su bufanda roja y la mira sin reconocerla.
+- [ ] `panels/ch09-radio-voices.webp`: la radio del hombro de Ren suelta una estática dibujada con muchas bocas; Ren se queda inmóvil en una calle de noche. Viñeta de c9-03 y del clímax.
+- [ ] `characters/radio.webp`: la radio de hombro de Ren en primer plano, con la rejilla del altavoz llena de bocas de tinta diminutas. Retrato de los globos de la radio (las voces que imitan a Fumi y al hermano de Ren).

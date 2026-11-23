@@ -1,0 +1,685 @@
+[
+  {
+    "id": "oboeru",
+    "surface": "覚える",
+    "reading": "おぼえる",
+    "meaning": {
+      "es": "recordar, acordarse; aprender de memoria"
+    },
+    "forms": [
+      {
+        "surface": "覚えている",
+        "reading": "おぼえている"
+      },
+      {
+        "surface": "覚えていない",
+        "reading": "おぼえていない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "覚えていない",
+            "reading": "おぼえていない",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui no recuerda su nombre."
+        },
+        "grammarIds": [
+          "te-iru",
+          "verb-negative",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "覚えている",
+            "reading": "おぼえている",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Las cosas recuerdan los nombres."
+        },
+        "grammarIds": [
+          "te-iru",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "omou",
+    "surface": "思う",
+    "reading": "おもう",
+    "meaning": {
+      "es": "creer, pensar (una opinión)"
+    },
+    "forms": [
+      {
+        "surface": "思います",
+        "reading": "おもいます"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "フミ",
+            "reading": "フミ",
+            "lemmaId": "fumi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思う",
+            "reading": "おもう",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Creo que es la voz de Fumi."
+        },
+        "grammarIds": [
+          "to-omou",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "本当",
+            "reading": "ほんとう",
+            "lemmaId": "hontou"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思う",
+            "reading": "おもう",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Creo que no es verdad."
+        },
+        "grammarIds": [
+          "to-omou",
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "to",
+    "surface": "と",
+    "reading": "と",
+    "meaning": {
+      "es": "que (delante de 思う o 言う: marca lo que se piensa o se dice)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "そう",
+            "reading": "そう",
+            "lemmaId": "sou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思う",
+            "reading": "おもう",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Creo que sí."
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tte",
+    "surface": "って",
+    "reading": "って",
+    "meaning": {
+      "es": "que (casual: cita lo que alguien dice)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "って",
+            "reading": "って",
+            "lemmaId": "tte"
+          },
+          {
+            "surface": "言った",
+            "reading": "いった",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Kai dijo que no."
+        },
+        "grammarIds": [
+          "quote-tte",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maa",
+    "surface": "まあ",
+    "reading": "まあ",
+    "meaning": {
+      "es": "bueno…, en fin (al ceder o calmar)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "まあ",
+            "reading": "まあ",
+            "lemmaId": "maa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Bueno, no pasa nada."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ani",
+    "surface": "兄",
+    "reading": "あに",
+    "meaning": {
+      "es": "hermano mayor (el propio)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi hermano mayor es fuerte."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el hermano mayor de Ren."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "juu",
+    "surface": "十",
+    "reading": "じゅう",
+    "meaning": {
+      "es": "diez"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十",
+            "reading": "じゅう",
+            "lemmaId": "juu"
+          },
+          {
+            "surface": "年",
+            "reading": "ねん",
+            "lemmaId": "toshi"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una cosa de hace diez años."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toshi",
+    "surface": "年",
+    "reading": "ねん",
+    "meaning": {
+      "es": "año (al contar años: 十年, «diez años»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十",
+            "reading": "じゅう",
+            "lemmaId": "juu"
+          },
+          {
+            "surface": "年",
+            "reading": "ねん",
+            "lemmaId": "toshi"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "いなく",
+            "reading": "いなく",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "なった",
+            "reading": "なった",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Desapareció hace diez años."
+        },
+        "grammarIds": [
+          "time-ni",
+          "become",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "十",
+            "reading": "じゅう",
+            "lemmaId": "juu"
+          },
+          {
+            "surface": "年",
+            "reading": "ねん",
+            "lemmaId": "toshi"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una cosa de hace diez años."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mitai",
+    "surface": "みたい",
+    "reading": "みたい",
+    "meaning": {
+      "es": "como, parecido a (algo que no es)"
+    },
+    "forms": [
+      {
+        "surface": "みたいな",
+        "reading": "みたいな"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
+          },
+          {
+            "surface": "みたい",
+            "reading": "みたい",
+            "lemmaId": "mitai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Parece mi hermano."
+        },
+        "grammarIds": [
+          "mitai"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "みたいな",
+            "reading": "みたいな",
+            "lemmaId": "mitai"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una voz como de nanashi."
+        },
+        "grammarIds": [
+          "mitai"
+        ]
+      }
+    ]
+  }
+]
