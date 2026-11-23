@@ -1,0 +1,597 @@
+[
+  {
+    "id": "kakeru",
+    "surface": "掛ける",
+    "reading": "かける",
+    "meaning": {
+      "es": "dirigir (la voz) a alguien; 声を掛ける: hablarle a alguien, avisarle"
+    },
+    "forms": [
+      {
+        "surface": "掛けて",
+        "reading": "かけて"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "フミ",
+            "reading": "フミ",
+            "lemmaId": "fumi"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "掛ける",
+            "reading": "かける",
+            "lemmaId": "kakeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Le aviso a Fumi."
+        },
+        "grammarIds": [
+          "destination-ni",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "掛けて",
+            "reading": "かけて",
+            "lemmaId": "kakeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren, háblale tú."
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uchi",
+    "surface": "うち",
+    "reading": "うち",
+    "meaning": {
+      "es": "casa, mi casa; los de casa (うちの: el de mi familia, el nuestro)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "うち",
+            "reading": "うち",
+            "lemmaId": "uchi"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy a casa."
+        },
+        "grammarIds": [
+          "destination-ni",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "うち",
+            "reading": "うち",
+            "lemmaId": "uchi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol de casa es este."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aah",
+    "surface": "あー",
+    "reading": "あー",
+    "meaning": {
+      "es": "ah…, eh… (al dudar, o al caer en la cuenta de algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "あー",
+            "reading": "あー",
+            "lemmaId": "aah"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分かった",
+            "reading": "わかった",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ah, ya lo entiendo."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chotto",
+    "surface": "ちょっと",
+    "reading": "ちょっと",
+    "meaning": {
+      "es": "un momento; un poco (suaviza una petición)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ちょっと",
+            "reading": "ちょっと",
+            "lemmaId": "chotto"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Espera un momento."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ちょっと",
+            "reading": "ちょっと",
+            "lemmaId": "chotto"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "見て",
+            "reading": "みて",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mire un momento, por favor."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sukoshi",
+    "surface": "少し",
+    "reading": "すこし",
+    "meaning": {
+      "es": "un poco"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "少し",
+            "reading": "すこし",
+            "lemmaId": "sukoshi"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Espere un poco, por favor."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "少し",
+            "reading": "すこし",
+            "lemmaId": "sukoshi"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "覚えている",
+            "reading": "おぼえている",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo recuerdo un poco."
+        },
+        "grammarIds": [
+          "te-iru"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ba",
+    "surface": "ば",
+    "reading": "ば",
+    "meaning": {
+      "es": "si… (condición: 行けば, «si vamos»; あれば, «si hay»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "行け",
+            "reading": "いけ",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "ば",
+            "reading": "ば",
+            "lemmaId": "ba"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分かる",
+            "reading": "わかる",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Si vamos, lo sabremos."
+        },
+        "grammarIds": [
+          "ba-conditional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toori",
+    "surface": "とおり",
+    "reading": "とおり",
+    "meaning": {
+      "es": "tal como (V-た + とおりに: tal como se hizo o se dijo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "言った",
+            "reading": "いった",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "とおり",
+            "reading": "とおり",
+            "lemmaId": "toori"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "する",
+            "reading": "する",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo hago tal como dijo el maestro."
+        },
+        "grammarIds": [
+          "toori-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yoku",
+    "surface": "よく",
+    "reading": "よく",
+    "meaning": {
+      "es": "bien, con atención (よく見て: mira bien)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "よく",
+            "reading": "よく",
+            "lemmaId": "yoku"
+          },
+          {
+            "surface": "見て",
+            "reading": "みて",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mira bien."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "よく",
+            "reading": "よく",
+            "lemmaId": "yoku"
+          },
+          {
+            "surface": "覚えている",
+            "reading": "おぼえている",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo recuerdo bien."
+        },
+        "grammarIds": [
+          "te-iru"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youni",
+    "surface": "ように",
+    "reading": "ように",
+    "meaning": {
+      "es": "para que…, de modo que… (V + ように)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "ように",
+            "reading": "ように",
+            "lemmaId": "youni"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Para que el nanashi no se dé cuenta."
+        },
+        "grammarIds": [
+          "you-ni"
+        ]
+      }
+    ]
+  }
+]

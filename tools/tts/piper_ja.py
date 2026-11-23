@@ -36,6 +36,8 @@ VOICE_PROFILES = {
     "boy": {"model": "tsukuyomi", "length_scale": 1.05, "pitch_ratio": 0.82, "noise_scale": 0.5},
     # Worker: tired, polite laundromat employee of about thirty; between Kai and Ren in pitch, measured.
     "worker": {"model": "tsukuyomi", "length_scale": 0.92, "pitch_ratio": 0.72, "noise_scale": 0.4},
+    # Mother: Yuki's mother, a tired woman in her fifties; between Fumi and Sui in pitch, soft and slow.
+    "mother": {"model": "tsukuyomi", "length_scale": 1.15, "pitch_ratio": 0.92, "noise_scale": 0.4},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

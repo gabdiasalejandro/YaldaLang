@@ -229,3 +229,14 @@ Hiruko es de cartón gris con gomas; el reloj de bolsillo del hermano de Ren lle
 - [ ] `arcs/arc-13.webp`: portada. La carpeta abierta de Hiruko sobre la mesa del sentō, con hojas de nombres tachados y sellos rojos; al fondo, desenfocados, Hiruko inclinado en una reverencia y Kai de brazos cruzados.
 - [ ] `panels/ch13-hiruko-deal.webp`: las manos de Hiruko abren una carpeta gris sobre la mesa; hojas con columnas de nombres tachados con tinta negra y sellos rojos municipales, sin texto legible. Al lado, un plano del río con una reja marcada.
 - [ ] `panels/ch13-objects-table.webp`: un mapa de 裏町 desplegado sobre la mesa del sentō, con tres casas marcadas en rojo; al lado, un cuaderno pequeño y un reloj de bolsillo con un puente dibujado en la tapa. Sin texto legible.
+
+## Capítulo 14 · Objetos que recuerdan
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/street-lamps.webp`,
+`characters/hayato-calm.webp`, `characters/fumi.webp`, `characters/yuu.webp`, `scenes/urami-plaza.webp`,
+`characters/sui-determined.webp` y `panels/arc2-sento-map.webp`. Continuidad: la bufanda de la madre de Yuki es de
+lana gris, de punto grueso y muy larga; en su recibidor hay unas zapatillas de hombre grandes y gastadas.
+
+- [ ] `arcs/arc-14.webp`: portada. Tres ventanas encendidas en distintos edificios de 裏町 de noche; en cada una se adivina un objeto (un cuaderno, un reloj de bolsillo, una bufanda gris). Abajo, en la calle, Sui y Ren con el farol.
+- [ ] `panels/ch14-sui-door.webp`: Sui ante una puerta de un bloque de pisos, entreabierta con la cadena puesta; por la rendija asoma media cara de una mujer de unos cincuenta años. Ren espera un paso atrás, con el farol apagado.
+- [ ] `characters/mother.webp`: retrato de la madre de Yuki para sus globos. Mujer de unos cincuenta años, cansada y amable, con una rebeca y una bufanda de lana gris muy larga entre las manos.

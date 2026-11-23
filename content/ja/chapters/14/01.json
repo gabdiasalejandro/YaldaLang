@@ -1,0 +1,531 @@
+{
+  "id": "ja-c14-01",
+  "title": {
+    "es": "Puerta por puerta"
+  },
+  "goal": {
+    "es": "Decide a quién busca Sui, cómo se presenta y qué no recuerda la mujer que abre."
+  },
+  "intro": {
+    "es": "Por la tarde, en un bloque de pisos de 裏町."
+  },
+  "vocab": [
+    "kakeru",
+    "uchi",
+    "aah"
+  ],
+  "cards": [
+    "kakeru",
+    "uchi"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c14-ren-you-talk",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "掛けて",
+          "reading": "かけて",
+          "lemmaId": "kakeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Háblale tú, Sui."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "object-wo",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c14-sui-excuse-me",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Perdone. ¿Es esta la casa de Yuki?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c14-mother-dont-know",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知りません",
+          "reading": "しりません",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Yuki? No conozco a ningún Yuki."
+      },
+      "grammarIds": [
+        "question",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c14-sui-who-home",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "います",
+          "reading": "います",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién vive con usted?"
+      },
+      "grammarIds": [
+        "existence",
+        "subject-ga",
+        "question"
+      ]
+    },
+    {
+      "id": "c14-mother-nobody",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いません",
+          "reading": "いません",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En casa no hay nadie más."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "existence",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c14-ren-shoes",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y de quién son esas?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c14-mother-ah",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "あー",
+          "reading": "あー",
+          "lemmaId": "aah"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かりません",
+          "reading": "わかりません",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ah… No lo sé."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c14-build-talk",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c14-ren-you-talk",
+      "prompt": {
+        "es": "Reconstruye lo que Ren le pide a Sui."
+      },
+      "feedback": {
+        "es": "スイが、声を掛けて: 声を掛ける es «dirigirse a alguien, hablarle». Ren no se atreve con una desconocida y le cede la palabra a Sui."
+      },
+      "distractors": [
+        "ni",
+        "wa"
+      ]
+    },
+    {
+      "id": "c14-who",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yuki",
+      "prompt": {
+        "es": "Decide: ¿a quién busca Sui y cómo le habla a la mujer?"
+      },
+      "options": [
+        {
+          "es": "A Yuki, el empleado de la lavandería; le habla con cortesía, en formal."
+        },
+        {
+          "es": "A Fumi; le habla como a una amiga."
+        },
+        {
+          "es": "A Hiruko; le habla con brusquedad."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "すみません。ユキの家ですか: Sui busca la casa del empleado y usa です y すみません con una desconocida. La mujer contesta 知りません."
+      },
+      "lineId": "c14-mother-dont-know"
+    },
+    {
+      "id": "c14-shoes",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "uchi",
+      "prompt": {
+        "es": "Interpreta: ¿qué dicen los zapatos del recibidor que la mujer no sabe?"
+      },
+      "options": [
+        {
+          "es": "Que en esa casa vivía alguien más, un hombre, y ella ya no lo recuerda."
+        },
+        {
+          "es": "Que tiene visitas ahora mismo."
+        },
+        {
+          "es": "Que los zapatos son de Ren."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "うちには、誰もいません, dice; pero en el recibidor hay unas zapatillas de hombre. Cuando Ren pregunta de quién son, solo sabe decir あー、分かりません."
+      },
+      "lineId": "c14-mother-ah"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch14-sui-door.webp",
+          "alt": {
+            "es": "Sui ante una puerta entreabierta con la cadena puesta; por la rendija asoma media cara de mujer. Ren espera un paso atrás, con el farol apagado."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Por la tarde, en un bloque de pisos de 裏町. La dirección de Yuki estaba en la lista de turnos de la lavandería: tercer piso, puerta del fondo."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kakeru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-ren-you-talk"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-build-talk"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui llama al timbre. La puerta se abre lo justo que deja la cadena."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-sui-excuse-me",
+            "c14-mother-dont-know"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-who"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Detrás de la mujer, en el recibidor, hay dos pares de calzado: unas sandalias pequeñas y unas zapatillas de hombre, grandes y gastadas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "uchi",
+            "aah"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-sui-who-home",
+            "c14-mother-nobody",
+            "c14-ren-shoes",
+            "c14-mother-ah"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La mujer mira las zapatillas como si las viera por primera vez. Se frota la frente."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-shoes"
+        }
+      ]
+    }
+  ]
+}

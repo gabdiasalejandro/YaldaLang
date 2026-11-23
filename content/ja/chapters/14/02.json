@@ -1,0 +1,669 @@
+{
+  "id": "ja-c14-02",
+  "title": {
+    "es": "La madre del empleado"
+  },
+  "goal": {
+    "es": "Evalúa qué hace falta para devolver un nombre y descubre qué recuerda la madre y quién vino antes."
+  },
+  "intro": {
+    "es": "En el pasillo exterior del bloque, al anochecer."
+  },
+  "vocab": [
+    "chotto",
+    "sukoshi",
+    "ba"
+  ],
+  "cards": [
+    "chotto",
+    "sukoshi"
+  ],
+  "grammar": [
+    "ba-conditional"
+  ],
+  "story": [
+    {
+      "id": "c14-mother-wait",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ちょっと",
+          "reading": "ちょっと",
+          "lemmaId": "chotto"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Espere un momento."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c14-mother-whose",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かりません",
+          "reading": "わかりません",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No sé de quién es esto."
+      },
+      "grammarIds": [
+        "possession",
+        "question",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c14-sui-if-we-have",
+      "speaker": "sui",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "ば",
+          "reading": "ば",
+          "lemmaId": "ba"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "できます",
+          "reading": "できます",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Con esto, podemos devolverle el nombre a alguien."
+      },
+      "grammarIds": [
+        "ba-conditional",
+        "koto-dekiru"
+      ]
+    },
+    {
+      "id": "c14-mother-a-little",
+      "speaker": "mother",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "少し",
+          "reading": "すこし",
+          "lemmaId": "sukoshi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Algo recuerdo. Había alguien que volvía de noche."
+      },
+      "grammarIds": [
+        "te-iru",
+        "relative-clause",
+        "time-ni"
+      ]
+    },
+    {
+      "id": "c14-ren-its-yuki",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es Yuki. El que volvía de noche era Yuki."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "identity"
+      ]
+    },
+    {
+      "id": "c14-mother-keep",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "置いて",
+          "reading": "おいて",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "おきます",
+          "reading": "おきます",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto se queda en casa."
+      },
+      "grammarIds": [
+        "te-oku",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c14-mother-yesterday",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来ました",
+          "reading": "きました",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ayer también vino alguien con la misma historia."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "additive-mo",
+        "past-verb"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c14-if",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ba",
+      "prompt": {
+        "es": "Evalúa: según Sui, ¿qué hace falta para devolver el nombre?"
+      },
+      "options": [
+        {
+          "es": "La bufanda: si la tienen, pueden devolverlo."
+        },
+        {
+          "es": "Que la mujer recuerde antes el nombre."
+        },
+        {
+          "es": "Encontrar a Yuki esta misma noche."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "これがあれば: あれば es ある con 〜ば, «si hay, si tenemos esto». Es la regla del farol: basta con algo que todavía recuerde el nombre."
+      },
+      "lineId": "c14-sui-if-we-have"
+    },
+    {
+      "id": "c14-mother-remembers",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sukoshi",
+      "prompt": {
+        "es": "Interpreta: ¿qué recuerda la mujer?"
+      },
+      "options": [
+        {
+          "es": "Poco: que alguien de la casa volvía de noche."
+        },
+        {
+          "es": "El nombre de su hijo."
+        },
+        {
+          "es": "Nada en absoluto."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "少し、覚えている: «algo recuerdo». No recuerda el nombre, solo una costumbre: 夜に帰る人, alguien que volvía de noche, como Yuki después de su turno."
+      },
+      "lineId": "c14-mother-a-little"
+    },
+    {
+      "id": "c14-yesterday",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kinou",
+      "prompt": {
+        "es": "Pista: ¿qué le pasó ayer a la mujer?"
+      },
+      "options": [
+        {
+          "es": "Alguien vino a hablarle de lo mismo que Sui."
+        },
+        {
+          "es": "Yuki volvió a casa por la noche."
+        },
+        {
+          "es": "Se le perdió la bufanda."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "昨日も、同じ話をした人が、来ました: con も, «también»; 同じ話をした人, «una persona que contó la misma historia». Alguien más anda detrás de los objetos que recuerdan."
+      },
+      "lineId": "c14-mother-yesterday"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/street-lamps.webp",
+          "alt": {
+            "es": "Desde el pasillo exterior del bloque se ve la calle estrecha, con farolas ámbar, máquinas expendedoras y cables."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al anochecer, la mujer sale al pasillo. Sui le enseña la lista de la lavandería; la mujer se queda mucho rato mirando un nombre tachado."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "chotto"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-mother-wait"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Vuelve con una bufanda de lana gris, de punto grueso y demasiado larga para ella."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-mother-whose"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ba"
+          ],
+          "grammarIds": [
+            "ba-conditional"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-sui-if-we-have"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-if"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La mujer aprieta la bufanda contra el pecho. Por un momento habla como si estuviera sola."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "sukoshi"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-mother-a-little",
+            "c14-ren-its-yuki"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-mother-remembers"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le tiende las manos para llevarse la bufanda. La mujer da un paso atrás."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-mother-keep",
+            "c14-mother-yesterday"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-yesterday"
+        }
+      ]
+    }
+  ]
+}

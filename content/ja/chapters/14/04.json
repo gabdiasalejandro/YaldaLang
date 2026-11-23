@@ -1,0 +1,428 @@
+{
+  "id": "ja-c14-04",
+  "title": {
+    "es": "Para que no los encuentren"
+  },
+  "goal": {
+    "es": "Interpreta para qué guarda cada casa su objeto."
+  },
+  "intro": {
+    "es": "Al día siguiente, en casa de Fumi y luego en la de Yū."
+  },
+  "vocab": [
+    "youni"
+  ],
+  "cards": [],
+  "grammar": [
+    "you-ni"
+  ],
+  "story": [
+    {
+      "id": "c14-fumi-drawer",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "置いて",
+          "reading": "おいて",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "おく",
+          "reading": "おく",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo guardo aquí."
+      },
+      "grammarIds": [
+        "te-oku"
+      ]
+    },
+    {
+      "id": "c14-fumi-so-that",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "ように",
+          "reading": "ように",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Para que ningún nanashi se entere."
+      },
+      "grammarIds": [
+        "you-ni"
+      ]
+    },
+    {
+      "id": "c14-ren-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "守って",
+          "reading": "まもって",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es de mi hermano. Cuídamelo, Yū."
+      },
+      "grammarIds": [
+        "possession",
+        "kureru-request"
+      ]
+    },
+    {
+      "id": "c14-yuu-under-bed",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "見えない",
+          "reading": "みえない",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "ように",
+          "reading": "ように",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "置く",
+          "reading": "おく",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Lo pongo aquí, para que los nanashi no lo vean!"
+      },
+      "grammarIds": [
+        "you-ni",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c14-ren-yuu-hero",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒーロー",
+          "reading": "ヒーロー",
+          "lemmaId": "hiiroo"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tú sí que eres un héroe, Yū."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c14-fumi-why",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "youni",
+      "prompt": {
+        "es": "Interpreta: ¿para qué guarda Fumi el cuaderno en el cajón?"
+      },
+      "options": [
+        {
+          "es": "Para que ningún nanashi sepa que está allí."
+        },
+        {
+          "es": "Para leerlo más tarde."
+        },
+        {
+          "es": "Para devolvérselo a Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "化け物に分からないように: V-ない + ように, «para que no se entere». El propósito no depende de Fumi, sino del nanashi."
+      },
+      "lineId": "c14-fumi-so-that"
+    },
+    {
+      "id": "c14-build-so-that",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c14-fumi-so-that",
+      "prompt": {
+        "es": "Reconstruye lo que dice Fumi."
+      },
+      "feedback": {
+        "es": "化け物に分からないように: に marca a quien no debe enterarse; ように, el propósito."
+      },
+      "distractors": [
+        "ga",
+        "wo"
+      ]
+    },
+    {
+      "id": "c14-yuu-why",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "youni",
+      "prompt": {
+        "es": "Interpreta: ¿para qué esconde Yū el reloj bajo la cama?"
+      },
+      "options": [
+        {
+          "es": "Para que los nanashi no lo vean."
+        },
+        {
+          "es": "Para que Ren no se lo lleve."
+        },
+        {
+          "es": "Para jugar con él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "化け物に見えないように: «para que los nanashi no lo vean». Ren le confía el reloj de su hermano, y Yū lo guarda como un tesoro."
+      },
+      "lineId": "c14-yuu-under-bed"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/fumi.webp",
+          "alt": {
+            "es": "Fumi, con su delantal y su pañuelo, sostiene la lámpara de aceite junto a una cómoda con un cajón abierto."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al día siguiente, en casa de Fumi. Sui le entrega el cuaderno de la persona de la estación. Fumi lo envuelve en un pañuelo antes de guardarlo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-fumi-drawer"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "youni"
+          ],
+          "grammarIds": [
+            "you-ni"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-fumi-so-that"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-fumi-why"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-build-so-that"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/yuu.webp",
+          "alt": {
+            "es": "Yū, con la gorra y la linterna de juguete, señala debajo de su cama."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Por la tarde, en casa de Yū. Ren saca el reloj de bolsillo de su hermano. Lo sostiene un momento más de la cuenta antes de dárselo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-ren-brother",
+            "c14-yuu-under-bed"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū se mete a gatas bajo la cama y sale con la gorra llena de polvo, muy serio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-ren-yuu-hero"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-yuu-why"
+        }
+      ]
+    }
+  ]
+}

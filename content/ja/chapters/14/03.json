@@ -1,0 +1,590 @@
+{
+  "id": "ja-c14-03",
+  "title": {
+    "es": "Como dijo Hayato"
+  },
+  "goal": {
+    "es": "Sigue la instrucción de Hayato y decide dónde se queda cada objeto."
+  },
+  "intro": {
+    "es": "Esa noche, en el sentō."
+  },
+  "vocab": [
+    "yoku",
+    "toori"
+  ],
+  "cards": [
+    "yoku"
+  ],
+  "grammar": [
+    "toori-ni"
+  ],
+  "story": [
+    {
+      "id": "c14-sui-someone-came",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "来た",
+          "reading": "きた",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Dice que ayer también fue alguien a verla."
+      },
+      "grammarIds": [
+        "quote-tte",
+        "additive-mo",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c14-kai-hiruko",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Apuesto a que fue Hiruko."
+      },
+      "grammarIds": [
+        "to-omou"
+      ]
+    },
+    {
+      "id": "c14-hayato-think",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "少し",
+          "reading": "すこし",
+          "lemmaId": "sukoshi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "考えよう",
+          "reading": "かんがえよう",
+          "lemmaId": "kangaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pensémoslo un poco."
+      },
+      "grammarIds": [
+        "volitional"
+      ]
+    },
+    {
+      "id": "c14-hayato-one",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Un objeto en cada casa."
+      },
+      "grammarIds": [
+        "counters",
+        "identity"
+      ]
+    },
+    {
+      "id": "c14-hayato-scarf",
+      "speaker": "hayato",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "置いて",
+          "reading": "おいて",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "おいて",
+          "reading": "おいて",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La bufanda, que se quede en su casa."
+      },
+      "grammarIds": [
+        "te-oku",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c14-hayato-remember",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "置いた",
+          "reading": "おいた",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "よく",
+          "reading": "よく",
+          "lemmaId": "yoku"
+        },
+        {
+          "surface": "覚えて",
+          "reading": "おぼえて",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Recuerden bien dónde queda cada uno."
+      },
+      "grammarIds": [
+        "question",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c14-sui-as-said",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "とおり",
+          "reading": "とおり",
+          "lemmaId": "toori"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo haremos como dice el maestro."
+      },
+      "grammarIds": [
+        "toori-ni",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c14-kai-sensei",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言う",
+          "reading": "いう",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ahora Sui también le llama «maestro»."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "quote-tte"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c14-where-scarf",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "oku",
+      "prompt": {
+        "es": "Decide: ¿dónde se queda la bufanda?"
+      },
+      "options": [
+        {
+          "es": "En casa de la madre de Yuki: cada casa guarda un solo objeto."
+        },
+        {
+          "es": "En casa de Fumi, con el cuaderno."
+        },
+        {
+          "es": "En el sentō, con el equipo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "一つの家に、一つだ: un objeto por casa. Fumi ya guarda el cuaderno y Yū el reloj, así que la bufanda se queda donde está: あの家に置いておいて."
+      },
+      "lineId": "c14-hayato-scarf"
+    },
+    {
+      "id": "c14-no-notes",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yoku",
+      "prompt": {
+        "es": "Interpreta: ¿por qué Hayato no deja que Ren lo apunte?"
+      },
+      "options": [
+        {
+          "es": "Quiere que lo recuerden bien, sin una lista que alguien pueda llevarse."
+        },
+        {
+          "es": "Porque Ren escribe mal."
+        },
+        {
+          "es": "Porque ya lo tiene apuntado él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "よく覚えて: «recordadlo bien». Hiruko ya va de casa en casa; una lista de dónde está cada objeto sería justo lo que busca."
+      },
+      "lineId": "c14-hayato-remember"
+    },
+    {
+      "id": "c14-build-as-said",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c14-sui-as-said",
+      "prompt": {
+        "es": "Reconstruye la respuesta de Sui."
+      },
+      "feedback": {
+        "es": "先生が言ったとおりに、する: V-た + とおりに, «tal como dijo». Sui usa 先生 medio en broma, como Hiruko."
+      },
+      "distractors": [
+        "wo",
+        "de"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-calm.webp",
+          "alt": {
+            "es": "Hayato, con una media sonrisa cansada, sostiene un lápiz rojo sobre el mapa de 裏町."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Esa noche, en el sentō. Sui extiende el mapa de 裏町 y cuenta lo de la bufanda. Kai escucha desde el banco, con el farol en las rodillas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-sui-someone-came",
+            "c14-kai-hiruko",
+            "c14-hayato-think"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato marca en rojo la casa de Fumi, la de Yū y el bloque de la madre de Yuki."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-hayato-one",
+            "c14-hayato-scarf"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-where-scarf"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren saca un lápiz para apuntar las tres casas. Hayato le tapa la libreta con la mano."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yoku"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-hayato-remember"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-no-notes"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "toori"
+          ],
+          "grammarIds": [
+            "toori-ni"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c14-sui-as-said",
+            "c14-kai-sensei"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c14-build-as-said"
+        }
+      ]
+    }
+  ]
+}

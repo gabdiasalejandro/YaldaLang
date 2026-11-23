@@ -1,0 +1,492 @@
+{
+  "id": "ja-e14",
+  "title": {
+    "es": "El reparto"
+  },
+  "goal": {
+    "es": "Escucha la noche del reparto y decide en qué casa quedó la bufanda y por qué."
+  },
+  "intro": {
+    "es": "Esa noche, cruzando 裏町."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e14-ren-wait",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ちょっと",
+          "reading": "ちょっと",
+          "lemmaId": "chotto"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Espera un momento."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "e14-yuu-me",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あー",
+          "reading": "あー",
+          "lemmaId": "aah"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Eh… soy yo."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e14-ren-go-home",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "帰って",
+          "reading": "かえって",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Yū! Vete a casa."
+      },
+      "grammarIds": [
+        "destination-ni",
+        "te-request"
+      ]
+    },
+    {
+      "id": "e14-yuu-if-here",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いれ",
+          "reading": "いれ",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "ば",
+          "reading": "ば",
+          "lemmaId": "ba"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Si estoy yo, no pasa nada!"
+      },
+      "grammarIds": [
+        "ba-conditional",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "e14-yuu-hiruko",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Hiruko también estaba allí!"
+      },
+      "grammarIds": [
+        "additive-mo",
+        "existence"
+      ]
+    },
+    {
+      "id": "e14-sui-as-said",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "とおり",
+          "reading": "とおり",
+          "lemmaId": "toori"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tranquilo. Lo hicimos como dijo el maestro: uno en cada casa."
+      },
+      "grammarIds": [
+        "toori-ni",
+        "counters"
+      ]
+    },
+    {
+      "id": "e14-ren-so-that",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "食べない",
+          "reading": "たべない",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "ように",
+          "reading": "ように",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así ningún nanashi se los come todos."
+      },
+      "grammarIds": [
+        "you-ni",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e14-scarf",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "uchi",
+      "prompt": {
+        "es": "Decide: ¿en qué casa quedó la bufanda y por qué?"
+      },
+      "options": [
+        {
+          "es": "En la de la madre de Yuki: un objeto por casa, como dijo Hayato, para que un nanashi no los encuentre todos juntos."
+        },
+        {
+          "es": "En la de Fumi: es la casa más segura de 裏町."
+        },
+        {
+          "es": "En la de Yū: él es el héroe."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Hayato lo dijo en el sentō: 一つの家に、一つだ. El cuaderno está en casa de Fumi y el reloj en la de Yū; la bufanda, en la de la madre. ように da el porqué: 皆食べないように."
+      },
+      "lineId": "e14-ren-so-that"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/urami-plaza.webp",
+          "alt": {
+            "es": "La plaza de 裏町 de noche, con persianas bajadas, cables cruzados y un poste de luz que parpadea."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Esa noche, Sui y Ren cruzan 裏町 de vuelta al bloque de la madre de Yuki, para decirle que no deje salir la bufanda de casa. Detrás de ellos, unos pasos se paran cada vez que ellos se paran."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e14-ren-wait"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza el farol. Detrás de un poste asoma una gorra."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e14-yuu-me",
+            "e14-ren-go-home",
+            "e14-yuu-if-here"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/sui-determined.webp",
+          "alt": {
+            "es": "Sui sonríe de lado, con la bufanda roja movida por el viento."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū no se mueve. Señala con su linterna de juguete el bloque de pisos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e14-yuu-hiruko"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren mira hacia el bloque. En el tercer piso, la luz de la madre sigue encendida. Sui le pone una mano en el hombro."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e14-sui-as-said",
+            "e14-ren-so-that"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Acompañan a Yū hasta su puerta. Al volver, ninguno de los dos dice nada de Hiruko."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e14-scarf"
+        }
+      ]
+    }
+  ]
+}

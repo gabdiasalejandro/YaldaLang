@@ -257,6 +257,40 @@ el propósito (c14-04).
 condición (〜ば), sigue una instrucción (〜とおりに) y elige a quién llamar (声を掛ける). Kai anuncia que mañana habrá
 un apagón en el barrio del depósito.
 
+**Producido (2026-11-23).** 6 sesiones y 5 tarjetas, en `content/ja/chapters/14/`. Diferencias con la tabla:
+
+- Entradas por sesión: c14-01 掛ける y うち (T) y あー (F, `aah`); c14-02 ちょっと y 少し (T) y ば (F, `ba`)
+  (`ba-conditional`); c14-03 よく (T) y とおり (F, `toori`) (`toori-ni`); c14-04 ように (F, `youni`) (`you-ni`). Los 8 lemas
+  del CSV previstos entran todos; no hay extras.
+- **El reparto respeta el del capítulo 13** (`一つの家に、二つは置かない`): el cuaderno queda en casa de Fumi y el reloj
+  de Nao en la de Yū. **La bufanda no sale de casa de su madre**: ella se niega a darla (これは、うちに置いておきます) y
+  Hayato lo convierte en la regla del reparto (一つの家に、一つだ; あの家に置いておいて). El bloque de la madre es la
+  tercera casa marcada en el mapa de c13-04. La pregunta de e14 se responde así: en casa de la madre, por la
+  instrucción de Hayato (とおりに) y para que un nanashi no los encuentre juntos (ように).
+- La madre de Yuki no recuerda a su hijo: dice que en casa no vive nadie más (うちには、誰もいません) aunque en el
+  recibidor hay unas zapatillas de hombre (あー。分かりません). Solo recuerda que alguien volvía de noche (少し、覚えている),
+  y Ren reconoce el turno de Yuki. Hablante nuevo `mother` («Madre de Yuki»), perfil `mother` (Tsukuyomi-chan, tono 0.92,
+  ritmo 1.25; ver `tools/tts/VOICES.md`). No se instaló ningún modelo.
+- **Pistas para después.** La madre cuenta que el día anterior fue alguien con la misma historia (昨日も、同じ話をした人が、
+  来ました); Kai cree que fue Hiruko, y en e14 Yū lo vio junto al bloque. Hayato no deja que Ren apunte dónde queda
+  cada objeto (よく覚えて): no debe existir una lista. Ambas preparan la lista que Hiruko vende en c16-03.
+- Ren le confía el reloj a Yū (ユウ、守ってくれ) y le devuelve el título que Yū siempre le daba: ユウは、ヒーローだ. En e14 la
+  sombra que los sigue es Yū (僕がいれば、大丈夫だ). El cierre usa R1: 電気がなければ、灯がつく.
+- Sui llama 先生 a Hayato medio en broma (先生が言ったとおりに、する) y Kai se burla (スイも、先生って言う).
+- **Condicional en dos tokens**, como 〜ながら: la raíz va como forma del verbo y ば es su propia entrada (行け ば, あれ ば,
+  なけれ ば, いれ ば). **あれ es ahora también forma de `aru`**: los guiones deben escribir `あれ:are` para el
+  demostrativo y `あれ:aru` para el condicional.
+- Formas nuevas en entradas heredadas: あれ y なけれ (`aru`), いれ (`iru`), 置いた, おいて y おきます (`oku`), 覚えて
+  (`oboeru`), 来ました (`kuru`) y 守って (`mamoru`). Ningún ejemplo heredado se reescribió. Ficha de kanji nueva: 掛.
+  Ninguna tarjeta es de una mora.
+- Reapariciones dentro del capítulo: 掛ける (cierre), うち (c14-02, e14), あー (e14), ちょっと (e14), 少し (c14-03),
+  ば (e14, cierre), よく (cierre), とおり (e14, cierre) y ように (e14).
+- Imágenes nuevas: `arcs/arc-14.webp`, `panels/ch14-sui-door.webp` y `characters/mother.webp` (retrato de la hablante
+  nueva, que el plan no preveía). Se reutilizan `scenes/street-lamps.webp`, `characters/hayato-calm.webp`,
+  `characters/fumi.webp`, `characters/yuu.webp`, `scenes/urami-plaza.webp`, `characters/sui-determined.webp` y
+  `panels/arc2-sento-map.webp`.
+- Benchmark acumulado tras `arc-14`: MHA E2 contenido 48.0 %, JJK E2 contenido 42.2 % (193 lemas).
+
 ## 7. Capítulo 15 · El depósito a oscuras (`arc-15`, troncal, oficina 2/2)
 
 **Historia.** El equipo entra al depósito de objetos perdidos durante el apagón. Ven a Nazukeoya, un antiguo tōmori,
