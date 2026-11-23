@@ -154,3 +154,16 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `charac
 - [ ] `monsters/hound-disguise.webp`: perro callejero de cuerpo demasiado largo y ojos sin pupila, inmóvil en la barandilla.
 - [ ] `panels/ch07-rescue.webp`: Ren se interpone con el farol entre el perro alargado y Yū, acorralado contra la barandilla.
 - [ ] `monsters/hound-revealed.webp`: el sabueso de Sen'na deshecho en trazos de tinta con muchas fauces, bajo luz roja.
+
+## Capítulo 8 · La puerta del túnel
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `monsters/hound-revealed.webp`,
+`panels/arc2-first-light.webp` y `scenes/base-sento.webp`.
+
+- [ ] `arcs/arc-8.webp`: portada. Una reja oxidada bajo un puente de hierro, abierta hacia un pasaje oscuro; Ren, Sui y Kai bajan con el farol apagado y Hiruko los mira desde la orilla.
+- [ ] `scenes/tunnel-gate.webp`: reja oxidada bajo un puente junto al río, con una cerradura nueva y brillante; detrás, un pasaje de hormigón que baja a oscuras. Sin personajes.
+- [ ] `characters/hiruko-smirk.webp`: Hiruko con una sonrisa torcida, mirando por encima del hombro. Viñeta de c8-02 y retrato de sus globos con esa expresión.
+- [ ] `panels/ch08-tunnel-trap.webp`: la reja se cierra de golpe detrás de Ren, Sui y Kai; al otro lado, Hiruko sonríe con las manos juntas.
+- [ ] `panels/ch08-sui-fading.webp`: primer plano de Sui en el túnel con media cara borrada por trazos de tinta.
+- [ ] `panels/ch08-first-knot.webp`: las manos de Ren atan un hilo rojo que sale del farol a la muñeca de Sui.
+- [ ] `characters/hiruko-shaken.webp`: Hiruko sudando y retrocediendo, con el abrigo abierto y los amuletos revueltos. Viñeta de la práctica y retrato de sus globos con esa expresión.

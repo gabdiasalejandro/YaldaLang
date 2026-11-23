@@ -1,0 +1,421 @@
+{
+  "id": "ja-c8-03",
+  "title": {
+    "es": "No lo mates"
+  },
+  "goal": {
+    "es": "Pide a alguien que no haga algo y entiende la ética del farol."
+  },
+  "intro": {
+    "es": "Al fondo del túnel, algo respira."
+  },
+  "vocab": [
+    "korosu",
+    "shinu"
+  ],
+  "cards": [
+    "korosu",
+    "shinu"
+  ],
+  "grammar": [
+    "naide"
+  ],
+  "story": [
+    {
+      "id": "c8-hiruko-amulet",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使って",
+          "reading": "つかって",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Use esta brujería, por favor."
+      },
+      "grammarIds": [
+        "te-request",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c8-hiruko-kill",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "殺して",
+          "reading": "ころして",
+          "lemmaId": "korosu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mate al nanashi, por favor."
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c8-sui-dont-kill",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "殺さないで",
+          "reading": "ころさないで",
+          "lemmaId": "korosu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No lo mates!"
+      },
+      "grammarIds": [
+        "naide"
+      ]
+    },
+    {
+      "id": "c8-ren-dies",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "死ぬ",
+          "reading": "しぬ",
+          "lemmaId": "shinu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿El nanashi muere?"
+      },
+      "grammarIds": [
+        "question",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c8-sui-no-die",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "死なない",
+          "reading": "しなない",
+          "lemmaId": "shinu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "殺さない",
+          "reading": "ころさない",
+          "lemmaId": "korosu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No muere. El farol no mata: protege los nombres."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c8-ren-refuse",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "使わない",
+          "reading": "つかわない",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hiruko, no voy a usar la brujería."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c8-sui-answer",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "korosu",
+      "prompt": {
+        "es": "Interpreta: ¿qué le pide Sui a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que no mate al nanashi."
+        },
+        {
+          "es": "Que mate al nanashi deprisa."
+        },
+        {
+          "es": "Que use el amuleto de Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "殺さないで: «no lo mates». La forma en ない + で pide que alguien no haga algo."
+      },
+      "lineId": "c8-sui-dont-kill"
+    },
+    {
+      "id": "c8-lantern-ethic",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shinu",
+      "prompt": {
+        "es": "Interpreta: según Sui, ¿qué hace el farol de los tōmori?"
+      },
+      "options": [
+        {
+          "es": "No mata: protege los nombres."
+        },
+        {
+          "es": "Mata a los nanashi con su luz."
+        },
+        {
+          "es": "Hace más fuerte al nanashi."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "死なない: «no muere». 灯は殺さない: «el farol no mata». 名前を守る: protege los nombres."
+      },
+      "lineId": "c8-sui-no-die"
+    },
+    {
+      "id": "c8-build-refuse",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c8-ren-refuse",
+      "prompt": {
+        "es": "Reconstruye lo que Ren le dice a Hiruko."
+      },
+      "feedback": {
+        "es": "呪術は使わない: «no voy a usar la brujería». Ren elige el farol."
+      },
+      "distractors": [
+        "ga",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/hound-revealed.webp",
+          "alt": {
+            "es": "En la oscuridad del túnel se adivina el sabueso de Sen'na: un cuerpo alargado de trazos de tinta con muchas fauces."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al fondo del túnel se oyen muchas respiraciones a la vez. Hiruko saca del abrigo un amuleto de papel y se lo ofrece a Ren."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "korosu",
+            "shinu"
+          ],
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-hiruko-amulet",
+            "c8-hiruko-kill",
+            "c8-sui-dont-kill"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-sui-answer"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren mira el amuleto. Luego mira a Sui."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-ren-dies",
+            "c8-sui-no-die",
+            "c8-ren-refuse"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-lantern-ethic"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-build-refuse"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren le devuelve el amuleto. Hiruko lo guarda sin dejar de sonreír."
+          }
+        }
+      ]
+    }
+  ]
+}

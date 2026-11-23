@@ -1,0 +1,697 @@
+[
+  {
+    "id": "hairu",
+    "surface": "入る",
+    "reading": "はいる",
+    "meaning": {
+      "es": "entrar"
+    },
+    "forms": [
+      {
+        "surface": "入って",
+        "reading": "はいって"
+      },
+      {
+        "surface": "入っちゃ",
+        "reading": "はいっちゃ"
+      },
+      {
+        "surface": "入らない",
+        "reading": "はいらない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "入る",
+            "reading": "はいる",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Entro."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "入って",
+            "reading": "はいって",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Puedo entrar en la casa?"
+        },
+        "grammarIds": [
+          "permission",
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deru",
+    "surface": "出る",
+    "reading": "でる",
+    "meaning": {
+      "es": "salir"
+    },
+    "forms": [
+      {
+        "surface": "出て",
+        "reading": "でて"
+      },
+      {
+        "surface": "出た",
+        "reading": "でた"
+      },
+      {
+        "surface": "出ない",
+        "reading": "でない"
+      },
+      {
+        "surface": "出ました",
+        "reading": "でました"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "出る",
+            "reading": "でる",
+            "lemmaId": "deru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Salgo de casa."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "出て",
+            "reading": "でて",
+            "lemmaId": "deru"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Puedo salir?"
+        },
+        "grammarIds": [
+          "permission",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dame",
+    "surface": "だめ",
+    "reading": "だめ",
+    "meaning": {
+      "es": "no se puede, no sirve; 〜ちゃだめ: no hagas…"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけちゃ",
+            "reading": "つけちゃ",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No enciendas el farol."
+        },
+        "grammarIds": [
+          "prohibition",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hay manera."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karada",
+    "surface": "体",
+    "reading": "からだ",
+    "meaning": {
+      "es": "cuerpo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "体",
+            "reading": "からだ",
+            "lemmaId": "karada"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Estás bien del cuerpo?"
+        },
+        "grammarIds": [
+          "adjectives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "体",
+            "reading": "からだ",
+            "lemmaId": "karada"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Kai tiene un cuerpo fuerte."
+        },
+        "grammarIds": [
+          "adjectives",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "korosu",
+    "surface": "殺す",
+    "reading": "ころす",
+    "meaning": {
+      "es": "matar"
+    },
+    "forms": [
+      {
+        "surface": "殺して",
+        "reading": "ころして"
+      },
+      {
+        "surface": "殺さない",
+        "reading": "ころさない"
+      },
+      {
+        "surface": "殺さないで",
+        "reading": "ころさないで"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "殺す",
+            "reading": "ころす",
+            "lemmaId": "korosu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mato al nanashi."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "殺さないで",
+            "reading": "ころさないで",
+            "lemmaId": "korosu"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡No lo mates!"
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shinu",
+    "surface": "死ぬ",
+    "reading": "しぬ",
+    "meaning": {
+      "es": "morir"
+    },
+    "forms": [
+      {
+        "surface": "死なない",
+        "reading": "しなない"
+      },
+      {
+        "surface": "死なないで",
+        "reading": "しなないで"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "死ぬ",
+            "reading": "しぬ",
+            "lemmaId": "shinu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Las personas mueren."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "死なないで",
+            "reading": "しなないで",
+            "lemmaId": "shinu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No te mueras."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kutt",
+    "surface": "くっ",
+    "reading": "くっ",
+    "meaning": {
+      "es": "¡tch!, ¡ugh! (rabia o esfuerzo contenidos)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "くっ",
+            "reading": "くっ",
+            "lemmaId": "kutt"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tch, no hay manera."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wake",
+    "surface": "訳",
+    "reading": "わけ",
+    "meaning": {
+      "es": "motivo, razón"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "訳",
+            "reading": "わけ",
+            "lemmaId": "wake"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言って",
+            "reading": "いって",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Dime el motivo."
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "訳",
+            "reading": "わけ",
+            "lemmaId": "wake"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "分かった",
+            "reading": "わかった",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ya entiendo el motivo."
+        },
+        "grammarIds": [
+          "like-dislike",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kaesu",
+    "surface": "返す",
+    "reading": "かえす",
+    "meaning": {
+      "es": "devolver"
+    },
+    "forms": [
+      {
+        "surface": "返して",
+        "reading": "かえして"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "返して",
+            "reading": "かえして",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Devuelve el nombre."
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "返す",
+            "reading": "かえす",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol devuelve los nombres."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ]
+  }
+]

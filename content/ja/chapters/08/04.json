@@ -1,0 +1,517 @@
+{
+  "id": "ja-c8-04",
+  "title": {
+    "es": "El motivo"
+  },
+  "goal": {
+    "es": "Pide explicaciones y reconstruye por qué Hiruko los ha traído al túnel."
+  },
+  "intro": {
+    "es": "Hiruko se queda atrás."
+  },
+  "vocab": [
+    "kutt",
+    "wake",
+    "kaesu"
+  ],
+  "cards": [
+    "wake",
+    "kaesu"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c8-kai-locked",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "くっ",
+          "reading": "くっ",
+          "lemmaId": "kutt"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Tch! ¡No hay manera!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c8-ren-reason",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "訳",
+          "reading": "わけ",
+          "lemmaId": "wake"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言って",
+          "reading": "いって",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Hiruko! ¡Dinos el motivo!"
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c8-hiruko-power",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "訳",
+          "reading": "わけ",
+          "lemmaId": "wake"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "呪術",
+          "reading": "じゅじゅつ",
+          "lemmaId": "jujutsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿El motivo? Quiero el poder de la brujería."
+      },
+      "grammarIds": [
+        "question",
+        "want-hoshii",
+        "possession"
+      ]
+    },
+    {
+      "id": "c8-hiruko-names",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Y el nanashi quiere nombres."
+      },
+      "grammarIds": [
+        "want-hoshii"
+      ]
+    },
+    {
+      "id": "c8-sui-return",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "返して",
+          "reading": "かえして",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Devuelve los nombres de todos!"
+      },
+      "grammarIds": [
+        "te-request",
+        "possession",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c8-hiruko-wait",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "来ます",
+          "reading": "きます",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esperen, por favor. Ya viene el nanashi."
+      },
+      "grammarIds": [
+        "te-request",
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c8-ren-coming",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "はっ",
+          "reading": "はっ",
+          "lemmaId": "hatt"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Ya viene!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c8-hiruko-motive",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "wake",
+      "prompt": {
+        "es": "Reconstruye: ¿por qué Hiruko ha traído al equipo al túnel?"
+      },
+      "options": [
+        {
+          "es": "Quiere poder, el nanashi quiere nombres y el equipo lleva nombres."
+        },
+        {
+          "es": "Quiere salvarlos del nanashi."
+        },
+        {
+          "es": "Quiere que Ren mate al nanashi por él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "訳: «motivo». 力がほしい: Hiruko quiere poder. 名前がほしい: el nanashi quiere nombres. El trato son ellos."
+      },
+      "lineId": "c8-hiruko-names"
+    },
+    {
+      "id": "c8-sui-asks",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kaesu",
+      "prompt": {
+        "es": "Interpreta: ¿qué le exige Sui a Hiruko?"
+      },
+      "options": [
+        {
+          "es": "Que devuelva los nombres de todos."
+        },
+        {
+          "es": "Que abra la reja."
+        },
+        {
+          "es": "Que les dé otro amuleto."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "返して: «devuelve». 皆の名前を: los nombres de todos. Hiruko solo contesta 待ってください, lo mismo que junto al río."
+      },
+      "lineId": "c8-sui-return"
+    },
+    {
+      "id": "c8-build-return",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c8-sui-return",
+      "prompt": {
+        "es": "Reconstruye lo que Sui le exige a Hiruko."
+      },
+      "feedback": {
+        "es": "皆の名前を返して: «devuelve los nombres de todos». La forma en て pide; aquí, a gritos."
+      },
+      "distractors": [
+        "ga",
+        "wa"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch08-tunnel-trap.webp",
+          "alt": {
+            "es": "La reja del túnel se cierra de golpe detrás de Ren, Sui y Kai. Al otro lado, Hiruko sonríe con las manos juntas."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Un golpe de hierro retumba en el túnel. Hiruko ha salido y ha cerrado la reja. Ahora está al otro lado, con las manos juntas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kutt",
+            "wake",
+            "kaesu"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-kai-locked",
+            "c8-ren-reason",
+            "c8-hiruko-power",
+            "c8-hiruko-names"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-hiruko-motive"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se agarra a los barrotes de la reja."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-sui-return",
+            "c8-hiruko-wait"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko se aleja por la orilla. Detrás del equipo, en la oscuridad, algo se mueve."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-ren-coming"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-sui-asks"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-build-return"
+        }
+      ]
+    }
+  ]
+}

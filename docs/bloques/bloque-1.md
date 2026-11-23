@@ -292,6 +292,37 @@ rostro de Sui se emborrona. Ren le ata un hilo rojo a la muñeca (結ぶ) y le p
 lector ordena instrucciones, decide qué puerta usar y reconstruye una acción en pasado. Hiruko huye y Sui deja un
 recuerdo en el sentō.
 
+**Producido (2026-11-22).** 6 sesiones y 8 tarjetas, en `content/ja/chapters/08/`. Diferencias con la tabla:
+
+- Cuatro sesiones de presentación en lugar de tres, con tres entradas como máximo: c8-01 Se puede entrar (入る y 出る,
+  `permission`); c8-02 Sin luz (だめ y 体, `prohibition`); c8-03 No lo mates (殺す y 死ぬ, `naide`); c8-04 El motivo
+  (訳, 返す y くっ, sin punto nuevo).
+- **駄目 se escribe だめ** (`dame`). fugashi + unidic-lite da el lema 駄目 igual que con kanji, y así no hacen falta
+  fichas de 駄 y 目. Las nueve superficies (入る, 出る, だめ, 体, 殺す, 死ぬ, 訳, 返す y くっ) dan el lema del CSV.
+- **Adelanto nuevo: P162 入る** (`hairu`). Figuraba como «extra», pero está en el CSV. El bloque 2 debe saltarlo.
+  返す sigue siendo extra (no está en el CSV). No entra ningún nombre propio nuevo.
+- La prohibición se enseña como 〜ちゃだめ (casual, Kai) y 〜てはだめです (formal, Hiruko); 〜てはいけません solo se menciona en
+  la explicación. 〜ないで y 〜ちゃ son formas de una sola pieza (殺さないで, 死なないで, つけちゃ, 入っちゃ); 〜てもいい es
+  forma en て + も + いい.
+- La trampa: Hiruko les da permiso para entrar y salir (la cerradura es nueva), les prohíbe encender el farol «por el bien
+  de todos», ofrece un amuleto para matar al sabueso, cierra la reja y confiesa su motivo (呪術の力がほしい; el
+  sabueso quiere nombres). En e8, Ren enciende el farol tarde, el sabueso se lleva parte del nombre de Sui y Ren le ata el
+  primer hilo (僕が結ぶ, 死なないで). La práctica abre la reja con el farol, deja a Hiruko huyendo y a Sui con una cinta
+  de pelo que no reconoce (gancho del capítulo 9).
+- Reapariciones previstas para este capítulo: 中, 気 y つける (c8-01), ため (c8-02), 呪術 (c8-03), ほしい, 待つ y はっ
+  (c8-04), 結ぶ (e8), ごめん y 助ける (cierre). 呪い y やめる no reaparecen aquí; ya volvieron en capítulos anteriores
+  (c6-04, e7). Dentro del capítulo: 入る y 出る (cierre), だめ (c8-04, e8), 体 (cierre), 殺す, 死ぬ y 返す (e8), 訳
+  (cierre) y くっ (e8).
+- Ningún ejemplo heredado rompía i+1; no se reescribió ninguno. Formas nuevas en entradas heredadas: 持って, 言って y
+  つけちゃ.
+- Imágenes nuevas: `arcs/arc-8.webp`, `scenes/tunnel-gate.webp` (c8-01 y cierre), `characters/hiruko-smirk.webp`
+  (viñeta de c8-02 y retrato), `panels/ch08-tunnel-trap.webp`, `panels/ch08-sui-fading.webp` (globo de e8),
+  `panels/ch08-first-knot.webp` y `characters/hiruko-shaken.webp` (viñeta del cierre y retrato). Se reutilizan
+  `monsters/hound-revealed.webp` (apertura de c8-03), `panels/arc2-first-light.webp` (apertura de e8) y
+  `scenes/base-sento.webp`.
+- Hablan Ren, Sui, Kai y Hiruko, con sus voces existentes. Hayato sigue sin voz. No se instaló ningún modelo.
+- Benchmark acumulado tras `arc-8`: MHA E2 contenido 40.2 %, JJK E2 contenido 35.1 %.
+
 ## 9. Capítulo 9 · El recuerdo de Sui (`arc-9`, troncal)
 
 **Historia.** En el sentō, Sui no recuerda parte de su nombre. El equipo busca el objeto que todavía lo recuerda
@@ -475,7 +506,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-03 |
 
 Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P79 違う (c6-01, añadido al producir el capítulo 6), P115 中
-(c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
+(c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P162 入る (c8-01, añadido al producir el capítulo 8), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
 入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van

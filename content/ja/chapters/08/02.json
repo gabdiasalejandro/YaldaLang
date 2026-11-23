@@ -1,0 +1,491 @@
+{
+  "id": "ja-c8-02",
+  "title": {
+    "es": "Sin luz"
+  },
+  "goal": {
+    "es": "Entiende una prohibición y decide si obedecerla."
+  },
+  "intro": {
+    "es": "Dentro del túnel, Hiruko les pone una condición."
+  },
+  "vocab": [
+    "dame",
+    "karada"
+  ],
+  "cards": [
+    "dame",
+    "karada"
+  ],
+  "grammar": [
+    "prohibition"
+  ],
+  "story": [
+    {
+      "id": "c8-hiruko-no-light",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No deben encender el farol."
+      },
+      "grammarIds": [
+        "prohibition",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c8-ren-eh",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¿No se puede?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c8-hiruko-why",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "嫌い",
+          "reading": "きらい",
+          "lemmaId": "kirai"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es por el bien de todos. Al nanashi no le gusta la luz."
+      },
+      "grammarIds": [
+        "for-tame",
+        "like-dislike"
+      ]
+    },
+    {
+      "id": "c8-kai-really",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけちゃ",
+          "reading": "つけちゃ",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Que no podemos encender el farol? ¿En serio?"
+      },
+      "grammarIds": [
+        "prohibition",
+        "question"
+      ]
+    },
+    {
+      "id": "c8-ren-body",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "体",
+          "reading": "からだ",
+          "lemmaId": "karada"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, ¿y tu cuerpo? ¿Estás bien?"
+      },
+      "grammarIds": [
+        "adjectives",
+        "question"
+      ]
+    },
+    {
+      "id": "c8-kai-hold",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持って",
+          "reading": "もって",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Estoy bien. Ten el farol en la mano y espera."
+      },
+      "grammarIds": [
+        "adjectives",
+        "te-request",
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c8-why-dark",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "dame",
+      "prompt": {
+        "es": "Interpreta: ¿qué razón da Hiruko para no encender el farol?"
+      },
+      "options": [
+        {
+          "es": "Que es por el bien de todos, porque al nanashi no le gusta la luz."
+        },
+        {
+          "es": "Que el farol está roto."
+        },
+        {
+          "es": "Que Hayato lo ha prohibido."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "つけてはだめです: «no deben encenderlo». 皆のため: «por el bien de todos». 灯が嫌い: al nanashi no le gusta la luz."
+      },
+      "lineId": "c8-hiruko-why"
+    },
+    {
+      "id": "c8-cloze-dame",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "dame",
+      "prompt": {
+        "es": "Completa la pregunta de Kai."
+      },
+      "options": [
+        {
+          "es": "だめ"
+        },
+        {
+          "es": "いい"
+        },
+        {
+          "es": "大丈夫"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "つけちゃだめ: «no se puede encender». 〜ちゃだめ es la prohibición casual; Hiruko usa la formal, 〜てはだめです."
+      },
+      "lineId": "c8-kai-really"
+    },
+    {
+      "id": "c8-decide-lantern",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "akari",
+      "prompt": {
+        "es": "Decide: ¿qué hace Ren con el farol?"
+      },
+      "options": [
+        {
+          "es": "Lo lleva apagado, pero listo en la mano."
+        },
+        {
+          "es": "Lo deja en el suelo del túnel."
+        },
+        {
+          "es": "Lo enciende ahora mismo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯を持って、待って: «ten el farol y espera». Kai no se fía de Hiruko, pero tampoco lo enciende todavía."
+      },
+      "lineId": "c8-kai-hold"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko-smirk.webp",
+          "alt": {
+            "es": "Hiruko mira por encima del hombro con una sonrisa torcida. Detrás de él, el túnel se pierde en la oscuridad."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Dentro del túnel huele a agua estancada. Ren va a encender el farol, pero Hiruko le sujeta la muñeca."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "dame",
+            "karada"
+          ],
+          "grammarIds": [
+            "prohibition"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-hiruko-no-light",
+            "c8-ren-eh",
+            "c8-hiruko-why"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-why-dark"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se frota el brazo herido y mira a Hiruko con desconfianza."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-kai-really",
+            "c8-ren-body",
+            "c8-kai-hold"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-cloze-dame"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-decide-lantern"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren aprieta el farol apagado contra el pecho. El túnel está cada vez más oscuro."
+          }
+        }
+      ]
+    }
+  ]
+}

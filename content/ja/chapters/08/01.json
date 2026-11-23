@@ -1,0 +1,421 @@
+{
+  "id": "ja-c8-01",
+  "title": {
+    "es": "Se puede entrar"
+  },
+  "goal": {
+    "es": "Pide permiso para entrar o salir y decide si te fías de la respuesta."
+  },
+  "intro": {
+    "es": "La tarjeta que se le cayó a Yū lleva al equipo hasta una reja bajo el puente del río."
+  },
+  "vocab": [
+    "hairu",
+    "deru"
+  ],
+  "cards": [
+    "hairu",
+    "deru"
+  ],
+  "grammar": [
+    "permission"
+  ],
+  "story": [
+    {
+      "id": "c8-kai-where",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Hiruko! ¿Dónde estabas?"
+      },
+      "grammarIds": [
+        "question",
+        "existence",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c8-hiruko-enter",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "入って",
+          "reading": "はいって",
+          "lemmaId": "hairu"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pueden entrar."
+      },
+      "grammarIds": [
+        "permission",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c8-ren-exit",
+      "speaker": "ren",
+      "register": "formal",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "出て",
+          "reading": "でて",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y podemos salir?"
+      },
+      "grammarIds": [
+        "permission",
+        "question"
+      ]
+    },
+    {
+      "id": "c8-hiruko-exit",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "はい",
+          "reading": "はい",
+          "lemmaId": "hai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出て",
+          "reading": "でて",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, pueden salir."
+      },
+      "grammarIds": [
+        "permission"
+      ]
+    },
+    {
+      "id": "c8-sui-careful",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "気",
+          "reading": "き",
+          "lemmaId": "ki"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Cuidado. Enciende el farol."
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c8-may-enter",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hairu",
+      "prompt": {
+        "es": "Interpreta: ¿qué les dice Hiruko?"
+      },
+      "options": [
+        {
+          "es": "Que pueden entrar en el túnel."
+        },
+        {
+          "es": "Que no deben entrar en el túnel."
+        },
+        {
+          "es": "Que esperen fuera de la reja."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "入ってもいいです: «pueden entrar». La forma en て + もいい da permiso. Y Hiruko no contesta a la pregunta de Kai."
+      },
+      "lineId": "c8-hiruko-enter"
+    },
+    {
+      "id": "c8-trust-exit",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "deru",
+      "prompt": {
+        "es": "Decide: Hiruko dice que pueden salir, pero la cerradura de la reja es nueva. ¿Qué hace el equipo?"
+      },
+      "options": [
+        {
+          "es": "Entra, pero con el farol listo y vigilando la salida."
+        },
+        {
+          "es": "Entra sin el farol: Hiruko ha dicho que se puede salir."
+        },
+        {
+          "es": "Vuelve a la base sin mirar dentro."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "出てもいいです: «pueden salir». Es lo que dice Hiruko; la cerradura nueva dice otra cosa. Sui pide prudencia: 気をつけて."
+      },
+      "lineId": "c8-hiruko-exit"
+    },
+    {
+      "id": "c8-build-exit",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c8-ren-exit",
+      "prompt": {
+        "es": "Reconstruye la pregunta de Ren."
+      },
+      "feedback": {
+        "es": "出て + もいい + ですか: pedir permiso con cortesía."
+      },
+      "distractors": [
+        "wo",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/tunnel-gate.webp",
+          "alt": {
+            "es": "Una reja oxidada bajo un puente de hierro, junto al río. Detrás, un pasaje de hormigón baja hacia la oscuridad."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Siguiendo la tarjeta que se le cayó a Yū, Ren, Sui y Kai llegan a una reja oxidada bajo el puente. Hiruko ya está allí, con las manos juntas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hairu",
+            "deru"
+          ],
+          "grammarIds": [
+            "permission"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-kai-where",
+            "c8-hiruko-enter"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-may-enter"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren mira el pasaje. Baja hacia la oscuridad y no se ve el final."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-ren-exit",
+            "c8-hiruko-exit"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko sonríe y abre la reja. La cerradura brilla: es nueva."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8-sui-careful"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-trust-exit"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8-build-exit"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los tres bajan por el pasaje. Hiruko entra el último."
+          }
+        }
+      ]
+    }
+  ]
+}

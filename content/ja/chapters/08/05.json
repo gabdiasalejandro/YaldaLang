@@ -1,0 +1,520 @@
+{
+  "id": "ja-e8",
+  "kind": "episode",
+  "title": {
+    "es": "El nombre de Sui"
+  },
+  "goal": {
+    "es": "Sigue el ataque en el túnel y entiende qué hace Ren por Sui."
+  },
+  "intro": {
+    "es": "El sabueso sale de la oscuridad."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e8-kai-light",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Enciende el farol!"
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "e8-ren-lit",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "つけた",
+          "reading": "つけた",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ya está!"
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "e8-sui-name",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Mi nombre…?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ],
+      "panel": "/panels/ch08-sui-fading.webp"
+    },
+    {
+      "id": "e8-kai-gone",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "くっ",
+          "reading": "くっ",
+          "lemmaId": "kutt"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Tch! ¡El nombre de Sui ya no está!"
+      },
+      "grammarIds": [
+        "existence",
+        "possession"
+      ]
+    },
+    {
+      "id": "e8-ren-dont-die",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "死なないで",
+          "reading": "しなないで",
+          "lemmaId": "shinu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Sui, no te mueras!"
+      },
+      "grammarIds": [
+        "naide"
+      ]
+    },
+    {
+      "id": "e8-ren-tie",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "結ぶ",
+          "reading": "むすぶ",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Lo ato yo!"
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e8-sui-still",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Estoy bien. Todavía soy Sui."
+      },
+      "grammarIds": [
+        "adjectives",
+        "identity"
+      ]
+    },
+    {
+      "id": "e8-ren-return",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "殺さない",
+          "reading": "ころさない",
+          "lemmaId": "korosu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "返して",
+          "reading": "かえして",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No voy a matarte. ¡Devuélvele el nombre a Sui!"
+      },
+      "grammarIds": [
+        "verb-negative",
+        "te-request",
+        "possession"
+      ]
+    },
+    {
+      "id": "e8-kai-escape",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "走っている",
+          "reading": "はしっている",
+          "lemmaId": "hashiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Se escapa! No hay manera: ya no está."
+      },
+      "grammarIds": [
+        "te-iru",
+        "existence"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e8-what-ren-did",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "musubu",
+      "prompt": {
+        "es": "Reconstruye: ¿qué hizo Ren cuando Sui empezó a perder su nombre?"
+      },
+      "options": [
+        {
+          "es": "Le ató un hilo rojo a la muñeca para sujetar su nombre."
+        },
+        {
+          "es": "Mató al sabueso con el amuleto de Hiruko."
+        },
+        {
+          "es": "Salió corriendo tras Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "死なないで: «no te mueras». 僕が結ぶ: «lo ato yo». Y al sabueso, 殺さない: Ren no lo mata, le pide que devuelva el nombre."
+      },
+      "lineId": "e8-ren-return"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-first-light.webp",
+          "alt": {
+            "es": "Primer plano de las manos de Ren encendiendo por fin el farol. La luz roja le ilumina la cara."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El sabueso salta desde la oscuridad, con todas sus fauces abiertas. Kai grita y Ren enciende por fin el farol."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e8-kai-light",
+            "e8-ren-lit"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La luz roja llega tarde. El sabueso pasa rozando a Sui y una de sus bocas se cierra sobre ella. A Sui se le emborrona la cara."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e8-sui-name",
+            "e8-kai-gone",
+            "e8-ren-dont-die"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch08-first-knot.webp",
+          "alt": {
+            "es": "Las manos de Ren atan un hilo rojo que sale del farol a la muñeca de Sui."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren no se lo piensa. Saca un hilo rojo del farol y lo ata a la muñeca de Sui, como hizo Hayato con el desconocido."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e8-ren-tie",
+            "e8-sui-still"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El sabueso retrocede ante la luz. Entre las fauces lleva todavía un trozo del nombre de Sui."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e8-ren-return",
+            "e8-kai-escape"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e8-what-ren-did"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El sabueso se escurre por una grieta del techo, hacia las torres de la ciudad. El túnel se queda en silencio."
+          }
+        }
+      ]
+    }
+  ]
+}

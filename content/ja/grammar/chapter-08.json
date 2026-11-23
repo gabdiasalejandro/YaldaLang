@@ -1,0 +1,273 @@
+[
+  {
+    "id": "permission",
+    "title": {
+      "es": "Dar y pedir permiso con 〜てもいい"
+    },
+    "minnaLessons": [
+      15
+    ],
+    "pattern": "V て も いい · V て も いい です か",
+    "brief": {
+      "es": "Forma en て + もいい da permiso; con ですか lo pide con cortesía: 入ってもいい／入ってもいいですか."
+    },
+    "casual": {
+      "es": "Entre amigos: 入ってもいい？, «¿puedo entrar?». Para contestar que sí: いいよ o 入ってもいい."
+    },
+    "formal": {
+      "es": "Con desconocidos: 入ってもいいですか, «¿se puede entrar?». La respuesta es はい、入ってもいいです."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "入って",
+            "reading": "はいって",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Puedo entrar?"
+        },
+        "grammarIds": [
+          "permission",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "はい",
+            "reading": "はい",
+            "lemmaId": "hai"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "出て",
+            "reading": "でて",
+            "lemmaId": "deru"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, pueden salir."
+        },
+        "grammarIds": [
+          "permission"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prohibition",
+    "title": {
+      "es": "Prohibir con 〜ちゃだめ／〜てはだめ"
+    },
+    "minnaLessons": [
+      15
+    ],
+    "pattern": "V ちゃ だめ · V て は だめ です",
+    "brief": {
+      "es": "Forma en て + はだめ prohíbe algo; en casual, 〜て は se contrae en 〜ちゃ: つけちゃだめ."
+    },
+    "casual": {
+      "es": "Entre amigos, la forma en て + は se contrae: つけては → つけちゃ, 入っては → 入っちゃ. 灯をつけちゃだめ: «no enciendas el farol»."
+    },
+    "formal": {
+      "es": "En formal se dice entera, con です: つけてはだめです. Muy formal y en carteles: つけてはいけません."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけちゃ",
+            "reading": "つけちゃ",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No enciendas el farol."
+        },
+        "grammarIds": [
+          "prohibition",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "入って",
+            "reading": "はいって",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No se puede entrar."
+        },
+        "grammarIds": [
+          "prohibition",
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naide",
+    "title": {
+      "es": "Pedir que no hagan algo con 〜ないで"
+    },
+    "minnaLessons": [
+      17
+    ],
+    "pattern": "V-ない で · V-ない で ください",
+    "brief": {
+      "es": "La forma en ない + で pide que alguien no haga algo: 殺さないで, «no lo mates»."
+    },
+    "casual": {
+      "es": "Entre amigos basta 〜ないで: 死なないで, «no te mueras»; 行かないで, «no te vayas»."
+    },
+    "formal": {
+      "es": "Con cortesía se añade ください: 殺さないでください, «no lo mate, por favor»."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "殺さないで",
+            "reading": "ころさないで",
+            "lemmaId": "korosu"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡No lo mates!"
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "死なないで",
+            "reading": "しなないで",
+            "lemmaId": "shinu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui, no te mueras."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      }
+    ]
+  }
+]

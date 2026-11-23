@@ -1,0 +1,526 @@
+{
+  "id": "ja-c8-cierre",
+  "kind": "practice",
+  "title": {
+    "es": "Evacuación"
+  },
+  "goal": {
+    "es": "Reconstruye la noche del túnel y decide qué hacer con Hiruko."
+  },
+  "intro": {
+    "es": "La reja sigue cerrada, pero el sabueso ya no está."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c8c-ren-out",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出て",
+          "reading": "でて",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Todos fuera!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c8c-kai-never",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "入らない",
+          "reading": "はいらない",
+          "lemmaId": "hairu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí no vuelvo a entrar."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c8c-hiruko-out",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出ました",
+          "reading": "でました",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh? ¿Han salido?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "question"
+      ]
+    },
+    {
+      "id": "c8c-kai-reason",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "訳",
+          "reading": "わけ",
+          "lemmaId": "wake"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "分かった",
+          "reading": "わかった",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "助けない",
+          "reading": "たすけない",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya entendí tu motivo. A Hiruko no lo ayudamos más."
+      },
+      "grammarIds": [
+        "past-verb",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c8c-ren-body",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "体",
+          "reading": "からだ",
+          "lemmaId": "karada"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿estás bien? Lo siento."
+      },
+      "grammarIds": [
+        "adjectives",
+        "question"
+      ]
+    },
+    {
+      "id": "c8c-sui-name",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "体",
+          "reading": "からだ",
+          "lemmaId": "karada"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El cuerpo, bien. El nombre… todavía no lo sé."
+      },
+      "grammarIds": [
+        "adjectives",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c8c-sui-thanks",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "結んだ",
+          "reading": "むすんだ",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれた",
+          "reading": "くれた",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo ataste tú. Me ayudaste."
+      },
+      "grammarIds": [
+        "past-verb",
+        "kureru-request"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c8c-order",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hairu",
+      "prompt": {
+        "es": "Ordena lo que dijo Hiruko esta noche. ¿En qué orden lo dijo?"
+      },
+      "options": [
+        {
+          "es": "入ってもいいです (pueden entrar), luego つけてはだめです (no enciendan el farol) y al final 待ってください (esperen)."
+        },
+        {
+          "es": "待ってください, luego 入ってもいいです y al final つけてはだめです."
+        },
+        {
+          "es": "つけてはだめです, luego 待ってください y al final 入ってもいいです."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Primero el permiso para entrar, luego la prohibición del farol y, con la reja cerrada, 待ってください. Ahora Kai responde: もう入らない."
+      },
+      "lineId": "c8c-kai-never"
+    },
+    {
+      "id": "c8c-decide",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tasukeru",
+      "prompt": {
+        "es": "Decide qué hace ahora el equipo con Hiruko."
+      },
+      "options": [
+        {
+          "es": "Dejan de fiarse de él y vuelven a la base con Sui."
+        },
+        {
+          "es": "Lo siguen solos por la orilla."
+        },
+        {
+          "es": "Le piden otro amuleto."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "訳は分かった: Kai ya entiende el motivo. 助けない: no lo van a ayudar. Lo primero ahora es Sui."
+      },
+      "lineId": "c8c-kai-reason"
+    },
+    {
+      "id": "c8c-what-happened",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "musubu",
+      "prompt": {
+        "es": "Reconstruye qué le pasó a Sui y qué hizo Ren."
+      },
+      "options": [
+        {
+          "es": "El sabueso le quitó parte del nombre y Ren se lo sujetó con un hilo rojo."
+        },
+        {
+          "es": "Hiruko le quitó el nombre y Ren mató al sabueso."
+        },
+        {
+          "es": "Sui se hizo daño en el cuerpo y Kai la curó."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "まだ分からない: todavía no recuerda su nombre entero. 結んだ: Ren ató el hilo. 助けてくれた: la ayudó."
+      },
+      "lineId": "c8c-sui-thanks"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/tunnel-gate.webp",
+          "alt": {
+            "es": "La reja oxidada del túnel, vista desde dentro. La cerradura nueva brilla bajo la luz roja del farol."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai acerca el farol a la cerradura nueva. Los hilos rojos se meten en el hierro y la reja se abre con un chirrido."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8c-ren-out",
+            "c8c-kai-never"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8c-order"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko-shaken.webp",
+          "alt": {
+            "es": "En la orilla, Hiruko retrocede sudando, con el abrigo abierto y los amuletos de papel revueltos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la orilla, Hiruko los ve salir. Retrocede con el abrigo abierto."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8c-hiruko-out",
+            "c8c-kai-reason"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko huye por la orilla y desaparece entre los pilares del puente."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8c-decide"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "El interior del sentō: bancos de madera, el mural de montaña descolorido y faroles colgados."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "De vuelta en el sentō, Hayato le mira la muñeca a Sui sin decir nada. El hilo rojo sigue atado."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c8c-ren-body",
+            "c8c-sui-name",
+            "c8c-sui-thanks"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c8c-what-happened"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Antes de dormir, Sui deja sobre el banco una cinta de pelo vieja. No recuerda de quién es."
+          }
+        }
+      ]
+    }
+  ]
+}
