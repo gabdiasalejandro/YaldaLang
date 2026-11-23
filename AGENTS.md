@@ -315,8 +315,9 @@ caches de Python y de build.
 
 ### Comandos disponibles
 - Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
-- En un checkout nuevo, preparar Piper Plus como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` antes de compilar contenido.
+- En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
 - `pnpm dev` inicia la web. `pnpm content` valida y genera la lección. `pnpm check` ejecuta lint, pruebas, typecheck y build.
+- `pnpm content:gen <guion.json> [--out ruta]` expande un guion compacto de sesión al JSON de capítulo (ver `tools/content/README.md`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
 

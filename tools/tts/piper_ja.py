@@ -5,6 +5,9 @@ from pathlib import Path
 import subprocess
 import wave
 
+# Default Piper Plus install (see VOICES.md). Override with PIPER_PLUS and PIPER_MODEL_DIR.
+PIPER_HOME = Path.home() / ".local/share/piper-plus"
+
 # Each model lives in its own folder under PIPER_MODEL_DIR (see VOICES.md).
 MODELS = {
     "css10": "css10-ja-6lang-fp16.onnx",
@@ -82,7 +85,15 @@ def file_hash(path):
 class JapanesePiper:
     def __init__(self, root):
         self.model_dir = Path(os.environ.get("PIPER_MODEL_DIR", root / "generated/tts-models"))
-        self.binary = os.environ.get("PIPER_PLUS", "piper-plus")
+        explicit_binary = os.environ.get("PIPER_PLUS")
+        self.binary = explicit_binary or str(PIPER_HOME / "bin/piper-plus")
+        # The default install ships its own ONNX Runtime next to the binary; an explicit
+        # PIPER_PLUS keeps the caller's environment untouched.
+        self.env = None
+        if not explicit_binary:
+            library = str(PIPER_HOME / "lib")
+            previous = os.environ.get("LD_LIBRARY_PATH")
+            self.env = {**os.environ, "LD_LIBRARY_PATH": f"{library}:{previous}" if previous else library}
         self.base_settings = {
             "engine": "piper-plus-2.1.0",
             "language": "ja",
@@ -129,6 +140,7 @@ class JapanesePiper:
             input=text + END_FILLER + "\n",
             text=True,
             encoding="utf-8",
+            env=self.env,
             check=True,
         )
 

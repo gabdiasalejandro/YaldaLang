@@ -81,16 +81,23 @@ que conviene cambiar. Sus licencias son las de Tsukuyomi-chan (abajo).
 
 ## Generar los audios
 
-Usa Python 3.11 o posterior y el ejecutable C++ de Piper Plus v2.1.0. Este
-ejemplo supone que el archivo Linux x64 se descomprimió en `/tmp`.
+Usa Python 3.11 o posterior y el ejecutable C++ de Piper Plus v2.1.0. Descomprime
+el archivo Linux x64 de la release en `~/.local/share/piper-plus`, de forma que
+existan `bin/piper-plus` y `lib/` (con las bibliotecas de ONNX Runtime). Esa ruta
+persiste entre reinicios y es la que usa `pnpm audio` por defecto.
 
 ```sh
-export LD_LIBRARY_PATH="/tmp/piper-plus/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-export PIPER_PLUS=/tmp/piper-plus/bin/piper-plus
-export PIPER_MODEL_DIR="$PWD/generated/tts-models"
-"$PIPER_PLUS" --download-model tsukuyomi --model-dir "$PIPER_MODEL_DIR/tsukuyomi"
+mkdir -p ~/.local/share/piper-plus
+# Descomprime aquí el release Linux x64 de Piper Plus v2.1.0 (bin/ y lib/).
+export LD_LIBRARY_PATH="$HOME/.local/share/piper-plus/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+~/.local/share/piper-plus/bin/piper-plus --download-model tsukuyomi --model-dir "$PWD/generated/tts-models/tsukuyomi"
 pnpm audio
 ```
+
+`pnpm audio` no necesita variables de entorno. Sin `PIPER_PLUS` usa
+`~/.local/share/piper-plus/bin/piper-plus` y añade su carpeta `lib/` a
+`LD_LIBRARY_PATH` solo para el subproceso. Sin `PIPER_MODEL_DIR` lee los modelos de
+`generated/tts-models/`. Si defines `PIPER_PLUS`, el entorno se usa tal cual.
 
 El descargador requiere red. Con el modelo local, la síntesis funciona sin
 red y escribe WAV y un manifiesto en `generated/audio/`. El nombre de cada
