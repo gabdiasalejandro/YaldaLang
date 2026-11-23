@@ -803,5 +803,20 @@ cobertura real puede quedar algo por debajo de la meta de MHA; se mide al cerrar
 
 ## 16. Cierre del bloque 2
 
-Pendiente de completar al terminar el capítulo 18: benchmark acumulado (`benchmark.py` sobre `arc-18`), lemas del
-CSV realmente cubiertos, desviaciones de cada capítulo y lemas que debe saltar el bloque 3.
+Medido con `benchmark.py` sobre `arc-18` (2026-11-23): 234 lemas compilados, MHA E2 contenido 52,4 % (total 59,1 %)
+y JJK E2 contenido 47,2 % (total 56,3 %), registrado en
+[`roadmap-anime.md`](../roadmap-anime.md#resultados-por-bloque). Meta del bloque: MHA 53,1 % (queda a 0,7 puntos)
+y JJK 45,5 % (superada). Se produjeron 47 sesiones en los capítulos 11–18. Las desviaciones de cada capítulo están
+en sus notas «Producido».
+
+- **Prioridades 65–128:** 56 de 64 cubiertas. Quedan fuera del curso los 8 términos y nombres de las series de
+  referencia (P77 呪, P81 虎杖, P82 谷, P97 緑, P102 術師, P104 高専, P109 帳, P121 特級), sustituidos según §12.
+  P35 様 queda cubierto (〜ように en el capítulo 14 y 〜様 en el capítulo 18).
+- **Sin tarjeta por el audio:** 手, 名, 自分 y 死 entran como palabras de función porque Piper Plus no genera el
+  audio de tarjeta de lecturas de una mora y de algunas terminadas en ん. Se pueden convertir en tarjetas si el
+  adaptador de TTS resuelve ese caso.
+- **Para el bloque 3 (prioridades 129–192):** ya están cubiertas y hay que saltarlas P130 出す, P131 名, P134 欲しい,
+  P136 直ぐ, P137 見える, P139 こう, P141 下さる, P143 付ける, P145 全然, P149 強い, P151 手, P154 考える, P162 入る,
+  P175 一人, P176 仕舞う, P188 為さる y P191 積り. De bloques posteriores ya están cubiertas P197 顔, P207 取る,
+  P226 どんな, P235 家, P262 好き, P275 走る y P292 夜.
+- **Imágenes:** las nuevas del bloque están registradas en `docs/design/assets.md` y todavía no se han dibujado.
