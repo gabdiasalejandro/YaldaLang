@@ -1,0 +1,448 @@
+{
+  "id": "ja-c7-cierre",
+  "kind": "practice",
+  "title": {
+    "es": "Lo que hacía Yū"
+  },
+  "goal": {
+    "es": "Reconstruye lo que estaba haciendo cada uno, ordena las peticiones de la noche y decide qué hacer con la pista."
+  },
+  "intro": {
+    "es": "El río vuelve a estar en calma. Sui se agacha delante de Yū."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c7c-sui-what",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "していた",
+          "reading": "していた",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yū, ¿qué hacías aquí?"
+      },
+      "grammarIds": [
+        "te-iru",
+        "past-verb",
+        "place-de",
+        "question"
+      ]
+    },
+    {
+      "id": "c7c-yuu-waiting",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "待っていた",
+          "reading": "まっていた",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Estaba esperando a Hiruko."
+      },
+      "grammarIds": [
+        "te-iru",
+        "past-verb",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c7c-kai-all",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "待っていた",
+          "reading": "まっていた",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todos estábamos esperando a Hiruko."
+      },
+      "grammarIds": [
+        "te-iru",
+        "past-verb",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c7c-yuu-hero",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれた",
+          "reading": "くれた",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒーロー",
+          "reading": "ヒーロー",
+          "lemmaId": "hiiroo"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren me ha ayudado. ¡Es un héroe!"
+      },
+      "grammarIds": [
+        "kureru-request",
+        "past-verb",
+        "subject-ga",
+        "identity"
+      ]
+    },
+    {
+      "id": "c7c-ren-this",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué es esto?"
+      },
+      "grammarIds": [
+        "question",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c7c-sui-home",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "気",
+          "reading": "き",
+          "lemmaId": "ki"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "帰って",
+          "reading": "かえって",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yū, vuelve a casa con cuidado."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c7c-what-doing",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "matsu",
+      "prompt": {
+        "es": "Reconstruye: ¿qué estaban haciendo Yū y el equipo antes del ataque?"
+      },
+      "options": [
+        {
+          "es": "Los dos estaban esperando a Hiruko junto al río."
+        },
+        {
+          "es": "Yū estaba corriendo y el equipo, descansando en la base."
+        },
+        {
+          "es": "Yū estaba buscando al sabueso con su linterna."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待っていた: «estaba esperando». 〜ていた cuenta lo que pasaba en un momento del pasado. Hiruko les dijo a todos lo mismo: ここで待ってください."
+      },
+      "lineId": "c7c-kai-all"
+    },
+    {
+      "id": "c7c-order",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kudasai",
+      "prompt": {
+        "es": "Ordena las peticiones de la noche. ¿Cuál llegó primero?"
+      },
+      "options": [
+        {
+          "es": "ここで待ってください, de Hiruko, antes de irse."
+        },
+        {
+          "es": "気をつけて, de Sui, al ver al perro."
+        },
+        {
+          "es": "ユウを助けてくれ, de Ren, en la barandilla."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Primero Hiruko: 待ってください. Después Sui: 気をつけて. Al final Ren: 助けてくれ."
+      }
+    },
+    {
+      "id": "c7c-decide",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hiruko",
+      "prompt": {
+        "es": "Decide qué hace el equipo con la tarjeta de Hiruko."
+      },
+      "options": [
+        {
+          "es": "Llevarla a la base: Hiruko quería que esperaran junto al río, y el túnel es su siguiente pista."
+        },
+        {
+          "es": "Tirarla al río: no tiene nada que ver con el sabueso."
+        },
+        {
+          "es": "Dársela a Yū para que vaya él al túnel."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Hiruko les dijo 待ってください y el sabueso llegó. Yū también estaba esperando a Hiruko (待っていた). La tarjeta lleva al siguiente lugar donde Hiruko quiere llevarlos."
+      },
+      "lineId": "c7c-ren-this"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/yuu.webp",
+          "alt": {
+            "es": "Yū, con la gorra torcida, aprieta su linterna de juguete. Todavía tiene los ojos húmedos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El río vuelve a estar en calma. Sui se agacha delante de Yū."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7c-sui-what",
+            "c7c-yuu-waiting",
+            "c7c-kai-all"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7c-what-doing"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7c-order"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū se seca la cara con la manga y mira a Ren."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7c-yuu-hero"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū busca algo en el bolsillo. Se le cae una tarjeta al charco: es de Hiruko, y por detrás lleva dibujada la entrada de un túnel bajo el río."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7c-ren-this",
+            "c7c-sui-home"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7c-decide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai guarda la tarjeta en el bolsillo de la chaqueta. Ahora sabe adónde quería llevarlos Hiruko."
+          }
+        }
+      ]
+    }
+  ]
+}

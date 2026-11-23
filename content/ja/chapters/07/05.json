@@ -1,0 +1,370 @@
+{
+  "id": "ja-e7",
+  "kind": "episode",
+  "title": {
+    "es": "El sabueso huye"
+  },
+  "goal": {
+    "es": "Sigue la caza junto al río y entiende por qué huye el sabueso."
+  },
+  "intro": {
+    "es": "El farol de Ren alcanza al perro alargado."
+  },
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e7-kai-real",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "はっ",
+          "reading": "はっ",
+          "lemmaId": "hatt"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Ese es el nanashi de verdad!"
+      },
+      "grammarIds": [
+        "identity",
+        "possession"
+      ]
+    },
+    {
+      "id": "e7-sui-careful",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "気",
+          "reading": "き",
+          "lemmaId": "ki"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Cuidado!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "e7-ren-protect",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Voy a proteger a todos!"
+      },
+      "grammarIds": [
+        "object-wo",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e7-kai-chase",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "走っている",
+          "reading": "はしっている",
+          "lemmaId": "hashiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Se escapa corriendo! ¡Espera!"
+      },
+      "grammarIds": [
+        "te-iru",
+        "te-request"
+      ]
+    },
+    {
+      "id": "e7-sui-stop",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やめて",
+          "reading": "やめて",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, déjalo. Ya basta."
+      },
+      "grammarIds": [
+        "te-request",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "e7-ren-lit",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけた",
+          "reading": "つけた",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できた",
+          "reading": "できた",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Encendí el farol. Lo logré."
+      },
+      "grammarIds": [
+        "past-verb",
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e7-why-fled",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "akari",
+      "prompt": {
+        "es": "Decide: ¿por qué huyó el sabueso si los hilos no lo ataron?"
+      },
+      "options": [
+        {
+          "es": "La luz del farol ardió con la decisión de Ren y lo quemó, aunque Ren no sabía su nombre."
+        },
+        {
+          "es": "Ren dijo su nombre exacto."
+        },
+        {
+          "es": "Kai lo atrapó con las manos."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Sin el nombre exacto, los hilos no se atan. Pero Ren decidió proteger a todos (皆を守る) y su farol ardió con fuerza: el sabueso huyó (走っている)."
+      },
+      "lineId": "e7-ren-lit"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/hound-revealed.webp",
+          "alt": {
+            "es": "Bajo la luz roja del farol, el perro se deshace en trazos de tinta con muchas fauces."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La luz roja alcanza al perro. Su cuerpo se deshace en trazos de tinta: no es un perro. Es el sabueso de Sen'na, con muchas bocas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e7-kai-real",
+            "e7-sui-careful",
+            "e7-ren-protect"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los hilos rojos salen del farol, pero no se atan: Ren no sabe qué nombre lleva el sabueso. Aun así, la luz arde con fuerza y lo quema. El sabueso salta la barandilla y corre por la orilla."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e7-kai-chase",
+            "e7-sui-stop"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/arc2-first-light.webp",
+          "alt": {
+            "es": "Primer plano de las manos de Ren sujetando el farol encendido. La luz roja le ilumina la cara."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El sabueso desaparece río abajo. Ren baja el farol. Ahora sí le tiemblan las manos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e7-ren-lit"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e7-why-fled"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai mira el río un buen rato. Luego mira a Ren y no dice nada."
+          }
+        }
+      ]
+    }
+  ]
+}

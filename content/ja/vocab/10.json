@@ -79,6 +79,10 @@
       {
         "surface": "使いたい",
         "reading": "つかいたい"
+      },
+      {
+        "surface": "使って",
+        "reading": "つかって"
       }
     ],
     "examples": [
@@ -287,21 +291,15 @@
       {
         "surface": "助けません",
         "reading": "たすけません"
+      },
+      {
+        "surface": "助けて",
+        "reading": "たすけて"
       }
     ],
     "examples": [
       {
         "tokens": [
-          {
-            "surface": "お前",
-            "reading": "おまえ",
-            "lemmaId": "omae"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
           {
             "surface": "誰",
             "reading": "だれ",
@@ -334,19 +332,19 @@
       {
         "tokens": [
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
           },
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
+            "surface": "ユウ",
+            "reading": "ユウ",
+            "lemmaId": "yuu"
           },
           {
             "surface": "を",
@@ -354,20 +352,21 @@
             "lemmaId": "wo"
           },
           {
-            "surface": "助けます",
-            "reading": "たすけます",
+            "surface": "助けて",
+            "reading": "たすけて",
             "lemmaId": "tasukeru"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "！",
+            "reading": "！",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "El maestro me ayuda."
+          "es": "¡Sui, ayuda a Yū!"
         },
         "grammarIds": [
+          "te-request",
           "object-wo"
         ]
       }
@@ -392,6 +391,18 @@
       {
         "surface": "待ちません",
         "reading": "まちません"
+      },
+      {
+        "surface": "待って",
+        "reading": "まって"
+      },
+      {
+        "surface": "待っている",
+        "reading": "まっている"
+      },
+      {
+        "surface": "待っていた",
+        "reading": "まっていた"
       }
     ],
     "examples": [
@@ -438,31 +449,21 @@
       {
         "tokens": [
           {
-            "surface": "先生",
-            "reading": "せんせい",
-            "lemmaId": "sensei"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "待ちます",
-            "reading": "まちます",
+            "surface": "待って",
+            "reading": "まって",
             "lemmaId": "matsu"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "！",
+            "reading": "！",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "El maestro espera."
+          "es": "¡Espera!"
         },
         "grammarIds": [
-          "verb-dictionary"
+          "te-request"
         ]
       }
     ]

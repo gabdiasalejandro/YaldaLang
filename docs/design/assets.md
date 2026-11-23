@@ -143,3 +143,14 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes
 - [ ] `characters/hiruko.webp`: Hiruko, hombre delgado con abrigo marrón, sonrisa servil y las manos juntas. Retrato del reparto y viñeta de c6-03 y de la práctica.
 - [ ] `panels/ch06-hiruko-offer.webp`: Hiruko abre el abrigo lleno de amuletos de papel y muestra entre los dedos una ficha con la silueta de una mujer.
 - [ ] `panels/ch06-hayato-thread.webp`: Hayato ata un hilo rojo a la muñeca de un oficinista asustado; detrás, la tinta del nanashi sube por una alcantarilla.
+
+## Capítulo 7 · Tras el sabueso
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `characters/yuu.webp`,
+`characters/hiruko.webp` y `panels/arc2-first-light.webp`.
+
+- [ ] `arcs/arc-7.webp`: portada. Un perro callejero demasiado largo mira hacia atrás desde la barandilla del río; Ren, Sui y Kai lo siguen con el farol encendido.
+- [ ] `scenes/river-alley.webp`: callejón junto al río de noche, con barandilla de hierro, charcos y farolas ámbar. Sin personajes.
+- [ ] `monsters/hound-disguise.webp`: perro callejero de cuerpo demasiado largo y ojos sin pupila, inmóvil en la barandilla.
+- [ ] `panels/ch07-rescue.webp`: Ren se interpone con el farol entre el perro alargado y Yū, acorralado contra la barandilla.
+- [ ] `monsters/hound-revealed.webp`: el sabueso de Sen'na deshecho en trazos de tinta con muchas fauces, bajo luz roja.

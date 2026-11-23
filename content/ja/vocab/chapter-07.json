@@ -1,0 +1,496 @@
+[
+  {
+    "id": "kudasai",
+    "surface": "ください",
+    "reading": "ください",
+    "meaning": {
+      "es": "por favor (detrás de la forma en て: 待ってください, «espere, por favor»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esperen aquí, por favor."
+        },
+        "grammarIds": [
+          "te-request",
+          "place-de"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ki",
+    "surface": "気",
+    "reading": "き",
+    "meaning": {
+      "es": "atención, ánimo; 気をつける: tener cuidado"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "気",
+            "reading": "き",
+            "lemmaId": "ki"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけて",
+            "reading": "つけて",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ten cuidado."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "気",
+            "reading": "き",
+            "lemmaId": "ki"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけて",
+            "reading": "つけて",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tenga cuidado, por favor."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tsukeru",
+    "surface": "つける",
+    "reading": "つける",
+    "meaning": {
+      "es": "encender (una luz); poner"
+    },
+    "forms": [
+      {
+        "surface": "つけて",
+        "reading": "つけて"
+      },
+      {
+        "surface": "つけた",
+        "reading": "つけた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Enciendo el farol."
+        },
+        "grammarIds": [
+          "object-wo",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけて",
+            "reading": "つけて",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Enciende el farol!"
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hatt",
+    "surface": "はっ",
+    "reading": "はっ",
+    "meaning": {
+      "es": "¡ah! (sobresalto al darse cuenta de algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "はっ",
+            "reading": "はっ",
+            "lemmaId": "hatt"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "あそこ",
+            "reading": "あそこ",
+            "lemmaId": "asoko"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Ah! ¡Allí!"
+        },
+        "grammarIds": [
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hashiru",
+    "surface": "走る",
+    "reading": "はしる",
+    "meaning": {
+      "es": "correr"
+    },
+    "forms": [
+      {
+        "surface": "走っている",
+        "reading": "はしっている"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "走っている",
+            "reading": "はしっている",
+            "lemmaId": "hashiru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡El nanashi está corriendo!"
+        },
+        "grammarIds": [
+          "te-iru",
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "走る",
+            "reading": "はしる",
+            "lemmaId": "hashiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Corro yo."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kureru",
+    "surface": "くれる",
+    "reading": "くれる",
+    "meaning": {
+      "es": "hacer algo por alguien (detrás de la forma en て); dar"
+    },
+    "forms": [
+      {
+        "surface": "くれ",
+        "reading": "くれ"
+      },
+      {
+        "surface": "くれた",
+        "reading": "くれた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ユウ",
+            "reading": "ユウ",
+            "lemmaId": "yuu"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "助けて",
+            "reading": "たすけて",
+            "lemmaId": "tasukeru"
+          },
+          {
+            "surface": "くれ",
+            "reading": "くれ",
+            "lemmaId": "kureru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Sui, ayuda a Yū!"
+        },
+        "grammarIds": [
+          "kureru-request",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "助けて",
+            "reading": "たすけて",
+            "lemmaId": "tasukeru"
+          },
+          {
+            "surface": "くれた",
+            "reading": "くれた",
+            "lemmaId": "kureru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren me ayudó."
+        },
+        "grammarIds": [
+          "kureru-request",
+          "past-verb",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hiiroo",
+    "surface": "ヒーロー",
+    "reading": "ヒーロー",
+    "meaning": {
+      "es": "héroe"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ヒーロー",
+            "reading": "ヒーロー",
+            "lemmaId": "hiiroo"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Es un héroe!"
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ヒーロー",
+            "reading": "ヒーロー",
+            "lemmaId": "hiiroo"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren es un héroe."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+]

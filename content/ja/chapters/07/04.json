@@ -1,0 +1,403 @@
+{
+  "id": "ja-c7-04",
+  "title": {
+    "es": "Ayúdame"
+  },
+  "goal": {
+    "es": "Pide ayuda con confianza o con cortesía y cuenta quién ayudó a quién."
+  },
+  "intro": {
+    "es": "El perro alargado acorrala a Yū contra la barandilla. Ren llega primero."
+  },
+  "vocab": [
+    "tasukeru",
+    "kureru",
+    "hiiroo"
+  ],
+  "cards": [
+    "tasukeru",
+    "kureru",
+    "hiiroo"
+  ],
+  "grammar": [
+    "kureru-request"
+  ],
+  "story": [
+    {
+      "id": "c7-yuu-help",
+      "speaker": "yuu",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ayúdenme, por favor!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c7-ren-ok",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tranquilo. Yo me encargo."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c7-ren-sui",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Sui, ayuda a Yū!"
+      },
+      "grammarIds": [
+        "kureru-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c7-yuu-hero",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ヒーロー",
+          "reading": "ヒーロー",
+          "lemmaId": "hiiroo"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Es un héroe!"
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c7-kai-hero",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "ヒーロー",
+          "reading": "ヒーロー",
+          "lemmaId": "hiiroo"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Un héroe? ¿Ren?"
+      },
+      "grammarIds": [
+        "question",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c7-sui-helped",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれた",
+          "reading": "くれた",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren te ha ayudado."
+      },
+      "grammarIds": [
+        "kureru-request",
+        "past-verb",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c7-ask-compare",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kureru",
+      "prompt": {
+        "es": "Interpreta las dos peticiones. ¿En qué se diferencian?"
+      },
+      "options": [
+        {
+          "es": "Yū pide ayuda con cortesía (ください); Ren se la pide a Sui con confianza (くれ)."
+        },
+        {
+          "es": "Las dos son igual de formales."
+        },
+        {
+          "es": "Ren pide ayuda para sí mismo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "助けてください: petición amable. 助けてくれ: petición directa, entre compañeros. Las dos piden ayuda."
+      },
+      "lineId": "c7-ren-sui"
+    },
+    {
+      "id": "c7-who-helped",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tasukeru",
+      "prompt": {
+        "es": "Reconstruye: ¿quién ayudó a quién?"
+      },
+      "options": [
+        {
+          "es": "Ren se puso delante del nanashi y Sui apartó a Yū."
+        },
+        {
+          "es": "Yū ayudó a Ren a encender el farol."
+        },
+        {
+          "es": "Kai apartó a Yū y Ren huyó."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "スイ、ユウを助けてくれ: Ren le pide a Sui que ayude a Yū. レンが助けてくれた: Ren lo protegió. くれる dice que la ayuda llega a alguien cercano."
+      },
+      "lineId": "c7-sui-helped"
+    },
+    {
+      "id": "c7-build-help",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c7-ren-sui",
+      "prompt": {
+        "es": "Reconstruye lo que Ren le pide a Sui."
+      },
+      "feedback": {
+        "es": "ユウを助けて: «ayuda a Yū». くれ convierte la forma en て en un favor entre compañeros."
+      },
+      "distractors": [
+        "ga",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch07-rescue.webp",
+          "alt": {
+            "es": "Yū está acorralado contra la barandilla del río. Ren se interpone con el farol encendido entre él y el perro alargado."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū está acorralado contra la barandilla. El perro alargado abre una boca demasiado grande. Ren se pone delante."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "tasukeru",
+            "kureru",
+            "hiiroo"
+          ],
+          "grammarIds": [
+            "kureru-request"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-yuu-help",
+            "c7-ren-ok",
+            "c7-ren-sui"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-ask-compare"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui tira de Yū hacia atrás. Ren alza el farol y el perro retrocede un paso, gruñendo con muchas voces a la vez."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-yuu-hero",
+            "c7-kai-hero",
+            "c7-sui-helped"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-who-helped"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-build-help"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El perro alargado se agacha para saltar."
+          }
+        }
+      ]
+    }
+  ]
+}

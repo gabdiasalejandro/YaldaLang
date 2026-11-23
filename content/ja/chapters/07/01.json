@@ -1,0 +1,411 @@
+{
+  "id": "ja-c7-01",
+  "title": {
+    "es": "Las huellas"
+  },
+  "goal": {
+    "es": "Pide a alguien que espere y decide qué instrucción seguir."
+  },
+  "intro": {
+    "es": "Hiruko lleva al equipo a los callejones junto al río, donde dice que se esconde el sabueso de Sen'na."
+  },
+  "vocab": [
+    "matsu",
+    "kudasai"
+  ],
+  "cards": [
+    "matsu"
+  ],
+  "grammar": [
+    "te-request"
+  ],
+  "story": [
+    {
+      "id": "c7-hiruko-wait",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esperen aquí, por favor."
+      },
+      "grammarIds": [
+        "te-request",
+        "place-de"
+      ]
+    },
+    {
+      "id": "c7-kai-gone",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y Hiruko? ¡Ya no está!"
+      },
+      "grammarIds": [
+        "question",
+        "existence"
+      ]
+    },
+    {
+      "id": "c7-sui-look",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, mira esto."
+      },
+      "grammarIds": [
+        "te-request",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c7-ren-bakemono",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Un nanashi?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c7-kai-go",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "待たない",
+          "reading": "またない",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no espero. ¡Voy!"
+      },
+      "grammarIds": [
+        "verb-negative",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c7-sui-wait",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使って",
+          "reading": "つかって",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Espera! Usa el farol."
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c7-hiruko-asked",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "matsu",
+      "prompt": {
+        "es": "Interpreta: ¿qué les pidió Hiruko antes de irse?"
+      },
+      "options": [
+        {
+          "es": "Que esperaran en el callejón."
+        },
+        {
+          "es": "Que fueran tras el sabueso."
+        },
+        {
+          "es": "Que volvieran a la base."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待ってください: «esperen, por favor». ここで: aquí, en el callejón. Y después Hiruko desaparece."
+      },
+      "lineId": "c7-hiruko-wait"
+    },
+    {
+      "id": "c7-which-order",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "matsu",
+      "prompt": {
+        "es": "Decide: si Kai hace caso a Sui, ¿qué hace ahora?"
+      },
+      "options": [
+        {
+          "es": "Espera y prepara el farol antes de seguir las huellas."
+        },
+        {
+          "es": "Sigue las huellas él solo."
+        },
+        {
+          "es": "Vuelve a buscar a Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待って: «espera». 灯を使って: «usa el farol». La forma en て sola pide algo a alguien de confianza."
+      },
+      "lineId": "c7-sui-wait"
+    },
+    {
+      "id": "c7-build-wait",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c7-hiruko-wait",
+      "prompt": {
+        "es": "Reconstruye lo que pidió Hiruko."
+      },
+      "feedback": {
+        "es": "ここで: «aquí». 待ってください: forma en て + ください, la petición amable."
+      },
+      "distractors": [
+        "wo",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/river-alley.webp",
+          "alt": {
+            "es": "Un callejón junto al río de noche, con una barandilla, charcos y farolas ámbar."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato se ha quedado en la base: todavía no tiene voz. Hiruko guía a Ren, Sui y Kai hasta un callejón junto al río y se detiene bajo una farola."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "matsu",
+            "kudasai"
+          ],
+          "grammarIds": [
+            "te-request"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-hiruko-wait"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko hace una reverencia y se aleja hacia la esquina. Cuando Kai se vuelve, ya no lo ve."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-kai-gone"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-hiruko-asked"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se agacha junto a un charco. En el barro hay huellas de cuatro patas, demasiado separadas para ser de un perro."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-sui-look",
+            "c7-ren-bakemono",
+            "c7-kai-go",
+            "c7-sui-wait"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-which-order"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-build-wait"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai chasquea la lengua, pero se queda. Al otro lado del callejón, algo los está observando."
+          }
+        }
+      ]
+    }
+  ]
+}

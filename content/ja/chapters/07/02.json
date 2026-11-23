@@ -1,0 +1,359 @@
+{
+  "id": "ja-c7-02",
+  "title": {
+    "es": "Nos está mirando"
+  },
+  "goal": {
+    "es": "Di lo que está pasando ahora y avisa a alguien de que tenga cuidado."
+  },
+  "intro": {
+    "es": "Un perro callejero los observa desde la barandilla del río. No parece un perro."
+  },
+  "vocab": [
+    "ki",
+    "tsukeru",
+    "hatt"
+  ],
+  "cards": [
+    "tsukeru"
+  ],
+  "grammar": [
+    "te-iru"
+  ],
+  "story": [
+    {
+      "id": "c7-ren-gasp",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "はっ",
+          "reading": "はっ",
+          "lemmaId": "hatt"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ah! ¡Allí!"
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c7-sui-watching",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "見ている",
+          "reading": "みている",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El nanashi nos está mirando."
+      },
+      "grammarIds": [
+        "te-iru",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c7-kai-light",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Enciende el farol!"
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c7-ren-now",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "つける",
+          "reading": "つける",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya lo enciendo."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c7-sui-careful",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "気",
+          "reading": "き",
+          "lemmaId": "ki"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "頑張って",
+          "reading": "がんばって",
+          "lemmaId": "ganbaru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ten cuidado. ¡Ánimo!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c7-what-doing",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "miru",
+      "prompt": {
+        "es": "Interpreta: ¿qué está haciendo el perro?"
+      },
+      "options": [
+        {
+          "es": "Los observa sin moverse."
+        },
+        {
+          "es": "Corre hacia el río."
+        },
+        {
+          "es": "Duerme junto a la barandilla."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見ている: 〜ている dice lo que está pasando ahora. El perro los está mirando."
+      },
+      "lineId": "c7-sui-watching"
+    },
+    {
+      "id": "c7-light-means",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tsukeru",
+      "prompt": {
+        "es": "Decide: ¿qué le pide Kai a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que encienda el farol."
+        },
+        {
+          "es": "Que apague el farol."
+        },
+        {
+          "es": "Que le dé el farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯をつけて: «enciende el farol». つける es encender o poner algo; 電気がつく era «encenderse»."
+      },
+      "lineId": "c7-kai-light"
+    },
+    {
+      "id": "c7-careful-cloze",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "wo",
+      "prompt": {
+        "es": "Completa el aviso de Sui."
+      },
+      "options": [
+        {
+          "es": "を"
+        },
+        {
+          "es": "が"
+        },
+        {
+          "es": "に"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "気をつける: «tener cuidado», literalmente «poner (つける) la atención (気)». 気 va con を."
+      },
+      "lineId": "c7-sui-careful"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/hound-disguise.webp",
+          "alt": {
+            "es": "Un perro callejero de cuerpo demasiado largo los observa desde la barandilla del río. Sus ojos no tienen pupilas."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la barandilla hay un perro callejero. Es demasiado largo y sus ojos no tienen pupilas. No se mueve."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ki",
+            "tsukeru",
+            "hatt"
+          ],
+          "grammarIds": [
+            "te-iru"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-ren-gasp",
+            "c7-sui-watching"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-what-doing"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren levanta el farol, pero no lo enciende. Le tiemblan las manos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-kai-light",
+            "c7-ren-now",
+            "c7-sui-careful"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-light-means"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-careful-cloze"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La luz roja se enciende. En la barandilla ya no hay nadie."
+          }
+        }
+      ]
+    }
+  ]
+}

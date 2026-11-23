@@ -244,6 +244,32 @@ farol de Ren muestra la forma real del sabueso, que huye por el río.
 cada uno (〜ていた en globos ya vistos), ordena dos instrucciones y elige una respuesta. A Yū se le cae una tarjeta de
 Hiruko con la dirección de un túnel.
 
+**Producido (2026-11-22).** 6 sesiones y 7 tarjetas, en `content/ja/chapters/07/`. Diferencias con la tabla:
+
+- Cuatro sesiones de presentación en lugar de tres, con cuatro entradas como máximo: c7-01 Las huellas (待つ y
+  ください, `te-request`); c7-02 Nos está mirando (気, つける y はっ, `te-iru`); c7-03 Corre (走る y やめる, sin punto
+  nuevo); c7-04 Ayúdame (助ける, くれる y ヒーロー, `kureru-request`).
+- **気 pasa de T a F** (`ki`, sin tarjeta). Piper Plus no deja una pausa limpia tras una sola mora (き) y el audio de
+  la tarjeta no se puede generar. Se enseña dentro de 気をつける, junto a la tarjeta de つける.
+- **Adelantos nuevos:** P141 下さる (ください, F, c7-01), P143 付ける (つける, `tsukeru`, c7-02) y P275 走る (`hashiru`,
+  c7-03). つける y 走る figuraban como «extra», pero están en el CSV. Los bloques siguientes deben saltarlos.
+- つける se enseña como «encender (una luz)» (灯をつける, frente a 電気がつく) y en 気をつける. 〜てください y 〜てくれ se
+  tokenizan como forma en て + ください／くれ; 〜ている y 〜ていた son formas de una sola pieza (見ている, 待っていた).
+- Hiruko deja al equipo junto al río con ここで待ってください y desaparece. Yū también lo estaba esperando
+  (ヒルコを待っていた): la práctica lo usa como pista de la trampa del capítulo 8.
+- Reapariciones previstas para este capítulo: もう y 使う (c7-01), 今 y 頑張る (c7-02), 大丈夫 y やる (c7-04). Dentro del
+  capítulo: 待つ (c7-03, e7, cierre), ください (c7-04), 気, つける y はっ (e7, cierre), 走る y やめる (e7), 助ける, くれる
+  y ヒーロー (cierre).
+- Se reescribieron los ejemplos de `tasukeru` (usaban お前 y 先生) y el segundo de `matsu` (usaba 先生). `yameru`
+  amplía su acepción («dejar, parar»). Formas nuevas en entradas heredadas: 待って, 待っている, 待っていた, 見て,
+  見ている, 使って, していた, やめて, 助けて, 帰って y 頑張って.
+- Imágenes nuevas: `arcs/arc-7.webp`, `scenes/river-alley.webp` (c7-01 y c7-03), `monsters/hound-disguise.webp`
+  (c7-02 y globo de c7-03), `panels/ch07-rescue.webp` y `monsters/hound-revealed.webp`. Se reutilizan
+  `characters/yuu.webp`, `characters/hiruko.webp` y `panels/arc2-first-light.webp`.
+- Hablan Ren, Sui, Kai, Yū y Hiruko, con sus voces existentes. Hayato se queda en la base sin voz. No se instaló
+  ningún modelo.
+- Benchmark acumulado tras `arc-7`: MHA E2 contenido 38.6 %, JJK E2 contenido 33.0 %.
+
 ## 8. Capítulo 8 · La puerta del túnel (`arc-8`, troncal)
 
 **Historia.** Hiruko los lleva a la puerta del túnel bajo el río y les dice qué pueden tocar. Es una trampa: el
@@ -383,7 +409,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 6 | 成る | なる | c5-03 | T |
 | 7 | あっ | あっ | c3-01 | F |
 | 8 | 呪い | 呪い | c4-03 | T (acepción «maldición») |
-| 9 | ヒーロー | ヒーロー | c7-03 | T |
+| 9 | ヒーロー | ヒーロー | c7-04 | T |
 | 10 | うう | うう | c6-03 | F |
 | 11 | そう | そう | c3-02 | F |
 | 12 | 人 | 人 | c3-01 | T (`hito`) |
@@ -406,8 +432,8 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 29 | えっ | えっ | c4-03 | F |
 | 30 | そんな | そんな | c4-04 | F + `rough-speech` |
 | 31 | 一 | 一つ | c3-05 | T |
-| 32 | 助ける | 助ける | c7-03 | T (`tasukeru`) |
-| 33 | 呉れる | くれる | c7-03 | T |
+| 32 | 助ける | 助ける | c7-04 | T (`tasukeru`) |
+| 33 | 呉れる | くれる | c7-04 | T |
 | 34 | 力 | 力 | c6-01 | T (`chikara`) |
 | 35 | 様 | — | — | **Sustituido por P67 止める; se aplaza al bloque 2** (ように／ようだ, MnN 36 y 47) |
 | 36 | はっ | はっ | c7-02 | F |
@@ -419,7 +445,7 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | 42 | んー | んー | c10-01 | F |
 | 43 | 方 | 方 | c6-02 | F + `comparison` |
 | 44 | 本当 | 本当 | c4-04 | T (`hontou`) |
-| 45 | 気 | 気 | c7-01 | T (気をつける) |
+| 45 | 気 | 気 | c7-02 | F (気をつける; sin tarjeta por el audio de una mora) |
 | 46 | 体 | 体 | c8-02 | T |
 | 47 | 前 | 前 | c4-02 | T |
 | 48 | 奴 | 奴 | c4-03 | T |
@@ -446,13 +472,13 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 |---|---|---|---|
 | P21 オール | Forma parte del nombre de un personaje de la serie. No tiene un uso original natural. | P65 大丈夫 (`daijoubu`) | c3-02 |
 | P25 マイト | Mismo motivo. | P66 御免 (ごめん) | c6-03 |
-| P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-02 |
+| P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-03 |
 
 Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P79 違う (c6-01, añadido al producir el capítulo 6), P115 中
-(c4-02), P134 欲しい (c6-04) y P235 家 (c4-02, añadido al producir el capítulo 4). El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
+(c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
-つける, 走る, 入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
+入る, 返す, 覚える, 兄 y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
 como F, sin tarjeta.
 
 **Recuento.** 61 lemas del rango 1–64, 3 sustitutos y 4 adelantos: 68 lemas del CSV en este bloque. Hay 44

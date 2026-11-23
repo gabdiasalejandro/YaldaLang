@@ -1,0 +1,382 @@
+{
+  "id": "ja-c7-03",
+  "title": {
+    "es": "Corre"
+  },
+  "goal": {
+    "es": "Di quién está corriendo y pide a alguien que pare."
+  },
+  "intro": {
+    "es": "El perro alargado corre por la orilla. Delante de él va alguien pequeño con gorra."
+  },
+  "vocab": [
+    "hashiru",
+    "yameru"
+  ],
+  "cards": [
+    "hashiru",
+    "yameru"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c7-kai-running",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "走っている",
+          "reading": "はしっている",
+          "lemmaId": "hashiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡El nanashi está corriendo!"
+      },
+      "grammarIds": [
+        "te-iru",
+        "subject-ga"
+      ],
+      "monster": "/monsters/hound-disguise.webp"
+    },
+    {
+      "id": "c7-sui-yuu",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Allí hay alguien. ¡Es Yū!"
+      },
+      "grammarIds": [
+        "existence",
+        "identity"
+      ]
+    },
+    {
+      "id": "c7-sui-stop",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やめて",
+          "reading": "やめて",
+          "lemmaId": "yameru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Kai, para!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c7-kai-iya",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "走る",
+          "reading": "はしる",
+          "lemmaId": "hashiru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No, voy corriendo!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c7-ren-me",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "走る",
+          "reading": "はしる",
+          "lemmaId": "hashiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tú espera, Kai. Corro yo."
+      },
+      "grammarIds": [
+        "te-request",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c7-who-there",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yuu",
+      "prompt": {
+        "es": "Decide: ¿por qué corre el nanashi?"
+      },
+      "options": [
+        {
+          "es": "Va detrás de Yū."
+        },
+        {
+          "es": "Huye del farol de Ren."
+        },
+        {
+          "es": "Busca a Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "化け物が走っている y あそこに人がいる。ユウだ: el nanashi corre detrás de Yū."
+      },
+      "lineId": "c7-sui-yuu"
+    },
+    {
+      "id": "c7-who-runs",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hashiru",
+      "prompt": {
+        "es": "Decide: ¿quién corre hacia Yū al final?"
+      },
+      "options": [
+        {
+          "es": "Ren, porque Kai está herido."
+        },
+        {
+          "es": "Kai, aunque Sui le pide que pare."
+        },
+        {
+          "es": "Sui, con el farol de Kai."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Sui: やめて, «para». Ren: カイは待って, «tú espera». 僕が走る: «corro yo». が marca quién lo hace."
+      },
+      "lineId": "c7-ren-me"
+    },
+    {
+      "id": "c7-build-run",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c7-ren-me",
+      "prompt": {
+        "es": "Reconstruye lo que decide Ren."
+      },
+      "feedback": {
+        "es": "カイは待って: «tú espera, Kai». 僕が走る: «corro yo»."
+      },
+      "distractors": [
+        "wo",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/river-alley.webp",
+          "alt": {
+            "es": "El mismo callejón junto al río. La luz roja del farol se refleja en los charcos."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al fondo del callejón, una sombra larga corre junto a la barandilla. Delante de ella corre alguien pequeño con gorra y una linterna de juguete."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hashiru",
+            "yameru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-kai-running",
+            "c7-sui-yuu"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-who-there"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai echa a correr con el brazo herido. Sui lo agarra de la manga."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c7-sui-stop",
+            "c7-kai-iya",
+            "c7-ren-me"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-who-runs"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c7-build-run"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren sale corriendo con el farol encendido en alto."
+          }
+        }
+      ]
+    }
+  ]
+}
