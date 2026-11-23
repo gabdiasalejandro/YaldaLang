@@ -1,0 +1,156 @@
+{
+ "id": "ja-c10-cierre",
+ "kind": "practice",
+ "title": "A quién le toca cada cosa",
+ "goal": "Identifica qué recuerda cada objeto, verifica lo que dijo una testigo y decide qué hacer con el último.",
+ "intro": "Al día siguiente, en el sentō.",
+ "vocab": [],
+ "cards": [],
+ "grammar": [],
+ "story": [
+  {
+   "id": "c10c-sui-ribbon",
+   "speaker": "sui",
+   "register": "casual",
+   "text": "これ は 、 私 の 名前 を 覚えていた 物 だ 。",
+   "es": "Esto es lo que recordaba mi nombre.",
+   "grammar": [
+    "relative-clause",
+    "identity"
+   ]
+  },
+  {
+   "id": "c10c-kai-station",
+   "speaker": "kai",
+   "register": "casual",
+   "text": "これ は 、 駅 の 人 の 名前 を 覚えている 物 だ 。",
+   "es": "Y esto recuerda el nombre de alguien de la estación.",
+   "grammar": [
+    "relative-clause",
+    "possession"
+   ]
+  },
+  {
+   "id": "c10c-yuu-hero",
+   "speaker": "yuu",
+   "register": "casual",
+   "text": "レン は ヒーロー だ って 、 フミ が 言っていた ！",
+   "es": "¡Fumi dijo que Ren es un héroe!",
+   "grammar": [
+    "quote-tte",
+    "te-iru"
+   ]
+  },
+  {
+   "id": "c10c-ren-nao",
+   "speaker": "ren",
+   "register": "casual",
+   "expression": "determined",
+   "text": "兄 の 名前 は 、 ナオ だ 。 もう 覚えている 。",
+   "es": "Mi hermano se llama Nao. Ya lo recuerdo.",
+   "grammar": [
+    "possession",
+    "te-iru"
+   ]
+  },
+  {
+   "id": "c10c-sui-whose",
+   "speaker": "sui",
+   "register": "casual",
+   "text": "これ は 、 誰 の 物 ？",
+   "es": "¿Y esto de quién es?",
+   "grammar": [
+    "possession",
+    "question"
+   ]
+  },
+  {
+   "id": "c10c-kai-nobody",
+   "speaker": "kai",
+   "register": "casual",
+   "text": "誰 も 覚えていない 。",
+   "es": "Nadie lo recuerda.",
+   "grammar": [
+    "additive-mo",
+    "te-iru",
+    "verb-negative"
+   ]
+  },
+  {
+   "id": "c10c-ren-later",
+   "speaker": "ren",
+   "register": "casual",
+   "expression": "determined",
+   "text": "僕 は 、 返す こと が できる 。 後 で 、 行く 。",
+   "es": "Yo puedo devolverlo. Iré luego.",
+   "grammar": [
+    "koto-dekiru",
+    "verb-dictionary"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "c10c-whose",
+   "kind": "comprehension",
+   "word": "mono",
+   "line": "c10c-kai-station",
+   "prompt": "Decide: ¿a quién hay que llevarle el cuaderno que tiene Kai?",
+   "options": [
+    "A alguien de la estación: es lo que recuerda su nombre.",
+    "A Sui: es su cinta de pelo.",
+    "A Hiruko: es uno de sus amuletos."
+   ],
+   "answer": 0,
+   "feedback": "駅の人の名前を覚えている物: toda la frase describe a 物, «la cosa que recuerda el nombre de alguien de la estación»."
+  },
+  {
+   "id": "c10c-verify",
+   "kind": "comprehension",
+   "word": "tte",
+   "line": "c10c-yuu-hero",
+   "prompt": "Verifica: según Yū, ¿qué dijo Fumi?",
+   "options": [
+    "Que Ren es un héroe.",
+    "Que Ren tiene que volver a casa.",
+    "Que Fumi no conoce a Ren."
+   ],
+   "answer": 0,
+   "feedback": "ヒーローだって言っていた: って cita lo que dijo Fumi, «que es un héroe». Yū solo repite sus palabras."
+  },
+  {
+   "id": "c10c-last",
+   "kind": "comprehension",
+   "word": "ato",
+   "line": "c10c-ren-later",
+   "prompt": "Decide: ¿qué hará Ren con el reloj que nadie recuerda?",
+   "options": [
+    "Devolverlo él mismo, más tarde.",
+    "Dejarlo en la mesa del sentō.",
+    "Dárselo a Hiruko."
+   ],
+   "answer": 0,
+   "feedback": "返すことができる: Ren puede devolverlo. 後で行く: irá luego. Nadie lo recuerda, así que lo llevará él."
+  }
+ ],
+ "pages": [
+  [
+   "panel full: /scenes/base-sento.webp | El sentō de la base, con bancos de madera y faroles rojos. Sobre una mesa hay objetos sueltos: una cinta de pelo, un cuaderno y un reloj de bolsillo.",
+   "caption: Al día siguiente, en el sentō. Sobre la mesa están los objetos que guardaban nombres. Cada uno tiene que volver con su dueño.",
+   "dialogue: c10c-sui-ribbon c10c-kai-station",
+   "exercise: c10c-whose"
+  ],
+  [
+   "caption: Yū entra corriendo con un paquete de Fumi. Viene a darle las gracias a Ren de parte de ella.",
+   "dialogue: c10c-yuu-hero c10c-ren-nao",
+   "exercise: c10c-verify",
+   "caption: Queda un reloj de bolsillo parado. En la tapa hay un puente dibujado.",
+   "dialogue: c10c-sui-whose c10c-kai-nobody c10c-ren-later",
+   "exercise: c10c-last"
+  ],
+  [
+   "panel full: /panels/ch10-figure-bridge.webp | Un puente con niebla de noche. Al otro lado, una figura espera de espaldas a la ciudad. Ren se acerca con el farol y el reloj en la mano.",
+   "caption: Esa noche, Ren lleva el reloj al puente del dibujo. Al otro lado, entre la niebla, alguien lo está esperando."
+  ]
+ ]
+}

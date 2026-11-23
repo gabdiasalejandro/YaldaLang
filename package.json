@@ -6,6 +6,7 @@
   "scripts": {
     "audio": "python tools/tts/generate.py",
     "content": "node --import tsx tools/content/build.ts",
+    "content:gen": "node --import tsx tools/content/gen.ts",
     "dev": "pnpm content && vite --config vite.config.ts",
     "typecheck": "pnpm content && tsc --noEmit",
     "lint": "eslint .",

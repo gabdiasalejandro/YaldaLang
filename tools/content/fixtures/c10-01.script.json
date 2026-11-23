@@ -1,0 +1,180 @@
+{
+ "id": "ja-c10-01",
+ "title": "En el instante del apagón",
+ "goal": "Decide qué hace cada uno cuando se apaga la luz de las torres.",
+ "intro": "Poco antes de medianoche, en la azotea de la torre más alta.",
+ "vocab": [
+  "jikan",
+  "toki",
+  "nn"
+ ],
+ "cards": [
+  "jikan"
+ ],
+ "grammar": [
+  "toki"
+ ],
+ "story": [
+  {
+   "id": "c10-kai-light",
+   "speaker": "kai",
+   "register": "casual",
+   "expression": "angry",
+   "text": "電気 が すごい 。 灯 が つかない 。",
+   "es": "Cuánta luz eléctrica. El farol no prende.",
+   "grammar": [
+    "adjectives",
+    "subject-ga",
+    "verb-negative"
+   ]
+  },
+  {
+   "id": "c10-sui-wait",
+   "speaker": "sui",
+   "register": "casual",
+   "text": "十二時 まで 、 待つ ？",
+   "es": "¿Esperamos hasta las doce?",
+   "grammar": [
+    "hours-range",
+    "question"
+   ]
+  },
+  {
+   "id": "c10-ren-time",
+   "speaker": "ren",
+   "register": "casual",
+   "text": "もう 時間 ？",
+   "es": "¿Ya es la hora?",
+   "grammar": [
+    "question"
+   ]
+  },
+  {
+   "id": "c10-kai-not-yet",
+   "speaker": "kai",
+   "register": "casual",
+   "text": "いや 、 まだ 時間 じゃない 。",
+   "es": "No, todavía no es la hora.",
+   "grammar": [
+    "negation"
+   ]
+  },
+  {
+   "id": "c10-sui-blackout",
+   "speaker": "sui",
+   "register": "casual",
+   "text": "十二時 に 、 電気 が つかなく なる 。",
+   "es": "A las doce se va la luz.",
+   "grammar": [
+    "time-ni",
+    "become"
+   ]
+  },
+  {
+   "id": "c10-sui-when",
+   "speaker": "sui",
+   "register": "casual",
+   "expression": "determined",
+   "text": "電気 が つかない とき 、 灯 を つける 。",
+   "es": "Cuando no haya luz eléctrica, encendemos el farol.",
+   "grammar": [
+    "toki",
+    "object-wo"
+   ]
+  },
+  {
+   "id": "c10-ren-hmm",
+   "speaker": "ren",
+   "register": "casual",
+   "expression": "shaken",
+   "text": "んー 、 灯 が つかない とき は ？",
+   "es": "Mmm… ¿y si el farol no prende?",
+   "grammar": [
+    "toki",
+    "question"
+   ]
+  },
+  {
+   "id": "c10-kai-ren-here",
+   "speaker": "kai",
+   "register": "casual",
+   "text": "レン が いる とき 、 灯 は つく 。",
+   "es": "Cuando estás tú, Ren, el farol prende.",
+   "grammar": [
+    "toki",
+    "existence"
+   ]
+  },
+  {
+   "id": "c10-ren-remember",
+   "speaker": "ren",
+   "register": "casual",
+   "expression": "determined",
+   "text": "十 年 前 の 兄 の 声 も 、 覚えている 。 大丈夫 だ 。",
+   "es": "También recuerdo la voz de mi hermano de hace diez años. Estoy bien.",
+   "grammar": [
+    "possession",
+    "additive-mo",
+    "te-iru"
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "id": "c10-why-wait",
+   "kind": "comprehension",
+   "word": "jikan",
+   "line": "c10-kai-not-yet",
+   "prompt": "Interpreta: ¿por qué tienen que esperar?",
+   "options": [
+    "Con tanta luz eléctrica, el farol no prende.",
+    "Hayato todavía no ha llegado.",
+    "El nanashi duerme hasta las doce."
+   ],
+   "answer": 0,
+   "feedback": "灯がつかない: con luz eléctrica fuerte el farol no prende. まだ時間じゃない: todavía no es la hora del apagón."
+  },
+  {
+   "id": "c10-blackout-plan",
+   "kind": "comprehension",
+   "word": "toki",
+   "line": "c10-sui-when",
+   "prompt": "Decide: ¿qué hace el equipo en el momento del apagón?",
+   "options": [
+    "Enciende el farol.",
+    "Baja a la calle.",
+    "Apaga la radio de Ren."
+   ],
+   "answer": 0,
+   "feedback": "電気がつかないとき: «cuando no haya luz eléctrica». とき marca el momento justo para encender el farol."
+  },
+  {
+   "id": "c10-build-when",
+   "kind": "build",
+   "line": "c10-sui-when",
+   "prompt": "Reconstruye el plan de Sui.",
+   "feedback": "電気がつかないとき、灯をつける: la frase entera (電気がつかない) va delante de とき y dice cuándo.",
+   "distractors": [
+    "ni",
+    "wa"
+   ]
+  }
+ ],
+ "pages": [
+  [
+   "panel full: /scenes/tower-rooftop.webp | Azotea de un rascacielos de noche, entre antenas. Abajo, la ciudad está llena de luces eléctricas que parpadean.",
+   "caption: Poco antes de medianoche, el equipo sube a la azotea de la torre más alta del centro. Hayato, todavía sin voz, mira el reloj.",
+   "dialogue: c10-kai-light c10-sui-wait",
+   "intro: jikan toki nn ; toki",
+   "dialogue: c10-ren-time c10-kai-not-yet",
+   "exercise: c10-why-wait"
+  ],
+  [
+   "caption: Hayato señala las doce en el reloj y después las torres: a esa hora cortan la luz un momento. Sui lo dice en voz alta.",
+   "dialogue: c10-sui-blackout c10-sui-when",
+   "exercise: c10-blackout-plan",
+   "dialogue: c10-ren-hmm c10-kai-ren-here c10-ren-remember",
+   "exercise: c10-build-when"
+  ]
+ ]
+}
