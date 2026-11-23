@@ -528,6 +528,59 @@ A la mañana siguiente, los testigos anotan lo que pasó en un registro común. 
 observación (〜そうだ, 〜らしい, 〜ようだ) en tres testimonios. El muchacho, ya sin la cara de Nao, se presenta como
 ハク. Ren escribe ese nombre junto al de su hermano, en una línea propia.
 
+**Producido (2026-11-23).** 6 sesiones y 5 tarjetas, en `content/ja/chapters/18/`. Diferencias con la tabla:
+
+- Entradas por sesión: c18-01 以上 (T, `ijou`), そうだ y らしい (F, `souda`, `rashii`) (`hearsay-souda`); c18-02 すぐ y
+  ほか (T, `sugu`, `hoka`) (`causative`); c18-03 なさる, 様 y いらっしゃる (F, `nasaru`, `sama`, `irassharu`)
+  (`keigo-recognition`); c18-04 顔 y 秒 (T, `kao`, `byou`) y ハク (F, `haku`) (`you-da`). Los 7 lemas del CSV previstos
+  entran todos, más **様 como tratamiento** (`sama`, superficie 様, extra; P35 ya contaba con ように) e **いらっしゃる**
+  (extra), que pide el punto de reconocimiento.
+- **Hearsay en su propio token.** そうだ es una entrada con la forma そうです (逃げた そうです), para no chocar con そう
+  (`sou`); らしい va suelta (来ない らしい です). **ようだ usa la forma よう de `youni`** (来た よう だ, 兄 の 顔 の よう だ).
+  El causativo y los honoríficos son formas: 行かせる, 行かせない y 行かせます (`iku`); なさい y なさった (`nasaru`);
+  いらっしゃいます e いらっしゃいません (`irassharu`). Otras formas nuevas en entradas heredadas: 帰り y 帰りましょう
+  (`kaeru`), 返せ, 返した y 返せない (`kaesu`), ありませんでした (`aru`), でした (`desu`) y あと (`ato`, para あと十秒).
+  Ningún ejemplo heredado se reescribió. Fichas de kanji nuevas: 以, 上, 様, 顔 y 秒. Ninguna tarjeta es de una mora y
+  todo el audio se generó a la primera.
+- **La orden falsa.** La radio (hablante `radio`) dice ハヤトです y habla de oídas (来ないらしいです, 逃げたそうです,
+  以上です). Sui acaba de ver al portador en el túnel y da la clave: 先生は、今、自分の名前を知らない (e16: 私は、誰ですか);
+  quien dice ハヤトです es el nanashi que lleva el nombre. Ren elige 僕は、スイの声を聞く (eco de c17c). Kai ya no
+  reconoce la voz (誰の声だ？).
+- **Kai crece.** En c18-02 no deja ir solo a Ren (一人で、行かせない) y le ata su lazo; Mio lo ata a él (カイは、私が結ぶ。
+  先輩だから), la misma cadena que en c17-03 costó el nombre de Mio, ahora en equipo. En e18, Kai cubre a Ren con
+  俺が、見ている (la condición del lazo).
+- **Nazukeoya** (c18-03) se vuelve hacia Ren por primera vez y le habla con honoríficos (レン様, なさる, いらっしゃる,
+  帰りなさい). Cuenta por qué dejó el farol (あの夜、名を覚えている物は、一つもありませんでした) y que un nombre que no se
+  puede devolver está mejor en un nanashi. Ren responde con R6 (この灯が、覚えている) y con el recuerdo de Hayato
+  (私も、怖いです。行きましょう, eco literal de c15-01). La viñeta de recuerdo es `characters/hayato-serious.webp`.
+- **El muchacho recibe su nombre en c18-04, no en la práctica.** Llega al puente con Nao de la mano (言ったとおりに、来た),
+  teme quedarse sin nada (名前がなければ、僕は、何？) y Ren le ofrece ハク, un nombre que no fue de nadie. Pide 十秒 para
+  soltar el de Nao. c18-04 abre con `scenes/name-bridge.webp` y deja `panels/ch18-boy-lets-go.webp` para el final.
+- **Clímax.** 14 líneas: Ren nombra al portador (その名前は、ハヤトだ) y devuelve el nombre con el farol de Hayato (R6);
+  Hayato dice 私は、ハヤトです. El muchacho suelta el nombre de Nao sin farol ni lazo (**R8**); Nao dice レン？ y Ren
+  repite las palabras de c16-01 (ナオ。僕だ。レンだ), ahora con respuesta. Nazukeoya pregunta 何を、なさったんですか y
+  Haku contesta 自分で、返した (promesa de e15). Hiruko sube al tren con 「いい話でした」 (eco de c16-03) y Mio detiene a
+  Nazukeoya (もう、どこへも行かせない). Hayato cierra con la orden verdadera: 皆、帰りましょう。以上です.
+- **Hablantes nuevos `nao`** («Nao», perfil `nao`: Tsukuyomi-chan, tono 0.76, escala de duración 1.1, `noise_scale`
+  0.35) **y `haku`** («Haku», perfil `boy`). El plan llamaba «Hermano» a `nao`; en e18 ya ha recuperado el nombre. El
+  muchacho habla como `boy` hasta que suelta el nombre de Nao y como `haku` desde e18-haku-myself. No se instaló ningún
+  modelo.
+- Práctica: Yū (らしい), Mio (そうだ) y Fumi (ようだ) dan tres testimonios; Sui y Kai, lo observado (見た, 返した). Haku se
+  presenta en formal (僕の名前は、ハクです) y Ren escribe dos líneas en el registro. La última leyenda deja a Hiruko en el
+  expreso con su carpeta.
+- **R8 en `world.md`** §2.1, con la condición de R6 (el dueño cerca) y la excepción de los sustitutos (la etiqueta los ata);
+  §3.2 cuenta por qué Nazukeoya dejó el farol, lo que nunca supo y su detención. No se formaliza como regla que un nombre
+  que no fue de nadie dé a un nanashi su propia cara: solo se muestra con Haku.
+- Reapariciones dentro del capítulo: 以上 (e18), そうだ y らしい (cierre), すぐ (e18), ほか (cierre), なさる (e18),
+  顔 (e18, cierre), 秒 (e18), ハク (e18, cierre) y ようだ (c18-04, cierre). Reaparecen además 名, 先輩, 自分, 一人, あの時,
+  とおり, ば y 結ぶ.
+- Imágenes nuevas: `arcs/arc-18.webp`, `panels/ch18-false-order.webp`, `panels/ch18-boy-lets-go.webp`,
+  `panels/ch18-hayato-name-returns.webp`, `panels/ch18-nao-hears.webp`, `characters/haku.webp` y
+  `panels/ch18-haku-register.webp`. Se reutilizan `scenes/platform.webp`, `characters/nazukeoya.webp` (c18-02 y c18-03),
+  `characters/hayato-serious.webp` y `scenes/name-bridge.webp` (c18-04 y e18). No se tocó `docs/imagenes-pendientes.md`:
+  hay que añadir allí estas siete.
+- Benchmark acumulado tras `arc-18`: MHA E2 contenido 52.4 %, JJK E2 contenido 47.2 % (234 lemas).
+
 ## 11. Gramática del bloque
 
 | Id | Patrón | MnN | Sesión | Nota |

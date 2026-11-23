@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "ijou",
+    "surface": "以上",
+    "reading": "いじょう",
+    "meaning": {
+      "es": "eso es todo (以上です: así se cierra un aviso o un informe)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "話",
+            "reading": "はなし",
+            "lemmaId": "hanashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "以上",
+            "reading": "いじょう",
+            "lemmaId": "ijou"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eso es todo lo que tenía que decir."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "以上",
+            "reading": "いじょう",
+            "lemmaId": "ijou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "A las ocho, en la estación. Nada más."
+        },
+        "grammarIds": [
+          "time-ni",
+          "place-de"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "souda",
+    "surface": "そうだ",
+    "reading": "そうだ",
+    "meaning": {
+      "es": "dicen que…, por lo visto (forma simple + そうだ: lo que se sabe de oídas; formal そうです)"
+    },
+    "forms": [
+      {
+        "surface": "そうです",
+        "reading": "そうです"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "来た",
+            "reading": "きた",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "そうだ",
+            "reading": "そうだ",
+            "lemmaId": "souda"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Dicen que ha venido un nanashi."
+        },
+        "grammarIds": [
+          "hearsay-souda"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "特急",
+            "reading": "とっきゅう",
+            "lemmaId": "tokkyuu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "来る",
+            "reading": "くる",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "そうです",
+            "reading": "そうです",
+            "lemmaId": "souda"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Por lo visto, el expreso llega a las ocho."
+        },
+        "grammarIds": [
+          "hearsay-souda",
+          "time-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rashii",
+    "surface": "らしい",
+    "reading": "らしい",
+    "meaning": {
+      "es": "por lo visto, parece que (forma simple + らしい: lo que se deduce de lo que se oye)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "特急",
+            "reading": "とっきゅう",
+            "lemmaId": "tokkyuu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "来ない",
+            "reading": "こない",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "らしい",
+            "reading": "らしい",
+            "lemmaId": "rashii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Parece que el expreso no viene."
+        },
+        "grammarIds": [
+          "hearsay-souda"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ヒルコ",
+            "reading": "ヒルコ",
+            "lemmaId": "hiruko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "もう",
+            "reading": "もう",
+            "lemmaId": "mou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "いない",
+            "reading": "いない",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "らしい",
+            "reading": "らしい",
+            "lemmaId": "rashii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Por lo visto, Hiruko ya no está."
+        },
+        "grammarIds": [
+          "hearsay-souda"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sugu",
+    "surface": "すぐ",
+    "reading": "すぐ",
+    "meaning": {
+      "es": "enseguida, ya mismo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "すぐ",
+            "reading": "すぐ",
+            "lemmaId": "sugu"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy enseguida."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "すぐ",
+            "reading": "すぐ",
+            "lemmaId": "sugu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "帰って",
+            "reading": "かえって",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Vuelva enseguida, por favor."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hoka",
+    "surface": "ほか",
+    "reading": "ほか",
+    "meaning": {
+      "es": "otro, lo demás (ほかの + nombre: los demás…)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ほか",
+            "reading": "ほか",
+            "lemmaId": "hoka"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Y los demás?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ほか",
+            "reading": "ほか",
+            "lemmaId": "hoka"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ない",
+            "reading": "ない",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hay nada más."
+        },
+        "grammarIds": [
+          "possession",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nasaru",
+    "surface": "なさる",
+    "reading": "なさる",
+    "meaning": {
+      "es": "hacer (honorífico de する: respeto hacia quien hace la acción; V-ます sin ます + なさい: orden cortés)"
+    },
+    "forms": [
+      {
+        "surface": "なさい",
+        "reading": "なさい"
+      },
+      {
+        "surface": "なさった",
+        "reading": "なさった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "なさる",
+            "reading": "なさる",
+            "lemmaId": "nasaru"
+          },
+          {
+            "surface": "んです",
+            "reading": "んです",
+            "lemmaId": "nda"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué piensa hacer usted?"
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "n-da"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "待ち",
+            "reading": "まち",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "なさい",
+            "reading": "なさい",
+            "lemmaId": "nasaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Espere aquí."
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "place-de"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sama",
+    "surface": "様",
+    "reading": "さま",
+    "meaning": {
+      "es": "señor, señora (tras un nombre: tratamiento de mucho respeto)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ユキ",
+            "reading": "ユキ",
+            "lemmaId": "yuki"
+          },
+          {
+            "surface": "様",
+            "reading": "さま",
+            "lemmaId": "sama"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es de don Yuki."
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ハヤト",
+            "reading": "ハヤト",
+            "lemmaId": "hayato"
+          },
+          {
+            "surface": "様",
+            "reading": "さま",
+            "lemmaId": "sama"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está el señor Hayato?"
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "irassharu",
+    "surface": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning": {
+      "es": "estar, ir o venir (honorífico de いる, 行く y 来る)"
+    },
+    "forms": [
+      {
+        "surface": "いらっしゃいます",
+        "reading": "いらっしゃいます"
+      },
+      {
+        "surface": "いらっしゃいません",
+        "reading": "いらっしゃいません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "いらっしゃいます",
+            "reading": "いらっしゃいます",
+            "lemmaId": "irassharu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está el maestro?"
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "location"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ハヤト",
+            "reading": "ハヤト",
+            "lemmaId": "hayato"
+          },
+          {
+            "surface": "様",
+            "reading": "さま",
+            "lemmaId": "sama"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "いらっしゃいません",
+            "reading": "いらっしゃいません",
+            "lemmaId": "irassharu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El señor Hayato no está aquí."
+        },
+        "grammarIds": [
+          "keigo-recognition",
+          "location"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kao",
+    "surface": "顔",
+    "reading": "かお",
+    "meaning": {
+      "es": "cara"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "同じ",
+            "reading": "おなじ",
+            "lemmaId": "onaji"
+          },
+          {
+            "surface": "顔",
+            "reading": "かお",
+            "lemmaId": "kao"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la misma cara."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "顔",
+            "reading": "かお",
+            "lemmaId": "kao"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "よく",
+            "reading": "よく",
+            "lemmaId": "yoku"
+          },
+          {
+            "surface": "見て",
+            "reading": "みて",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mírale bien la cara."
+        },
+        "grammarIds": [
+          "object-wo",
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "byou",
+    "surface": "秒",
+    "reading": "びょう",
+    "meaning": {
+      "es": "segundo (de tiempo: 十秒, «diez segundos»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十",
+            "reading": "じゅう",
+            "lemmaId": "juu"
+          },
+          {
+            "surface": "秒",
+            "reading": "びょう",
+            "lemmaId": "byou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Espera diez segundos."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あと",
+            "reading": "あと",
+            "lemmaId": "ato"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "十",
+            "reading": "じゅう",
+            "lemmaId": "juu"
+          },
+          {
+            "surface": "秒",
+            "reading": "びょう",
+            "lemmaId": "byou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quedan diez segundos."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haku",
+    "surface": "ハク",
+    "reading": "ハク",
+    "meaning": {
+      "es": "Haku (nombre de chico)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ハク",
+            "reading": "ハク",
+            "lemmaId": "haku"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Haku."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ハク",
+            "reading": "ハク",
+            "lemmaId": "haku"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行こう",
+            "reading": "いこう",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Haku, vámonos."
+        },
+        "grammarIds": [
+          "volitional"
+        ]
+      }
+    ]
+  }
+]

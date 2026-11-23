@@ -1,0 +1,859 @@
+{
+  "id": "ja-c18-03",
+  "title": {
+    "es": "Las palabras de Nazukeoya"
+  },
+  "goal": {
+    "es": "Reconoce cómo habla Nazukeoya y descubre por qué dejó su farol."
+  },
+  "intro": {
+    "es": "En la entrada del puente, entre la niebla."
+  },
+  "vocab": [
+    "nasaru",
+    "sama",
+    "irassharu"
+  ],
+  "cards": [],
+  "grammar": [
+    "keigo-recognition"
+  ],
+  "story": [
+    {
+      "id": "c18-naz-what",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "様",
+          "reading": "さま",
+          "lemmaId": "sama"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "なさる",
+          "reading": "なさる",
+          "lemmaId": "nasaru"
+        },
+        {
+          "surface": "んです",
+          "reading": "んです",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Señor Ren. ¿Qué piensa hacer usted?"
+      },
+      "grammarIds": [
+        "keigo-recognition",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c18-ren-return",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Devolver el nombre del maestro."
+      },
+      "grammarIds": [
+        "object-wo",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c18-naz-nowhere",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ハヤト",
+          "reading": "ハヤト",
+          "lemmaId": "hayato"
+        },
+        {
+          "surface": "様",
+          "reading": "さま",
+          "lemmaId": "sama"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いらっしゃいません",
+          "reading": "いらっしゃいません",
+          "lemmaId": "irassharu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El señor Hayato ya no está en ninguna parte."
+      },
+      "grammarIds": [
+        "keigo-recognition",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c18-ren-lantern",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro existe. Este farol lo recuerda."
+      },
+      "grammarIds": [
+        "existence",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c18-naz-mine",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持っていました",
+          "reading": "もっていました",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también tuve un farol."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c18-naz-night",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "ありませんでした",
+          "reading": "ありませんでした",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquella noche no quedaba ni un solo objeto que recordara el nombre."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "counters"
+      ]
+    },
+    {
+      "id": "c18-naz-better",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "返せない",
+          "reading": "かえせない",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "方",
+          "reading": "ほう",
+          "lemmaId": "hou"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Un nombre que no se puede devolver está mejor en un nanashi."
+      },
+      "grammarIds": [
+        "comparison",
+        "relative-clause"
+      ]
+    },
+    {
+      "id": "c18-naz-go-home",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "様",
+          "reading": "さま",
+          "lemmaId": "sama"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰り",
+          "reading": "かえり",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "なさい",
+          "reading": "なさい",
+          "lemmaId": "nasaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Usted también, señor Ren: váyase a casa."
+      },
+      "grammarIds": [
+        "keigo-recognition",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c18-hayato-memory",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行きましょう",
+          "reading": "いきましょう",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también tengo miedo. Vamos."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "invitation"
+      ]
+    },
+    {
+      "id": "c18-ren-forward",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "とき",
+          "reading": "とき",
+          "lemmaId": "toki"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "出た",
+          "reading": "でた",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro, aunque tuviera miedo, se ponía delante. Yo también voy."
+      },
+      "grammarIds": [
+        "toki",
+        "additive-mo",
+        "destination-ni"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c18-nowhere",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "irassharu",
+      "prompt": {
+        "es": "Interpreta: ¿qué dice Nazukeoya de Hayato?"
+      },
+      "options": [
+        {
+          "es": "Que ya no está en ninguna parte."
+        },
+        {
+          "es": "Que lo espera en el puente."
+        },
+        {
+          "es": "Que se ha ido a casa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "どこにもいらっしゃいません: いらっしゃる es el honorífico de いる, y どこにも + negativo es «en ningún sitio». Para Nazukeoya, sin nombre no hay persona. Ren le responde con R6: el farol todavía lo recuerda."
+      },
+      "lineId": "c18-naz-nowhere"
+    },
+    {
+      "id": "c18-why-quit",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mono",
+      "prompt": {
+        "es": "Reconstruye: ¿por qué dejó Nazukeoya su farol?"
+      },
+      "options": [
+        {
+          "es": "Una noche no quedaba nada que recordara un nombre, y no pudo devolverlo."
+        },
+        {
+          "es": "Hiruko se lo robó."
+        },
+        {
+          "es": "Su farol dejó de prender con la luz eléctrica."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名を覚えている物は、一つもありませんでした: no quedaba ni un objeto que recordara el nombre (R6). Desde entonces cree que un nombre que no se puede devolver está mejor en un nanashi (化け物が持つ方がいい)."
+      },
+      "lineId": "c18-naz-night"
+    },
+    {
+      "id": "c18-keigo",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sama",
+      "prompt": {
+        "es": "Reconoce: ¿en qué se diferencia cómo hablan Nazukeoya y Hayato?"
+      },
+      "options": [
+        {
+          "es": "Nazukeoya usa honoríficos (様, なさる); Hayato, el formal sencillo de です y ます."
+        },
+        {
+          "es": "Los dos hablan en casual."
+        },
+        {
+          "es": "Hayato usa 様 con Ren; Nazukeoya, no."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "レン様, なさる, いらっしゃる y 帰りなさい elevan a Ren con un respeto frío, para mandarlo a casa. Hayato habla en formal (怖いです, 行きましょう), pero sin elevar a nadie: dice lo que siente y avanza."
+      },
+      "lineId": "c18-hayato-memory"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/nazukeoya.webp",
+          "alt": {
+            "es": "Nazukeoya en la entrada del puente, vuelto hacia el lector por primera vez; la sombra le tapa la cara y el hilo rojo le cuelga de los dedos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la entrada del puente, Nazukeoya se detiene delante de Ren. Por primera vez se vuelve hacia él, aunque la sombra le sigue tapando la cara. Habla con una cortesía exquisita."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "nasaru",
+            "sama",
+            "irassharu"
+          ],
+          "grammarIds": [
+            "keigo-recognition"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-naz-what",
+            "c18-ren-return",
+            "c18-naz-nowhere",
+            "c18-ren-lantern"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-nowhere"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Nazukeoya mira el farol de Hayato en la mano de Ren. Se le escapa un suspiro."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-naz-mine",
+            "c18-naz-night",
+            "c18-naz-better",
+            "c18-naz-go-home"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-why-quit"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-serious.webp",
+          "alt": {
+            "es": "Recuerdo: Hayato en el depósito a oscuras, con la mirada fija y el farol apagado en el cinturón."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren recuerda la noche del depósito. Hayato también le hablaba con cortesía, pero nunca así."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-hayato-memory",
+            "c18-ren-forward"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-keigo"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren pasa junto a Nazukeoya sin mirarlo. El hilo de Kai tira suave de su muñeca."
+          }
+        }
+      ]
+    }
+  ]
+}

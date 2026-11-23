@@ -1,0 +1,709 @@
+{
+  "id": "ja-c18-04",
+  "title": {
+    "es": "El nombre prestado"
+  },
+  "goal": {
+    "es": "Interpreta lo que parece y lo que es, y decide qué le ofrece Ren al muchacho."
+  },
+  "intro": {
+    "es": "En mitad del puente, a pocos minutos del primer tren."
+  },
+  "vocab": [
+    "kao",
+    "byou",
+    "haku"
+  ],
+  "cards": [
+    "kao",
+    "byou"
+  ],
+  "grammar": [
+    "you-da"
+  ],
+  "story": [
+    {
+      "id": "c18-boy-promise",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "とおり",
+          "reading": "とおり",
+          "lemmaId": "toori"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来た",
+          "reading": "きた",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "lemmaId": "jibun"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "He venido, como dije. El nombre lo devuelvo yo."
+      },
+      "grammarIds": [
+        "toori-ni",
+        "place-de"
+      ]
+    },
+    {
+      "id": "c18-ren-changing",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "顔",
+          "reading": "かお",
+          "lemmaId": "kao"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "変わる",
+          "reading": "かわる",
+          "lemmaId": "kawaru"
+        },
+        {
+          "surface": "よう",
+          "reading": "よう",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tu cara… parece que está cambiando."
+      },
+      "grammarIds": [
+        "you-da",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c18-boy-face",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "顔",
+          "reading": "かお",
+          "lemmaId": "kao"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "顔",
+          "reading": "かお",
+          "lemmaId": "kao"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Esta cara es la de Nao."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "possession"
+      ]
+    },
+    {
+      "id": "c18-ren-like",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "顔",
+          "reading": "かお",
+          "lemmaId": "kao"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "よう",
+          "reading": "よう",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Parece la cara de mi hermano. Pero no eres él."
+      },
+      "grammarIds": [
+        "you-da",
+        "negation"
+      ]
+    },
+    {
+      "id": "c18-boy-what",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "なけれ",
+          "reading": "なけれ",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "ば",
+          "reading": "ば",
+          "lemmaId": "ba"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Si no tengo nombre, ¿qué soy?"
+      },
+      "grammarIds": [
+        "ba-conditional",
+        "question"
+      ]
+    },
+    {
+      "id": "c18-ren-haku",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ハク",
+          "reading": "ハク",
+          "lemmaId": "haku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué te parece Haku?"
+      },
+      "grammarIds": [
+        "dou-question"
+      ]
+    },
+    {
+      "id": "c18-boy-good-name",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ハク",
+          "reading": "ハク",
+          "lemmaId": "haku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Haku. Es un buen nombre."
+      },
+      "grammarIds": [
+        "adjectives",
+        "identity"
+      ]
+    },
+    {
+      "id": "c18-boy-ten",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "lemmaId": "juu"
+        },
+        {
+          "surface": "秒",
+          "reading": "びょう",
+          "lemmaId": "byou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Dadme diez segundos."
+      },
+      "grammarIds": [
+        "counters"
+      ]
+    },
+    {
+      "id": "c18-sui-train",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "特急",
+          "reading": "とっきゅう",
+          "lemmaId": "tokkyuu"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来た",
+          "reading": "きた",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "よう",
+          "reading": "よう",
+          "lemmaId": "youni"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Parece que llega el expreso!"
+      },
+      "grammarIds": [
+        "you-da",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c18-like-face",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "youni",
+      "prompt": {
+        "es": "Interpreta: ¿por qué dice Ren 兄の顔のようだ y no 兄の顔だ?"
+      },
+      "options": [
+        {
+          "es": "Porque la cara se parece a la de su hermano, pero sabe que no es él."
+        },
+        {
+          "es": "Porque con la niebla no ve bien."
+        },
+        {
+          "es": "Porque su hermano ha cambiado de cara."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "N + のようだ: «parece N», sin serlo. 兄の顔だ diría que es su hermano, y Ren sabe que no: 兄じゃない."
+      },
+      "lineId": "c18-ren-like"
+    },
+    {
+      "id": "c18-name-offer",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "haku",
+      "prompt": {
+        "es": "Decide: ¿qué le ofrece Ren al muchacho?"
+      },
+      "options": [
+        {
+          "es": "Un nombre propio, que nunca fue de nadie."
+        },
+        {
+          "es": "Quedarse con el nombre de Nao."
+        },
+        {
+          "es": "El nombre de Hayato."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ハクは、どう？: «¿qué te parece Haku?». No es un nombre robado: es el primero que alguien le da. Sin él, el muchacho se preguntaba qué sería (名前がなければ、僕は、何？)."
+      },
+      "lineId": "c18-ren-haku"
+    },
+    {
+      "id": "c18-cloze-byou",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "byou",
+      "prompt": {
+        "es": "Completa: ¿cuánto tiempo pide el muchacho?"
+      },
+      "options": [
+        {
+          "es": "秒"
+        },
+        {
+          "es": "年"
+        },
+        {
+          "es": "時間"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "十秒: «diez segundos». 秒 se cuenta como 年 (十年): número + 秒."
+      },
+      "lineId": "c18-boy-ten"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/name-bridge.webp",
+          "alt": {
+            "es": "El puente sobre el río, envuelto en niebla gris de madrugada. Al fondo, la estación con sus luces eléctricas."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En mitad del puente, entre la niebla, espera el muchacho. Lleva a Nao de la mano, como prometió en el depósito."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kao"
+          ],
+          "grammarIds": [
+            "you-da"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-boy-promise",
+            "c18-ren-changing",
+            "c18-boy-face",
+            "c18-ren-like"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-like-face"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho se lleva una mano al pecho y se queda quieto. Tiene miedo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-boy-what"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren piensa en un nombre que no haya sido nunca de nadie."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "haku",
+            "byou"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-ren-haku",
+            "c18-boy-good-name"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-name-offer"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-boy-ten",
+            "c18-sui-train"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-cloze-byou"
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/ch18-boy-lets-go.webp",
+          "alt": {
+            "es": "El muchacho en mitad del puente, con una mano en el pecho; los rasgos de la cara de Nao se le borran en trazos de tinta. Nao lo mira a su lado."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A lo lejos suena la bocina del primer tren. La cara del muchacho empieza a borrarse."
+          }
+        }
+      ]
+    }
+  ]
+}

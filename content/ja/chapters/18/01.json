@@ -1,0 +1,792 @@
+{
+  "id": "ja-c18-01",
+  "title": {
+    "es": "La orden falsa"
+  },
+  "goal": {
+    "es": "Compara lo que dice la radio con lo que Sui ha visto y decide a quién creer."
+  },
+  "intro": {
+    "es": "Al amanecer, en un andén cerrado de la estación del río."
+  },
+  "vocab": [
+    "ijou",
+    "souda",
+    "rashii"
+  ],
+  "cards": [
+    "ijou"
+  ],
+  "grammar": [
+    "hearsay-souda"
+  ],
+  "story": [
+    {
+      "id": "c18-radio-hayato",
+      "speaker": "radio",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ハヤト",
+          "reading": "ハヤト",
+          "lemmaId": "hayato"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "特急",
+          "reading": "とっきゅう",
+          "lemmaId": "tokkyuu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来ない",
+          "reading": "こない",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "らしい",
+          "reading": "らしい",
+          "lemmaId": "rashii"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí Hayato. Por lo visto, el expreso no va a venir."
+      },
+      "grammarIds": [
+        "identity",
+        "hearsay-souda"
+      ]
+    },
+    {
+      "id": "c18-radio-gone",
+      "speaker": "radio",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "逃げた",
+          "reading": "にげた",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "そうです",
+          "reading": "そうです",
+          "lemmaId": "souda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰って",
+          "reading": "かえって",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "以上",
+          "reading": "いじょう",
+          "lemmaId": "ijou"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Dicen que los nanashi ya se han escapado. Vuelvan todos a casa. Eso es todo."
+      },
+      "grammarIds": [
+        "hearsay-souda",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c18-ren-voice",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Es la voz del maestro!"
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c18-kai-whose",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿De quién es esa voz?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c18-sui-saw",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "見た",
+          "reading": "みた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No. Los nanashi siguen aquí. Acabo de verlos."
+      },
+      "grammarIds": [
+        "existence",
+        "past-verb",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c18-sui-carrier",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "そこ",
+          "reading": "そこ",
+          "lemmaId": "soko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uno lleva el nombre del maestro. Y el maestro también estaba ahí."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "additive-mo",
+        "location"
+      ]
+    },
+    {
+      "id": "c18-ren-really",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿seguro?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c18-sui-name",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "lemmaId": "jibun"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El maestro ahora no sabe ni cómo se llama."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "possession"
+      ]
+    },
+    {
+      "id": "c18-ren-listen",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo hago caso a la voz de Sui."
+      },
+      "grammarIds": [
+        "object-wo",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c18-radio-heard",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "souda",
+      "prompt": {
+        "es": "Verifica: ¿cómo sabe la voz de la radio que los nanashi se han ido?"
+      },
+      "options": [
+        {
+          "es": "No lo ha visto: lo cuenta de oídas."
+        },
+        {
+          "es": "Lo ha visto con sus propios ojos."
+        },
+        {
+          "es": "Lo pone en el horario del expreso."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "逃げたそうです: forma simple + そうです, «dicen que se han escapado». 来ないらしいです: «por lo visto no viene». La radio solo repite lo que ha oído."
+      },
+      "lineId": "c18-radio-gone"
+    },
+    {
+      "id": "c18-cloze-ijou",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "ijou",
+      "prompt": {
+        "es": "Completa cómo cierra la radio su aviso."
+      },
+      "options": [
+        {
+          "es": "以上"
+        },
+        {
+          "es": "特急"
+        },
+        {
+          "es": "最初"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "以上です: «eso es todo». Así terminan los avisos y los informes, y así cerraba Hayato sus órdenes."
+      },
+      "lineId": "c18-radio-gone"
+    },
+    {
+      "id": "c18-why-sure",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "jibun",
+      "prompt": {
+        "es": "Interpreta: ¿por qué está Sui segura de que esa voz no es de Hayato?"
+      },
+      "options": [
+        {
+          "es": "Hayato ahora no sabe su propio nombre: no podría decir ハヤトです."
+        },
+        {
+          "es": "Hayato nunca usa la radio."
+        },
+        {
+          "es": "La voz de la radio es de mujer."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "自分の名前を知らない: desde que se lo robaron, Hayato no sabe quién es (私は、誰ですか). Quien dice ハヤトです es quien lleva su nombre: el nanashi. Además, Sui lo ha visto ella misma (私が見た)."
+      },
+      "lineId": "c18-sui-name"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/platform.webp",
+          "alt": {
+            "es": "Andén cerrado al final de las vías, al amanecer. El cielo empieza a clarear y las luces de la estación quedan lejos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Amanece en la estación del río. Ren y Kai esperan en un andén cerrado, al final de las vías, donde la luz eléctrica no llega. Ren lleva dos faroles: el suyo y el de Hayato."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/ch18-false-order.webp",
+          "alt": {
+            "es": "Sui en un rincón oscuro bajo el andén, con la radio pegada a la oreja y el farol en la otra mano."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui vigila la boca del túnel de acceso y hace de enlace por radio. De pronto, la radio de Ren crepita con la voz de Hayato."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ijou",
+            "souda",
+            "rashii"
+          ],
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-radio-hayato",
+            "c18-radio-gone"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-radio-heard"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-cloze-ijou"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se pone en pie de un salto. Kai lo mira sin entender: ya no recuerda esa voz."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-ren-voice",
+            "c18-kai-whose"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Entonces habla Sui, en voz baja, desde el túnel."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-sui-saw",
+            "c18-sui-carrier",
+            "c18-ren-really",
+            "c18-sui-name"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c18-why-sure"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c18-ren-listen"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren apaga la radio. Kai asiente y no se mueve de su puesto."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -42,6 +42,8 @@ VOICE_PROFILES = {
     "nazukeoya": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.64, "noise_scale": 0.15},
     # Mio: Kai's former senpai, a bossy young woman of about twenty; a little below Sui, brisk and lively.
     "mio": {"model": "tsukuyomi", "length_scale": 1.08, "pitch_ratio": 0.95, "noise_scale": 0.65},
+    # Nao: Ren's older brother, a man of about thirty just back from losing his name; below the boy, slow and faint.
+    "nao": {"model": "tsukuyomi", "length_scale": 1.1, "pitch_ratio": 0.76, "noise_scale": 0.35},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

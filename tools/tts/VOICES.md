@@ -22,6 +22,7 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `mother` | La madre de Yuki (capítulo 14) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.4 | 1.15 | 0.92 |
 | `nazukeoya` | Nazukeoya, antiguo tōmori (capítulo 15) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.15 | 0.9 | 0.64 |
 | `mio` | Mio, antigua senpai de Kai (capítulo 17) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.65 | 1.08 | 0.95 |
+| `nao` | Nao, el hermano de Ren (capítulo 18) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.35 | 1.1 | 0.76 |
 | `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
@@ -60,6 +61,11 @@ de otra época. Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver a
 
 Mio (`mio`, capítulo 17) también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo). Su tono queda justo por
 debajo del de Sui, con un ritmo más vivo que el de ella y bastante variación, para que suene mandona y desenfadada.
+Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
+
+Nao (`nao`, capítulo 18) también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo). Su tono queda por debajo
+del del muchacho, que llevaba su nombre, con un ritmo lento (1.45) y poca variación, para que suene débil, como alguien
+que acaba de recuperar la voz. Haku (`haku`, capítulo 18) es el muchacho con su propio nombre y conserva el perfil `boy`.
 Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
 
 Fumi también usa Tsukuyomi-chan (ya instalado; no se descargó ningún modelo nuevo). Su tono queda

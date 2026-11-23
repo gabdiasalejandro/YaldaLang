@@ -282,3 +282,20 @@ nombre ni voz. El hilo rojo del horario es igual al de las etiquetas del depósi
 - [ ] `characters/mio.webp`: retrato de Mio para sus globos. Tōmori de unos veinte años, con gafas de montura fina y el pelo recogido, un farol rojo plegado en la cadera y los brazos cruzados; gesto mandón y una media sonrisa burlona.
 - [ ] `panels/ch17-old-cell.webp`: aula a oscuras con los pupitres apilados. Junto a la pizarra esperan tres tōmori con faroles distintos (rojo plegado, de bambú, pequeño de papel); Kai, mojado, se ha parado en la puerta. Ren y Sui asoman detrás de él.
 - [ ] `panels/ch17-train-timetable.webp`: el horario impreso de una estación, sin texto legible, iluminado por luz roja de farol; un hilo rojo está atado alrededor de la primera fila de la mañana.
+
+## Capítulo 18 · El primer tren
+
+Pendientes de generar. Se reutilizan `scenes/platform.webp`, `characters/nazukeoya.webp`,
+`characters/hayato-serious.webp` y `scenes/name-bridge.webp`. Continuidad: amanece; la niebla del río se vuelve gris
+clara y la luz eléctrica de la estación queda al fondo. El primer expreso es un tren de cercanías corriente, sin logotipos.
+Kai lleva un hilo rojo atado a la muñeca de Ren, y Mio otro a la de Kai. Nao viste el abrigo oscuro con la costura
+torcida. Haku es el muchacho con rasgos propios: más joven y suave que Nao, pelo claro y corto, el mismo abrigo claro.
+Hiruko sube al tren con su carpeta.
+
+- [ ] `arcs/arc-18.webp`: portada. El primer tren de la mañana cruza el puente del río entre la niebla; en la barandilla, varios faroles rojos encendidos en fila.
+- [ ] `panels/ch18-false-order.webp`: Sui en un rincón oscuro bajo el andén, con la radio pegada a la oreja y el farol en la otra mano; el cielo empieza a clarear detrás de la estación.
+- [ ] `panels/ch18-boy-lets-go.webp`: el muchacho en mitad del puente, con una mano en el pecho como si se quitara algo; los rasgos de su cara (la de Nao) se borran en trazos de tinta. A su lado, Nao lo mira sin entender.
+- [ ] `panels/ch18-hayato-name-returns.webp`: luz roja sobre la cara de Hayato, que abre los ojos como si despertara; delante, de espaldas, Ren sostiene en alto el farol de Hayato. Un trazo de tinta se deshace entre los dos.
+- [ ] `panels/ch18-nao-hears.webp`: Nao se vuelve al oír a Ren, con los ojos por fin vivos; detrás pasa el primer tren, borroso por la velocidad.
+- [ ] `characters/haku.webp`: retrato de Haku para sus globos. El muchacho sin la cara de Nao: rasgos propios, más suaves, pelo claro y corto, abrigo claro; sonrisa tímida.
+- [ ] `panels/ch18-haku-register.webp`: un cuaderno abierto sobre la mesa del sentō, con dos líneas escritas a mano sin texto legible; Ren sostiene el lápiz y Haku mira por encima de su hombro.

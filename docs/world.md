@@ -31,7 +31,7 @@ Cada tōmori lleva un farol de papel rojo. Tiene tres usos, que se aprenden en e
 2. **名指す (nazasu, nombrar):** decir en voz alta el nombre robado ata al nanashi.
 3. **還す (kaesu, devolver):** el nombre vuelve a su dueño y todos lo recuerdan.
 
-### 2.1 Reglas (se descubren a lo largo de N5)
+### 2.1 Reglas (se descubren a lo largo de N5 y N4)
 
 El farol no es una solución para todo. Cada regla aparece en la historia cuando le cuesta algo a
 alguien.
@@ -45,6 +45,7 @@ alguien.
 | R5 | El farol se alimenta de la voz. Después de nombrar, no se puede alzar la voz durante un rato. | Arco 4 |
 | R6 | Para devolver un nombre, su dueño tiene que estar cerca o tiene que haber algo que todavía lo recuerde. | Arco 6 |
 | R7 | Un nanashi con muchos nombres solo se ata con el **primero** que robó. | Arco 6 |
+| R8 | Un nanashi puede **soltar por voluntad propia** un nombre que guarda. Entonces vuelve a su dueño sin farol ni lazo, si el dueño está cerca. Un sustituto no puede: la etiqueta de Nazukeoya lo ata al nombre. | Capítulo 18 (N4) |
 
 R4 es el corazón pedagógico: **la precisión con las palabras salva vidas**. Las escenas pueden
 convertir un error de partícula o de lectura en una situación de tensión, siempre sin castigar al
@@ -98,8 +99,14 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 - **Para qué.** Coloca a los sustitutos en las ventanillas donde se reciben las denuncias de desaparecidos y se
   llevan los registros, y en las casas de quienes faltan, para que nadie los busque.
 - **Cómo habla.** Siempre en formal, en voz baja y de espaldas. Dice 名 donde los demás dicen 名前.
-- **Por qué dejó el farol** (se cuenta en el capítulo 18): una noche no pudo devolver un nombre porque ya no quedaba
-  nada que lo recordara. Desde entonces cree que un nombre olvidado sirve más en otro cuerpo que perdido.
+- **Por qué dejó el farol** (capítulo 18): una noche no pudo devolver un nombre porque ya no quedaba nada que lo
+  recordara (あの夜、名を覚えている物は、一つもありませんでした). Desde entonces cree que un nombre que no se puede devolver
+  está mejor en un nanashi (化け物が持つ方がいい).
+- **Lo que nunca supo (R8):** un nanashi puede soltar el nombre por su cuenta. Nunca lo vio, porque los suyos llevan
+  etiqueta y un sustituto no elige. En el capítulo 18 el muchacho del puente, que guardaba el nombre de Nao sin etiqueta, lo suelta y
+  Nazukeoya no sabe qué decir (何を、なさったんですか). Las células lo detienen en el puente, sin portadores; desde
+  entonces no habla.
+- **Cómo habla con los tōmori.** Con honoríficos (レン様, なさる, いらっしゃる): un respeto frío, para mandarlos a casa.
 
 ## 4. Historia de N5: viaje del héroe de Ren
 
