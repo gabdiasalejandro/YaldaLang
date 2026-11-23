@@ -268,3 +268,17 @@ de Yuki. El farol de Hayato, apagado, pasa a las manos de Ren.
 - [ ] `panels/ch16-sleeve-seam.webp`: las manos de Ren sobre la manga de un abrigo viejo; una costura torcida, de puntadas grandes y desiguales, cruza el codo. Luz roja de farol.
 - [ ] `panels/ch16-hayato-name-stolen.webp`: en la calle frente a la puerta de carga del depósito, Hayato sostiene un hilo rojo que se pierde calle abajo; a su espalda, un nanashi alargado y sin cara se aleja arrastrando un trazo de tinta con forma de nombre, sin letras legibles.
 - [ ] `monsters/thief-revealed.webp`: el nanashi ladrón bajo la luz roja: un cuerpo largo y sin cara, casi un trazo de pincel, que se arrastra por el asfalto llevando consigo una mancha de tinta con forma de nombre.
+
+## Capítulo 17 · La célula de Kai
+
+Pendientes de generar. Se reutilizan `scenes/base-sento.webp`, `characters/ren-shaken.webp`,
+`scenes/school-hallway.webp` y `characters/kai-neutral.webp`. Continuidad: la escuela de la célula de Mio está cerrada
+desde hace años, al otro lado del río; su aula tiene los pupitres apilados contra la pared y una pizarra llena de
+marcas. Mio lleva gafas de montura fina, el pelo recogido y un farol rojo plegado colgado de la cadera. Los otros dos
+tōmori de la célula (un chico alto con un farol de bambú y una chica callada con un farol pequeño de papel) no tienen
+nombre ni voz. El hilo rojo del horario es igual al de las etiquetas del depósito.
+
+- [ ] `arcs/arc-17.webp`: portada. Un aula de escuela a oscuras vista desde la puerta; cuatro faroles distintos (uno rojo plegado, uno de bambú, uno pequeño de papel y el de Kai) iluminan una pizarra con un plano y marcas rojas.
+- [ ] `characters/mio.webp`: retrato de Mio para sus globos. Tōmori de unos veinte años, con gafas de montura fina y el pelo recogido, un farol rojo plegado en la cadera y los brazos cruzados; gesto mandón y una media sonrisa burlona.
+- [ ] `panels/ch17-old-cell.webp`: aula a oscuras con los pupitres apilados. Junto a la pizarra esperan tres tōmori con faroles distintos (rojo plegado, de bambú, pequeño de papel); Kai, mojado, se ha parado en la puerta. Ren y Sui asoman detrás de él.
+- [ ] `panels/ch17-train-timetable.webp`: el horario impreso de una estación, sin texto legible, iluminado por luz roja de farol; un hilo rojo está atado alrededor de la primera fila de la mañana.

@@ -1,0 +1,759 @@
+{
+  "id": "ja-c17-01",
+  "title": {
+    "es": "Sin Hayato"
+  },
+  "goal": {
+    "es": "Entiende qué hace Ren desde que se llevaron el nombre de Hayato y adónde va Kai."
+  },
+  "intro": {
+    "es": "La noche siguiente, en el sentō."
+  },
+  "vocab": [
+    "bakari",
+    "tokoro",
+    "ore",
+    "hitori"
+  ],
+  "cards": [
+    "ore",
+    "hitori"
+  ],
+  "grammar": [
+    "bakari",
+    "tokoro"
+  ],
+  "story": [
+    {
+      "id": "c17-sui-only-look",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "ばかり",
+          "reading": "ばかり",
+          "lemmaId": "bakari"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, no haces más que mirar ese farol."
+      },
+      "grammarIds": [
+        "bakari"
+      ]
+    },
+    {
+      "id": "c17-sui-eat",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "食べて",
+          "reading": "たべて",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Come algo, anda."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c17-ren-my-fault",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "せい",
+          "reading": "せい",
+          "lemmaId": "sei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es culpa mía. Fui yo quien le pidió que viniera."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "quote-tte"
+      ]
+    },
+    {
+      "id": "c17-ren-where",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, ¿adónde vas?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "question"
+      ]
+    },
+    {
+      "id": "c17-kai-going",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "ところ",
+          "reading": "ところ",
+          "lemmaId": "tokoro"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me iba ahora mismo."
+      },
+      "grammarIds": [
+        "tokoro"
+      ]
+    },
+    {
+      "id": "c17-kai-comrades",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tengo a mis antiguos compañeros."
+      },
+      "grammarIds": [
+        "possession",
+        "existence"
+      ]
+    },
+    {
+      "id": "c17-sui-had",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "仲間",
+          "reading": "なかま",
+          "lemmaId": "nakama"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así que tú también tenías compañeros, Kai."
+      },
+      "grammarIds": [
+        "n-da",
+        "existence"
+      ]
+    },
+    {
+      "id": "c17-kai-ore",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "じゃなかった",
+          "reading": "じゃなかった",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no estaba solo. Me quedé solo."
+      },
+      "grammarIds": [
+        "negation",
+        "become",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c17-kai-later",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "考える",
+          "reading": "かんがえる",
+          "lemmaId": "kangaeru"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "後",
+          "reading": "あと",
+          "lemmaId": "ato"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来い",
+          "reading": "こい",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya pensarás luego. Ren, ven. Tú también, Sui."
+      },
+      "grammarIds": [
+        "no-nominalizer",
+        "imperative",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c17-only-look",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "bakari",
+      "prompt": {
+        "es": "Interpreta: ¿qué le reprocha Sui a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que no hace otra cosa que mirar el farol."
+        },
+        {
+          "es": "Que ha perdido el farol de Hayato."
+        },
+        {
+          "es": "Que no quiere mirar el farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見てばかりだ: V-て + ばかり, «no hacer más que…». Sui no le reprocha que mire, sino que no haga nada más: ni siquiera come (何か、食べて)."
+      },
+      "lineId": "c17-sui-only-look"
+    },
+    {
+      "id": "c17-cloze-tokoro",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "tokoro",
+      "prompt": {
+        "es": "Completa lo que dice Kai: está a punto de salir."
+      },
+      "options": [
+        {
+          "es": "ところ"
+        },
+        {
+          "es": "つもり"
+        },
+        {
+          "es": "ばかり"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "行くところだ: V en forma de diccionario + ところだ, «estar a punto de…». Kai todavía no se ha ido: se va ahora mismo."
+      },
+      "lineId": "c17-kai-going"
+    },
+    {
+      "id": "c17-kai-past",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hitori",
+      "prompt": {
+        "es": "Interpreta: ¿qué cuenta Kai de sí mismo?"
+      },
+      "options": [
+        {
+          "es": "Antes tenía compañeros; después se quedó solo."
+        },
+        {
+          "es": "Siempre ha cazado solo."
+        },
+        {
+          "es": "Sus compañeros viven en el sentō."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "一人じゃなかった: «no estaba solo». 一人になった: «me quedé solo», un cambio (〜になる). Y por primera vez Kai dice «yo»: 俺, la forma más brusca."
+      },
+      "lineId": "c17-kai-ore"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "El sentō de la base de noche, con los bancos vacíos. Sobre la mesa hay dos faroles rojos: uno encendido y otro apagado."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La noche siguiente, en el sentō. Ren lleva todo el día sentado delante del farol apagado de Hayato. No ha comido ni dormido."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "bakari"
+          ],
+          "grammarIds": [
+            "bakari"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-sui-only-look",
+            "c17-sui-eat"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren, con ojeras, no levanta la vista del farol."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-ren-my-fault"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-only-look"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Se abre la puerta. Kai entra con la chaqueta empapada de niebla. Ha pasado el día siguiendo el rastro de tinta del ladrón. No se sienta."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "tokoro"
+          ],
+          "grammarIds": [
+            "tokoro"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-ren-where",
+            "c17-kai-going"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-cloze-tokoro"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-comrades"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren y Sui se miran. Desde que lo conocen, Kai caza solo y nunca ha hablado de nadie."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ore",
+            "hitori"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-sui-had",
+            "c17-kai-ore"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-kai-past"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai coge el farol apagado de Hayato y se lo pone a Ren en las manos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-later"
+          ]
+        }
+      ]
+    }
+  ]
+}

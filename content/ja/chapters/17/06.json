@@ -1,0 +1,685 @@
+{
+  "id": "ja-c17-cierre",
+  "title": {
+    "es": "El mapa de puestos"
+  },
+  "goal": {
+    "es": "Asigna un puesto, detecta un error del plan y reconstruye lo que hacía Ren."
+  },
+  "intro": {
+    "es": "Al amanecer, en el aula de la célula."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c17c-mio-posts",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見え",
+          "reading": "みえ",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "にくい",
+          "reading": "にくい",
+          "lemmaId": "nikui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見え",
+          "reading": "みえ",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "やすい",
+          "reading": "やすい",
+          "lemmaId": "yasui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este sitio se ve mal. Aquel, bien."
+      },
+      "grammarIds": [
+        "yasui-nikui",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c17c-ren-there",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo voy a aquel."
+      },
+      "grammarIds": [
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c17c-ren-station",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y si esperamos todos en la estación?"
+      },
+      "grammarIds": [
+        "no-nominalizer",
+        "place-de",
+        "question"
+      ]
+    },
+    {
+      "id": "c17c-kai-bright",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強",
+          "reading": "つよ",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "すぎる",
+          "reading": "すぎる",
+          "lemmaId": "sugiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No. En la estación hay demasiada luz eléctrica."
+      },
+      "grammarIds": [
+        "sugiru"
+      ]
+    },
+    {
+      "id": "c17c-kai-school",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "学校",
+          "reading": "がっこう",
+          "lemmaId": "gakkou"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fumi y Yū también vendrán a la escuela."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c17c-sui-yesterday",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "昨日",
+          "reading": "きのう",
+          "lemmaId": "kinou"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "ばかり",
+          "reading": "ばかり",
+          "lemmaId": "bakari"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ayer no hacías más que mirar el farol."
+      },
+      "grammarIds": [
+        "bakari"
+      ]
+    },
+    {
+      "id": "c17c-ren-now",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ahora es distinto. Y llevo también el farol del maestro."
+      },
+      "grammarIds": [
+        "te-iru",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c17c-sui-voices",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo escucharé la voz de cada uno."
+      },
+      "grammarIds": [
+        "object-wo",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c17c-assign",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yasui",
+      "prompt": {
+        "es": "Decide: ¿qué puesto elige Ren?"
+      },
+      "options": [
+        {
+          "es": "Aquel donde se ve bien (あそこ)."
+        },
+        {
+          "es": "Este, donde se ve mal (ここ)."
+        },
+        {
+          "es": "La estación."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あそこは、見えやすい: allí se ve bien, y para atar al portador de un nombre hay que verlo. ここは、見えにくい queda descartado."
+      },
+      "lineId": "c17c-ren-there"
+    },
+    {
+      "id": "c17c-error",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sugiru",
+      "prompt": {
+        "es": "Detecta el fallo: ¿por qué no sirve esperar en la estación?"
+      },
+      "options": [
+        {
+          "es": "Con tanta luz eléctrica, los faroles no prenden."
+        },
+        {
+          "es": "La estación queda demasiado lejos."
+        },
+        {
+          "es": "El tren sale demasiado tarde."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気が強すぎる: «la luz eléctrica es demasiado fuerte». R1: el farol solo enciende donde la ciudad olvida, y con luz eléctrica fuerte no prende. Por eso los puestos están en los rincones olvidados del camino."
+      },
+      "lineId": "c17c-kai-bright"
+    },
+    {
+      "id": "c17c-ren-before",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "bakari",
+      "prompt": {
+        "es": "Reconstruye: ¿qué hacía Ren antes de venir a la escuela?"
+      },
+      "options": [
+        {
+          "es": "No hacía otra cosa que mirar el farol de Hayato."
+        },
+        {
+          "es": "Buscaba a Hayato por la ciudad."
+        },
+        {
+          "es": "Dormía en el sentō."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見てばかりだった: 〜てばかり en pasado, «no hacía más que mirar». Ahora es distinto (今は、違う): Ren va a su puesto con el farol de Hayato."
+      },
+      "lineId": "c17c-sui-yesterday"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch17-train-timetable.webp",
+          "alt": {
+            "es": "El horario de la estación con el hilo rojo, ahora clavado en la pizarra del aula junto a un plano del barrio con seis marcas."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al amanecer, la foto del horario está clavada en la pizarra, junto al plano. Mio señala dos de las marcas: el túnel sin luces y la escalera junto al río."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17c-mio-posts",
+            "c17c-ren-there"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17c-assign"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Queda una idea sobre la mesa: esperarlos a todos en el andén, a la salida del tren."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17c-ren-station",
+            "c17c-kai-bright",
+            "c17c-kai-school"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17c-error"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui le pasa a Ren un bollo de la máquina del pasillo. Esta vez Ren se lo come."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17c-sui-yesterday",
+            "c17c-ren-now",
+            "c17c-sui-voices"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17c-ren-before"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se cuelga la radio del cuello: será el enlace entre los seis puestos. Por las ventanas del aula entra la primera luz. Mañana, a esta hora, sale el primer expreso."
+          }
+        }
+      ]
+    }
+  ]
+}

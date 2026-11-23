@@ -1,0 +1,386 @@
+[
+  {
+    "id": "tokoro",
+    "title": {
+      "es": "A punto de: V + ところだ"
+    },
+    "minnaLessons": [
+      46
+    ],
+    "pattern": "V (diccionario) + ところだ (行くところだ · 帰るところだ)",
+    "brief": {
+      "es": "V + ところだ sitúa la acción justo antes de empezar: 今、行くところだ, «ahora mismo me iba»."
+    },
+    "casual": {
+      "es": "El verbo va en forma de diccionario y detrás se pone ところだ. Con 今 delante queda claro que es inminente. Para reconocer: con 〜ている (待っているところだ) es «en plena acción», y con 〜た (来たところだ), «acabar de»."
+    },
+    "formal": {
+      "es": "Solo cambia el final: 今、行くところです."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "ところ",
+            "reading": "ところ",
+            "lemmaId": "tokoro"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Estoy a punto de salir."
+        },
+        "grammarIds": [
+          "tokoro"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "ところ",
+            "reading": "ところ",
+            "lemmaId": "tokoro"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ahora mismo me iba a casa."
+        },
+        "grammarIds": [
+          "tokoro"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bakari",
+    "title": {
+      "es": "No hacer más que…: 〜てばかり"
+    },
+    "minnaLessons": [
+      46
+    ],
+    "pattern": "V-て + ばかり (考えてばかり · 見てばかり) + だ",
+    "brief": {
+      "es": "V-て + ばかりだ es «no hacer otra cosa que…», casi siempre como reproche: 考えてばかりだ, «no haces más que darle vueltas»."
+    },
+    "casual": {
+      "es": "Se pone ばかり detrás de la forma en て y se cierra con だ (o だった, en pasado). Dice que alguien repite lo mismo y deja de hacer lo demás."
+    },
+    "formal": {
+      "es": "考えてばかりです."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "考えて",
+            "reading": "かんがえて",
+            "lemmaId": "kangaeru"
+          },
+          {
+            "surface": "ばかり",
+            "reading": "ばかり",
+            "lemmaId": "bakari"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hace más que darle vueltas."
+        },
+        "grammarIds": [
+          "bakari"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "見て",
+            "reading": "みて",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "ばかり",
+            "reading": "ばかり",
+            "lemmaId": "bakari"
+          },
+          {
+            "surface": "だった",
+            "reading": "だった",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hacía más que mirar el farol."
+        },
+        "grammarIds": [
+          "bakari"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sugiru",
+    "title": {
+      "es": "Demasiado: 〜すぎる"
+    },
+    "minnaLessons": [
+      44
+    ],
+    "pattern": "A sin い + すぎる (早い → 早すぎる · 強い → 強すぎる) · V-ます sin ます + すぎる",
+    "brief": {
+      "es": "〜すぎる añade «demasiado»: 早すぎる, «demasiado pronto». Señala un problema, no un elogio."
+    },
+    "casual": {
+      "es": "A los adjetivos en い se les quita la い: 早い → 早すぎる, 強い → 強すぎる. A los verbos, la terminación ます: 食べます → 食べすぎる. すぎる se conjuga como un verbo: すぎた, すぎない."
+    },
+    "formal": {
+      "es": "早すぎます."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "早",
+            "reading": "はや",
+            "lemmaId": "hayai"
+          },
+          {
+            "surface": "すぎる",
+            "reading": "すぎる",
+            "lemmaId": "sugiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es demasiado pronto."
+        },
+        "grammarIds": [
+          "sugiru"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強",
+            "reading": "つよ",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "すぎる",
+            "reading": "すぎる",
+            "lemmaId": "sugiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ese nanashi es demasiado fuerte."
+        },
+        "grammarIds": [
+          "sugiru"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yasui-nikui",
+    "title": {
+      "es": "Fácil o difícil de…: 〜やすい／〜にくい"
+    },
+    "minnaLessons": [
+      44
+    ],
+    "pattern": "V-ます sin ます + やすい／にくい (見えやすい · 見えにくい · 逃げにくい)",
+    "brief": {
+      "es": "〜やすい es «fácil de…» y 〜にくい, «difícil de…»: 見えやすい, «se ve bien»; 見えにくい, «se ve mal»."
+    },
+    "casual": {
+      "es": "Se quita ます y se añade やすい o にくい: 見えます → 見えやすい, 逃げます → 逃げにくい. El resultado se usa como un adjetivo en い: ここは、見えにくい."
+    },
+    "formal": {
+      "es": "見えやすいです, 見えにくいです."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "見え",
+            "reading": "みえ",
+            "lemmaId": "mieru"
+          },
+          {
+            "surface": "やすい",
+            "reading": "やすい",
+            "lemmaId": "yasui"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquí se ve bien."
+        },
+        "grammarIds": [
+          "yasui-nikui"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あそこ",
+            "reading": "あそこ",
+            "lemmaId": "asoko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "逃げ",
+            "reading": "にげ",
+            "lemmaId": "nigeru"
+          },
+          {
+            "surface": "にくい",
+            "reading": "にくい",
+            "lemmaId": "nikui"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "De allí cuesta escaparse."
+        },
+        "grammarIds": [
+          "yasui-nikui"
+        ]
+      }
+    ]
+  }
+]

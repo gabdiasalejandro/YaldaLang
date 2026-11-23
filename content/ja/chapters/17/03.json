@@ -1,0 +1,724 @@
+{
+  "id": "ja-c17-03",
+  "title": {
+    "es": "Demasiado pronto"
+  },
+  "goal": {
+    "es": "Decide qué problema tiene el plan de Kai y descubre qué pasó aquella vez."
+  },
+  "intro": {
+    "es": "En el aula de la célula, con la pizarra llena de marcas."
+  },
+  "vocab": [
+    "gakkou",
+    "hayai",
+    "sugiru"
+  ],
+  "cards": [
+    "gakkou",
+    "hayai"
+  ],
+  "grammar": [
+    "sugiru"
+  ],
+  "story": [
+    {
+      "id": "c17-mio-school",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "学校",
+          "reading": "がっこう",
+          "lemmaId": "gakkou"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "来ない",
+          "reading": "こない",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "A esta escuela ya no viene nadie."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c17-sui-lights",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Como no hay luz eléctrica, los faroles prenden."
+      },
+      "grammarIds": [
+        "reason-kara",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c17-kai-station",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "行こう",
+          "reading": "いこう",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese nanashi fue a la estación. Vamos todos, ahora mismo."
+      },
+      "grammarIds": [
+        "destination-ni",
+        "past-verb",
+        "volitional"
+      ]
+    },
+    {
+      "id": "c17-mio-too-soon",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "早",
+          "reading": "はや",
+          "lemmaId": "hayai"
+        },
+        {
+          "surface": "すぎる",
+          "reading": "すぎる",
+          "lemmaId": "sugiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "早い",
+          "reading": "はやい",
+          "lemmaId": "hayai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Demasiado pronto. Tú siempre sales corriendo antes de tiempo."
+      },
+      "grammarIds": [
+        "sugiru",
+        "no-nominalizer"
+      ]
+    },
+    {
+      "id": "c17-mio-that-time",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの時",
+          "reading": "あのとき",
+          "lemmaId": "anotoki"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "そう",
+          "reading": "そう",
+          "lemmaId": "sou"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquella vez también fue así."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "past-adjective"
+      ]
+    },
+    {
+      "id": "c17-ren-that-time",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの時",
+          "reading": "あのとき",
+          "lemmaId": "anotoki"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Aquella vez?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c17-mio-tied",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "結んだ",
+          "reading": "むすんだ",
+          "lemmaId": "musubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai se fue solo. Y yo até mi lazo a Kai."
+      },
+      "grammarIds": [
+        "past-verb",
+        "subject-ga",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c17-kai-fault",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "せい",
+          "reading": "せい",
+          "lemmaId": "sei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Fue culpa mía. Por eso me quedé solo."
+      },
+      "grammarIds": [
+        "possession",
+        "reason-kara",
+        "become"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c17-cloze-school",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "gakkou",
+      "prompt": {
+        "es": "Completa: ¿adónde ya no va nadie?"
+      },
+      "options": [
+        {
+          "es": "学校"
+        },
+        {
+          "es": "駅"
+        },
+        {
+          "es": "家"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "この学校には、もう誰も来ない: la ciudad olvidó esta escuela, y por eso los faroles prenden en ella (R1), como en el sentō."
+      },
+      "lineId": "c17-mio-school"
+    },
+    {
+      "id": "c17-plan-problem",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sugiru",
+      "prompt": {
+        "es": "Decide: ¿qué problema ve Mio en el plan de Kai?"
+      },
+      "options": [
+        {
+          "es": "Que quiere ir demasiado pronto."
+        },
+        {
+          "es": "Que la estación queda demasiado lejos."
+        },
+        {
+          "es": "Que el ladrón es demasiado fuerte para ellos."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "早すぎる: A sin い + すぎる, «demasiado…». Mio no discute el sitio, sino el momento: 行くのが早い, Kai siempre se lanza antes de tiempo."
+      },
+      "lineId": "c17-mio-too-soon"
+    },
+    {
+      "id": "c17-that-time",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "musubu",
+      "prompt": {
+        "es": "Interpreta: ¿qué pasó aquella vez?"
+      },
+      "options": [
+        {
+          "es": "Kai fue solo y Mio lo protegió con su lazo."
+        },
+        {
+          "es": "Mio fue sola y Kai la protegió."
+        },
+        {
+          "es": "Kai y Mio se pelearon por un farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "一人で行った: Kai fue solo. 私が、カイを結んだ: Mio le ató su lazo, y el precio del lazo (el nombre a la vista) lo pagó ella."
+      },
+      "lineId": "c17-mio-tied"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/school-hallway.webp",
+          "alt": {
+            "es": "Pasillo de escuela de noche, con taquillas y luz de luna por las ventanas. Al fondo brilla un farol rojo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio los lleva por el pasillo. La escuela cerró hace años y nadie la recuerda: es la base de su célula, como el sentō es la del equipo de Ren."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "gakkou"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-school",
+            "c17-sui-lights"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-cloze-school"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En el aula, Kai dibuja en la pizarra el rastro de tinta del ladrón: cruza el barrio y acaba en la estación del río."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hayai",
+            "sugiru"
+          ],
+          "grammarIds": [
+            "sugiru"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-station",
+            "c17-mio-too-soon"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-plan-problem"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai aprieta los puños, pero no contesta. Ren mira a Mio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-that-time",
+            "c17-ren-that-time",
+            "c17-mio-tied"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Aquella noche, el nanashi se llevó el nombre de Mio en lugar del de Kai. Su farol la recordaba, y la célula tardó tres días en devolvérselo. Cuando Mio volvió a ser Mio, Kai ya se había ido."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-fault"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se mira las manos. Es lo mismo que él lleva todo el día diciéndose."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-that-time"
+        }
+      ]
+    }
+  ]
+}

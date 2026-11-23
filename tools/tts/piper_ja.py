@@ -40,6 +40,8 @@ VOICE_PROFILES = {
     "mother": {"model": "tsukuyomi", "length_scale": 1.15, "pitch_ratio": 0.92, "noise_scale": 0.4},
     # Nazukeoya: a former tomori who names nanashi; low like Hayato, very flat and measured, old-fashioned.
     "nazukeoya": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.64, "noise_scale": 0.15},
+    # Mio: Kai's former senpai, a bossy young woman of about twenty; a little below Sui, brisk and lively.
+    "mio": {"model": "tsukuyomi", "length_scale": 1.08, "pitch_ratio": 0.95, "noise_scale": 0.65},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

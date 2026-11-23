@@ -456,6 +456,44 @@ R6.
 puesto (〜やすい), detecta un error del plan (〜すぎる) y reconstruye lo que hacía Ren (〜てばかり). Sui toma la radio
 como enlace. Amanece.
 
+**Producido (2026-11-23).** 6 sesiones y 6 tarjetas, en `content/ja/chapters/17/`. Diferencias con la tabla:
+
+- Entradas por sesión: c17-01 ばかり y ところ (F, `bakari`, `tokoro`) (`bakari`, `tokoro`) y **俺 y 一人 (T, `ore` e
+  `hitori` heredados, extra)**; c17-02 先輩 (T, `senpai`), おお, マジ y ミオ (F, `oo`, `maji`, `mio`); c17-03 学校 y 早い
+  (T, `gakkou` heredado, `hayai`) y すぎる (F, `sugiru`) (`sugiru`); c17-04 特急 (T, `tokkyuu`), やすい y にくい (F, `yasui`,
+  `nikui`) (`yasui-nikui`). Los 8 lemas del CSV previstos entran todos.
+- **Kai dice 俺 por primera vez** (俺は、一人じゃなかった。一人になったんだ), justo cuando habla de su antigua célula; 一人
+  necesita a 俺 porque su ejemplo heredado es 俺は一人だ. Ningún ejemplo heredado se reescribió. お前 y 君 siguen sin
+  presentarse.
+- **El pasado de Kai.** Mio, su senpai, le ató su lazo una noche en que Kai se adelantó solo (カイは、一人で行った。私が、
+  カイを結んだ); el nanashi se llevó el nombre de Mio y la célula tardó tres días en devolvérselo gracias a su farol (R6).
+  Cuando volvió, Kai ya se había ido (俺のせいだ。だから、一人になった), como Ren ahora con Hayato (僕のせいだ). Mio lo frena
+  con 早すぎる (行くのが早い) y en e17 Kai frena a Ren con las mismas palabras; Mio se ríe: カイが、先輩みたいだ. Kai le
+  pide ayuda en formal (ミオ先輩。助けてください) y ella responde 今は、一人じゃない.
+- **La pista del tren.** Kai siguió todo el día el rastro de tinta del ladrón hasta la estación del río y trae una foto del
+  horario con un hilo rojo atado a la primera salida (最初の特急で、化け物が皆、ここから出る). Los portadores llevan los
+  nombres encima, el de Hayato incluido. Los puestos van en los rincones olvidados del camino porque en la estación la luz
+  eléctrica es demasiado fuerte (駅は、電気が強すぎる, R1), y cada uno lleva un farol y un testigo con su objeto (R3 y R6:
+  物を持っている人に、来てもらう). Fumi y Yū irán a la escuela de la célula (学校に来る). Sui hace de enlace por radio.
+- Los otros dos tōmori de la célula (un chico alto con farol de bambú y una chica callada) no hablan: solo aparecen en las
+  leyendas. **Hablante nuevo `mio`** («Mio») con perfil de voz `mio` (Tsukuyomi-chan, relación de tono 0.95 y escala de duración 1.08; ver
+  `tools/tts/VOICES.md`). No se instaló ningún modelo.
+- **〜すぎる y 〜やすい／〜にくい en dos tokens**, como 〜ながら: la raíz va como forma de la entrada (早 de `hayai`, 強 de
+  `tsuyoi`, 見え de `mieru`, 逃げ de `nigeru`) y すぎる, やすい y にくい son entradas propias. Otras formas nuevas en entradas
+  heredadas: 行って (`iku`), 来い (`kuru`) y やっていた (`yaru`). だから se escribe だ + から. Fichas de kanji nuevas: 輩, 早,
+  特 y 急. Ninguna tarjeta es de una mora y todo el audio se generó a la primera.
+- c17-02 abre con `panels/ch17-old-cell.webp` (el aula, con Kai en la puerta) y usa `characters/mio.webp` como segunda
+  viñeta, al revés que la tabla. En el clímax, ミオ reaparece en ミオ先輩.
+- Reapariciones dentro del capítulo: ばかり (e17, cierre), ところ (e17), 俺 (c17-03, e17), 一人 (c17-02, c17-03, e17), おお
+  (e17), マジ (e17), ミオ (e17), 先輩 (e17), 学校 (cierre), 早い (e17), すぎる (e17, cierre), 特急 (e17) y やすい／にくい
+  (cierre). Reaparecen además 所為 (c17-01, c17-03), 強そう (c17-02), あの時 (c17-03) y もらう (c17-04).
+- Imágenes nuevas: `arcs/arc-17.webp`, `characters/mio.webp`, `panels/ch17-old-cell.webp` (c17-02 y e17) y
+  `panels/ch17-train-timetable.webp` (c17-04 y cierre). Se reutilizan `scenes/base-sento.webp`, `characters/ren-shaken.webp`,
+  `scenes/school-hallway.webp` y `characters/kai-neutral.webp`. No se tocó `docs/imagenes-pendientes.md`: hay que añadir
+  allí estas cuatro.
+- Sin reglas nuevas en `world.md`; se actualizó la ficha de Kai con su pasado.
+- Benchmark acumulado tras `arc-17`: MHA E2 contenido 51.5 %, JJK E2 contenido 46.2 % (225 lemas).
+
 ## 10. Capítulo 18 · El primer tren (`arc-18`, troncal)
 
 **Historia.** Nazukeoya lleva a los portadores hacia el puente para el primer tren. Las células cubren los rincones

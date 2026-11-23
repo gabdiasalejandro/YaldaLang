@@ -1,0 +1,652 @@
+{
+  "id": "ja-c17-02",
+  "title": {
+    "es": "La antigua célula"
+  },
+  "goal": {
+    "es": "Reconoce cómo habla la antigua célula de Kai y decide quién manda en ella."
+  },
+  "intro": {
+    "es": "En una escuela cerrada, al otro lado del río."
+  },
+  "vocab": [
+    "oo",
+    "maji",
+    "mio",
+    "senpai"
+  ],
+  "cards": [
+    "senpai"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c17-mio-oh",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "おお",
+          "reading": "おお",
+          "lemmaId": "oo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "マジ",
+          "reading": "マジ",
+          "lemmaId": "maji"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Anda! ¿En serio? Si es Kai."
+      },
+      "grammarIds": [
+        "question",
+        "identity"
+      ]
+    },
+    {
+      "id": "c17-kai-hisashiburi",
+      "speaker": "kai",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ミオ",
+          "reading": "ミオ",
+          "lemmaId": "mio"
+        },
+        {
+          "surface": "先輩",
+          "reading": "せんぱい",
+          "lemmaId": "senpai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "久しぶり",
+          "reading": "ひさしぶり",
+          "lemmaId": "hisashiburi"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mio-senpai. Cuánto tiempo."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c17-ren-senpai",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "先輩",
+          "reading": "せんぱい",
+          "lemmaId": "senpai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Senpai?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c17-mio-where",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "まで",
+          "reading": "まで",
+          "lemmaId": "made"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y dónde te has metido todo este tiempo?"
+      },
+      "grammarIds": [
+        "n-da",
+        "location"
+      ]
+    },
+    {
+      "id": "c17-kai-alone",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やっていた",
+          "reading": "やっていた",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Por mi cuenta."
+      },
+      "grammarIds": [
+        "place-de",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c17-mio-tsumori",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "つもり",
+          "reading": "つもり",
+          "lemmaId": "tsumori"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y te crees más fuerte por ir solo?"
+      },
+      "grammarIds": [
+        "tsumori",
+        "become",
+        "question"
+      ]
+    },
+    {
+      "id": "c17-mio-strong",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強そう",
+          "reading": "つよそう",
+          "lemmaId": "souyoutai"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese no parece muy fuerte."
+      },
+      "grammarIds": [
+        "sou-appearance",
+        "negation"
+      ]
+    },
+    {
+      "id": "c17-sui-strong",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren es fuerte. Y lleva también el farol del maestro."
+      },
+      "grammarIds": [
+        "adjectives",
+        "additive-mo",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c17-ren-teacher",
+      "speaker": "ren",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "取られた",
+          "reading": "とられた",
+          "lemmaId": "toru"
+        },
+        {
+          "surface": "んです",
+          "reading": "んです",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Al maestro le han robado el nombre."
+      },
+      "grammarIds": [
+        "passive",
+        "n-da"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c17-register",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "maji",
+      "prompt": {
+        "es": "Reconoce: ¿cómo suena Mio al ver a Kai?"
+      },
+      "options": [
+        {
+          "es": "Muy coloquial: おお y マジ son de hablar entre colegas."
+        },
+        {
+          "es": "Muy formal, como habla Hayato."
+        },
+        {
+          "es": "Asustada: cree que Kai es un nanashi."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "おお es sorpresa, aquí alegre; マジ, «¿en serio?», es muy coloquial. Es el registro de la célula de Kai: conviene reconocerlo, no usarlo con desconocidos."
+      },
+      "lineId": "c17-mio-oh"
+    },
+    {
+      "id": "c17-who-leads",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "senpai",
+      "prompt": {
+        "es": "Decide: ¿quién manda en esta aula?"
+      },
+      "options": [
+        {
+          "es": "Mio: Kai la llama 先輩 y le habla en formal."
+        },
+        {
+          "es": "Kai: es quien ha venido a buscarlos."
+        },
+        {
+          "es": "Ren: lleva dos faroles."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "先輩 es quien entró antes en un grupo: una escuela, un trabajo, una célula. Kai, que nunca habla en formal, le dice 久しぶりです: le debe respeto."
+      },
+      "lineId": "c17-kai-hisashiburi"
+    },
+    {
+      "id": "c17-mio-thinks",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hitori",
+      "prompt": {
+        "es": "Interpreta: ¿qué piensa Mio de que Kai cazara solo?"
+      },
+      "options": [
+        {
+          "es": "Que Kai se cree más fuerte por ir solo, y ella no lo ve así."
+        },
+        {
+          "es": "Que Kai se ha hecho muy fuerte."
+        },
+        {
+          "es": "Que ella también caza sola."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "強くなったつもり: «crees que te has hecho fuerte». つもり dice lo que uno cree o pretende, no lo que es. Mio lo pregunta para pincharlo."
+      },
+      "lineId": "c17-mio-tsumori"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch17-old-cell.webp",
+          "alt": {
+            "es": "Un aula a oscuras con los pupitres apilados. Junto a la pizarra esperan tres tōmori con faroles distintos. Kai se ha parado en la puerta."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Una escuela cerrada al otro lado del río. En un aula del segundo piso esperan tres faroles: uno rojo plegado, uno de bambú y uno pequeño de papel. Kai se queda en la puerta."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "oo",
+            "maji"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-oh"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/mio.webp",
+          "alt": {
+            "es": "Mio, una chica de unos veinte años con gafas y un farol rojo plegado en la cadera, se cruza de brazos."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La chica de gafas se levanta. Kai, que no saluda a nadie, inclina la cabeza."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mio",
+            "senpai"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-hisashiburi",
+            "c17-ren-senpai"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-register"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-who-leads"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los otros dos, un chico alto y una chica callada, no dicen nada. Mio baja de la tarima y da una vuelta alrededor de Kai."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-where",
+            "c17-kai-alone",
+            "c17-mio-tsumori"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-mio-thinks"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio se vuelve hacia Ren y Sui. Se fija en que Ren lleva dos faroles."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-strong",
+            "c17-sui-strong",
+            "c17-ren-teacher"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio deja de sonreír. Por primera vez mira a Kai sin burla."
+          }
+        }
+      ]
+    }
+  ]
+}

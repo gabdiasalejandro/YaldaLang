@@ -1,0 +1,663 @@
+{
+  "id": "ja-c17-04",
+  "title": {
+    "es": "El horario del primer tren"
+  },
+  "goal": {
+    "es": "Interpreta la pista de Kai y elige el mejor sitio para un puesto."
+  },
+  "intro": {
+    "es": "En el aula de la célula, pasada la medianoche."
+  },
+  "vocab": [
+    "tokkyuu",
+    "yasui",
+    "nikui"
+  ],
+  "cards": [
+    "tokkyuu"
+  ],
+  "grammar": [
+    "yasui-nikui"
+  ],
+  "story": [
+    {
+      "id": "c17-kai-photo",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見た",
+          "reading": "みた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Vi esto en la estación."
+      },
+      "grammarIds": [
+        "place-de",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c17-mio-express",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "特急",
+          "reading": "とっきゅう",
+          "lemmaId": "tokkyuu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿El primer expreso?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c17-kai-first",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "特急",
+          "reading": "とっきゅう",
+          "lemmaId": "tokkyuu"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "出る",
+          "reading": "でる",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En el primer expreso se van de aquí todos los nanashi."
+      },
+      "grammarIds": [
+        "place-de",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c17-ren-names",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Con el nombre del maestro también?"
+      },
+      "grammarIds": [
+        "additive-mo",
+        "question"
+      ]
+    },
+    {
+      "id": "c17-kai-carry",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Todos llevan nombres encima."
+      },
+      "grammarIds": [
+        "te-iru",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c17-sui-hard",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見え",
+          "reading": "みえ",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "にくい",
+          "reading": "にくい",
+          "lemmaId": "nikui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí se ve mal."
+      },
+      "grammarIds": [
+        "yasui-nikui"
+      ]
+    },
+    {
+      "id": "c17-mio-easy",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見え",
+          "reading": "みえ",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "やすい",
+          "reading": "やすい",
+          "lemmaId": "yasui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "逃げ",
+          "reading": "にげ",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "にくい",
+          "reading": "にくい",
+          "lemmaId": "nikui"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquí se ve bien. Y cuesta escaparse."
+      },
+      "grammarIds": [
+        "yasui-nikui"
+      ]
+    },
+    {
+      "id": "c17-ren-objects",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Los objetos están en las casas de cada uno."
+      },
+      "grammarIds": [
+        "existence",
+        "possession"
+      ]
+    },
+    {
+      "id": "c17-mio-come",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "もらう",
+          "reading": "もらう",
+          "lemmaId": "morau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "A quien los guarda le pediremos que venga."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "giving-receiving"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c17-red-thread",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tokkyuu",
+      "prompt": {
+        "es": "Interpreta: ¿qué quiere decir el hilo rojo del horario?"
+      },
+      "options": [
+        {
+          "es": "Que los nanashi se irán de la ciudad en el primer expreso."
+        },
+        {
+          "es": "Que el primer expreso no va a salir."
+        },
+        {
+          "es": "Que Hiruko trabaja en la estación."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "最初の特急で、ここから出る: で marca el medio, «en el primer expreso». Y llevan nombres encima (名前を持っている): si el tren sale, esos nombres se van con él."
+      },
+      "lineId": "c17-kai-first"
+    },
+    {
+      "id": "c17-best-post",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yasui",
+      "prompt": {
+        "es": "Elige: ¿qué sitio sirve mejor para un puesto?"
+      },
+      "options": [
+        {
+          "es": "El de Mio: se ve bien y cuesta escaparse."
+        },
+        {
+          "es": "El de Sui: allí no se ve nada."
+        },
+        {
+          "es": "Cualquiera: da igual dónde."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見えやすい: V-ます sin ます + やすい, «fácil de ver». 見えにくい y 逃げにくい: «difícil de…». Para atar a un nanashi hay que verlo, y mejor si no puede escaparse."
+      },
+      "lineId": "c17-mio-easy"
+    },
+    {
+      "id": "c17-build-come",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c17-mio-come",
+      "prompt": {
+        "es": "Reconstruye el plan de Mio para los objetos."
+      },
+      "feedback": {
+        "es": "物を持っている人に、来てもらう: toda la frase 物を持っている describe a 人. 来てもらう: 〜てもらう, recibir el favor de que alguien venga; に marca a quién se le pide."
+      },
+      "distractors": [
+        "ga",
+        "de"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch17-train-timetable.webp",
+          "alt": {
+            "es": "El horario de una estación, iluminado por la luz roja de un farol. Alrededor de la primera salida de la mañana hay atado un hilo rojo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai saca una foto arrugada: el horario de la estación del río. Alguien ató un hilo rojo alrededor de la primera salida de la mañana, como los hilos de las etiquetas del depósito."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-kai-photo"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "tokkyuu"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-mio-express",
+            "c17-kai-first",
+            "c17-ren-names",
+            "c17-kai-carry"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-red-thread"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio dibuja en la pizarra el camino hasta la estación. Antes del tren, los nanashi tienen que cruzar el barrio, y Sui marca los rincones que la ciudad olvidó: un túnel sin luces, una escalera junto al río."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yasui",
+            "nikui"
+          ],
+          "grammarIds": [
+            "yasui-nikui"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-sui-hard",
+            "c17-mio-easy"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-best-post"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren cuenta los faroles: tres de la célula, el de Kai, el de Sui y los dos que lleva él. Pero un farol solo ata; para devolver un nombre hace falta algo que lo recuerde."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c17-ren-objects",
+            "c17-mio-come"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c17-build-come"
+        }
+      ]
+    }
+  ]
+}

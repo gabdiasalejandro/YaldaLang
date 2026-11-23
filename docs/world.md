@@ -70,7 +70,7 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
 |---|---|---|---|
 | **Ren (レン)** | Protagonista y héroe del viaje | Casual y suave, usa 僕 | Amable, tímido, habla poco. Entró porque su hermano mayor desapareció y nadie más lo recuerda. |
 | **Sui (スイ)** | Compañera | Casual, directa, usa 私 | Valiente e intuitiva, detecta a los nanashi. Heredó un farol que guarda un secreto. |
-| **Kai (カイ)** | Rival y luego aliado | Brusco: 俺, お前, 〜だろ | Tōmori de otra célula. Caza solo porque perdió a su equipo. |
+| **Kai (カイ)** | Rival y luego aliado | Brusco: 俺, お前, 〜だろ | Tōmori de otra célula. Caza solo desde que dejó a su equipo: Mio, su senpai, pagó con su nombre el lazo que le ató (capítulo 17). |
 | **Hayato (隼人先生)** | Mentor | Formal y tranquilo | El tōmori más fuerte que conocen. Casi nunca enciende su farol. |
 | **Hiruko (蛭子)** | Detestable | Servil con los fuertes, cruel con los débiles | Ex-tōmori que vende nombres y datos. Traiciona y escapa. |
 | **千名 (Sen'na)** | Villano principal de N5 | Habla con muchas voces | Nanashi que ha comido miles de nombres, entre ellos el del hermano de Ren. |

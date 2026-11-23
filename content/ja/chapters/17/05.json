@@ -1,0 +1,636 @@
+{
+  "id": "ja-e17",
+  "title": {
+    "es": "Puestos asignados"
+  },
+  "goal": {
+    "es": "Escucha cómo se reparten los puestos y decide por qué cada uno necesita un testigo con un objeto."
+  },
+  "intro": {
+    "es": "En el aula de la célula, pasada la medianoche."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e17-kai-help",
+      "speaker": "kai",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ミオ",
+          "reading": "ミオ",
+          "lemmaId": "mio"
+        },
+        {
+          "surface": "先輩",
+          "reading": "せんぱい",
+          "lemmaId": "senpai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mio-senpai. Ayúdenos, por favor."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "e17-mio-oo",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "おお",
+          "reading": "おお",
+          "lemmaId": "oo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "マジ",
+          "reading": "マジ",
+          "lemmaId": "maji"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Vaya. ¿En serio? ¿Kai pidiendo ayuda?"
+      },
+      "grammarIds": [
+        "question",
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "e17-kai-ore",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "lemmaId": "ore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "行って",
+          "reading": "いって",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "ばかり",
+          "reading": "ばかり",
+          "lemmaId": "bakari"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no hacía más que ir por mi cuenta."
+      },
+      "grammarIds": [
+        "bakari",
+        "place-de"
+      ]
+    },
+    {
+      "id": "e17-mio-not-alone",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一人",
+          "reading": "ひとり",
+          "lemmaId": "hitori"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ahora no estás solo."
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "id": "e17-mio-express",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "特急",
+          "reading": "とっきゅう",
+          "lemmaId": "tokkyuu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "早い",
+          "reading": "はやい",
+          "lemmaId": "hayai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El expreso sale temprano. No hay tiempo."
+      },
+      "grammarIds": [
+        "adjectives",
+        "existence"
+      ]
+    },
+    {
+      "id": "e17-mio-posts",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ところ",
+          "reading": "ところ",
+          "lemmaId": "tokoro"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En cada sitio, un farol y un objeto."
+      },
+      "grammarIds": [
+        "counters",
+        "location"
+      ]
+    },
+    {
+      "id": "e17-ren-go",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "ところ",
+          "reading": "ところ",
+          "lemmaId": "tokoro"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo me voy ya."
+      },
+      "grammarIds": [
+        "tokoro"
+      ]
+    },
+    {
+      "id": "e17-kai-too-soon",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "バカ",
+          "reading": "バカ",
+          "lemmaId": "baka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "早",
+          "reading": "はや",
+          "lemmaId": "hayai"
+        },
+        {
+          "surface": "すぎる",
+          "reading": "すぎる",
+          "lemmaId": "sugiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tonto. Demasiado pronto."
+      },
+      "grammarIds": [
+        "sugiru"
+      ]
+    },
+    {
+      "id": "e17-mio-senpai",
+      "speaker": "mio",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先輩",
+          "reading": "せんぱい",
+          "lemmaId": "senpai"
+        },
+        {
+          "surface": "みたい",
+          "reading": "みたい",
+          "lemmaId": "mitai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mira a Kai, hablando como un senpai."
+      },
+      "grammarIds": [
+        "mitai",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e17-why-witness",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mono",
+      "prompt": {
+        "es": "Decide: ¿por qué cada puesto necesita un farol y alguien con un objeto?"
+      },
+      "options": [
+        {
+          "es": "Un farol solo ata a un nanashi, y para devolver un nombre hace falta algo que lo recuerde."
+        },
+        {
+          "es": "Los testigos tienen que ver salir el tren."
+        },
+        {
+          "es": "Los objetos encienden los faroles."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "R3: un farol ata a un solo nanashi a la vez, así que cada puesto tiene el suyo. R6: para devolver un nombre, su dueño tiene que estar cerca o tiene que haber algo que lo recuerde. Por eso cada puesto tiene a alguien con un objeto (物を持っている人に、来てもらう)."
+      },
+      "lineId": "e17-mio-posts"
+    },
+    {
+      "id": "e17-why-stop",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sugiru",
+      "prompt": {
+        "es": "Interpreta: ¿por qué Kai frena a Ren?"
+      },
+      "options": [
+        {
+          "es": "Porque Ren iba a ir solo y antes de tiempo, como hizo Kai aquella vez."
+        },
+        {
+          "es": "Porque Kai quiere ir él solo."
+        },
+        {
+          "es": "Porque Ren se ha dejado el farol de Hayato."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "早すぎる: las mismas palabras que Mio le dijo a Kai. 俺は、一人で行ってばかりだった: Kai reconoce su error y no deja que Ren lo repita."
+      },
+      "lineId": "e17-kai-too-soon"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch17-old-cell.webp",
+          "alt": {
+            "es": "El aula a oscuras; en la pizarra, un plano con seis marcas rojas. Los tres tōmori de la célula miran a Kai."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la pizarra hay seis marcas rojas: seis rincones olvidados entre el barrio y la estación. Kai se pone delante de Mio. Esta vez no se mete las manos en los bolsillos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e17-kai-help",
+            "e17-mio-oo",
+            "e17-kai-ore",
+            "e17-mio-not-alone"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio coge la tiza y reparte los puestos. El chico alto, el túnel. La chica callada, la escalera del río."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e17-mio-express",
+            "e17-mio-posts"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e17-why-witness"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-neutral.webp",
+          "alt": {
+            "es": "Kai, de pie junto a la puerta del aula, con el brazo extendido para cerrar el paso."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren coge los dos faroles y va hacia la puerta. Kai le cierra el paso con el brazo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e17-ren-go",
+            "e17-kai-too-soon"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Mio se ríe por primera vez en toda la noche."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e17-mio-senpai"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e17-why-stop"
+        }
+      ]
+    }
+  ]
+}
