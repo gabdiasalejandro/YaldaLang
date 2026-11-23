@@ -315,6 +315,18 @@
       {
         "surface": "知りません",
         "reading": "しりません"
+      },
+      {
+        "surface": "知っている",
+        "reading": "しっている"
+      },
+      {
+        "surface": "知っていた",
+        "reading": "しっていた"
+      },
+      {
+        "surface": "知らなかった",
+        "reading": "しらなかった"
       }
     ],
     "examples": [
@@ -341,31 +353,42 @@
       {
         "tokens": [
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
           },
           {
-            "surface": "知りません",
-            "reading": "しりません",
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "知っている",
+            "reading": "しっている",
             "lemmaId": "shiru"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "No lo sé."
+          "es": "¿Sabes cómo se llama Ren?"
         },
         "grammarIds": [
-          "verb-negative"
+          "te-iru",
+          "question"
         ]
       }
     ]

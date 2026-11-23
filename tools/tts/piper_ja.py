@@ -32,6 +32,8 @@ VOICE_PROFILES = {
     "hiruko": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.66, "noise_scale": 0.8},
     # Radio: the voices of Sen'na that imitate people the team knows; flat and noisy.
     "radio": {"model": "tsukuyomi", "length_scale": 1.0, "pitch_ratio": 0.84, "noise_scale": 0.9},
+    # Boy: the young man with the face of Ren's brother; soft, a little higher than Ren and unhurried.
+    "boy": {"model": "tsukuyomi", "length_scale": 1.05, "pitch_ratio": 0.82, "noise_scale": 0.5},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

@@ -1,0 +1,482 @@
+{
+  "id": "ja-c11-01",
+  "title": {
+    "es": "Al otro lado del puente"
+  },
+  "goal": {
+    "es": "Distingue cuándo el muchacho explica algo y cuándo Ren pide una explicación con 〜んだ."
+  },
+  "intro": {
+    "es": "Esa misma noche, en el puente del reloj."
+  },
+  "vocab": [
+    "hisashiburi",
+    "shounen",
+    "un",
+    "nda"
+  ],
+  "cards": [
+    "hisashiburi",
+    "shounen"
+  ],
+  "grammar": [
+    "n-da"
+  ],
+  "story": [
+    {
+      "id": "c11-ren-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Hermano? ¿Nao?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c11-boy-long",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "久しぶり",
+          "reading": "ひさしぶり",
+          "lemmaId": "hisashiburi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Cuánto tiempo, Ren."
+      },
+      "grammarIds": [
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c11-ren-what",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "lemmaId": "juu"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "lemmaId": "toshi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "していた",
+          "reading": "していた",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Han pasado diez años. ¿Qué estabas haciendo?"
+      },
+      "grammarIds": [
+        "n-da",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c11-boy-waited",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "待っていた",
+          "reading": "まっていた",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es que te estaba esperando aquí, Ren."
+      },
+      "grammarIds": [
+        "n-da",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c11-ren-boy",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "lemmaId": "juu"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "lemmaId": "toshi"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "少年",
+          "reading": "しょうねん",
+          "lemmaId": "shounen"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es mi hermano de hace diez años. Todavía es un muchacho."
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c11-boy-strong",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así que te has hecho fuerte, Ren."
+      },
+      "grammarIds": [
+        "n-da",
+        "become"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c11-explain",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "nda",
+      "prompt": {
+        "es": "Interpreta: con 待っていたんだ, ¿el muchacho explica o pregunta?"
+      },
+      "options": [
+        {
+          "es": "Explica: estaba esperando a Ren."
+        },
+        {
+          "es": "Pregunta si Ren lo estaba esperando."
+        },
+        {
+          "es": "Le pide a Ren que espere."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待っていたんだ termina en んだ sin pregunta: da una explicación, «es que te estaba esperando». En 何をしていたんだ？, Ren es quien pide la explicación."
+      },
+      "lineId": "c11-boy-waited"
+    },
+    {
+      "id": "c11-young",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shounen",
+      "prompt": {
+        "es": "Decide: ¿qué es lo que no encaja en la cara del muchacho?"
+      },
+      "options": [
+        {
+          "es": "Es la de su hermano, pero no ha envejecido en diez años."
+        },
+        {
+          "es": "No se parece en nada a su hermano."
+        },
+        {
+          "es": "Es la cara de Kai."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "十年前の兄だ。まだ少年だ: es su hermano tal como era hace diez años. Han pasado diez años y sigue siendo un muchacho."
+      },
+      "lineId": "c11-ren-boy"
+    },
+    {
+      "id": "c11-build-waited",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c11-boy-waited",
+      "prompt": {
+        "es": "Reconstruye la explicación del muchacho."
+      },
+      "feedback": {
+        "es": "ここで、レンを待っていたんだ: で marca dónde esperaba, を a quién, y んだ convierte la frase en una explicación."
+      },
+      "distractors": [
+        "ni",
+        "ga"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch10-figure-bridge.webp",
+          "alt": {
+            "es": "Un puente con niebla de noche. Al otro lado, una figura espera de espaldas a la ciudad. Ren se acerca con el farol y el reloj de bolsillo en la mano."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren cruza el puente con el farol encendido y el reloj de bolsillo en la mano. Al otro lado, la figura se vuelve."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/boy.webp",
+          "alt": {
+            "es": "Un muchacho de unos veinte años, de abrigo claro y mirada triste. Tiene la cara del hermano de Ren."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hisashiburi",
+            "shounen",
+            "un",
+            "nda"
+          ],
+          "grammarIds": [
+            "n-da"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-brother",
+            "c11-boy-long",
+            "c11-ren-what",
+            "c11-boy-waited"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-explain"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se acerca con el farol. Es la cara de su hermano, pero la de hace diez años: no ha envejecido ni un día."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-boy",
+            "c11-boy-strong"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-young"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-build-waited"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "id": "ja-c11-04",
+  "title": {
+    "es": "La canción y la mano"
+  },
+  "goal": {
+    "es": "Decide qué sabe ya el muchacho y qué falta por comprobar."
+  },
+  "intro": {
+    "es": "De vuelta en el puente, con la niebla más baja."
+  },
+  "vocab": [
+    "uta",
+    "te"
+  ],
+  "cards": [
+    "uta"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c11-ren-song",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Esa canción!"
+      },
+      "grammarIds": [
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c11-boy-liked",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "好き",
+          "reading": "すき",
+          "lemmaId": "suki"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. A ti también te gustaba esta canción."
+      },
+      "grammarIds": [
+        "like-dislike",
+        "past-adjective"
+      ]
+    },
+    {
+      "id": "c11-ren-ours",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es la canción de mi hermano."
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c11-sui-hand",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿y esa mano?"
+      },
+      "grammarIds": [
+        "demonstratives",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-ren-hand",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mi hermano sabe lo de esta mano."
+      },
+      "grammarIds": [
+        "possession",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c11-sui-knows",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "少年",
+          "reading": "しょうねん",
+          "lemmaId": "shounen"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese muchacho conoce la canción. ¿Y lo de la mano?"
+      },
+      "grammarIds": [
+        "te-iru",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-ren-ask",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Se lo pregunto yo."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c11-whose-song",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "uta",
+      "prompt": {
+        "es": "Interpreta: ¿qué dice el muchacho de la canción?"
+      },
+      "options": [
+        {
+          "es": "Que a Ren también le gustaba."
+        },
+        {
+          "es": "Que no la había oído nunca."
+        },
+        {
+          "es": "Que se la enseñó Sui."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "レンも、この歌が好きだった: «a ti también te gustaba esta canción». Habla como alguien que cantaba con Ren de niño."
+      },
+      "lineId": "c11-boy-liked"
+    },
+    {
+      "id": "c11-what-left",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shiru",
+      "prompt": {
+        "es": "Decide: ¿qué se ha comprobado ya y qué falta?"
+      },
+      "options": [
+        {
+          "es": "Conoce la canción; falta saber si sabe lo de la mano."
+        },
+        {
+          "es": "Sabe lo de la mano; falta la canción."
+        },
+        {
+          "es": "No conoce la canción ni lo de la mano."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "歌を知っている: la canción ya la conoce. 手のことは？: lo de la mano todavía no se sabe. Lo sabe su hermano, así que es la prueba que falta."
+      },
+      "lineId": "c11-sui-knows"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/boy.webp",
+          "alt": {
+            "es": "El muchacho del puente, de abrigo claro, tararea con la mirada perdida en el río."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho sigue en el puente, apoyado en la baranda. Tararea una melodía lenta, y Ren se detiene en seco."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "uta"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-song",
+            "c11-boy-liked",
+            "c11-ren-ours"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-whose-song"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se mete la mano izquierda en el bolsillo. Sui alcanza a ver una cicatriz fina en el dorso."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "te"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-sui-hand",
+            "c11-ren-hand",
+            "c11-sui-knows",
+            "c11-ren-ask"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-what-left"
+        }
+      ]
+    }
+  ]
+}

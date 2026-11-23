@@ -1,0 +1,568 @@
+[
+  {
+    "id": "hisashiburi",
+    "surface": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning": {
+      "es": "¡cuánto tiempo! (al reencontrarse); 久しぶりに: después de mucho tiempo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "久しぶり",
+            "reading": "ひさしぶり",
+            "lemmaId": "hisashiburi"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Cuánto tiempo, Sui!"
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "久しぶり",
+            "reading": "ひさしぶり",
+            "lemmaId": "hisashiburi"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "へ",
+            "reading": "え",
+            "lemmaId": "he"
+          },
+          {
+            "surface": "行った",
+            "reading": "いった",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Fui a la estación después de mucho tiempo."
+        },
+        "grammarIds": [
+          "past-verb",
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shounen",
+    "surface": "少年",
+    "reading": "しょうねん",
+    "meaning": {
+      "es": "muchacho, chico joven"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "少年",
+            "reading": "しょうねん",
+            "lemmaId": "shounen"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién es aquel muchacho?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "un",
+    "surface": "うん",
+    "reading": "うん",
+    "meaning": {
+      "es": "sí, ajá (casual)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "うん",
+            "reading": "うん",
+            "lemmaId": "un"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分かった",
+            "reading": "わかった",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, entendido."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nda",
+    "surface": "んだ",
+    "reading": "んだ",
+    "meaning": {
+      "es": "es que…, así que… (detrás de una frase simple: explica o pide una explicación)"
+    },
+    "forms": [
+      {
+        "surface": "んです",
+        "reading": "んです"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "待っていた",
+            "reading": "まっていた",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "んだ",
+            "reading": "んだ",
+            "lemmaId": "nda"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es que te estaba esperando."
+        },
+        "grammarIds": [
+          "n-da",
+          "te-iru"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mieru",
+    "surface": "見える",
+    "reading": "みえる",
+    "meaning": {
+      "es": "verse, poder ver (〜が見える: se ve…)"
+    },
+    "forms": [
+      {
+        "surface": "見えない",
+        "reading": "みえない"
+      },
+      {
+        "surface": "見えた",
+        "reading": "みえた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "見える",
+            "reading": "みえる",
+            "lemmaId": "mieru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Desde aquí se ve la estación."
+        },
+        "grammarIds": [
+          "potential",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ntt",
+    "surface": "んっ",
+    "reading": "んっ",
+    "meaning": {
+      "es": "¡mm!, ¡ejem! (sonido corto al contenerse o al llamar la atención)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "んっ",
+            "reading": "んっ",
+            "lemmaId": "ntt"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ごめん",
+            "reading": "ごめん",
+            "lemmaId": "gomen"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ejem, perdón."
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akeru",
+    "surface": "開ける",
+    "reading": "あける",
+    "meaning": {
+      "es": "abrir"
+    },
+    "forms": [
+      {
+        "surface": "開けて",
+        "reading": "あけて"
+      },
+      {
+        "surface": "開けた",
+        "reading": "あけた"
+      },
+      {
+        "surface": "開けられる",
+        "reading": "あけられる"
+      },
+      {
+        "surface": "開けられた",
+        "reading": "あけられた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "開けて",
+            "reading": "あけて",
+            "lemmaId": "akeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Abre esto."
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "onaji",
+    "surface": "同じ",
+    "reading": "おなじ",
+    "meaning": {
+      "es": "igual, el mismo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "同じ",
+            "reading": "おなじ",
+            "lemmaId": "onaji"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto también es igual."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "同じ",
+            "reading": "おなじ",
+            "lemmaId": "onaji"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la misma voz."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uta",
+    "surface": "歌",
+    "reading": "うた",
+    "meaning": {
+      "es": "canción"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "歌",
+            "reading": "うた",
+            "lemmaId": "uta"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "好き",
+            "reading": "すき",
+            "lemmaId": "suki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me gusta esta canción."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "te",
+    "surface": "手",
+    "reading": "て",
+    "meaning": {
+      "es": "mano"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "手",
+            "reading": "て",
+            "lemmaId": "te"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "見て",
+            "reading": "みて",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mírame la mano."
+        },
+        "grammarIds": [
+          "te-request",
+          "possession"
+        ]
+      }
+    ]
+  }
+]

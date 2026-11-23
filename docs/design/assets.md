@@ -191,3 +191,16 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `charac
 - [ ] `monsters/senna-revealed.webp`: la forma real de Sen'na, una masa de siluetas superpuestas, cada una con una boca abierta, bajo luz roja.
 - [ ] `panels/ch10-sui-name-returns.webp`: la luz roja vuelve a la cara de Sui, que se tambalea con la cinta de pelo en la mano; Kai y Hayato la sostienen.
 - [ ] `panels/ch10-figure-bridge.webp`: un puente con niebla de noche; al otro lado, una figura espera de espaldas a la ciudad. Ren se acerca con el farol y un reloj de bolsillo.
+
+## Capítulo 11 · El hermano del otro lado
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `panels/ch10-figure-bridge.webp`,
+`characters/ren-shaken.webp` y `scenes/base-sento.webp`. Continuidad: Ren tiene una cicatriz fina en el dorso de la
+mano izquierda, de la infancia; su hermano sabe cómo se la hizo.
+
+- [ ] `arcs/arc-11.webp`: portada. Un puente sobre el río con niebla de madrugada; en un extremo, Ren con el farol; en el otro, un muchacho de abrigo claro con la cara de su hermano.
+- [ ] `characters/boy.webp`: retrato del muchacho del puente para sus globos. Unos 20 años, rasgos del hermano de Ren (rostro fino, pelo oscuro), abrigo claro, mirada triste.
+- [ ] `panels/ch11-dropped-key.webp`: una llave con un número junto a los pies de Ren, sobre el asfalto mojado del puente; al fondo, el muchacho mira el reloj de bolsillo que Ren tiene en la mano.
+- [ ] `scenes/coin-lockers.webp`: pasillo de taquillas de consigna en una estación cerrada de noche, con una puerta abierta y luz de fluorescente apagándose. Sin personajes.
+- [ ] `panels/ch11-locker-labels.webp`: dentro de una taquilla abierta, tres etiquetas de cartón iguales atadas con hilo y una hoja con horas escritas a mano, sin texto legible.
+- [ ] `scenes/name-bridge.webp`: puente sobre el río con niebla de madrugada y farolas apagadas, sin personajes. Sirve también para el capítulo 18.

@@ -96,6 +96,37 @@ por la mano y el muchacho no contesta. Pregunta final: ¿es el hermano de Ren? D
 explica una decisión con 〜んだ, decide a qué hora se puede llegar (行ける) y verifica qué sabe cada uno (知っている).
 Sui lee la dirección del horario: una lavandería que abre toda la noche.
 
+**Producido (2026-11-23).** 6 sesiones y 8 tarjetas, en `content/ja/chapters/11/`. Diferencias con la tabla:
+
+- Entradas por sesión: c11-01 久しぶり y 少年 (T), うん y んだ (F, `nda`) (`n-da`); c11-02 見える (T), 開ける (T, extra) y
+  んっ (F, `ntt`) (`potential`); c11-03 同じ y 知る (T, `shiru` heredado) y 夜 (F, `yoru` heredado, extra); c11-04 歌 (T) y
+  手 (F). 開ける entra porque la escena necesita 開けられる; 夜, para leer el horario (夜の時間だ).
+- **手 pasa de T a F** (`te`, sin tarjeta). Piper Plus no encuentra la pausa antes del relleno tras て, igual que con 気
+  en el capítulo 7. Se enseña dentro de 手のこと y この手を見て.
+- **La pregunta 〜の？ solo se explica en la nota de gramática.** Registrar の como forma de `nda` haría ambigua la
+  partícula の en todos los guiones (también en los de `fixtures/`). Los diálogos preguntan con 〜んだ？ (何をしていたんだ？,
+  どこへ行ったんだ？). El ejercicio de c11-01 contrasta 待っていたんだ con 何をしていたんだ？.
+- El muchacho no pide esperar con la mirada: lo dice (ここで、待っている), y la explicación con 〜んだ que repite es la
+  frase que la radio de Sen'na dijo con la voz de Nao (強くなった), ahora como 強くなったんだ. Sui sigue a Ren al puente en
+  c11-02 para tener interlocutora. El horario solo da horas conocidas: 十二時から、八時まで.
+- En e11 Ren le enseña la mano y el muchacho no contesta: señala la estación (駅が見える). Ren concluye 知らないんだ y Sui
+  recuerda que las etiquetas eran iguales a las del andén (同じだった). La práctica decide la hora con
+  今は、行けません。十二時からです (Hayato) y termina con la dirección de la lavandería.
+- Hablante nuevo `boy` («Muchacho») con perfil de voz `boy` (Tsukuyomi-chan, tono 0.82, ritmo 1.28; ver
+  `tools/tts/VOICES.md`). No se instaló ningún modelo. Ren tiene una cicatriz en el dorso de la mano izquierda
+  (continuidad en `docs/design/assets.md`).
+- Reapariciones reales dentro del capítulo: 久しぶり (e11), 少年 (c11-03, c11-04, cierre), うん (c11-02, c11-03, e11),
+  んだ (e11, cierre), 見える (e11), 開ける (c11-03), んっ (e11), 同じ (e11), 知る (c11-04, e11, cierre), 夜 (cierre),
+  歌 (e11, cierre) y 手 (e11, cierre). Reaparecen además 兄, ナオ, 十, 年, 駅, 物, 聞く, 待つ y 強い.
+- Formas nuevas en entradas heredadas: 行ける, 行けない, 行けます y 行けません (`iku`); 知っている, 知っていた y
+  知らなかった (`shiru`). Se reescribió el segundo ejemplo de `shiru` (レンの名前、知っている？) y el de `yoru` (usaba 今日):
+  ahora 夜の時間だ. Fichas de kanji nuevas: 久, 少, 開, 同, 歌 y 手.
+- Imágenes nuevas: `arcs/arc-11.webp`, `characters/boy.webp`, `panels/ch11-dropped-key.webp`, `scenes/coin-lockers.webp`,
+  `panels/ch11-locker-labels.webp` (c11-03 y cierre) y `scenes/name-bridge.webp`. Se reutilizan
+  `panels/ch10-figure-bridge.webp` y `characters/ren-shaken.webp`; el cierre abre con `panels/ch11-locker-labels.webp`
+  en lugar de `scenes/base-sento.webp`.
+- Benchmark acumulado tras `arc-11`: MHA E2 contenido 44.9 %, JJK E2 contenido 39.5 % (166 lemas).
+
 ## 4. Capítulo 12 · La lavandería de los turnos (`arc-12`, misión breve de investigación)
 
 **Historia.** Ren y Sui vigilan una lavandería donde los empleados se turnan cada noche. Un empleado cuenta que

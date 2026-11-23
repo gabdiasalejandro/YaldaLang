@@ -1,0 +1,537 @@
+{
+  "id": "ja-e11",
+  "title": {
+    "es": "El que sabe la canción"
+  },
+  "goal": {
+    "es": "Pon a prueba al muchacho con las dos pistas: la canción y las etiquetas."
+  },
+  "intro": {
+    "es": "Poco antes del amanecer."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e11-ren-hand",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Nao. Mira esta mano."
+      },
+      "grammarIds": [
+        "te-request",
+        "possession"
+      ]
+    },
+    {
+      "id": "e11-boy-hand",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "んっ",
+          "reading": "んっ",
+          "lemmaId": "ntt"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mm… ¿la mano?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "e11-ren-how",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué le pasó a esta mano? Mi hermano lo sabe."
+      },
+      "grammarIds": [
+        "dou-question",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "e11-boy-station",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "見える",
+          "reading": "みえる",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Desde aquí se ve la estación."
+      },
+      "grammarIds": [
+        "potential",
+        "location"
+      ]
+    },
+    {
+      "id": "e11-ren-doesnt",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No lo sabes."
+      },
+      "grammarIds": [
+        "n-da",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "e11-boy-song",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La canción es la misma."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e11-sui-labels",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo de la taquilla y lo del andén también eran iguales."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "past-adjective"
+      ]
+    },
+    {
+      "id": "e11-ren-heard",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "久しぶり",
+          "reading": "ひさしぶり",
+          "lemmaId": "hisashiburi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "聞いた",
+          "reading": "きいた",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya. Hacía mucho que no oía la canción de mi hermano."
+      },
+      "grammarIds": [
+        "past-verb",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e11-is-he",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "onaji",
+      "prompt": {
+        "es": "Decide: ¿es el muchacho el hermano de Ren?"
+      },
+      "options": [
+        {
+          "es": "No se puede saber aún: sabe la canción, pero no lo de la mano, y las etiquetas eran como las del nanashi del andén."
+        },
+        {
+          "es": "Sí: conoce la canción, así que es su hermano."
+        },
+        {
+          "es": "No: ni siquiera conoce a Ren."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Dos pistas tiran en sentidos opuestos. 歌は、同じだ: la canción es la de su hermano. Pero 知らないんだ: no sabe lo de la mano, y las etiquetas eran iguales (同じだった) a las de los objetos del nanashi del andén."
+      },
+      "lineId": "e11-sui-labels"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/name-bridge.webp",
+          "alt": {
+            "es": "El puente sobre el río con niebla de madrugada y las farolas apagadas."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Poco antes del amanecer, Ren vuelve al centro del puente. Saca la mano del bolsillo y se la enseña al muchacho."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e11-ren-hand",
+            "e11-boy-hand",
+            "e11-ren-how"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/boy.webp",
+          "alt": {
+            "es": "El muchacho aparta la mirada de la mano de Ren y señala hacia la estación."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho no contesta. Aparta los ojos de la cicatriz y señala la otra orilla."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e11-boy-station"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren, con el farol bajo, mira al muchacho sin saber qué pensar."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e11-ren-doesnt",
+            "e11-boy-song",
+            "e11-sui-labels",
+            "e11-ren-heard"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e11-is-he"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando Ren levanta la vista, en el puente solo queda la niebla."
+          }
+        }
+      ]
+    }
+  ]
+}

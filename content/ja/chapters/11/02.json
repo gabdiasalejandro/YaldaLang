@@ -1,0 +1,471 @@
+{
+  "id": "ja-c11-02",
+  "title": {
+    "es": "La llave que cae"
+  },
+  "goal": {
+    "es": "Decide qué se puede abrir con la llave y qué se ve desde el puente."
+  },
+  "intro": {
+    "es": "En el puente, un momento después."
+  },
+  "vocab": [
+    "ntt",
+    "mieru",
+    "akeru"
+  ],
+  "cards": [
+    "mieru",
+    "akeru"
+  ],
+  "grammar": [
+    "potential"
+  ],
+  "story": [
+    {
+      "id": "c11-boy-oops",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "んっ",
+          "reading": "んっ",
+          "lemmaId": "ntt"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Uy, perdona."
+      },
+      "grammarIds": [
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c11-ren-whose",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿De quién es esto?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-ren-open",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "開けられる",
+          "reading": "あけられる",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sui, ¿qué se puede abrir con esto?"
+      },
+      "grammarIds": [
+        "potential",
+        "place-de",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-sui-station",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "見える",
+          "reading": "みえる",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Allí se ve la estación."
+      },
+      "grammarIds": [
+        "potential",
+        "location"
+      ]
+    },
+    {
+      "id": "c11-sui-inside",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "開けられる",
+          "reading": "あけられる",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Creo que se puede abrir algo dentro de la estación."
+      },
+      "grammarIds": [
+        "potential",
+        "to-omou"
+      ]
+    },
+    {
+      "id": "c11-boy-wait",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待っている",
+          "reading": "まっている",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Te espero aquí."
+      },
+      "grammarIds": [
+        "te-iru",
+        "place-de"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c11-can-open",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "akeru",
+      "prompt": {
+        "es": "Decide: según Sui, ¿qué se puede hacer con la llave?"
+      },
+      "options": [
+        {
+          "es": "Abrir algo dentro de la estación."
+        },
+        {
+          "es": "Abrir la reja del túnel."
+        },
+        {
+          "es": "Abrir la puerta del sentō."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "開けられる es el potencial de 開ける: «se puede abrir». 駅の中で: dentro de la estación."
+      },
+      "lineId": "c11-sui-inside"
+    },
+    {
+      "id": "c11-can-see",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mieru",
+      "prompt": {
+        "es": "Identifica: ¿qué se ve desde el puente?"
+      },
+      "options": [
+        {
+          "es": "La estación."
+        },
+        {
+          "es": "La casa de Fumi."
+        },
+        {
+          "es": "Las torres del centro."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "駅が見える: «se ve la estación». Con 見える, lo que se ve va con が."
+      },
+      "lineId": "c11-sui-station"
+    },
+    {
+      "id": "c11-build-open",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c11-ren-open",
+      "prompt": {
+        "es": "Reconstruye la pregunta de Ren."
+      },
+      "feedback": {
+        "es": "これで何を開けられる？: で marca con qué (la llave) y 開けられる pregunta qué se puede abrir."
+      },
+      "distractors": [
+        "ni",
+        "ga"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch11-dropped-key.webp",
+          "alt": {
+            "es": "Una llave con un número junto a los pies de Ren. Al fondo, el muchacho mira el reloj de bolsillo que Ren tiene en la mano."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho mira el reloj de bolsillo. Algo metálico cae y rueda hasta los pies de Ren: una llave con un número."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ntt"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-boy-oops",
+            "c11-ren-whose"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho no la recoge. Mira el reloj, después la llave, después a Ren, y no dice nada. Unos pasos se acercan por detrás: Sui lo ha seguido."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "mieru",
+            "akeru"
+          ],
+          "grammarIds": [
+            "potential"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-open",
+            "c11-sui-station",
+            "c11-sui-inside"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-can-open"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-build-open"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui señala la estación al otro lado del río. El muchacho asiente sin dejar de mirar el reloj."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-boy-wait"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-can-see"
+        }
+      ]
+    }
+  ]
+}

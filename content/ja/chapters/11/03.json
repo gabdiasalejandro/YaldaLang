@@ -1,0 +1,571 @@
+{
+  "id": "ja-c11-03",
+  "title": {
+    "es": "La consigna"
+  },
+  "goal": {
+    "es": "Compara lo que hay en la taquilla con lo que ya visteis y decide qué sabe Ren del muchacho."
+  },
+  "intro": {
+    "es": "En la estación cerrada, pasada la medianoche."
+  },
+  "vocab": [
+    "onaji",
+    "yoru",
+    "shiru"
+  ],
+  "cards": [
+    "onaji",
+    "shiru"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c11-sui-opened",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "開けられた",
+          "reading": "あけられた",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Se abrió!"
+      },
+      "grammarIds": [
+        "potential",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c11-ren-saw",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "見た",
+          "reading": "みた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Esto ya lo vi en la estación!"
+      },
+      "grammarIds": [
+        "past-verb",
+        "place-de"
+      ]
+    },
+    {
+      "id": "c11-sui-same",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Esta también es igual. Y esta."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "identity"
+      ]
+    },
+    {
+      "id": "c11-ren-hours",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y estas horas de qué son?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-sui-night",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "八時",
+          "reading": "はちじ",
+          "lemmaId": "hachiji"
+        },
+        {
+          "surface": "まで",
+          "reading": "まで",
+          "lemmaId": "made"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Son horas de noche. De las doce a las ocho."
+      },
+      "grammarIds": [
+        "hours-range",
+        "possession"
+      ]
+    },
+    {
+      "id": "c11-sui-know",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "少年",
+          "reading": "しょうねん",
+          "lemmaId": "shounen"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿conoces a ese muchacho?"
+      },
+      "grammarIds": [
+        "te-iru",
+        "question"
+      ]
+    },
+    {
+      "id": "c11-ren-know",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo conozco. Y no lo conozco."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "te-iru"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c11-compare",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "onaji",
+      "prompt": {
+        "es": "Compara: ¿cómo son las etiquetas de la taquilla?"
+      },
+      "options": [
+        {
+          "es": "Iguales a las de los objetos del andén."
+        },
+        {
+          "es": "Distintas entre sí, cada una con un nombre."
+        },
+        {
+          "es": "Nuevas: Ren no las había visto nunca."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "駅で見た: Ren ya las vio en la estación, en los objetos que soltó el nanashi del andén. これも同じだ: todas son iguales."
+      },
+      "lineId": "c11-sui-same"
+    },
+    {
+      "id": "c11-when",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yoru",
+      "prompt": {
+        "es": "Identifica: ¿cuándo son las horas del horario?"
+      },
+      "options": [
+        {
+          "es": "De madrugada, entre las doce y las ocho."
+        },
+        {
+          "es": "Por la tarde, antes de las ocho."
+        },
+        {
+          "es": "A mediodía, a las doce."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "夜の時間だ: son horas de noche. 十二時から八時まで: desde las doce hasta las ocho."
+      },
+      "lineId": "c11-sui-night"
+    },
+    {
+      "id": "c11-knows-him",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shiru",
+      "prompt": {
+        "es": "Interpreta: ¿qué quiere decir Ren con su respuesta?"
+      },
+      "options": [
+        {
+          "es": "Tiene la cara de su hermano, pero no sabe quién es en realidad."
+        },
+        {
+          "es": "No lo ha visto nunca."
+        },
+        {
+          "es": "Lo conoce bien y confía en él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "知っている人だ。知らない人だ: la cara es la de alguien que conoce, pero el muchacho es alguien que no conoce. 知っている es «conocer, saber» ahora; 知らない, su negación."
+      },
+      "lineId": "c11-ren-know"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/coin-lockers.webp",
+          "alt": {
+            "es": "Pasillo de taquillas de consigna en una estación cerrada de noche. Una de las puertas está abierta."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren y Sui cruzan el puente hasta la estación. El número de la llave coincide con una taquilla del fondo del pasillo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-sui-opened"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/ch11-locker-labels.webp",
+          "alt": {
+            "es": "Dentro de la taquilla, tres etiquetas de cartón iguales atadas con hilo y una hoja con horas escritas a mano."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Dentro hay tres etiquetas de cartón atadas con hilo. Ren las reconoce: los objetos que soltó el nanashi del andén llevaban etiquetas así."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "onaji"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-saw",
+            "c11-sui-same"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-compare"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Debajo hay una hoja con horas escritas a mano, una detrás de otra."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yoru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-ren-hours",
+            "c11-sui-night"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-when"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui guarda la hoja y mira hacia el puente, donde todavía se ve una figura."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "shiru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11-sui-know",
+            "c11-ren-know"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11-knows-him"
+        }
+      ]
+    }
+  ]
+}

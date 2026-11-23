@@ -1,0 +1,470 @@
+{
+  "id": "ja-c11-cierre",
+  "title": {
+    "es": "El horario de entregas"
+  },
+  "goal": {
+    "es": "Explica una decisión con 〜んだ, verifica qué sabía el muchacho y decide a qué hora se puede ir."
+  },
+  "intro": {
+    "es": "A la mañana siguiente, en el sentō."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c11c-kai-where",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Adónde fuiste anoche?"
+      },
+      "grammarIds": [
+        "n-da",
+        "time-ni"
+      ]
+    },
+    {
+      "id": "c11c-ren-saw",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見た",
+          "reading": "みた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es que vi a mi hermano."
+      },
+      "grammarIds": [
+        "n-da",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c11c-kai-really",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "本当",
+          "reading": "ほんとう",
+          "lemmaId": "hontou"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿En serio?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c11c-sui-knew",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "少年",
+          "reading": "しょうねん",
+          "lemmaId": "shounen"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知っていた",
+          "reading": "しっていた",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知らなかった",
+          "reading": "しらなかった",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese muchacho conocía la canción. Lo de la mano, no."
+      },
+      "grammarIds": [
+        "past-verb",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c11c-sui-now",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行ける",
+          "reading": "いける",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Podemos ir ahora?"
+      },
+      "grammarIds": [
+        "potential",
+        "question"
+      ]
+    },
+    {
+      "id": "c11c-hayato-twelve",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行けません",
+          "reading": "いけません",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ahora no podemos. Es a partir de las doce."
+      },
+      "grammarIds": [
+        "potential",
+        "hours-range"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c11c-why-out",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "nda",
+      "prompt": {
+        "es": "Interpreta: ¿qué hace Ren con 見たんだ?"
+      },
+      "options": [
+        {
+          "es": "Explica por qué salió de noche."
+        },
+        {
+          "es": "Pregunta adónde fue Kai."
+        },
+        {
+          "es": "Promete no volver al puente."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Kai pide una explicación (行ったんだ？) y Ren la da con la misma forma: 兄を見たんだ, «es que vi a mi hermano»."
+      },
+      "lineId": "c11c-ren-saw"
+    },
+    {
+      "id": "c11c-verify",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shiru",
+      "prompt": {
+        "es": "Verifica: según Sui, ¿qué sabía el muchacho?"
+      },
+      "options": [
+        {
+          "es": "La canción, pero no lo de la mano."
+        },
+        {
+          "es": "Lo de la mano, pero no la canción."
+        },
+        {
+          "es": "Las dos cosas."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "歌を知っていた: conocía la canción. 手のことは、知らなかった: lo de la mano, no. Es lo que Ren comprobó en el puente."
+      },
+      "lineId": "c11c-sui-knew"
+    },
+    {
+      "id": "c11c-what-time",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "iku",
+      "prompt": {
+        "es": "Decide: ¿cuándo pueden ir?"
+      },
+      "options": [
+        {
+          "es": "A partir de las doce, cuando empiezan las horas del horario."
+        },
+        {
+          "es": "Ahora mismo."
+        },
+        {
+          "es": "Antes de las ocho de la tarde."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "今は、行けません: ahora no se puede ir. 十二時からです: desde las doce, la primera hora de la hoja."
+      },
+      "lineId": "c11c-hayato-twelve"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch11-locker-labels.webp",
+          "alt": {
+            "es": "Las tres etiquetas de cartón y la hoja de horas, ahora sobre la mesa del sentō."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la mañana siguiente, en el sentō. Sobre la mesa están las tres etiquetas y la hoja de horas. Kai ha esperado a Ren toda la noche."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11c-kai-where",
+            "c11c-ren-saw"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11c-why-out"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11c-kai-really",
+            "c11c-sui-knew"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11c-verify"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato recorre la hoja con el dedo, hora por hora. Sui ya se ha puesto el impermeable."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c11c-sui-now",
+            "c11c-hayato-twelve"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c11c-what-time"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui da la vuelta a la hoja. Detrás hay una dirección escrita a lápiz: una lavandería que abre toda la noche."
+          }
+        }
+      ]
+    }
+  ]
+}
