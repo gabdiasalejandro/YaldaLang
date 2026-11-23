@@ -177,3 +177,17 @@ Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `charac
 - [ ] `panels/ch09-sui-memento.webp`: Sui, sentada en un banco del sentō, sostiene una cinta de pelo vieja junto a su bufanda roja y la mira sin reconocerla.
 - [ ] `panels/ch09-radio-voices.webp`: la radio del hombro de Ren suelta una estática dibujada con muchas bocas; Ren se queda inmóvil en una calle de noche. Viñeta de c9-03 y del clímax.
 - [ ] `characters/radio.webp`: la radio de hombro de Ren en primer plano, con la rejilla del altavoz llena de bocas de tinta diminutas. Retrato de los globos de la radio (las voces que imitan a Fumi y al hermano de Ren).
+
+## Capítulo 10 · La voz del techo
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `characters/hayato-calm.webp` y
+`scenes/base-sento.webp`.
+
+- [ ] `arcs/arc-10.webp`: portada. La azotea de la torre más alta de noche, entre antenas; Ren, Sui, Kai y Hayato miran la ciudad iluminada y, en el borde, una mujer de traje sin rostro.
+- [ ] `scenes/tower-rooftop.webp`: azotea de rascacielos de noche con antenas y la ciudad llena de luces eléctricas debajo. Sin personajes.
+- [ ] `monsters/senna-disguise.webp`: Sen'na disfrazada, una mujer de traje oscuro sin rasgos en la cara, de pie en el borde de la azotea.
+- [ ] `characters/senna.webp`: retrato de Sen'na para sus globos. Silueta femenina sin rostro con muchas bocas sombreadas en el contorno.
+- [ ] `panels/ch10-first-voice.webp`: con la ciudad apagada, Ren alza el farol ante Sen'na; de las muchas bocas de su contorno solo una brilla en rojo.
+- [ ] `monsters/senna-revealed.webp`: la forma real de Sen'na, una masa de siluetas superpuestas, cada una con una boca abierta, bajo luz roja.
+- [ ] `panels/ch10-sui-name-returns.webp`: la luz roja vuelve a la cara de Sui, que se tambalea con la cinta de pelo en la mano; Kai y Hayato la sostienen.
+- [ ] `panels/ch10-figure-bridge.webp`: un puente con niebla de noche; al otro lado, una figura espera de espaldas a la ciudad. Ren se acerca con el farol y un reloj de bolsillo.

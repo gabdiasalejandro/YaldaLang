@@ -34,7 +34,7 @@ Cada fila se completa al cerrar el bloque con `tools/corpus/benchmark.py` sobre 
 | Bloque | Capítulos | Lemas compilados | Lemas del CSV (`tools/corpus/roadmap-60.csv`) | MHA E2 contenido % | JJK E2 contenido % | Fecha | Notas |
 |---|---|---|---|---|---|---|---|
 | 0 (piloto) | 1-2 | 57 | n/a (piloto previo al CSV) | 9,2 | 9,2 | 2026-11-22 | Línea base: arc-2 del benchmark; total 35,3 % MHA y 34,6 % JJK. |
-| 1 | 3-10 | | prioridad 1-64 | | | | |
+| 1 | 3-10 | 154 | prioridad 1-64 (61 de 64) | 42,6 | 38,6 | 2026-11-22 | arc-10 del benchmark; total 53,7 % MHA y 51,5 % JJK. Sustituciones: P21→P65, P25→P66, P35→P67 (様 pasa al bloque 2). Adelantos de bloques posteriores: P68, P71, P72, P79, P115, P134, P141, P143, P162, P235, P275; también entran como extras P149 強い, P226 どんな y P262 好き. Meta del bloque: MHA 43,2 % (queda a 0,6 puntos) y JJK 36,2 % (superada). |
 | 2 | 11-18 | | prioridad 65-128 | | | | |
 | 3 | 19-26 | | prioridad 129-192 | | | | |
 | 4 | 27-34 | | prioridad 193-256 | | | | |

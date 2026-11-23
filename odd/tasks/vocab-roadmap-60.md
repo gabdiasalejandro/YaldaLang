@@ -22,7 +22,7 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
 
 - [x] T0 (S3,S10,S11) infra: same-ratio panel placeholder in reader, `docs/imagenes-pendientes.md`, per-block results table in `docs/roadmap-anime.md`, baseline benchmark, verify audio/benchmark toolchain — route: delegated (sonnet), reason: user-requested delegation / context backstop. Evidence: pnpm check exit 0 (55 tests); baseline content MHA 9.2 % / JJK 9.2 %; no component test infra (placeholder checked by typecheck/build only).
 - [x] T1 (S1,S2,S4) block 1 plan: assign CSV 1-64 to ch03-10 with story beats and image reuse — delegated (opus). Output `docs/bloques/bloque-1.md` (commit ad47a8d). Swaps: P21→P65, P25→P66, P35(様)→P67 (様 moves to block 2); pulled in P68,P72,P115,P134 (block 2 must skip them). 61/64 of range planned; 42 new images, 14 reused.
-- [ ] T2 (S6-S11) block 1 chapters ch03-10, one writer per chapter, sequential (i+1 dependency) — delegated (opus)
+- [x] T2 (S6-S11) block 1 chapters ch03-10, one writer per chapter, sequential (i+1 dependency) — delegated (opus)
   - [x] ch03: 7 sessions, 13 cards, 8 pending images; cumulative content MHA 20.4 % / JJK 19.5 %; build.ts now treats missing cast portrait as pending (Risk item 6: untested path → pinned in ch04 by tools/content/images.test.ts)
   - [x] ch04: 6 sessions, ~10 cards, 3 pending images; cumulative content MHA 24.6 % / JJK 25.3 %; pulled P235 家 (block 2 skips it); note: name ユウ tokenizes as ユー (possible false hits); piper_ja.py retry 。→！ fallback untested (Risk item 6)
   - [x] ch05: 5 sessions, 9 cards, 3 pending images; cumulative content MHA 29.5 % / JJK 29.1 %; old `yaru` example rewritten; Risk: none
@@ -30,7 +30,8 @@ Test runner: Vitest via `pnpm check`; content validation via `pnpm audio` + `pnp
   - [x] ch07: 6 sessions, 7 cards, 5 pending images; cumulative content MHA 38.6 % / JJK 33.0 %; pulled P141, P143, P275 (later blocks skip); 気 not a card (single-mora TTS limit); old tasukeru/matsu examples rewritten; Risk: none
   - [x] ch08: 6 sessions, 8 cards, 7 pending images; cumulative content MHA 40.2 % / JJK 35.1 %; pulled P162 入る; Risk: none
   - [x] ch09: 5 sessions, 5 cards, 4 pending images; cumulative content MHA 41.4 % / JJK 37.2 %; new speaker `radio`; still missing 1-64: P4, P41, P42, P56, P59; Risk: none
-- [ ] T3 (S3,S4) block 1 benchmark + record — delegated (sonnet)
+  - [x] ch10: 5 sessions, 5 cards, 8 pending images; covers P4,P41,P42,P56,P59 (+P71); Risk: none
+- [x] T3 (S3,S4) block 1 benchmark + record — done by ch10 writer: 154 lemmas, content MHA 42.6 % (target 43.2, -0.6) / JJK 38.6 % (target 36.2); row in docs/roadmap-anime.md; block-2 skip list in docs/bloques/bloque-1.md §15
 - [ ] T4..T11 blocks 2-5 (plan / chapters / benchmark), same pattern
 
 ## Log

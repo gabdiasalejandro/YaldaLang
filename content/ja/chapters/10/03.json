@@ -1,0 +1,660 @@
+{
+  "id": "ja-c10-03",
+  "title": {
+    "es": "El plan de regreso"
+  },
+  "goal": {
+    "es": "Decide qué puede hacer cada uno para devolver los nombres."
+  },
+  "intro": {
+    "es": "Cinco minutos antes de las doce, detrás de las antenas."
+  },
+  "vocab": [
+    "koto",
+    "kiku",
+    "ato",
+    "nao"
+  ],
+  "cards": [
+    "kiku",
+    "ato"
+  ],
+  "grammar": [
+    "koto-dekiru"
+  ],
+  "story": [
+    {
+      "id": "c10-hayato-voice",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出た",
+          "reading": "でた",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me ha vuelto la voz."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c10-kai-ok",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Estás bien?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c10-hayato-cant",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言う",
+          "reading": "いう",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "できない",
+          "reading": "できない",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo todavía no puedo decir nombres."
+      },
+      "grammarIds": [
+        "koto-dekiru",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c10-hayato-ren",
+      "speaker": "hayato",
+      "register": "casual",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "できる",
+          "reading": "できる",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, tú puedes oír la primera voz."
+      },
+      "grammarIds": [
+        "koto-dekiru",
+        "possession"
+      ]
+    },
+    {
+      "id": "c10-sui-ribbon",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "後",
+          "reading": "あと",
+          "lemmaId": "ato"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "できる",
+          "reading": "できる",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esta cosa recuerda mi nombre. Luego podremos devolverlo."
+      },
+      "grammarIds": [
+        "te-iru",
+        "koto-dekiru",
+        "demonstratives"
+      ]
+    },
+    {
+      "id": "c10-ren-nao",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Nao? ¿De quién es este nombre?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c10-ren-listen",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "分かった",
+          "reading": "わかった",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "聞く",
+          "reading": "きく",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "後",
+          "reading": "あと",
+          "lemmaId": "ato"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Entendido. Escucharé la primera voz. Y luego devolveremos los nombres de todos."
+      },
+      "grammarIds": [
+        "past-verb",
+        "object-wo",
+        "possession"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c10-who-names",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "koto",
+      "prompt": {
+        "es": "Decide: ¿quién tendrá que decir el nombre en la azotea?"
+      },
+      "options": [
+        {
+          "es": "Ren: Hayato todavía no puede usar la voz para nombrar."
+        },
+        {
+          "es": "Hayato: ya puede gritar otra vez."
+        },
+        {
+          "es": "Kai: es el único que lleva farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "言うことができない: «no puede decirlo». A Hayato le acaba de volver la voz, pero el farol se alimenta de ella. 聞くことができる: Ren sí puede oír la primera voz."
+      },
+      "lineId": "c10-hayato-cant"
+    },
+    {
+      "id": "c10-when-return",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ato",
+      "prompt": {
+        "es": "Reconstruye el plan: ¿cuándo y cómo recuperará Sui su nombre?"
+      },
+      "options": [
+        {
+          "es": "Luego, con la cinta que todavía lo recuerda."
+        },
+        {
+          "es": "Ahora, antes de las doce."
+        },
+        {
+          "es": "Nunca: la cinta ya no recuerda nada."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "後で、返すことができる: «luego podremos devolverlo». この物は私の名前を覚えている: la cinta guarda el nombre de Sui."
+      },
+      "lineId": "c10-sui-ribbon"
+    },
+    {
+      "id": "c10-build-can",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c10-hayato-ren",
+      "prompt": {
+        "es": "Reconstruye lo que Hayato le dice a Ren."
+      },
+      "feedback": {
+        "es": "レンは、最初の声を聞くことができる: 聞く va en forma de diccionario delante de ことができる."
+      },
+      "distractors": [
+        "ni",
+        "mo"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-calm.webp",
+          "alt": {
+            "es": "Hayato, con su media sonrisa cansada, se lleva una mano a la garganta y llama al equipo con la otra."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Detrás de las antenas, Hayato carraspea. Por primera vez desde que ató el hilo rojo, le sale un hilo de voz, ronca."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-hayato-voice",
+            "c10-kai-ok"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "koto",
+            "kiku"
+          ],
+          "grammarIds": [
+            "koto-dekiru"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-hayato-cant",
+            "c10-hayato-ren"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-who-names"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato reparte el resto con gestos: el farol de Kai alumbrará, Sui guardará la cinta de pelo y Ren escuchará."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ato"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-sui-ribbon"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-when-return"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren abre la tapa de su vieja radio para bajar el volumen. Dentro, rayado en el metal, hay un nombre que no recuerda haber leído nunca."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "nao"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-ren-nao",
+            "c10-ren-listen"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-build-can"
+        }
+      ]
+    }
+  ]
+}

@@ -393,6 +393,35 @@ Ren ata a Sen'na, devuelve el nombre de Sui y oye «ナオ».
 un testigo (って) y decide a quién devolver un objeto. Queda uno sin devolver y lleva a Ren al puente, donde alguien
 lo espera (enlace con N4).
 
+**Producido (2026-11-22).** 5 sesiones y 5 tarjetas, en `content/ja/chapters/10/`. Diferencias con la tabla:
+
+- Superficies comprobadas con fugashi + unidic-lite: 時間 (P41), んー (P42), ポイント (P56, `ポイント-point`), 後 (P59),
+  こと (P4, da 事) y 聞く (P71) dan el lema esperado. とき da 時, que no está en el CSV. 最初 y ナオ son extra.
+- Entradas por sesión: c10-01 時間 (T, `jikan` heredado; sus ejemplos ya cumplían i+1), とき y んー (`toki`); c10-02
+  ポイント y 最初 (T, extra) (`tara`, `temo`); c10-03 こと, 聞く (T, **adelanto P71**), 後 (T) y ナオ (`koto-dekiru`). 後
+  pasa de c10-02 a c10-03 para dejar sitio a 最初, que hace falta para formular R7 (最初の名前).
+- Sen'na habla como hablante nuevo `senna` («Sen'na») con el perfil de voz `radio`, porque las voces de la radio eran
+  suyas. Su nombre solo aparece en los textos en español: センナ se tokeniza como la planta (`センナ-Senna`) y 千名 se
+  partiría en 千 + 名. No se instaló ningún modelo.
+- Cambio de orden en el clímax: Ren lee «ナオ» rayado dentro de su radio en c10-03 (el objeto que recuerda, R6). En
+  e10 reconoce la primera voz como la de su hermano (pistas de c9-03 y c10-02), dice 兄の名前は、ナオだ y así ata a
+  Sen'na. Después devuelve el nombre de Sui con la cinta. La voz de Nao le dice レン、強くなった.
+- A Hayato le vuelve la voz ronca en c10-03 (声が、出た), pero todavía no puede nombrar (名前を言うことができない).
+- Cierre: dos relativas (私の名前を覚えていた物, 駅の人の名前を覚えている物), un testigo citado con って (Yū repite
+  que Fumi dijo レンはヒーローだ) y una decisión: nadie recuerda un reloj de bolsillo con un puente dibujado, y Ren lo
+  llevará él (返すことができる。後で、行く). La última viñeta enlaza con N4.
+- Reapariciones previstas para este capítulo: まだ, 覚える y 年 (c10-01), 力, 声, 死ぬ y 思う (c10-02), できる, 出る,
+  返す y 物 (c10-03), 兄 (e10) y ヒーロー (cierre). Dentro del capítulo: 時間, んー, ポイント, 最初 y 聞く (e10), こと
+  y 後 (cierre), ナオ (e10 y cierre).
+- Formas nuevas en entradas heredadas: つかなく, つけたら, 言っても, 言ったら, 覚えていた, 見た, 見たら, なったら y
+  待っても. No se reescribió ningún ejemplo heredado.
+- Imágenes nuevas: `arcs/arc-10.webp`, `scenes/tower-rooftop.webp`, `monsters/senna-disguise.webp`,
+  `characters/senna.webp`, `panels/ch10-first-voice.webp`, `monsters/senna-revealed.webp`,
+  `panels/ch10-sui-name-returns.webp` y `panels/ch10-figure-bridge.webp`. Se reutilizan `characters/hayato-calm.webp`
+  y `scenes/base-sento.webp`.
+- Benchmark acumulado tras `arc-10`: MHA E2 contenido 42.6 %, JJK E2 contenido 38.6 % (154 lemas). Quedan fuera del
+  rango 1–64 solo P21, P25 y P35, que están sustituidos.
+
 ## 11. Imágenes
 
 Las proporciones son las de `docs/design/assets.md`: `panels/` y `scenes/` 1080×1350 (4:5 vertical),
@@ -531,10 +560,10 @@ Rol: T = tarjeta, F = función o interjección. Cada lema cuenta para la cobertu
 | P35 様 | Su uso es よう(だ)／ように, de N4. Pasa al bloque 2. | P67 止める (やめる, `yameru`) | c7-03 |
 
 Adelantos del CSV 65+ que también suman cobertura en este bloque: P68 待つ (c7-01), P72 駄目 (c8-01), P79 違う (c6-01, añadido al producir el capítulo 6), P115 中
-(c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P162 入る (c8-01, añadido al producir el capítulo 8), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
+(c4-02), P134 欲しい (c6-04), P141 下さる (c7-01), P143 付ける (c7-02), P162 入る (c8-01, añadido al producir el capítulo 8), P71 聞く (c10-03, añadido al producir el capítulo 10), P235 家 (c4-02, añadido al producir el capítulo 4) y P275 走る (c7-03); los tres de c7 se añadieron al producir el capítulo 7. El bloque 2 debe saltarlos y empezar con P68–128 sin ellos, más 様.
 
 Palabras extra fuera del CSV que pide la gramática o el guion: ある, 好き, 嫌い, 二つ, 昨日, 強い, 一番, 結ぶ, 声,
-入る, 返す, 覚える, 兄, 十, と, って y とき (時). Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
+入る, 返す, 覚える, 兄, 十, と, って, とき (時) y 最初. Los nombres propios nuevos (フミ, ユウ, ヒルコ, ハルカ, ハルミ, センナ, ナオ) y 裏町 van
 como F, sin tarjeta.
 
 **Recuento.** 61 lemas del rango 1–64, 3 sustitutos y 4 adelantos: 68 lemas del CSV en este bloque. Hay 44
@@ -559,3 +588,18 @@ capítulos 7–10 tienen menos porque los clímax ocupan más espacio.
   muestra saturación, se puede mover una interjección a la sesión siguiente sin afectar a la cobertura del bloque.
 - **Orden de MnN.** El pasado (MnN 19–20) va antes de la comparación (MnN 12–13), como en la propuesta. 〜てくれ,
   みたい y のため se adelantan solo para reconocerlos.
+
+## 15. Cierre del bloque 1 (2026-11-22)
+
+Medido con `benchmark.py` sobre `arc-10`: 154 lemas compilados, MHA E2 contenido 42.6 % y JJK E2 contenido 38.6 %
+(registrado en [`roadmap-anime.md`](../roadmap-anime.md#resultados-por-bloque)). Se cubren 61 de las prioridades
+1–64; P21 y P25 quedan fuera del curso y P35 se aplaza.
+
+**Para el bloque 2 (prioridades 65–128):**
+
+- Ya están cubiertas y hay que saltarlas: P65 大丈夫, P66 御免, P67 止める, P68 待つ, P71 聞く, P72 駄目, P79 違う y
+  P115 中.
+- Entra **P35 様** (ように／ようだ, MnN 36 y 47), aplazado desde este bloque.
+- Quedan 56 prioridades del rango (65–128 sin las 8 anteriores) más 様.
+- De bloques posteriores ya están cubiertas P134 欲しい, P141 下さる, P143 付ける, P149 強い, P162 入る, P226 どんな,
+  P235 家, P262 好き y P275 走る. Sus bloques también deben saltarlas.

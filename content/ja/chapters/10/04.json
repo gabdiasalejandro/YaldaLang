@@ -1,0 +1,649 @@
+{
+  "id": "ja-e10",
+  "title": {
+    "es": "La azotea de Sen'na"
+  },
+  "goal": {
+    "es": "Reconoce la primera voz con las pistas y entiende cómo Ren ata a Sen'na."
+  },
+  "intro": {
+    "es": "Las doce en punto."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e10-kai-time",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけて",
+          "reading": "つけて",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Es la hora! ¡Enciende el farol!"
+      },
+      "grammarIds": [
+        "identity",
+        "te-request"
+      ]
+    },
+    {
+      "id": "e10-senna-voices",
+      "speaker": "senna",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "助けて",
+          "reading": "たすけて",
+          "lemmaId": "tasukeru"
+        },
+        {
+          "surface": "くれ",
+          "reading": "くれ",
+          "lemmaId": "kureru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, soy yo. Ren, ayúdame. Ren, ven."
+      },
+      "grammarIds": [
+        "identity",
+        "kureru-request",
+        "te-request"
+      ],
+      "monster": "/monsters/senna-revealed.webp"
+    },
+    {
+      "id": "e10-ren-hmm",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "んー",
+          "reading": "んー",
+          "lemmaId": "nn"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mmm… ¿dónde está la primera voz?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "e10-kai-point",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ポイント",
+          "reading": "ポイント",
+          "lemmaId": "pointo"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "聞いて",
+          "reading": "きいて",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡La clave es la primera voz! ¡Escucha!"
+      },
+      "grammarIds": [
+        "identity",
+        "te-request"
+      ]
+    },
+    {
+      "id": "e10-ren-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esa voz… es mi hermano."
+      },
+      "grammarIds": [
+        "demonstratives",
+        "identity"
+      ]
+    },
+    {
+      "id": "e10-ren-name",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Mi hermano se llama Nao!"
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "e10-nao-voice",
+      "speaker": "senna",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, te has hecho fuerte."
+      },
+      "grammarIds": [
+        "become",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "e10-ren-return",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Devuelvo el nombre de Sui!"
+      },
+      "grammarIds": [
+        "object-wo",
+        "possession"
+      ]
+    },
+    {
+      "id": "e10-sui-back",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Soy Sui. ¡Lo recuerdo!"
+      },
+      "grammarIds": [
+        "identity",
+        "te-iru"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e10-how-bind",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "saisho",
+      "prompt": {
+        "es": "Reconstruye: ¿cómo ata Ren a Sen'na?"
+      },
+      "options": [
+        {
+          "es": "Dice el nombre de su hermano, el primero que ella robó."
+        },
+        {
+          "es": "Dice el nombre de Sui."
+        },
+        {
+          "es": "Apaga el farol y espera."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "最初の声は兄の声: el primer nombre que robó Sen'na era el de su hermano, el que estaba rayado en la radio. Con el primero se ata (R7)."
+      },
+      "lineId": "e10-ren-name"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch10-first-voice.webp",
+          "alt": {
+            "es": "La ciudad se apaga. Ren alza el farol encendido ante Sen'na: en su contorno se abren muchas bocas y solo una brilla en rojo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Las doce. Las torres se apagan a la vez. En la oscuridad, el farol de Ren prende, y Sen'na deja de fingir."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e10-kai-time",
+            "e10-senna-voices",
+            "e10-ren-hmm",
+            "e10-kai-point"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Bajo la luz roja, una sola boca brilla. Habla con la voz de un chico que Ren conoce, y Ren se acuerda del nombre de la radio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e10-ren-brother",
+            "e10-ren-name"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e10-how-bind"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Todas las bocas callan menos una. La voz de su hermano le habla por última vez."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e10-nao-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch10-sui-name-returns.webp",
+          "alt": {
+            "es": "La luz roja vuelve a la cara de Sui, que se tambalea con la cinta de pelo en la mano. Kai y Hayato la sostienen."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sen'na queda atada. Sui aprieta la cinta de pelo contra el farol, y el nombre que guardaba la cinta vuelve a ella."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e10-ren-return",
+            "e10-sui-back"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La luz eléctrica vuelve a las torres. Donde estaba Sen'na solo queda una mancha de tinta que se seca."
+          }
+        }
+      ]
+    }
+  ]
+}

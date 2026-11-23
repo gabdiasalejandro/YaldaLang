@@ -1,0 +1,822 @@
+{
+  "id": "ja-c10-02",
+  "title": {
+    "es": "La primera voz"
+  },
+  "goal": {
+    "es": "Evalúa qué nombre puede atar a Sen'na mientras cambian las pistas."
+  },
+  "intro": {
+    "es": "En el borde de la azotea espera alguien."
+  },
+  "vocab": [
+    "pointo",
+    "saisho"
+  ],
+  "cards": [
+    "pointo",
+    "saisho"
+  ],
+  "grammar": [
+    "tara",
+    "temo"
+  ],
+  "story": [
+    {
+      "id": "c10-senna-sui",
+      "speaker": "senna",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, soy yo. Sui."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c10-sui-my-voice",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡No! ¡Esa es mi voz!"
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c10-ren-even-if",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "言っても",
+          "reading": "いっても",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aunque hable con la voz de Sui, no es Sui."
+      },
+      "grammarIds": [
+        "temo",
+        "place-de",
+        "negation"
+      ]
+    },
+    {
+      "id": "c10-senna-names",
+      "speaker": "senna",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "スイ",
+          "reading": "スイ",
+          "lemmaId": "sui"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言っても",
+          "reading": "いっても",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "だめ",
+          "reading": "だめ",
+          "lemmaId": "dame"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aunque digas el nombre de Sui, no sirve. Yo no tengo un solo nombre."
+      },
+      "grammarIds": [
+        "temo",
+        "negation"
+      ]
+    },
+    {
+      "id": "c10-kai-wrong",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "違う",
+          "reading": "ちがう",
+          "lemmaId": "chigau"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "言ったら",
+          "reading": "いったら",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "lemmaId": "chikara"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "強く",
+          "reading": "つよく",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Si dices un nombre equivocado, la fuerza del nanashi crece."
+      },
+      "grammarIds": [
+        "tara",
+        "become"
+      ]
+    },
+    {
+      "id": "c10-sui-not-die",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "死なない",
+          "reading": "しなない",
+          "lemmaId": "shinu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tranquilos. Yo no me voy a morir."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c10-ren-first",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿El primer nombre?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c10-kai-point",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "そう",
+          "reading": "そう",
+          "lemmaId": "sou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ポイント",
+          "reading": "ポイント",
+          "lemmaId": "pointo"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Eso es. La clave es el primer nombre."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c10-ren-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "と",
+          "reading": "と",
+          "lemmaId": "to"
+        },
+        {
+          "surface": "思う",
+          "reading": "おもう",
+          "lemmaId": "omou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Creo que la primera voz es la de mi hermano."
+      },
+      "grammarIds": [
+        "to-omou",
+        "possession"
+      ]
+    },
+    {
+      "id": "c10-ren-lantern",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つけたら",
+          "reading": "つけたら",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "最初",
+          "reading": "さいしょ",
+          "lemmaId": "saisho"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "分かる",
+          "reading": "わかる",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Si enciendo el farol, sabré cuál es la primera voz."
+      },
+      "grammarIds": [
+        "tara",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c10-why-not-sui",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hitotsu",
+      "prompt": {
+        "es": "Interpreta: ¿por qué no basta con decir el nombre de Sui?"
+      },
+      "options": [
+        {
+          "es": "Sen'na tiene más de un nombre; el de Sui no la ata."
+        },
+        {
+          "es": "Sui no quiere oír su nombre."
+        },
+        {
+          "es": "El farol todavía no tiene luz."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "言っても: «aunque lo digas». 私の名前は一つじゃない: tiene muchos nombres, así que el de Sui no basta."
+      },
+      "lineId": "c10-senna-names"
+    },
+    {
+      "id": "c10-hypothesis",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "saisho",
+      "prompt": {
+        "es": "Evalúa la idea de Ren: ¿qué espera conseguir con el farol?"
+      },
+      "options": [
+        {
+          "es": "Saber cuál es la primera voz."
+        },
+        {
+          "es": "Que Sen'na se vaya de la azotea."
+        },
+        {
+          "es": "Que vuelva la luz eléctrica."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯をつけたら: «si enciendo el farol». たら pone la condición; 最初の声が分かる es lo que espera. Y cree que esa voz es la de su hermano."
+      },
+      "lineId": "c10-ren-lantern"
+    },
+    {
+      "id": "c10-build-point",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c10-kai-point",
+      "prompt": {
+        "es": "Reconstruye la clave que da Kai."
+      },
+      "feedback": {
+        "es": "ポイントは、最初の名前だ: un nanashi con muchos nombres solo se ata con el primero que robó."
+      },
+      "distractors": [
+        "ga",
+        "mo"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/senna-disguise.webp",
+          "alt": {
+            "es": "En el borde de la azotea hay una mujer de traje oscuro, sin rasgos en la cara. Cuando habla, sale la voz de Sui."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En el borde de la azotea espera una mujer de traje. No tiene cara. Es Sen'na, el nanashi de las mil voces, y habla con la voz de Sui."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-senna-sui",
+            "c10-sui-my-voice"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "pointo",
+            "saisho"
+          ],
+          "grammarIds": [
+            "tara",
+            "temo"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-ren-even-if",
+            "c10-senna-names"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-why-not-sui"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai se pone delante de Sui. Hayato levanta un solo dedo y señala la boca de Sen'na."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-kai-wrong",
+            "c10-sui-not-die",
+            "c10-ren-first",
+            "c10-kai-point"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-build-point"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-ren-brother",
+            "c10-ren-lantern"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-hypothesis"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La mujer de traje da un paso atrás y se funde con las luces de la ciudad. Faltan cinco minutos para las doce."
+          }
+        }
+      ]
+    }
+  ]
+}

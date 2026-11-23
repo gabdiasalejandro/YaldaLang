@@ -1,0 +1,764 @@
+[
+  {
+    "id": "toki",
+    "surface": "とき",
+    "reading": "とき",
+    "meaning": {
+      "es": "cuando, el momento en que (detrás de una frase)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "見た",
+            "reading": "みた",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけた",
+            "reading": "つけた",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando vi al nanashi, encendí el farol."
+        },
+        "grammarIds": [
+          "toki",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持つ",
+            "reading": "もつ",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando vuelvo a casa, llevo el farol."
+        },
+        "grammarIds": [
+          "toki",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nn",
+    "surface": "んー",
+    "reading": "んー",
+    "meaning": {
+      "es": "mmm… (al pensar o dudar)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "んー",
+            "reading": "んー",
+            "lemmaId": "nn"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mmm… no lo sé."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "んー",
+            "reading": "んー",
+            "lemmaId": "nn"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "そう",
+            "reading": "そう",
+            "lemmaId": "sou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思う",
+            "reading": "おもう",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mmm… creo que sí."
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pointo",
+    "surface": "ポイント",
+    "reading": "ポイント",
+    "meaning": {
+      "es": "punto clave, la clave"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ポイント",
+            "reading": "ポイント",
+            "lemmaId": "pointo"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La clave es el nombre."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ポイント",
+            "reading": "ポイント",
+            "lemmaId": "pointo"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquí está la clave."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saisho",
+    "surface": "最初",
+    "reading": "さいしょ",
+    "meaning": {
+      "es": "el primero, el principio; 最初に: primero"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "最初",
+            "reading": "さいしょ",
+            "lemmaId": "saisho"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuál es el primer nombre?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "最初",
+            "reading": "さいしょ",
+            "lemmaId": "saisho"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Primero, enciendo el farol."
+        },
+        "grammarIds": [
+          "time-ni",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koto",
+    "surface": "こと",
+    "reading": "こと",
+    "meaning": {
+      "es": "cosa, hecho (en 〜ことができる: poder hacer algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "返す",
+            "reading": "かえす",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できる",
+            "reading": "できる",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Puedo devolver el nombre."
+        },
+        "grammarIds": [
+          "koto-dekiru"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "聞く",
+            "reading": "きく",
+            "lemmaId": "kiku"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できない",
+            "reading": "できない",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No puedo oír la voz."
+        },
+        "grammarIds": [
+          "koto-dekiru",
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kiku",
+    "surface": "聞く",
+    "reading": "きく",
+    "meaning": {
+      "es": "oír, escuchar"
+    },
+    "forms": [
+      {
+        "surface": "聞いて",
+        "reading": "きいて"
+      },
+      {
+        "surface": "聞いた",
+        "reading": "きいた"
+      },
+      {
+        "surface": "聞かない",
+        "reading": "きかない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "聞く",
+            "reading": "きく",
+            "lemmaId": "kiku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Escucho la voz."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "聞いた",
+            "reading": "きいた",
+            "lemmaId": "kiku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Oí la voz de mi hermano."
+        },
+        "grammarIds": [
+          "possession",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ato",
+    "surface": "後",
+    "reading": "あと",
+    "meaning": {
+      "es": "después; 後で: más tarde, luego"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "後",
+            "reading": "あと",
+            "lemmaId": "ato"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Iré luego."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "後",
+            "reading": "あと",
+            "lemmaId": "ato"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "返す",
+            "reading": "かえす",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El nombre lo devuelvo después."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nao",
+    "surface": "ナオ",
+    "reading": "ナオ",
+    "meaning": {
+      "es": "Nao (nombre de chico)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ナオ",
+            "reading": "ナオ",
+            "lemmaId": "nao"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Nao? ¿De quién es ese nombre?"
+        },
+        "grammarIds": [
+          "question",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ナオ",
+            "reading": "ナオ",
+            "lemmaId": "nao"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Nao es un nombre."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+]

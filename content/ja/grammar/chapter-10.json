@@ -1,0 +1,463 @@
+[
+  {
+    "id": "toki",
+    "title": {
+      "es": "Cuando… (とき)"
+    },
+    "minnaLessons": [
+      23
+    ],
+    "pattern": "V る · V ない · V た + とき、…",
+    "brief": {
+      "es": "とき detrás de una frase simple marca el momento: 電気がつかないとき, «cuando no hay luz»."
+    },
+    "casual": {
+      "es": "La frase va en forma simple delante de とき: 帰るとき, 見たとき, つかないとき."
+    },
+    "formal": {
+      "es": "とき no cambia; solo el final de la frase pasa a です／ます: 帰るとき、灯を持ちます."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "電気",
+            "reading": "でんき",
+            "lemmaId": "denki"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つかない",
+            "reading": "つかない",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando no hay luz eléctrica, se enciende el farol."
+        },
+        "grammarIds": [
+          "toki",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "使う",
+            "reading": "つかう",
+            "lemmaId": "tsukau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Al decir un nombre, se usa la voz."
+        },
+        "grammarIds": [
+          "toki",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tara",
+    "title": {
+      "es": "Si… / en cuanto… (〜たら)"
+    },
+    "minnaLessons": [
+      25
+    ],
+    "pattern": "V た + ら、…",
+    "brief": {
+      "es": "La forma en た + ら pone una condición: 十二時になったら, «cuando sean las doce», «si pasa eso»."
+    },
+    "casual": {
+      "es": "Se forma con el pasado simple: 見た → 見たら, 言った → 言ったら, なった → なったら."
+    },
+    "formal": {
+      "es": "たら no cambia; la cortesía va al final: 十二時になったら、行きます."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "なったら",
+            "reading": "なったら",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando sean las doce, vamos."
+        },
+        "grammarIds": [
+          "tara",
+          "become"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "見たら",
+            "reading": "みたら",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言って",
+            "reading": "いって",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Si ves un nanashi, di su nombre."
+        },
+        "grammarIds": [
+          "tara",
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temo",
+    "title": {
+      "es": "Aunque… (〜ても)"
+    },
+    "minnaLessons": [
+      25
+    ],
+    "pattern": "V て + も、…",
+    "brief": {
+      "es": "La forma en て + も dice «aunque»: lo que sigue no cambia. 待っても、来ない, «aunque espere, no viene»."
+    },
+    "casual": {
+      "es": "Se forma con la forma en て: 言って → 言っても, 待って → 待っても."
+    },
+    "formal": {
+      "es": "ても no cambia; la cortesía va al final: 待っても、来ません."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言っても",
+            "reading": "いっても",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰らない",
+            "reading": "かえらない",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque digas un nombre, el nanashi no se va."
+        },
+        "grammarIds": [
+          "temo",
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "待っても",
+            "reading": "まっても",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "来ない",
+            "reading": "こない",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque espere, no viene."
+        },
+        "grammarIds": [
+          "temo",
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koto-dekiru",
+    "title": {
+      "es": "Poder hacer algo (〜ことができる)"
+    },
+    "minnaLessons": [
+      18
+    ],
+    "pattern": "V る + ことができる",
+    "brief": {
+      "es": "V る + ことができる: poder hacer algo. こと convierte la acción en algo que se puede tener."
+    },
+    "casual": {
+      "es": "Con できない se niega: 言うことができない, «no puedo decirlo». Entre amigos también basta con できる solo."
+    },
+    "formal": {
+      "es": "ことができます／ことができません: 名前を言うことができます."
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できる",
+            "reading": "できる",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Puedo encender el farol."
+        },
+        "grammarIds": [
+          "koto-dekiru"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できない",
+            "reading": "できない",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No puedo decir el nombre."
+        },
+        "grammarIds": [
+          "koto-dekiru",
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+]

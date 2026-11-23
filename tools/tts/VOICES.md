@@ -16,7 +16,7 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `fumi` | Fumi (vecina mayor, pausada) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.5 | 1.12 | 0.88 |
 | `yuu` | Yū (niño de unos 9 años, vivo) | Tsukuyomi-chan con el tono subido y `noise_scale` 0.7 | 1.4 | 1.12 |
 | `hiruko` | Hiruko (adulto servil y untuoso) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.8 | 0.9 | 0.66 |
-| `radio` | Voces de la radio (imitan a Fumi y al hermano de Ren) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.9 | 1.0 | 0.84 |
+| `radio` | Voces de la radio (imitan a Fumi y al hermano de Ren) y Sen'na | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.9 | 1.0 | 0.84 |
 | `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
@@ -33,6 +33,9 @@ Tsukuyomi-chan (pendiente de revisar, ver abajo).
 La radio también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo). Tiene un tono intermedio, un ritmo de 1.19
 y la variación más alta del reparto, para que suene a imitación. Uso comercial: el de Tsukuyomi-chan (pendiente de
 revisar, ver abajo).
+
+Sen'na (`senna`, capítulo 10) usa el mismo perfil `radio`: las voces de la radio eran suyas. No se descargó
+ningún modelo nuevo. Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
 
 Fumi también usa Tsukuyomi-chan (ya instalado; no se descargó ningún modelo nuevo). Su tono queda
 entre el de Sui y el de Ren, con un ritmo pausado (1.27), y sus licencias son las de Tsukuyomi-chan.

@@ -1,0 +1,656 @@
+{
+  "id": "ja-c10-01",
+  "title": {
+    "es": "En el instante del apagón"
+  },
+  "goal": {
+    "es": "Decide qué hace cada uno cuando se apaga la luz de las torres."
+  },
+  "intro": {
+    "es": "Poco antes de medianoche, en la azotea de la torre más alta."
+  },
+  "vocab": [
+    "jikan",
+    "toki",
+    "nn"
+  ],
+  "cards": [
+    "jikan"
+  ],
+  "grammar": [
+    "toki"
+  ],
+  "story": [
+    {
+      "id": "c10-kai-light",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "すごい",
+          "reading": "すごい",
+          "lemmaId": "sugoi"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Cuánta luz eléctrica. El farol no prende."
+      },
+      "grammarIds": [
+        "adjectives",
+        "subject-ga",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c10-sui-wait",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "まで",
+          "reading": "まで",
+          "lemmaId": "made"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Esperamos hasta las doce?"
+      },
+      "grammarIds": [
+        "hours-range",
+        "question"
+      ]
+    },
+    {
+      "id": "c10-ren-time",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Ya es la hora?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c10-kai-not-yet",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No, todavía no es la hora."
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "id": "c10-sui-blackout",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つかなく",
+          "reading": "つかなく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "A las doce se va la luz."
+      },
+      "grammarIds": [
+        "time-ni",
+        "become"
+      ]
+    },
+    {
+      "id": "c10-sui-when",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "電気",
+          "reading": "でんき",
+          "lemmaId": "denki"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "とき",
+          "reading": "とき",
+          "lemmaId": "toki"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "つける",
+          "reading": "つける",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Cuando no haya luz eléctrica, encendemos el farol."
+      },
+      "grammarIds": [
+        "toki",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c10-ren-hmm",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "んー",
+          "reading": "んー",
+          "lemmaId": "nn"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "つかない",
+          "reading": "つかない",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "とき",
+          "reading": "とき",
+          "lemmaId": "toki"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Mmm… ¿y si el farol no prende?"
+      },
+      "grammarIds": [
+        "toki",
+        "question"
+      ]
+    },
+    {
+      "id": "c10-kai-ren-here",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "とき",
+          "reading": "とき",
+          "lemmaId": "toki"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "つく",
+          "reading": "つく",
+          "lemmaId": "tsuku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Cuando estás tú, Ren, el farol prende."
+      },
+      "grammarIds": [
+        "toki",
+        "existence"
+      ]
+    },
+    {
+      "id": "c10-ren-remember",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "lemmaId": "juu"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "lemmaId": "toshi"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "lemmaId": "koe"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "También recuerdo la voz de mi hermano de hace diez años. Estoy bien."
+      },
+      "grammarIds": [
+        "possession",
+        "additive-mo",
+        "te-iru"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c10-why-wait",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "jikan",
+      "prompt": {
+        "es": "Interpreta: ¿por qué tienen que esperar?"
+      },
+      "options": [
+        {
+          "es": "Con tanta luz eléctrica, el farol no prende."
+        },
+        {
+          "es": "Hayato todavía no ha llegado."
+        },
+        {
+          "es": "El nanashi duerme hasta las doce."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯がつかない: con luz eléctrica fuerte el farol no prende. まだ時間じゃない: todavía no es la hora del apagón."
+      },
+      "lineId": "c10-kai-not-yet"
+    },
+    {
+      "id": "c10-blackout-plan",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "toki",
+      "prompt": {
+        "es": "Decide: ¿qué hace el equipo en el momento del apagón?"
+      },
+      "options": [
+        {
+          "es": "Enciende el farol."
+        },
+        {
+          "es": "Baja a la calle."
+        },
+        {
+          "es": "Apaga la radio de Ren."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "電気がつかないとき: «cuando no haya luz eléctrica». とき marca el momento justo para encender el farol."
+      },
+      "lineId": "c10-sui-when"
+    },
+    {
+      "id": "c10-build-when",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c10-sui-when",
+      "prompt": {
+        "es": "Reconstruye el plan de Sui."
+      },
+      "feedback": {
+        "es": "電気がつかないとき、灯をつける: la frase entera (電気がつかない) va delante de とき y dice cuándo."
+      },
+      "distractors": [
+        "ni",
+        "wa"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/tower-rooftop.webp",
+          "alt": {
+            "es": "Azotea de un rascacielos de noche, entre antenas. Abajo, la ciudad está llena de luces eléctricas que parpadean."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Poco antes de medianoche, el equipo sube a la azotea de la torre más alta del centro. Hayato, todavía sin voz, mira el reloj."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-kai-light",
+            "c10-sui-wait"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "jikan",
+            "toki",
+            "nn"
+          ],
+          "grammarIds": [
+            "toki"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-ren-time",
+            "c10-kai-not-yet"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-why-wait"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato señala las doce en el reloj y después las torres: a esa hora cortan la luz un momento. Sui lo dice en voz alta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-sui-blackout",
+            "c10-sui-when"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-blackout-plan"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c10-ren-hmm",
+            "c10-kai-ren-here",
+            "c10-ren-remember"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c10-build-when"
+        }
+      ]
+    }
+  ]
+}
