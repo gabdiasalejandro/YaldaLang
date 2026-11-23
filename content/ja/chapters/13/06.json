@@ -1,0 +1,652 @@
+{
+  "id": "ja-c13-cierre",
+  "title": {
+    "es": "Qué guardar y dónde"
+  },
+  "goal": {
+    "es": "Decide qué objeto queda en cada casa, elige la propuesta de Ren y verifica qué pensaba hacer Kai."
+  },
+  "intro": {
+    "es": "Al amanecer, en el sentō."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c13c-sui-station",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "駅",
+          "reading": "えき",
+          "lemmaId": "eki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "置いて",
+          "reading": "おいて",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "おく",
+          "reading": "おく",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto es de la persona de la estación. Lo dejo en casa de Fumi."
+      },
+      "grammarIds": [
+        "possession",
+        "te-oku"
+      ]
+    },
+    {
+      "id": "c13c-ren-yuu",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "置こう",
+          "reading": "おこう",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Y esto, el reloj, lo dejamos en casa de Yū."
+      },
+      "grammarIds": [
+        "volitional",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c13c-sui-not-two",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "二つ",
+          "reading": "ふたつ",
+          "lemmaId": "futatsu"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "置かない",
+          "reading": "おかない",
+          "lemmaId": "oku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Nunca dos en la misma casa."
+      },
+      "grammarIds": [
+        "counters",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c13c-sui-oh-kai",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "おっ",
+          "reading": "おっ",
+          "lemmaId": "ott"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Anda, Kai!"
+      },
+      "grammarIds": [
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c13c-ren-what-saw",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見た",
+          "reading": "みた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué viste?"
+      },
+      "grammarIds": [
+        "past-verb",
+        "question"
+      ]
+    },
+    {
+      "id": "c13c-kai-meant-to",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "見る",
+          "reading": "みる",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "つもり",
+          "reading": "つもり",
+          "lemmaId": "tsumori"
+        },
+        {
+          "surface": "だった",
+          "reading": "だった",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "いない",
+          "reading": "いない",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esa era la idea. Pero Hiruko se me esfumó."
+      },
+      "grammarIds": [
+        "tsumori",
+        "past-adjective"
+      ]
+    },
+    {
+      "id": "c13c-kai-inside",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto es de ahí dentro."
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c13c-sui-same",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es el mismo sello. Los nombres también salen de ahí."
+      },
+      "grammarIds": [
+        "identity",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c13c-where",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "oku",
+      "prompt": {
+        "es": "Decide: ¿dónde queda cada objeto?"
+      },
+      "options": [
+        {
+          "es": "El cuaderno, en casa de Fumi; el reloj de Ren, en casa de Yū."
+        },
+        {
+          "es": "Los dos en casa de Fumi."
+        },
+        {
+          "es": "Los dos en el sentō, junto al mapa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "フミの家に、置いておく y ユウの家に置こう. Así ningún nanashi los encuentra juntos: 一つの家に、二つは置かない."
+      },
+      "lineId": "c13c-ren-yuu"
+    },
+    {
+      "id": "c13c-proposal",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ie",
+      "prompt": {
+        "es": "Elige: ¿qué propone Ren con 置こう?"
+      },
+      "options": [
+        {
+          "es": "Dejar el reloj de su hermano en casa de Yū."
+        },
+        {
+          "es": "Que Sui deje los dos objetos en casa de Yū."
+        },
+        {
+          "es": "Quedarse él con el reloj."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "置こう es la forma 〜よう de 置く: Ren propone y decide a la vez, «vamos a dejarlo». Se separa del reloj para que el nombre de su hermano esté a salvo."
+      },
+      "lineId": "c13c-ren-yuu"
+    },
+    {
+      "id": "c13c-kai-intent",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tsumori",
+      "prompt": {
+        "es": "Verifica: ¿qué pensaba hacer Kai en el túnel y qué pasó?"
+      },
+      "options": [
+        {
+          "es": "Pensaba seguir a Hiruko para ver qué hacía, pero lo perdió."
+        },
+        {
+          "es": "Pensaba cerrar la reja con Hiruko dentro, y lo hizo."
+        },
+        {
+          "es": "Pensaba volver a casa, y volvió."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見るつもりだった: «pensaba ver». Con だった la intención queda en el pasado: no salió como quería. ヒルコは、もういない."
+      },
+      "lineId": "c13c-kai-meant-to"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch13-objects-table.webp",
+          "alt": {
+            "es": "Un mapa de 裏町 desplegado sobre la mesa del sentō, con tres casas marcadas en rojo; al lado, un cuaderno pequeño y un reloj de bolsillo con un puente dibujado en la tapa."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al amanecer, Sui y Ren no han dormido. Sobre el mapa están el cuaderno de la persona de la estación y el reloj de bolsillo del hermano de Ren. Ren lo mira un rato antes de soltarlo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13c-sui-station",
+            "c13c-ren-yuu",
+            "c13c-sui-not-two"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13c-where"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13c-proposal"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Se abre la puerta. Kai entra con la chaqueta manchada de barro y el farol apagado."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13c-sui-oh-kai",
+            "c13c-ren-what-saw",
+            "c13c-kai-meant-to"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13c-kai-intent"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai deja sobre el mapa una etiqueta de cartón como las del andén. Tiene un sello: el mismo que las hojas de Hiruko. Debajo, la dirección de un depósito municipal de objetos perdidos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13c-kai-inside",
+            "c13c-sui-same"
+          ]
+        }
+      ]
+    }
+  ]
+}

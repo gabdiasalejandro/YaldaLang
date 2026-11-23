@@ -206,6 +206,33 @@ sigue a Hiruko? Pistas: つもり (c13-03) y lo que Kai le dijo a Ren al oído (
 objeto dejar en cada casa (〜ておく), elige una propuesta (〜よう) y verifica la intención de Kai (つもり). Kai
 vuelve con un dato: el registro sale de un depósito de objetos perdidos.
 
+**Producido (2026-11-23).** 6 sesiones y 5 tarjetas, en `content/ja/chapters/13/`. Diferencias con la tabla:
+
+- Entradas por sesión: c13-01 先生 (T, `sensei` heredado), ええ (F, `ee`) y おっ (F, `ott`); c13-02 払う y 考える (T)
+  (`volitional`); c13-03 バカ (T, `baka`) y つもり (F, `tsumori`) (`imperative` antes de 待て, `tsumori` antes del susurro);
+  c13-04 置く (T, `oku`) (`te-oku`). Los 8 lemas del CSV previstos entran todos; no hay extras.
+- **El imperativo se registra como formas de cada verbo** (待て, 行け, 払え, 帰れ, 来るな), sin una entrada な: una な
+  suelta chocaría con el 〜な de los adjetivos (好きな) en los guiones futuros, como pasó con の. **El auxiliar おく es una
+  forma de `oku`** (置いておく = 置いて + おく), igual que 置こう y 置かない.
+- El precio del trato es el farol: 灯で、払ってください. La reja es la que Hiruko cerró en el capítulo 8 y que solo se abrió
+  con los hilos del farol de Kai; Hiruko, sin farol propio, no puede abrirla. Ren le recuerda a Kai もう入らないって言った.
+- Hiruko llama 先生 a Hayato y solo «descubre» a Kai con おっ; Kai lo explica con 強い人の前で、いい人になるんだ. En c13-03 Kai
+  le susurra a Ren それを見るつもりだ y le prohíbe ir (来るな). En e13 Ren va de todos modos: lo deduce
+  (帰るつもりは、ないんだ) y Kai lo despide con バカ。来るなって言った。帰れ.
+- Los objetos del cierre son el cuaderno de la persona de la estación (a casa de Fumi) y **el reloj de bolsillo de Nao**,
+  que Ren suelta para dejarlo en casa de Yū (ユウの家に置こう). El capítulo 14 debe respetar ese reparto. El dato de Kai
+  sale en la leyenda: una etiqueta con el mismo sello que las hojas de Hiruko y la dirección de un depósito municipal de
+  objetos perdidos (あの名前も、ここからだ). No se usa あった: no es forma registrada de `aru` y `chapter-03` no admite formas.
+- Formas nuevas en entradas heredadas: 行こう y 行け (`iku`); 来た, 来たら y 来るな (`kuru`); 帰れ (`kaeru`); 待て y
+  待っています (`matsu`). `sensei` conserva su significado y su ejemplo (あの人は先生です). Fichas de kanji nuevas: 払, 考 y 置.
+- Sin hablantes nuevos. Ninguna tarjeta es de una mora.
+- Reapariciones dentro del capítulo: 先生 (e13), ええ (c13-03, e13), おっ (cierre), 払う (e13), 考える (c13-03), バカ (e13),
+  つもり (e13, cierre) y 置く (cierre).
+- Imágenes nuevas: `arcs/arc-13.webp`, `panels/ch13-hiruko-deal.webp` y `panels/ch13-objects-table.webp` (c13-04 y cierre).
+  Se reutilizan `scenes/base-sento.webp`, `characters/hiruko-smirk.webp`, `characters/kai-angry.webp` (viñeta de c13-03),
+  `scenes/tunnel-gate.webp`, `characters/hiruko.webp` y `characters/kai-neutral.webp`.
+- Benchmark acumulado tras `arc-13`: MHA E2 contenido 46.8 %, JJK E2 contenido 41.5 % (185 lemas).
+
 ## 6. Capítulo 14 · Objetos que recuerdan (`arc-14`, misión breve de preparación)
 
 **Historia.** Sui y Ren visitan a las familias de los desaparecidos. La madre del empleado guarda una bufanda que

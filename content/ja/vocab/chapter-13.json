@@ -1,0 +1,510 @@
+[
+  {
+    "id": "ee",
+    "surface": "ええ",
+    "reading": "ええ",
+    "meaning": {
+      "es": "sí (más suave y cortés que うん); ええ、ええ: «claro, claro», para dar la razón"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ええ",
+            "reading": "ええ",
+            "lemmaId": "ee"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, no se preocupe."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ott",
+    "surface": "おっ",
+    "reading": "おっ",
+    "meaning": {
+      "es": "¡anda!, ¡vaya! (al fijarse en algo o en alguien)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "おっ",
+            "reading": "おっ",
+            "lemmaId": "ott"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Anda, Kai también está."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harau",
+    "surface": "払う",
+    "reading": "はらう",
+    "meaning": {
+      "es": "pagar"
+    },
+    "forms": [
+      {
+        "surface": "払って",
+        "reading": "はらって"
+      },
+      {
+        "surface": "払え",
+        "reading": "はらえ"
+      },
+      {
+        "surface": "払います",
+        "reading": "はらいます"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "払います",
+            "reading": "はらいます",
+            "lemmaId": "harau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Pago yo."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "払って",
+            "reading": "はらって",
+            "lemmaId": "harau"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Pague con eso, por favor."
+        },
+        "grammarIds": [
+          "place-de",
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kangaeru",
+    "surface": "考える",
+    "reading": "かんがえる",
+    "meaning": {
+      "es": "pensar (darle vueltas a algo antes de decidir)"
+    },
+    "forms": [
+      {
+        "surface": "考えよう",
+        "reading": "かんがえよう"
+      },
+      {
+        "surface": "考えて",
+        "reading": "かんがえて"
+      },
+      {
+        "surface": "考えない",
+        "reading": "かんがえない"
+      },
+      {
+        "surface": "考えましょう",
+        "reading": "かんがえましょう"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "考えよう",
+            "reading": "かんがえよう",
+            "lemmaId": "kangaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Pensémoslo entre todos."
+        },
+        "grammarIds": [
+          "volitional"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "考えて",
+            "reading": "かんがえて",
+            "lemmaId": "kangaeru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Piénsalo!"
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baka",
+    "surface": "バカ",
+    "reading": "バカ",
+    "meaning": {
+      "es": "tonto, idiota (insulto; entre amigos, reproche brusco)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "バカ",
+            "reading": "バカ",
+            "lemmaId": "baka"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Kai no es tonto."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "バカ",
+            "reading": "バカ",
+            "lemmaId": "baka"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "違う",
+            "reading": "ちがう",
+            "lemmaId": "chigau"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Tonto! ¡No es eso!"
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tsumori",
+    "surface": "つもり",
+    "reading": "つもり",
+    "meaning": {
+      "es": "intención, plan (V + つもりだ: pensar hacer algo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "見る",
+            "reading": "みる",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "つもり",
+            "reading": "つもり",
+            "lemmaId": "tsumori"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Pienso mirar."
+        },
+        "grammarIds": [
+          "tsumori"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oku",
+    "surface": "置く",
+    "reading": "おく",
+    "meaning": {
+      "es": "poner, dejar (en un sitio); V-て + おく: dejar hecho de antemano"
+    },
+    "forms": [
+      {
+        "surface": "置いて",
+        "reading": "おいて"
+      },
+      {
+        "surface": "置こう",
+        "reading": "おこう"
+      },
+      {
+        "surface": "置かない",
+        "reading": "おかない"
+      },
+      {
+        "surface": "おく",
+        "reading": "おく"
+      },
+      {
+        "surface": "おいた",
+        "reading": "おいた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "置いて",
+            "reading": "おいて",
+            "lemmaId": "oku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Déjalo aquí."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "フミ",
+            "reading": "フミ",
+            "lemmaId": "fumi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "置いて",
+            "reading": "おいて",
+            "lemmaId": "oku"
+          },
+          {
+            "surface": "おく",
+            "reading": "おく",
+            "lemmaId": "oku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo dejo en casa de Fumi."
+        },
+        "grammarIds": [
+          "te-oku",
+          "possession"
+        ]
+      }
+    ]
+  }
+]

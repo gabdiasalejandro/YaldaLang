@@ -218,3 +218,14 @@ sustituto tiene la misma cara y el mismo delantal que el empleado; solo cambian 
 - [ ] `panels/ch12-two-workers.webp`: en primer plano, el empleado de la sonrisa fija; detrás, a través del cristal redondo de una secadora, la misma cara golpea con el puño.
 - [ ] `panels/ch12-boy-vanishes.webp`: la puerta trasera de la lavandería abierta a un callejón con niebla; el muchacho del puente se aleja con el sustituto.
 - [ ] `monsters/substitute-revealed.webp`: el sustituto deshecho en etiquetas de papel atadas con hilo, con un hueco donde tenía la cara, bajo luz roja.
+
+## Capítulo 13 · El trato de Hiruko
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/base-sento.webp`,
+`characters/hiruko-smirk.webp`, `characters/hiruko.webp`, `characters/kai-angry.webp`, `characters/kai-neutral.webp`,
+`characters/hayato-calm.webp`, `characters/hayato-serious.webp` y `scenes/tunnel-gate.webp`. Continuidad: la carpeta de
+Hiruko es de cartón gris con gomas; el reloj de bolsillo del hermano de Ren lleva un puente dibujado en la tapa.
+
+- [ ] `arcs/arc-13.webp`: portada. La carpeta abierta de Hiruko sobre la mesa del sentō, con hojas de nombres tachados y sellos rojos; al fondo, desenfocados, Hiruko inclinado en una reverencia y Kai de brazos cruzados.
+- [ ] `panels/ch13-hiruko-deal.webp`: las manos de Hiruko abren una carpeta gris sobre la mesa; hojas con columnas de nombres tachados con tinta negra y sellos rojos municipales, sin texto legible. Al lado, un plano del río con una reja marcada.
+- [ ] `panels/ch13-objects-table.webp`: un mapa de 裏町 desplegado sobre la mesa del sentō, con tres casas marcadas en rojo; al lado, un cuaderno pequeño y un reloj de bolsillo con un puente dibujado en la tapa. Sin texto legible.

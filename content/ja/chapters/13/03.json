@@ -1,0 +1,543 @@
+{
+  "id": "ja-c13-03",
+  "title": {
+    "es": "Kai acepta"
+  },
+  "goal": {
+    "es": "Decide qué piensa hacer Kai de verdad y reconoce sus órdenes."
+  },
+  "intro": {
+    "es": "En el sentō, un momento después."
+  },
+  "vocab": [
+    "baka",
+    "tsumori"
+  ],
+  "cards": [
+    "baka"
+  ],
+  "grammar": [
+    "tsumori",
+    "imperative"
+  ],
+  "story": [
+    {
+      "id": "c13-kai-deal",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "やる",
+          "reading": "やる",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hecho. Lo haré."
+      },
+      "grammarIds": [
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c13-hiruko-midnight",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "十二時",
+          "reading": "じゅうにじ",
+          "lemmaId": "juuniji"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待っています",
+          "reading": "まっています",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, sí. Le espero a las doce."
+      },
+      "grammarIds": [
+        "time-ni",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c13-ren-think",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "考えて",
+          "reading": "かんがえて",
+          "lemmaId": "kangaeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "悪い",
+          "reading": "わるい",
+          "lemmaId": "warui"
+        },
+        {
+          "surface": "奴",
+          "reading": "やつ",
+          "lemmaId": "yatsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Kai, piénsalo! ¡Hiruko es un mal tipo!"
+      },
+      "grammarIds": [
+        "te-request",
+        "rough-speech"
+      ]
+    },
+    {
+      "id": "c13-kai-wait",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "待て",
+          "reading": "まて",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Calla."
+      },
+      "grammarIds": [
+        "imperative"
+      ]
+    },
+    {
+      "id": "c13-kai-whisper",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "バカ",
+          "reading": "バカ",
+          "lemmaId": "baka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "する",
+          "reading": "する",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "見る",
+          "reading": "みる",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "つもり",
+          "reading": "つもり",
+          "lemmaId": "tsumori"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tonto. ¿Qué va a hacer Hiruko ahí dentro? Eso es lo que pienso ver."
+      },
+      "grammarIds": [
+        "place-de",
+        "question",
+        "tsumori"
+      ]
+    },
+    {
+      "id": "c13-ren-me-too",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行く",
+          "reading": "いく",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también voy."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c13-kai-dont-come",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "来るな",
+          "reading": "くるな",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tú no vienes."
+      },
+      "grammarIds": [
+        "imperative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c13-kai-plan",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tsumori",
+      "prompt": {
+        "es": "Decide: ¿qué piensa hacer Kai de verdad?"
+      },
+      "options": [
+        {
+          "es": "Abrir la reja para ver qué hace Hiruko dentro."
+        },
+        {
+          "es": "Abrir la reja, cobrar la lista y volver a casa."
+        },
+        {
+          "es": "No abrir la reja y quedarse con la carpeta."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "それを見るつもりだ: «eso es lo que pienso ver». つもり dice la intención de Kai, que no es la que cree Hiruko."
+      },
+      "lineId": "c13-kai-whisper"
+    },
+    {
+      "id": "c13-baka-tone",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "baka",
+      "prompt": {
+        "es": "Interpreta: ¿qué quiere decir Kai con esa バカ?"
+      },
+      "options": [
+        {
+          "es": "Es un reproche brusco pero de confianza: «tonto, no lo entiendes»."
+        },
+        {
+          "es": "Quiere que Hiruko lo oiga y se enfade."
+        },
+        {
+          "es": "Se está llamando tonto a sí mismo por aceptar."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Kai baja la voz cuando Hiruko ya se ha ido. バカ entre compañeros es brusco, pero no es un ataque: va seguido de su plan."
+      },
+      "lineId": "c13-kai-whisper"
+    },
+    {
+      "id": "c13-commands",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kuru",
+      "prompt": {
+        "es": "Reconoce: ¿qué le ordena Kai a Ren con 待て y con 来るな?"
+      },
+      "options": [
+        {
+          "es": "Que se calle y que no lo acompañe."
+        },
+        {
+          "es": "Que espere un momento y que luego venga."
+        },
+        {
+          "es": "Que espere a Hiruko y que vuelva con él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待て es el imperativo de 待つ: «quieto, calla». 来る + な prohíbe: «no vengas». Son órdenes tajantes, sin cortesía."
+      },
+      "lineId": "c13-kai-dont-come"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-angry.webp",
+          "alt": {
+            "es": "Kai, con la mandíbula apretada, cierra la carpeta de Hiruko de un golpe."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai cierra la carpeta de un golpe y la empuja hacia Hiruko."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "baka"
+          ],
+          "grammarIds": [
+            "imperative"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-kai-deal",
+            "c13-hiruko-midnight",
+            "c13-ren-think",
+            "c13-kai-wait"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko se despide con otra reverencia y se va. Cuando la puerta se cierra, Kai se agacha junto a Ren y baja la voz."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "tsumori"
+          ],
+          "grammarIds": [
+            "tsumori"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-kai-whisper"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-kai-plan"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-baka-tone"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se levanta y coge su farol. Kai le pone una mano en el hombro y lo vuelve a sentar."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-ren-me-too",
+            "c13-kai-dont-come"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-commands"
+        }
+      ]
+    }
+  ]
+}

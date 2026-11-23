@@ -1,0 +1,514 @@
+{
+  "id": "ja-e13",
+  "title": {
+    "es": "La reja del túnel"
+  },
+  "goal": {
+    "es": "Escucha la noche del trato y decide si Kai lo cumple o sigue a Hiruko."
+  },
+  "intro": {
+    "es": "Medianoche, bajo el puente."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e13-hiruko-sensei",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来ません",
+          "reading": "きません",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿El maestro no viene?"
+      },
+      "grammarIds": [
+        "verb-negative",
+        "question"
+      ]
+    },
+    {
+      "id": "e13-kai-no",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "来ない",
+          "reading": "こない",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "e13-kai-pay",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "開けた",
+          "reading": "あけた",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "払え",
+          "reading": "はらえ",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya está abierta. Paga."
+      },
+      "grammarIds": [
+        "past-verb",
+        "imperative"
+      ]
+    },
+    {
+      "id": "e13-hiruko-here",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Claro, claro. Aquí tiene."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "e13-kai-go",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "行け",
+          "reading": "いけ",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tú delante."
+      },
+      "grammarIds": [
+        "imperative"
+      ]
+    },
+    {
+      "id": "e13-hiruko-go-home",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰ります",
+          "reading": "かえります",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y usted vuelve a casa?"
+      },
+      "grammarIds": [
+        "verb-dictionary",
+        "question"
+      ]
+    },
+    {
+      "id": "e13-kai-yes",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Me vuelvo."
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e13-ren-no-intention",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "つもり",
+          "reading": "つもり",
+          "lemmaId": "tsumori"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No piensa volver a casa."
+      },
+      "grammarIds": [
+        "tsumori",
+        "n-da"
+      ]
+    },
+    {
+      "id": "e13-kai-baka",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "バカ",
+          "reading": "バカ",
+          "lemmaId": "baka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来るな",
+          "reading": "くるな",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰れ",
+          "reading": "かえれ",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tonto. Te dije que no vinieras. Vuelve a casa."
+      },
+      "grammarIds": [
+        "quote-tte",
+        "imperative"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e13-deal",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tsumori",
+      "prompt": {
+        "es": "Decide: ¿Kai cumple el trato o sigue a Hiruko?"
+      },
+      "options": [
+        {
+          "es": "Las dos cosas: abre la reja como prometió, pero solo para seguir a Hiruko y ver qué hace dentro."
+        },
+        {
+          "es": "Cumple el trato, cobra la carpeta y vuelve a casa."
+        },
+        {
+          "es": "Rompe el trato: no abre la reja."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Kai abre (開けた) y cobra (払え), pero ya se lo había dicho a Ren al oído: それを見るつもりだ. Ren lo ve: 帰るつもりは、ないんだ."
+      },
+      "lineId": "e13-kai-baka"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/tunnel-gate.webp",
+          "alt": {
+            "es": "La reja oxidada del túnel bajo el puente, de noche, con la cerradura nueva brillando y el agua negra del río al fondo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Medianoche. Bajo el puente, Hiruko espera junto a la reja con las manos juntas. Kai llega solo, con el farol colgado del hombro."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e13-hiruko-sensei",
+            "e13-kai-no"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai alza el farol. Como aquella noche, los hilos rojos se meten en la cerradura. La reja se abre con un chirrido."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e13-kai-pay",
+            "e13-hiruko-here"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko.webp",
+          "alt": {
+            "es": "Hiruko, iluminado desde abajo por el farol, aprieta contra el pecho la mano que acaba de soltar la carpeta."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko suelta la carpeta como si le quemara. Mira el túnel y luego a Kai."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e13-kai-go",
+            "e13-hiruko-go-home",
+            "e13-kai-yes"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko baja hacia la oscuridad. Kai cuenta en silencio, tapa el farol con la chaqueta y baja tras él. Entre los pilares del puente, alguien lo ha visto todo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e13-ren-no-intention"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/kai-neutral.webp",
+          "alt": {
+            "es": "Kai se vuelve desde la boca del túnel hacia los pilares, con el farol tapado bajo la chaqueta."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai no se sorprende. Señala la orilla con la barbilla."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e13-kai-baka"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai desaparece en el túnel. Ren se queda junto a la reja hasta que deja de oír sus pasos."
+          }
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e13-deal"
+        }
+      ]
+    }
+  ]
+}

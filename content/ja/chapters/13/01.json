@@ -1,0 +1,547 @@
+{
+  "id": "ja-c13-01",
+  "title": {
+    "es": "Visita al sentō"
+  },
+  "goal": {
+    "es": "Interpreta cómo trata Hiruko a cada uno y por qué llama 先生 a Hayato."
+  },
+  "intro": {
+    "es": "A la mañana siguiente, en la puerta del sentō."
+  },
+  "vocab": [
+    "sensei",
+    "ee",
+    "ott"
+  ],
+  "cards": [
+    "sensei"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c13-hiruko-long-time",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "久しぶり",
+          "reading": "ひさしぶり",
+          "lemmaId": "hisashiburi"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Maestro, cuánto tiempo sin verlo."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c13-kai-what-talk",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "おい",
+          "reading": "おい",
+          "lemmaId": "oi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Eh, Hiruko. ¿Qué asunto es ese?"
+      },
+      "grammarIds": [
+        "rough-speech",
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c13-hiruko-oh-kai",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "おっ",
+          "reading": "おっ",
+          "lemmaId": "ott"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "います",
+          "reading": "います",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Anda, ¿Kai también está aquí?"
+      },
+      "grammarIds": [
+        "additive-mo",
+        "existence",
+        "question"
+      ]
+    },
+    {
+      "id": "c13-hiruko-good-talk",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, sí. Le traigo un buen asunto, maestro."
+      },
+      "grammarIds": [
+        "identity",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c13-ren-sensei",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿«Maestro»?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c13-kai-strong-people",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "強い",
+          "reading": "つよい",
+          "lemmaId": "tsuyoi"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "lemmaId": "mae"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なる",
+          "reading": "なる",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Delante de los fuertes, se vuelve todo amabilidad."
+      },
+      "grammarIds": [
+        "position",
+        "become",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c13-hayato-what",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Usted dirá."
+      },
+      "grammarIds": [
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c13-oh-kai",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ott",
+      "prompt": {
+        "es": "Interpreta: ¿qué deja ver ese おっ de Hiruko al ver a Kai?"
+      },
+      "options": [
+        {
+          "es": "Que finge fijarse en él solo entonces, como si no contara."
+        },
+        {
+          "es": "Que se alegra de verdad de verlo."
+        },
+        {
+          "es": "Que le tiene miedo y quiere irse."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "おっ marca que uno se fija en algo de pronto. Hiruko saluda primero a Hayato con una reverencia y solo después «descubre» a Kai."
+      },
+      "lineId": "c13-hiruko-oh-kai"
+    },
+    {
+      "id": "c13-why-sensei",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sensei",
+      "prompt": {
+        "es": "Interpreta: ¿por qué Hiruko llama 先生 a Hayato y Kai no?"
+      },
+      "options": [
+        {
+          "es": "Para halagar al más fuerte: delante de los fuertes, Hiruko se vuelve amable."
+        },
+        {
+          "es": "Porque Hayato fue su profesor en una escuela."
+        },
+        {
+          "es": "Porque Hiruko no sabe cómo se llama Hayato."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "先生 es un trato de respeto para quien sabe o puede más. Kai lo explica: 強い人の前で、いい人になるんだ."
+      },
+      "lineId": "c13-kai-strong-people"
+    },
+    {
+      "id": "c13-build-strong",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c13-kai-strong-people",
+      "prompt": {
+        "es": "Reconstruye lo que Kai dice de Hiruko."
+      },
+      "feedback": {
+        "es": "強い人の前で: «delante de los fuertes». いい人になる: «se vuelve buena persona». んだ da la explicación."
+      },
+      "distractors": [
+        "wo",
+        "ga"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "Entrada del sentō por la mañana: la cortina de tela recogida, los zapatos alineados en el escalón y la luz gris de la calle en el umbral."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato abre la puerta. En el umbral, Hiruko se inclina hasta casi tocar el suelo con la frente. Lleva una carpeta bajo el brazo."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "sensei",
+            "ee",
+            "ott"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-hiruko-long-time",
+            "c13-kai-what-talk",
+            "c13-hiruko-oh-kai"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-oh-kai"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko-smirk.webp",
+          "alt": {
+            "es": "Hiruko sonríe con las manos juntas sobre la carpeta, la cabeza todavía inclinada hacia Hayato."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko no aparta la vista de Hayato. Detrás de él, Kai se cruza de brazos."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-hiruko-good-talk",
+            "c13-ren-sensei",
+            "c13-kai-strong-people"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-why-sensei"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-build-strong"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato se aparta del umbral y le señala la mesa con la mano abierta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-hayato-what"
+          ]
+        }
+      ]
+    }
+  ]
+}

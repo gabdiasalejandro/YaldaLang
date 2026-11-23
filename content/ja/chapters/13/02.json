@@ -1,0 +1,581 @@
+{
+  "id": "ja-c13-02",
+  "title": {
+    "es": "El registro"
+  },
+  "goal": {
+    "es": "Decide qué pone cada parte en el trato y cuál es la respuesta del equipo."
+  },
+  "intro": {
+    "es": "Alrededor de la mesa del sentō."
+  },
+  "vocab": [
+    "harau",
+    "kangaeru"
+  ],
+  "cards": [
+    "harau",
+    "kangaeru"
+  ],
+  "grammar": [
+    "volitional"
+  ],
+  "story": [
+    {
+      "id": "c13-hiruko-names",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "覚えていない",
+          "reading": "おぼえていない",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Son nombres que ya no recuerda nadie."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "additive-mo",
+        "identity"
+      ]
+    },
+    {
+      "id": "c13-sui-yuki-too",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "También está el de Yuki."
+      },
+      "grammarIds": [
+        "possession",
+        "additive-mo",
+        "existence"
+      ]
+    },
+    {
+      "id": "c13-kai-what-pay",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "払う",
+          "reading": "はらう",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y qué hay que pagar?"
+      },
+      "grammarIds": [
+        "object-wo",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c13-hiruko-pay-light",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "払って",
+          "reading": "はらって",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Páguenme con el farol."
+      },
+      "grammarIds": [
+        "place-de",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c13-hiruko-open-there",
+      "speaker": "hiruko",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あそこ",
+          "reading": "あそこ",
+          "lemmaId": "asoko"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "開けて",
+          "reading": "あけて",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Que Kai abra aquello con su farol."
+      },
+      "grammarIds": [
+        "possession",
+        "place-de",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c13-ren-you-said",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "カイ",
+          "reading": "カイ",
+          "lemmaId": "kai"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "入らない",
+          "reading": "はいらない",
+          "lemmaId": "hairu"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Kai, tú dijiste que no volverías a entrar ahí."
+      },
+      "grammarIds": [
+        "quote-tte",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c13-hayato-think",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "考えましょう",
+          "reading": "かんがえましょう",
+          "lemmaId": "kangaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pensémoslo entre todos."
+      },
+      "grammarIds": [
+        "invitation",
+        "place-de"
+      ]
+    },
+    {
+      "id": "c13-kai-lets-go",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "いや",
+          "reading": "いや",
+          "lemmaId": "iya"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "考えない",
+          "reading": "かんがえない",
+          "lemmaId": "kangaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行こう",
+          "reading": "いこう",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No. No hay nada que pensar. Vamos."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "volitional"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c13-who-pays",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "harau",
+      "prompt": {
+        "es": "Decide: ¿qué pone cada parte en el trato?"
+      },
+      "options": [
+        {
+          "es": "Hiruko da la lista de nombres; Kai tiene que abrir aquella reja con su farol."
+        },
+        {
+          "es": "Hiruko paga con dinero y el equipo le da la lista."
+        },
+        {
+          "es": "Kai da su propio nombre a cambio de la lista."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "灯で払ってください: Hiruko no quiere dinero. El precio es el farol de Kai: あそこを開けてください."
+      },
+      "lineId": "c13-hiruko-open-there"
+    },
+    {
+      "id": "c13-team-answer",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kangaeru",
+      "prompt": {
+        "es": "Compara: ¿qué propone Hayato y qué responde Kai?"
+      },
+      "options": [
+        {
+          "es": "Hayato propone pensarlo entre todos; Kai quiere ir sin pensarlo."
+        },
+        {
+          "es": "Los dos quieren pensarlo con calma."
+        },
+        {
+          "es": "Hayato quiere ir ya; Kai prefiere pensarlo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "考えましょう es la propuesta formal de Hayato. Kai contesta en casual: 考えない。行こう, con la forma 〜よう de 行く."
+      },
+      "lineId": "c13-kai-lets-go"
+    },
+    {
+      "id": "c13-build-go",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c13-hayato-think",
+      "prompt": {
+        "es": "Reconstruye la propuesta de Hayato."
+      },
+      "feedback": {
+        "es": "皆で: «entre todos». 考えましょう es la forma formal de 考えよう."
+      },
+      "distractors": [
+        "ni",
+        "wo"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch13-hiruko-deal.webp",
+          "alt": {
+            "es": "Las manos de Hiruko abren una carpeta sobre la mesa: hojas con columnas de nombres tachados y sellos rojos del ayuntamiento."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko abre la carpeta despacio, hoja por hoja. Cada nombre está tachado con la misma tinta negra. Al lado de cada uno, un sello municipal."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "harau",
+            "kangaeru"
+          ],
+          "grammarIds": [
+            "volitional"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-hiruko-names",
+            "c13-sui-yuki-too",
+            "c13-kai-what-pay"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hiruko saca un plano del río y apoya un dedo sobre una reja bajo el puente. Kai la reconoce: es la reja del túnel donde Hiruko los encerró."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-hiruko-pay-light",
+            "c13-hiruko-open-there"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-who-pays"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren mira a Kai. Kai no aparta los ojos de la carpeta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c13-ren-you-said",
+            "c13-hayato-think",
+            "c13-kai-lets-go"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-team-answer"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c13-build-go"
+        }
+      ]
+    }
+  ]
+}
