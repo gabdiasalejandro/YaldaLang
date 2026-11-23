@@ -1,0 +1,645 @@
+{
+  "id": "ja-c12-01",
+  "title": {
+    "es": "Turno de noche"
+  },
+  "goal": {
+    "es": "Escucha lo que se cuenta de la lavandería y di qué hace cada uno mientras vigila."
+  },
+  "intro": {
+    "es": "Medianoche. La dirección del horario lleva a una lavandería que no cierra nunca."
+  },
+  "vocab": [
+    "konna",
+    "hanashi",
+    "nagara"
+  ],
+  "cards": [
+    "hanashi"
+  ],
+  "grammar": [
+    "nagara"
+  ],
+  "story": [
+    {
+      "id": "c12-ren-hour",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "こんな",
+          "reading": "こんな",
+          "lemmaId": "konna"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hay gente incluso a estas horas."
+      },
+      "grammarIds": [
+        "existence",
+        "time-ni"
+      ]
+    },
+    {
+      "id": "c12-sui-story",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ren, ¿sabes lo que se cuenta de este sitio?"
+      },
+      "grammarIds": [
+        "possession",
+        "object-wo",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c12-ren-no",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No."
+      },
+      "grammarIds": [
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c12-sui-rumor",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "帰らない",
+          "reading": "かえらない",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "そんな",
+          "reading": "そんな",
+          "lemmaId": "sonna"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Que hay empleados que entran de noche y no vuelven a casa. Eso cuentan."
+      },
+      "grammarIds": [
+        "time-ni",
+        "verb-negative",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-sui-watch",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "ながら",
+          "reading": "ながら",
+          "lemmaId": "nagara"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo espero sin quitarle el ojo de encima."
+      },
+      "grammarIds": [
+        "nagara"
+      ]
+    },
+    {
+      "id": "c12-ren-eat",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "食べ",
+          "reading": "たべ",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "ながら",
+          "reading": "ながら",
+          "lemmaId": "nagara"
+        },
+        {
+          "surface": "待つ",
+          "reading": "まつ",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo espero comiendo."
+      },
+      "grammarIds": [
+        "nagara"
+      ]
+    },
+    {
+      "id": "c12-sui-eat",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "食べ",
+          "reading": "たべ",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "ながら",
+          "reading": "ながら",
+          "lemmaId": "nagara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pues come, pero mirando."
+      },
+      "grammarIds": [
+        "nagara",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c12-ren-dryer",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あれ",
+          "reading": "あれ",
+          "lemmaId": "are"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y eso? No hay nada dentro."
+      },
+      "grammarIds": [
+        "question",
+        "existence"
+      ]
+    },
+    {
+      "id": "c12-sui-konna",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "こんな",
+          "reading": "こんな",
+          "lemmaId": "konna"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿A estas horas?"
+      },
+      "grammarIds": [
+        "time-ni",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c12-rumor",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "hanashi",
+      "prompt": {
+        "es": "Identifica: ¿qué se cuenta de la lavandería?"
+      },
+      "options": [
+        {
+          "es": "Que hay empleados que entran de noche y no vuelven a casa."
+        },
+        {
+          "es": "Que las lavadoras se encienden solas."
+        },
+        {
+          "es": "Que Hiruko vende amuletos en el mostrador."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ここの人が帰らない。そんな話だ: «los de aquí no vuelven a casa; eso es lo que se cuenta». 話 es lo que alguien cuenta."
+      },
+      "lineId": "c12-sui-rumor"
+    },
+    {
+      "id": "c12-each",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "nagara",
+      "prompt": {
+        "es": "Decide: ¿qué le pide Sui a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que coma, pero sin dejar de vigilar."
+        },
+        {
+          "es": "Que deje de comer y vigile."
+        },
+        {
+          "es": "Que vigile él mientras ella come."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "食べながら見て: ながら une dos acciones a la vez. La principal es la del final, 見て, «mira». Comer es lo que Ren hace mientras tanto."
+      },
+      "lineId": "c12-sui-eat"
+    },
+    {
+      "id": "c12-build-watch",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c12-sui-watch",
+      "prompt": {
+        "es": "Reconstruye lo que hace Sui mientras espera."
+      },
+      "feedback": {
+        "es": "私は、見ながら待つ: 見ながら, «mirando»; 待つ, «espero», es la acción principal."
+      },
+      "distractors": [
+        "wo",
+        "ni"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/laundromat.webp",
+          "alt": {
+            "es": "Una lavandería de barrio de noche: lavadoras en marcha, un banco de plástico y una lista de turnos en la pared, bajo un fluorescente que parpadea."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Medianoche. La dirección del horario lleva a una lavandería que no cierra nunca. Ren y Sui se sientan en el banco con una bolsa de ropa como excusa. Detrás del mostrador, un empleado dobla sábanas."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "konna",
+            "hanashi"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-ren-hour",
+            "c12-sui-story",
+            "c12-ren-no",
+            "c12-sui-rumor"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-rumor"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Para no llamar la atención, cada uno se busca algo que hacer. Sui no aparta los ojos del mostrador. Ren abre una bolsa de pan dulce."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "nagara"
+          ],
+          "grammarIds": [
+            "nagara"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-watch",
+            "c12-ren-eat",
+            "c12-sui-eat"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-each"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-build-watch"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al fondo, una secadora se pone en marcha sola. El tambor gira vacío."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-ren-dryer",
+            "c12-sui-konna"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando Ren levanta la vista, el empleado del mostrador ya no dobla sábanas. Los está mirando."
+          }
+        }
+      ]
+    }
+  ]
+}

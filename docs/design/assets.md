@@ -204,3 +204,17 @@ mano izquierda, de la infancia; su hermano sabe cómo se la hizo.
 - [ ] `scenes/coin-lockers.webp`: pasillo de taquillas de consigna en una estación cerrada de noche, con una puerta abierta y luz de fluorescente apagándose. Sin personajes.
 - [ ] `panels/ch11-locker-labels.webp`: dentro de una taquilla abierta, tres etiquetas de cartón iguales atadas con hilo y una hoja con horas escritas a mano, sin texto legible.
 - [ ] `scenes/name-bridge.webp`: puente sobre el río con niebla de madrugada y farolas apagadas, sin personajes. Sirve también para el capítulo 18.
+
+## Capítulo 12 · La lavandería de los turnos
+
+Pendientes de generar (ver `docs/imagenes-pendientes.md`). Se reutilizan `scenes/base-sento.webp`,
+`characters/hayato-calm.webp`, `characters/hayato-serious.webp` y `characters/hiruko-smirk.webp`. Continuidad: el
+sustituto tiene la misma cara y el mismo delantal que el empleado; solo cambian la sonrisa fija y los ojos sin brillo.
+
+- [ ] `arcs/arc-12.webp`: portada. Una lavandería de barrio de noche vista desde la calle, con las lavadoras encendidas; en el banco, Ren y Sui; tras el mostrador, un empleado con delantal.
+- [ ] `scenes/laundromat.webp`: lavandería nocturna con lavadoras en marcha, un banco de plástico, una fila de secadoras al fondo y una lista de turnos escrita a mano en la pared, sin texto legible. Sin personajes.
+- [ ] `characters/worker.webp`: retrato del empleado de la lavandería para sus globos. Unos 30 años, delantal, ojeras, una lista de turnos en la mano y sonrisa cansada.
+- [ ] `monsters/substitute-disguise.webp`: el empleado idéntico al del retrato, con el mismo delantal, sonrisa fija y ojos sin brillo.
+- [ ] `panels/ch12-two-workers.webp`: en primer plano, el empleado de la sonrisa fija; detrás, a través del cristal redondo de una secadora, la misma cara golpea con el puño.
+- [ ] `panels/ch12-boy-vanishes.webp`: la puerta trasera de la lavandería abierta a un callejón con niebla; el muchacho del puente se aleja con el sustituto.
+- [ ] `monsters/substitute-revealed.webp`: el sustituto deshecho en etiquetas de papel atadas con hilo, con un hueco donde tenía la cara, bajo luz roja.

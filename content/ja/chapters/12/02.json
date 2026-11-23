@@ -1,0 +1,815 @@
+{
+  "id": "ja-c12-02",
+  "title": {
+    "es": "El fantasma de las listas"
+  },
+  "goal": {
+    "es": "Entiende por qué el empleado cree en un fantasma y qué razones da Sui para decir que no lo es."
+  },
+  "intro": {
+    "es": "El empleado del turno de noche se acerca al banco con una lista en la mano."
+  },
+  "vocab": [
+    "rei",
+    "kawaru",
+    "shi-reason",
+    "yuki"
+  ],
+  "cards": [
+    "rei",
+    "kawaru"
+  ],
+  "grammar": [
+    "shi-reasons"
+  ],
+  "story": [
+    {
+      "id": "c12-worker-ok",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "こんな",
+          "reading": "こんな",
+          "lemmaId": "konna"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Va todo bien, a estas horas?"
+      },
+      "grammarIds": [
+        "time-ni",
+        "question"
+      ]
+    },
+    {
+      "id": "c12-sui-fine",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待っている",
+          "reading": "まっている",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí, todo bien. Estamos esperando."
+      },
+      "grammarIds": [
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c12-worker-ghost",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "霊",
+          "reading": "れい",
+          "lemmaId": "rei"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "んです",
+          "reading": "んです",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es que aquí hay un fantasma."
+      },
+      "grammarIds": [
+        "existence",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c12-ren-ghost",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "霊",
+          "reading": "れい",
+          "lemmaId": "rei"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Un fantasma?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c12-worker-names",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "変わる",
+          "reading": "かわる",
+          "lemmaId": "kawaru"
+        },
+        {
+          "surface": "んです",
+          "reading": "んです",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Cambian los nombres de la lista. Pero la persona es la misma."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "n-da",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-worker-reasons",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "変わる",
+          "reading": "かわる",
+          "lemmaId": "kawaru"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "霊",
+          "reading": "れい",
+          "lemmaId": "rei"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es de noche, y encima cambian los nombres. Es un fantasma."
+      },
+      "grammarIds": [
+        "shi-reasons",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-sui-correct",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "霊",
+          "reading": "れい",
+          "lemmaId": "rei"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "変わる",
+          "reading": "かわる",
+          "lemmaId": "kawaru"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No es un fantasma. La persona es la misma y el nombre cambia: es un nanashi."
+      },
+      "grammarIds": [
+        "shi-reasons",
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-sui-whose",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y este nombre de quién es?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c12-worker-yuki",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Yuki? No sé quién es."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "question"
+      ]
+    },
+    {
+      "id": "c12-worker-mine",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "lemmaId": "jikan"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Este turno es el mío."
+      },
+      "grammarIds": [
+        "possession",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-ren-what",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "えっ",
+          "reading": "えっ",
+          "lemmaId": "ett"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Eh?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c12-why-ghost",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shi-reason",
+      "prompt": {
+        "es": "Pista: ¿por qué cree el empleado que hay un fantasma?"
+      },
+      "options": [
+        {
+          "es": "Porque es de noche y los nombres de la lista cambian."
+        },
+        {
+          "es": "Porque oye voces dentro de las secadoras."
+        },
+        {
+          "es": "Porque ya nadie viene a lavar la ropa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "夜ですし、名前も変わるし: cada し suma una razón. Para él, noche + nombres que cambian = 霊."
+      },
+      "lineId": "c12-worker-reasons"
+    },
+    {
+      "id": "c12-sui-why",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "rei",
+      "prompt": {
+        "es": "Interpreta: ¿por qué dice Sui que no es un fantasma?"
+      },
+      "options": [
+        {
+          "es": "Porque el nombre cambia y la persona sigue igual: un nanashi toma la forma del nombre que roba."
+        },
+        {
+          "es": "Porque los fantasmas no existen de noche."
+        },
+        {
+          "es": "Porque el empleado está mintiendo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "人は同じだし、名前は変わるし: la misma persona con otro nombre. Un nanashi con un nombre robado toma la forma de su dueño. Por eso 霊じゃない。化け物だ."
+      },
+      "lineId": "c12-sui-correct"
+    },
+    {
+      "id": "c12-whose-name",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yuki",
+      "prompt": {
+        "es": "Decide: ¿de quién puede ser el nombre tachado?"
+      },
+      "options": [
+        {
+          "es": "Del propio empleado: es su turno, pero no reconoce el nombre."
+        },
+        {
+          "es": "De un empleado que se marchó hace años."
+        },
+        {
+          "es": "De Sui: es su turno de vigilancia."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "この時間は、僕の時間です: el turno tachado es el suyo. Y de ユキ dice 知らない人です. A quien le roban el nombre es el primero en olvidarlo."
+      },
+      "lineId": "c12-worker-mine"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/worker.webp",
+          "alt": {
+            "es": "Un empleado de lavandería de unos treinta años, con delantal y una lista de turnos en la mano. Sonríe con cansancio."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado del turno de noche se acerca al banco. Lleva un delantal y una lista en la mano."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-worker-ok",
+            "c12-sui-fine"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado baja la voz y mira la pared, donde está la lista de turnos."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "rei",
+            "kawaru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-worker-ghost",
+            "c12-ren-ghost",
+            "c12-worker-names"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "shi-reason"
+          ],
+          "grammarIds": [
+            "shi-reasons"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-worker-reasons",
+            "c12-sui-correct"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-why-ghost"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-sui-why"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la lista, cada turno tiene un nombre escrito a mano. El de esta noche está tachado con tinta negra."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "yuki"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-whose",
+            "c12-worker-yuki",
+            "c12-worker-mine",
+            "c12-ren-what"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-whose-name"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado vuelve a sonreír, coge una cesta de ropa y se mete en el cuarto del fondo."
+          }
+        }
+      ]
+    }
+  ]
+}

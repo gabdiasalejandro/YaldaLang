@@ -18,6 +18,7 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `hiruko` | Hiruko (adulto servil y untuoso) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.8 | 0.9 | 0.66 |
 | `radio` | Voces de la radio (imitan a Fumi y al hermano de Ren) y Sen'na | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.9 | 1.0 | 0.84 |
 | `boy` | El muchacho del puente (capítulo 11; Haku comparte el perfil) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.5 | 1.05 | 0.82 |
+| `worker` | El empleado de la lavandería (capítulo 12) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.4 | 0.92 | 0.72 |
 | `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
@@ -41,6 +42,10 @@ ningún modelo nuevo. Uso comercial: el de Tsukuyomi-chan (pendiente de revisar,
 El muchacho del puente (`boy`, capítulo 11) también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo). Su
 tono queda justo por encima del de Ren, con un ritmo pausado (1.28) y poca variación, para que suene suave y triste.
 Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
+
+El empleado de la lavandería (`worker`, capítulo 12) también usa Tsukuyomi-chan (no se descargó ningún modelo nuevo).
+Su tono queda entre el de Kai y el de Ren, con un ritmo de 1.28 y poca variación, para que suene cansado y educado.
+El sustituto que copia su cara habla con la misma voz. Uso comercial: el de Tsukuyomi-chan (pendiente de revisar, ver abajo).
 
 Fumi también usa Tsukuyomi-chan (ya instalado; no se descargó ningún modelo nuevo). Su tono queda
 entre el de Sui y el de Ren, con un ritmo pausado (1.27), y sus licencias son las de Tsukuyomi-chan.

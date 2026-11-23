@@ -1,0 +1,513 @@
+{
+  "id": "ja-c12-03",
+  "title": {
+    "es": "Dos empleados"
+  },
+  "goal": {
+    "es": "Distingue al empleado verdadero del que repite y entiende lo que ya no tiene remedio."
+  },
+  "intro": {
+    "es": "El empleado vuelve del cuarto del fondo. Sonríe sin pestañear."
+  },
+  "vocab": [
+    "sumimasen",
+    "dasu",
+    "shimau"
+  ],
+  "cards": [
+    "sumimasen",
+    "dasu"
+  ],
+  "grammar": [
+    "te-shimau"
+  ],
+  "story": [
+    {
+      "id": "c12-sui-where",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Adónde has ido?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "past-verb",
+        "question"
+      ]
+    },
+    {
+      "id": "c12-sub-where",
+      "speaker": "worker",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "どこ",
+          "reading": "どこ",
+          "lemmaId": "doko"
+        },
+        {
+          "surface": "へ",
+          "reading": "え",
+          "lemmaId": "he"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Adónde has ido?"
+      },
+      "grammarIds": [
+        "destination-ni",
+        "past-verb",
+        "question"
+      ],
+      "monster": "/monsters/substitute-disguise.webp"
+    },
+    {
+      "id": "c12-ren-same",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "言う",
+          "reading": "いう",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Dice lo mismo que tú."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12-worker-sorry",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "出して",
+          "reading": "だして",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Perdón! ¡Sáquenme de aquí, por favor!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c12-sub-sorry",
+      "speaker": "worker",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "出して",
+          "reading": "だして",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出して",
+          "reading": "だして",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sáquenme. Sáquenme."
+      },
+      "grammarIds": [
+        "te-request"
+      ],
+      "monster": "/monsters/substitute-disguise.webp"
+    },
+    {
+      "id": "c12-sui-ate",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "食べて",
+          "reading": "たべて",
+          "lemmaId": "taberu"
+        },
+        {
+          "surface": "しまった",
+          "reading": "しまった",
+          "lemmaId": "shimau"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El nanashi ya se ha comido su nombre."
+      },
+      "grammarIds": [
+        "te-shimau",
+        "n-da"
+      ]
+    },
+    {
+      "id": "c12-ren-out",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出す",
+          "reading": "だす",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Aguanta! ¡Ahora te saco!"
+      },
+      "grammarIds": [
+        "te-request",
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c12-real",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sumimasen",
+      "prompt": {
+        "es": "Decide: ¿quién es el empleado de verdad?"
+      },
+      "options": [
+        {
+          "es": "El de la secadora: pide perdón y pide ayuda con sus propias palabras."
+        },
+        {
+          "es": "El del mostrador: es el que habló con ellos."
+        },
+        {
+          "es": "Los dos: son hermanos gemelos."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "すみません y ください son palabras de alguien que pide ayuda. El del mostrador solo repite lo último que oye: どこへ行った？, 出して。出して。"
+      },
+      "lineId": "c12-sub-sorry"
+    },
+    {
+      "id": "c12-asks",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "dasu",
+      "prompt": {
+        "es": "Identifica: ¿qué pide el hombre de la secadora?"
+      },
+      "options": [
+        {
+          "es": "Que lo saquen de ahí."
+        },
+        {
+          "es": "Que apaguen la secadora."
+        },
+        {
+          "es": "Que se marchen de la lavandería."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ここから出してください: 出して es «saca» y ここから, «de aquí». Pide que lo saquen."
+      },
+      "lineId": "c12-worker-sorry"
+    },
+    {
+      "id": "c12-no-way-back",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shimau",
+      "prompt": {
+        "es": "Interpreta: ¿qué añade しまった a 食べた?"
+      },
+      "options": [
+        {
+          "es": "Que ya está hecho del todo y no tiene remedio."
+        },
+        {
+          "es": "Que el nanashi quiere comérselo más tarde."
+        },
+        {
+          "es": "Que el nanashi no ha comido nada."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "食べてしまった: el nombre ya se lo ha comido, y Sui lo dice con pesar. 〜てしまう marca algo terminado que no se puede deshacer."
+      },
+      "lineId": "c12-sui-ate"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/monsters/substitute-disguise.webp",
+          "alt": {
+            "es": "El empleado vuelve del cuarto del fondo. Es idéntico, pero sonríe sin pestañear y tiene los ojos apagados."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado tarda en volver del cuarto del fondo. Cuando sale, viene sin la cesta. Sonríe sin pestañear."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-where",
+            "c12-sub-where",
+            "c12-ren-same"
+          ]
+        },
+        {
+          "kind": "panel",
+          "image": "/panels/ch12-two-workers.webp",
+          "alt": {
+            "es": "En primer plano, el empleado de la sonrisa fija. Detrás, a través del cristal redondo de una secadora, la misma cara golpea con el puño."
+          },
+          "fit": "wide"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Detrás de ellos, una secadora tiembla. Un puño golpea el cristal desde dentro. Al otro lado del cristal está la misma cara."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "sumimasen",
+            "dasu"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-worker-sorry",
+            "c12-sub-sorry"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-real"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-asks"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui tira de la puerta de la secadora. No se abre: el tambor sigue girando y la puerta está bloqueada."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "shimau"
+          ],
+          "grammarIds": [
+            "te-shimau"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-ate",
+            "c12-ren-out"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-no-way-back"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A sus espaldas, el empleado de la sonrisa fija retrocede despacio hacia la puerta trasera."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "id": "ja-c12-cierre",
+  "title": {
+    "es": "Lo que vio Ren y lo que recuerda el empleado"
+  },
+  "goal": {
+    "es": "Compara los relatos de Ren y Sui y decide qué falta en el informe."
+  },
+  "intro": {
+    "es": "A la mañana siguiente, en el sentō."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c12c-ren-saw",
+      "speaker": "ren",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待ち",
+          "reading": "まち",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "ながら",
+          "reading": "ながら",
+          "lemmaId": "nagara"
+        },
+        {
+          "surface": "見ていた",
+          "reading": "みていた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo vigilaba mientras esperaba. Ese hombre también estaba dentro de la secadora."
+      },
+      "grammarIds": [
+        "nagara",
+        "te-iru",
+        "existence"
+      ]
+    },
+    {
+      "id": "c12c-sui-reasons",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "変わる",
+          "reading": "かわる",
+          "lemmaId": "kawaru"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "同じ",
+          "reading": "おなじ",
+          "lemmaId": "onaji"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El nombre cambia y la persona sigue igual. Es cosa de un nanashi."
+      },
+      "grammarIds": [
+        "shi-reasons",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12c-hayato-name",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かります",
+          "reading": "わかります",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Sabe usted cómo se llama?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c12c-worker-no",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かりません",
+          "reading": "わかりません",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo siento. No lo sé."
+      },
+      "grammarIds": [
+        "negation"
+      ]
+    },
+    {
+      "id": "c12c-hayato-report",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分かりました",
+          "reading": "わかりました",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya sé lo que pasó. El nombre, todavía no."
+      },
+      "grammarIds": [
+        "past-verb",
+        "identity"
+      ]
+    },
+    {
+      "id": "c12c-hiruko-knock",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あります",
+          "reading": "あります",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Disculpen. Tengo algo que contarles."
+      },
+      "grammarIds": [
+        "existence"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c12c-ren-account",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "nagara",
+      "prompt": {
+        "es": "Compara: según Ren, ¿qué hacía mientras esperaba y qué vio?"
+      },
+      "options": [
+        {
+          "es": "Vigilaba, y vio que el empleado también estaba dentro de la secadora."
+        },
+        {
+          "es": "Comía sin mirar, y no vio nada."
+        },
+        {
+          "es": "Hablaba con el empleado en el mostrador."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "待ちながら見ていた: «vigilaba mientras esperaba». あの人が、中にもいた: el mismo hombre estaba «también dentro»."
+      },
+      "lineId": "c12c-ren-saw"
+    },
+    {
+      "id": "c12c-sui-account",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shi-reason",
+      "prompt": {
+        "es": "Compara: ¿qué razones da Sui para decir que fue un nanashi?"
+      },
+      "options": [
+        {
+          "es": "El nombre cambia y la persona sigue siendo la misma."
+        },
+        {
+          "es": "Hacía frío y había niebla en la puerta."
+        },
+        {
+          "es": "Se lo dijo el propio empleado."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名前が変わるし、人は同じだし: dos razones sumadas con し. Por eso no es un 霊, sino 化け物の話."
+      },
+      "lineId": "c12c-sui-reasons"
+    },
+    {
+      "id": "c12c-missing",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "namae",
+      "prompt": {
+        "es": "Decide: ¿qué falta todavía en el informe?"
+      },
+      "options": [
+        {
+          "es": "El nombre del empleado."
+        },
+        {
+          "es": "La dirección de la lavandería."
+        },
+        {
+          "es": "La hora a la que llegaron."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "話は、分かりました: Hayato ya tiene el relato. 名前は、まだです: falta el nombre, y el empleado no lo sabe (分かりません)."
+      },
+      "lineId": "c12c-hayato-report"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/base-sento.webp",
+          "alt": {
+            "es": "El sentō de la base por la mañana. Un hombre con delantal duerme en un banco, envuelto en una manta; Hayato espera sentado delante."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la mañana siguiente, en el sentō. El empleado duerme en un banco, envuelto en una manta. Hayato pide a cada uno lo que vio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12c-ren-saw"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12c-ren-account"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12c-sui-reasons"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12c-sui-account"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado se despierta. Hayato se sienta a su lado y le habla despacio."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12c-hayato-name",
+            "c12c-worker-no",
+            "c12c-hayato-report"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12c-missing"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Llaman a la puerta del sentō. Hayato abre. En el umbral, con una carpeta bajo el brazo y una reverencia exagerada, sonríe Hiruko."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12c-hiruko-knock"
+          ]
+        }
+      ]
+    }
+  ]
+}

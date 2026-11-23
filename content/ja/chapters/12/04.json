@@ -1,0 +1,394 @@
+{
+  "id": "ja-c12-04",
+  "title": {
+    "es": "El que se escapa"
+  },
+  "goal": {
+    "es": "Reconstruye quién abre la puerta trasera y a quién ayuda a escapar."
+  },
+  "intro": {
+    "es": "Alguien abre desde fuera la puerta trasera de la lavandería."
+  },
+  "vocab": [
+    "nigeru"
+  ],
+  "cards": [
+    "nigeru"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c12-ren-nao",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Nao?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    },
+    {
+      "id": "c12-boy-come",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ven."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c12-sui-flee",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "逃げる",
+          "reading": "にげる",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Se escapa!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "c12-sui-shimau",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "逃げて",
+          "reading": "にげて",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "しまう",
+          "reading": "しまう",
+          "lemmaId": "shimau"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren, que se nos escapa!"
+      },
+      "grammarIds": [
+        "te-shimau"
+      ]
+    },
+    {
+      "id": "c12-ren-wait",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待って",
+          "reading": "まって",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Nao, espera!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c12-boy-sorry",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ごめん",
+          "reading": "ごめん",
+          "lemmaId": "gomen"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo siento, Ren."
+      },
+      "grammarIds": [
+        "casual-style"
+      ]
+    },
+    {
+      "id": "c12-sui-inside",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ren! ¡El de la secadora!"
+      },
+      "grammarIds": [
+        "possession",
+        "subject-ga"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c12-who-helps",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "nigeru",
+      "prompt": {
+        "es": "Reconstruye: ¿quién ayuda a quién?"
+      },
+      "options": [
+        {
+          "es": "El muchacho abre la puerta para que el nanashi se escape."
+        },
+        {
+          "es": "El nanashi se lleva al muchacho a la fuerza."
+        },
+        {
+          "es": "El muchacho viene a ayudar a Ren a sacar al empleado."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "El muchacho abre desde fuera y le dice 来て, «ven», al empleado falso. Luego se disculpa con Ren: ごめん. Le está ayudando a escapar."
+      },
+      "lineId": "c12-boy-sorry"
+    },
+    {
+      "id": "c12-build-flee",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c12-sui-shimau",
+      "prompt": {
+        "es": "Reconstruye el aviso de Sui."
+      },
+      "feedback": {
+        "es": "逃げてしまう: 逃げて + しまう, «se va a escapar y ya no habrá remedio»."
+      },
+      "distractors": [
+        "wo",
+        "ga"
+      ]
+    },
+    {
+      "id": "c12-choice",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "naka",
+      "prompt": {
+        "es": "Decide: ¿qué le recuerda Sui a Ren?"
+      },
+      "options": [
+        {
+          "es": "Que el empleado de verdad sigue encerrado en la secadora."
+        },
+        {
+          "es": "Que dentro de la lavandería hay más nanashi."
+        },
+        {
+          "es": "Que ha dejado el farol dentro."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "中の人: «el de dentro», el hombre de la secadora. Si Ren persigue al muchacho, lo deja encerrado."
+      },
+      "lineId": "c12-sui-inside"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch12-boy-vanishes.webp",
+          "alt": {
+            "es": "La puerta trasera de la lavandería, abierta a un callejón con niebla. En el umbral espera el muchacho del puente; el empleado de la sonrisa fija va hacia él."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La puerta trasera se abre desde fuera. Entra la niebla del callejón y, con ella, un muchacho de abrigo claro."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-ren-nao",
+            "c12-boy-come"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado de la sonrisa fija echa a andar hacia el muchacho sin mirar atrás."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "nigeru"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-flee",
+            "c12-sui-shimau",
+            "c12-ren-wait",
+            "c12-boy-sorry"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-who-helps"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-build-flee"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren da un paso hacia la puerta. Detrás, la secadora vuelve a temblar."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c12-sui-inside"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c12-choice"
+        }
+      ]
+    }
+  ]
+}

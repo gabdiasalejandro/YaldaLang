@@ -34,6 +34,8 @@ VOICE_PROFILES = {
     "radio": {"model": "tsukuyomi", "length_scale": 1.0, "pitch_ratio": 0.84, "noise_scale": 0.9},
     # Boy: the young man with the face of Ren's brother; soft, a little higher than Ren and unhurried.
     "boy": {"model": "tsukuyomi", "length_scale": 1.05, "pitch_ratio": 0.82, "noise_scale": 0.5},
+    # Worker: tired, polite laundromat employee of about thirty; between Kai and Ren in pitch, measured.
+    "worker": {"model": "tsukuyomi", "length_scale": 0.92, "pitch_ratio": 0.72, "noise_scale": 0.4},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

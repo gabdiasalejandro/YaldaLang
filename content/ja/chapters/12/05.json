@@ -1,0 +1,436 @@
+{
+  "id": "ja-e12",
+  "title": {
+    "es": "La entrega interrumpida"
+  },
+  "goal": {
+    "es": "Sigue la escena y explica por qué el empleado no recuerda su propio nombre."
+  },
+  "intro": {
+    "es": "Sui alza el farol en la lavandería a oscuras."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e12-sui-look",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "霊",
+          "reading": "れい",
+          "lemmaId": "rei"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Mira! No es un fantasma. ¡Es un nanashi!"
+      },
+      "grammarIds": [
+        "te-request",
+        "negation",
+        "identity"
+      ]
+    },
+    {
+      "id": "e12-ren-this",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "こんな",
+          "reading": "こんな",
+          "lemmaId": "konna"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así que había algo así aquí dentro."
+      },
+      "grammarIds": [
+        "existence",
+        "n-da"
+      ]
+    },
+    {
+      "id": "e12-worker-help",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出して",
+          "reading": "だして",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Por favor! ¡Sáquenme!"
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "e12-ren-choose",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "今",
+          "reading": "いま",
+          "lemmaId": "ima"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出す",
+          "reading": "だす",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Ya te saco!"
+      },
+      "grammarIds": [
+        "verb-dictionary"
+      ]
+    },
+    {
+      "id": "e12-sui-gone",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "逃げて",
+          "reading": "にげて",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "しまった",
+          "reading": "しまった",
+          "lemmaId": "shimau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "少年",
+          "reading": "しょうねん",
+          "lemmaId": "shounen"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Se ha escapado. Y el muchacho también."
+      },
+      "grammarIds": [
+        "te-shimau",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "e12-worker-name",
+      "speaker": "worker",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "すみません",
+          "reading": "すみません",
+          "lemmaId": "sumimasen"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Perdonen… ¿Cómo me llamo?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e12-why",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yuki",
+      "prompt": {
+        "es": "Decide: ¿por qué el empleado no recuerda su propio nombre?"
+      },
+      "options": [
+        {
+          "es": "Un nanashi le robó el nombre: era el que estaba tachado en su turno, y por eso tenía su cara."
+        },
+        {
+          "es": "Se dio un golpe en la cabeza dentro de la secadora."
+        },
+        {
+          "es": "Nunca supo leer la lista de turnos."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "Pistas: el nombre tachado (ユキ) estaba en su turno, y había dos empleados iguales. Un nanashi con un nombre robado toma la forma de su dueño, y el dueño es el primero en olvidarlo."
+      },
+      "lineId": "e12-worker-name"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/laundromat.webp",
+          "alt": {
+            "es": "La lavandería con el fluorescente apagado. Solo arde el farol rojo de Sui."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui apaga el fluorescente de un manotazo y alza el farol. La luz roja alcanza al empleado de la sonrisa fija, ya en la puerta."
+          }
+        },
+        {
+          "kind": "panel",
+          "image": "/monsters/substitute-revealed.webp",
+          "alt": {
+            "es": "Bajo la luz roja, el empleado falso se deshace en etiquetas de papel atadas con hilo. Donde tenía la cara hay un hueco."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e12-sui-look",
+            "e12-ren-this"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La secadora vuelve a temblar. Ren mira la puerta trasera, luego el cristal redondo, y elige."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e12-worker-help",
+            "e12-ren-choose"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren tira de la puerta con las dos manos hasta que cede. El empleado cae al suelo, empapado de sudor. Cuando Ren se vuelve, la puerta trasera está abierta."
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch12-boy-vanishes.webp",
+          "alt": {
+            "es": "La puerta trasera abierta al callejón con niebla. El muchacho del puente se aleja por el callejón; a su lado camina una figura hecha de etiquetas de papel."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e12-sui-gone"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El empleado se sienta en el suelo y mira la lista de turnos de la pared."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e12-worker-name"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e12-why"
+        }
+      ]
+    }
+  ]
+}

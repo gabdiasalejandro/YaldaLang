@@ -154,6 +154,32 @@ empleado de la secadora (出して), pero el sustituto se escapa con el muchacho
 compara dos relatos (〜ながら, 〜し) y decide cuál falta en el informe. El empleado no recuerda su nombre. Alguien
 llama a la puerta del sentō: es Hiruko.
 
+**Producido (2026-11-23).** 6 sesiones y 6 tarjetas, en `content/ja/chapters/12/`. Diferencias con la tabla:
+
+- Entradas por sesión: c12-01 話 (T), こんな (F, `konna`) y ながら (F, `nagara`) (`nagara`); c12-02 霊 y 変わる (T), し (F,
+  `shi-reason`) y ユキ (F, `yuki`) (`shi-reasons`); c12-03 すみません y 出す (T) y しまう (F, `shimau`) (`te-shimau`);
+  c12-04 逃げる (T). Los 8 lemas del CSV previstos entran todos; no hay extras fuera de la tabla.
+- El empleado que habla en c12-02 es el verdadero (ユキ). No reconoce el nombre tachado (知らない人です), aunque está en
+  su propio turno (この時間は、僕の時間です). En c12-03 vuelve del cuarto del fondo el sustituto, que repite lo último que
+  oye (どこへ行った？, 出して。出して。), mientras el verdadero golpea desde una secadora con すみません y
+  出してください. Las líneas del sustituto usan el hablante `worker` con `monster` = `monsters/substitute-disguise.webp`.
+- Como 顔 no se presenta hasta c18-04, los diálogos dicen «la misma persona» (人は同じです) en lugar de «la misma cara».
+- «Completar 出して» pasa a interpretación: el hueco de un `cloze` solo admite la superficie base de una palabra.
+- c12-04 no muestra la huida entera: el muchacho abre la puerta trasera y llama al sustituto (来て), Sui avisa
+  (逃げてしまう) y recuerda a Ren que el empleado sigue encerrado (中の人が！). En e12 Ren elige sacarlo (今、出す！) y
+  la huida se consuma (逃げてしまった。あの少年も。). La pregunta se cierra con 僕の名前は、何ですか。
+- Formas nuevas en entradas heredadas: 見 y 見ていた (`miru`), 待ち (`matsu`), 食べ y 食べて (`taberu`), para 〜ながら y
+  〜てしまう. Ningún ejemplo heredado se reescribió. Fichas de kanji nuevas: 話, 霊, 変 y 逃.
+- Hablante nuevo `worker` («Empleado») con perfil de voz `worker` (Tsukuyomi-chan, tono 0.72, ritmo 1.28; ver
+  `tools/tts/VOICES.md`). No se instaló ningún modelo. Ninguna tarjeta es de una mora.
+- Reapariciones dentro del capítulo: こんな (c12-02, e12), 話 (c12-cierre), ながら (c12-cierre), 霊 (e12), 変わる (c12-cierre),
+  ユキ (solo en la pregunta de e12; vuelve en c14-02), し (c12-cierre), すみません (e12, c12-cierre), 出す (e12), しまう
+  (c12-04, e12) y 逃げる (e12).
+- Imágenes nuevas: `arcs/arc-12.webp`, `scenes/laundromat.webp`, `characters/worker.webp`,
+  `monsters/substitute-disguise.webp`, `panels/ch12-two-workers.webp` (el verdadero aparece tras el cristal de la secadora),
+  `panels/ch12-boy-vanishes.webp` (c12-04 y e12) y `monsters/substitute-revealed.webp`. Se reutiliza `scenes/base-sento.webp`.
+- Benchmark acumulado tras `arc-12`: MHA E2 contenido 46.0 %, JJK E2 contenido 40.6 % (177 lemas).
+
 ## 5. Capítulo 13 · El trato de Hiruko (`arc-13`, troncal, oficina 1/2)
 
 **Historia.** Hiruko ofrece una copia del registro municipal donde se ven los nombres borrados. A cambio pide que
