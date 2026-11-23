@@ -1,6 +1,7 @@
 from array import array
 import hashlib
 import os
+import re
 from pathlib import Path
 import subprocess
 import wave
@@ -50,6 +51,16 @@ MIN_PAUSE_SECONDS = 0.06
 MAX_FILLER_SECONDS = 0.6
 FADE_SECONDS = 0.015
 SYNTHESIS_ATTEMPTS = 4
+# Tokens OpenJTalk misreads, spoken from their stored kana reading instead. Kana is not used
+# everywhere because OpenJTalk reads kana は as the particle わ (はいって → わいって).
+KANA_READINGS = {
+    ("灯", "あかり"),  # read as ひ
+    ("皆", "みんな"),  # read as みな
+    ("奴", "やつ"),  # read as やっこ
+    ("何", "なん"),  # 何だ is read as なにだ
+}
+# The multilingual model takes lines without kana (大丈夫。, 誰？) for Chinese.
+KANA = re.compile(r"[\u3041-\u30ff]")
 
 
 def cut_before_filler(samples, sample_rate):
@@ -120,7 +131,13 @@ class JapanesePiper:
         return self.base_settings | self.model_hashes[model] | profile
 
     def text(self, tokens, field="surface"):
-        text = "".join(token[field] for token in tokens)
+        if field == "surface" and not KANA.search("".join(token["surface"] for token in tokens)):
+            field = "reading"
+        text = "".join(
+            token["reading"] if field == "surface" and (token["surface"], token["reading"]) in KANA_READINGS
+            else token[field]
+            for token in tokens
+        )
         return text if text.endswith(("。", "？", "！", "?", "!")) else text + "。"
 
     def synthesize(self, text, parameters, source):
