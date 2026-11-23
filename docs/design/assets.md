@@ -253,3 +253,18 @@ sustitutos visten uniformes genéricos de oficina municipal, sin emblemas.
 - [ ] `characters/nazukeoya.webp`: retrato de Nazukeoya para sus globos. Silueta a contraluz sin rostro, de espaldas o de tres cuartos, con un traje de corte antiguo y un hilo rojo entre los dedos.
 - [ ] `panels/ch15-substitutes-line.webp`: bajo una claraboya, una fila de figuras inmóviles con uniformes de oficina municipal; la silueta de Nazukeoya ata una etiqueta en la muñeca de la primera, que tiene la cara del empleado de la lavandería y acaba de abrir los ojos.
 - [ ] `panels/ch15-boy-confesses.webp`: el muchacho en un pasillo estrecho bajo la luz roja del farol; los bordes de su cara (la de Nao) tiemblan y se corren como tinta mojada. Al fondo, una puerta con una etiqueta atada al pomo.
+
+## Capítulo 16 · Lo que cuesta devolver
+
+Pendientes de generar. Se reutilizan `scenes/lost-depot.webp`, `characters/hayato-serious.webp`,
+`characters/worker.webp`, `characters/hiruko-smirk.webp`, `characters/yuu.webp`, `characters/kai-angry.webp`,
+`characters/sui-determined.webp` y `characters/fumi.webp`. Continuidad: Nao tiene unos treinta años, el pelo largo
+y descuidado y los rasgos del muchacho, pero mayor; su abrigo oscuro le queda grande y lleva en el codo izquierdo una
+costura torcida de puntadas enormes, cosida por Ren de niño. El hilo rojo del lazo de Hayato queda atado a la muñeca
+de Yuki. El farol de Hayato, apagado, pasa a las manos de Ren.
+
+- [ ] `arcs/arc-16.webp`: portada. Primer plano de la manga de un abrigo oscuro con una costura torcida de puntadas grandes; una mano joven la sujeta. Luz roja de farol desde abajo.
+- [ ] `characters/nao.webp`: retrato de Nao, el hermano de Ren. Hombre de unos treinta años sentado entre cajas etiquetadas, mirada vacía, pelo largo, abrigo oscuro que le queda grande con una costura torcida en la manga.
+- [ ] `panels/ch16-sleeve-seam.webp`: las manos de Ren sobre la manga de un abrigo viejo; una costura torcida, de puntadas grandes y desiguales, cruza el codo. Luz roja de farol.
+- [ ] `panels/ch16-hayato-name-stolen.webp`: en la calle frente a la puerta de carga del depósito, Hayato sostiene un hilo rojo que se pierde calle abajo; a su espalda, un nanashi alargado y sin cara se aleja arrastrando un trazo de tinta con forma de nombre, sin letras legibles.
+- [ ] `monsters/thief-revealed.webp`: el nanashi ladrón bajo la luz roja: un cuerpo largo y sin cara, casi un trazo de pincel, que se arrastra por el asfalto llevando consigo una mancha de tinta con forma de nombre.

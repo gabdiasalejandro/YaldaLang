@@ -1,0 +1,571 @@
+{
+  "id": "ja-c16-03",
+  "title": {
+    "es": "La lista vendida"
+  },
+  "goal": {
+    "es": "Decide, por lo que ve Yū, quién parece peligroso en su calle."
+  },
+  "intro": {
+    "es": "Esa noche, en 裏町, frente al bloque de Yū."
+  },
+  "vocab": [
+    "viran",
+    "souyoutai"
+  ],
+  "cards": [
+    "viran"
+  ],
+  "grammar": [
+    "sou-appearance"
+  ],
+  "story": [
+    {
+      "id": "c16-hiruko-houses",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ある",
+          "reading": "ある",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Todas las casas que guardan un objeto están aquí."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "identity"
+      ]
+    },
+    {
+      "id": "c16-naz-good",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "よく",
+          "reading": "よく",
+          "lemmaId": "yoku"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "できました",
+          "reading": "できました",
+          "lemmaId": "dekiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Buen trabajo."
+      },
+      "grammarIds": [
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c16-naz-pay",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "払いましょう",
+          "reading": "はらいましょう",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Le pagaré con un nombre."
+      },
+      "grammarIds": [
+        "place-de",
+        "volitional"
+      ]
+    },
+    {
+      "id": "c16-hiruko-good",
+      "speaker": "hiruko",
+      "register": "formal",
+      "expression": "smirk",
+      "tokens": [
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ええ",
+          "reading": "ええ",
+          "lemmaId": "ee"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "lemmaId": "ii"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "lemmaId": "hanashi"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Claro, claro. Es un buen trato."
+      },
+      "grammarIds": [
+        "identity",
+        "adjectives"
+      ]
+    },
+    {
+      "id": "c16-yuu-villain",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヴィラン",
+          "reading": "ヴィラン",
+          "lemmaId": "viran"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Hiruko es un villano."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c16-yuu-strong",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "強そう",
+          "reading": "つよそう",
+          "lemmaId": "souyoutai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "し",
+          "reading": "し",
+          "lemmaId": "shi-reason"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "悪そう",
+          "reading": "わるそう",
+          "lemmaId": "souyoutai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Y ese parece fuerte. Y malo."
+      },
+      "grammarIds": [
+        "sou-appearance",
+        "shi-reasons"
+      ]
+    },
+    {
+      "id": "c16-yuu-protect",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "守る",
+          "reading": "まもる",
+          "lemmaId": "mamoru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto lo protejo yo."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "verb-dictionary"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c16-pay",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "harau",
+      "prompt": {
+        "es": "Interpreta: ¿con qué paga la silueta a Hiruko?"
+      },
+      "options": [
+        {
+          "es": "Con un nombre robado."
+        },
+        {
+          "es": "Con dinero."
+        },
+        {
+          "es": "Con un farol."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名で、払いましょう: で marca con qué se paga, y 〜ましょう anuncia lo que él hará. La silueta comercia con nombres, y le paga a Hiruko con lo mismo que Hiruko vende."
+      },
+      "lineId": "c16-naz-pay"
+    },
+    {
+      "id": "c16-cloze-villain",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "viran",
+      "prompt": {
+        "es": "Completa lo que piensa Yū de Hiruko."
+      },
+      "options": [
+        {
+          "es": "ヴィラン"
+        },
+        {
+          "es": "ヒーロー"
+        },
+        {
+          "es": "少年"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "ヴィラン, «villano», es la palabra de los cómics de Yū: lo contrario de ヒーロー, como llama a Ren. Hiruko acaba de vender las casas que guardan los objetos."
+      },
+      "lineId": "c16-yuu-villain"
+    },
+    {
+      "id": "c16-who-dangerous",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "souyoutai",
+      "prompt": {
+        "es": "Decide por la apariencia: ¿qué le parece a Yū el hombre de la silueta?"
+      },
+      "options": [
+        {
+          "es": "Que parece fuerte y malo, aunque no sabe quién es."
+        },
+        {
+          "es": "Que parece amable."
+        },
+        {
+          "es": "Que parece más débil que Hiruko."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "強そうだし、悪そうだ: adjetivo sin い + そう, «parece…». Yū no sabe nada de Nazukeoya: juzga solo por lo que ve desde la escalera. し suma una impresión a la otra."
+      },
+      "lineId": "c16-yuu-strong"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hiruko-smirk.webp",
+          "alt": {
+            "es": "Hiruko sonríe con una reverencia exagerada y tiende una carpeta abierta hacia alguien que queda fuera de la viñeta."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En 裏町, Yū no puede dormir. Baja a la escalera del bloque con el reloj de bolsillo de Nao en la mano. Abajo, bajo la farola, Hiruko se inclina ante una silueta de traje antiguo y abre su carpeta: un plano del barrio con tres casas marcadas en rojo. Una de ellas es la de Yū."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-hiruko-houses",
+            "c16-naz-good",
+            "c16-naz-pay",
+            "c16-hiruko-good"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-pay"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/yuu.webp",
+          "alt": {
+            "es": "Yū, agachado tras la barandilla de una escalera exterior, aprieta un reloj de bolsillo contra el pecho."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū se agacha tras la barandilla. En sus cómics, los malos siempre se reconocen enseguida."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "viran"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-yuu-villain"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-cloze-villain"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La silueta cierra la carpeta. No tiene cara, o Yū no consigue vérsela."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "souyoutai"
+          ],
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-yuu-strong"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-who-dangerous"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La silueta se vuelve un instante hacia la escalera. Yū contiene la respiración y aprieta el reloj de Nao."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-yuu-protect"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Cuando vuelve a asomarse, la calle está vacía."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "id": "ja-c16-cierre",
+  "title": {
+    "es": "Quién conserva qué"
+  },
+  "goal": {
+    "es": "Decide si pueden devolver el nombre de Hayato, quién dio qué a quién y qué guarda cada casa."
+  },
+  "intro": {
+    "es": "Al amanecer, en casa de Fumi."
+  },
+  "kind": "practice",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c16c-fumi-mine",
+      "speaker": "fumi",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "見ている",
+          "reading": "みている",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "De él me ocupo yo."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c16c-yuu-villain",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ヴィラン",
+          "reading": "ヴィラン",
+          "lemmaId": "viran"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "あげた",
+          "reading": "あげた",
+          "lemmaId": "ageru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Hiruko es un villano! Le dio algo a ese hombre."
+      },
+      "grammarIds": [
+        "identity",
+        "giving-receiving"
+      ]
+    },
+    {
+      "id": "c16c-yuu-pay",
+      "speaker": "yuu",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "払う",
+          "reading": "はらう",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Y él le dijo que le pagaría con un nombre."
+      },
+      "grammarIds": [
+        "quote-tte"
+      ]
+    },
+    {
+      "id": "c16c-kai-houses",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "こう",
+          "reading": "こう",
+          "lemmaId": "kou"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "フミ",
+          "reading": "フミ",
+          "lemmaId": "fumi"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユウ",
+          "reading": "ユウ",
+          "lemmaId": "yuu"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "一つ",
+          "reading": "ひとつ",
+          "lemmaId": "hitotsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así están las cosas: uno en casa de Fumi, uno en la de Yū y uno en la de Yuki."
+      },
+      "grammarIds": [
+        "counters",
+        "location"
+      ]
+    },
+    {
+      "id": "c16c-kai-knows",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "ヒルコ",
+          "reading": "ヒルコ",
+          "lemmaId": "hiruko"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "知っている",
+          "reading": "しっている",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Y Hiruko lo sabe todo."
+      },
+      "grammarIds": [
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c16c-kai-whether",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返せる",
+          "reading": "かえせる",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo de ese hombre… No sé si su nombre se puede devolver."
+      },
+      "grammarIds": [
+        "kadouka",
+        "potential"
+      ]
+    },
+    {
+      "id": "c16c-ren-lantern",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "返せる",
+          "reading": "かえせる",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Se puede. Este farol se acuerda de él."
+      },
+      "grammarIds": [
+        "potential",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c16c-ren-mine",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "もらった",
+          "reading": "もらった",
+          "lemmaId": "morau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El mío también me lo dio él."
+      },
+      "grammarIds": [
+        "giving-receiving",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c16c-gave",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ageru",
+      "prompt": {
+        "es": "Reconstruye: ¿qué se dieron Hiruko y la silueta?"
+      },
+      "options": [
+        {
+          "es": "Hiruko le dio el plano de las casas; la silueta le pagará con un nombre."
+        },
+        {
+          "es": "La silueta le dio a Hiruko un farol."
+        },
+        {
+          "es": "Hiruko le dio a la silueta el reloj de Nao."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あの人に、何かをあげた: あげる mira desde quien da, Hiruko. 名で、払うって: Yū repite lo que oyó; el pago es un nombre. Hiruko no le dio ningún objeto: le dio dónde están."
+      },
+      "lineId": "c16c-yuu-pay"
+    },
+    {
+      "id": "c16c-houses",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kou",
+      "prompt": {
+        "es": "Decide: ¿qué guarda cada casa y por qué ahora es peligroso?"
+      },
+      "options": [
+        {
+          "es": "Fumi el cuaderno, Yū el reloj de Nao y la madre de Yuki la bufanda; y Hiruko acaba de vender dónde están."
+        },
+        {
+          "es": "Todo está en casa de Fumi, así que no hay peligro."
+        },
+        {
+          "es": "Los objetos siguen en el depósito, con Nazukeoya."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "こうだ: «así están las cosas». 一つの家に、一つ: un objeto por casa, como mandó Hayato. El depósito ha quedado vacío, pero los objetos de las casas siguen ahí, y Hiruko ha vendido el plano."
+      },
+      "lineId": "c16c-kai-knows"
+    },
+    {
+      "id": "c16c-can-return",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "akari",
+      "prompt": {
+        "es": "Decide: ¿se puede devolver el nombre de Hayato?"
+      },
+      "options": [
+        {
+          "es": "Sí: su farol todavía lo recuerda."
+        },
+        {
+          "es": "No: nadie se acuerda de él."
+        },
+        {
+          "es": "Solo si Hayato vuelve por sí mismo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "返せるかどうか、分からない, duda Kai, que ya dice あの人 en lugar de su nombre. Ren contesta 返せる: el farol de Hayato 先生を覚えている. Para devolver un nombre basta con algo que todavía lo recuerde."
+      },
+      "lineId": "c16c-ren-mine"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/fumi.webp",
+          "alt": {
+            "es": "Fumi, con una manta sobre los hombros, en la cocina de su casa al amanecer."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al amanecer, en casa de Fumi. Nao duerme en el sofá, tapado con una manta. El muchacho está sentado en el suelo, a su lado, y no se mueve."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16c-fumi-mine"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yū llega corriendo, en pijama, con el reloj de Nao apretado en el puño."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16c-yuu-villain",
+            "c16c-yuu-pay"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16c-gave"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Kai vuelve del depósito. No queda nada: ni estanterías, ni sustitutos, ni etiquetas. Extiende el mapa de 裏町 sobre la mesa y no marca nada."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16c-kai-houses",
+            "c16c-kai-knows"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16c-houses"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sobre la mesa está el farol de Hayato, apagado. Kai lo mira sin saber de quién es."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16c-kai-whether",
+            "c16c-ren-lantern",
+            "c16c-ren-mine"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16c-can-return"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Sui se queda con la radio. Ren no suelta el farol de Hayato."
+          }
+        }
+      ]
+    }
+  ]
+}

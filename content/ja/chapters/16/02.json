@@ -1,0 +1,575 @@
+{
+  "id": "ja-c16-02",
+  "title": {
+    "es": "El nombre de Yuki"
+  },
+  "goal": {
+    "es": "Reconstruye quién dio qué a quién en casa de la madre de Yuki."
+  },
+  "intro": {
+    "es": "Esa noche, en el bloque de la madre de Yuki."
+  },
+  "vocab": [
+    "morau",
+    "ageru"
+  ],
+  "cards": [
+    "morau",
+    "ageru"
+  ],
+  "grammar": [
+    "giving-receiving",
+    "te-miru"
+  ],
+  "story": [
+    {
+      "id": "c16-mother-who",
+      "speaker": "mother",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "誰",
+          "reading": "だれ",
+          "lemmaId": "dare"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Quién es este hombre?"
+      },
+      "grammarIds": [
+        "identity",
+        "question"
+      ]
+    },
+    {
+      "id": "c16-hayato-give",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "あげて",
+          "reading": "あげて",
+          "lemmaId": "ageru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Déselo a él, por favor."
+      },
+      "grammarIds": [
+        "giving-receiving",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c16-worker-got",
+      "speaker": "worker",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もらった",
+          "reading": "もらった",
+          "lemmaId": "morau"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto… me lo regalaron."
+      },
+      "grammarIds": [
+        "giving-receiving",
+        "relative-clause"
+      ]
+    },
+    {
+      "id": "c16-worker-who",
+      "speaker": "worker",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "もらった",
+          "reading": "もらった",
+          "lemmaId": "morau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me lo dio ella."
+      },
+      "grammarIds": [
+        "giving-receiving"
+      ]
+    },
+    {
+      "id": "c16-hayato-try",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "やって",
+          "reading": "やって",
+          "lemmaId": "yaru"
+        },
+        {
+          "surface": "みます",
+          "reading": "みます",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Voy a intentarlo."
+      },
+      "grammarIds": [
+        "te-miru"
+      ]
+    },
+    {
+      "id": "c16-mother-name",
+      "speaker": "mother",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "それ",
+          "reading": "それ",
+          "lemmaId": "sore"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "あげた",
+          "reading": "あげた",
+          "lemmaId": "ageru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yuki. Esa bufanda te la di yo."
+      },
+      "grammarIds": [
+        "giving-receiving",
+        "relative-clause"
+      ]
+    },
+    {
+      "id": "c16-worker-back",
+      "speaker": "worker",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返して",
+          "reading": "かえして",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "もらった",
+          "reading": "もらった",
+          "lemmaId": "morau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Me han devuelto el nombre."
+      },
+      "grammarIds": [
+        "giving-receiving",
+        "object-wo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c16-who-gave",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "morau",
+      "prompt": {
+        "es": "Reconstruye: ¿de quién recibió Yuki la bufanda?"
+      },
+      "options": [
+        {
+          "es": "De su madre, hace tiempo."
+        },
+        {
+          "es": "De Hayato, esta noche."
+        },
+        {
+          "es": "De nadie: la compró él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "この人にもらった: con もらう, に marca de quién se recibe. Yuki no recuerda a su madre, pero sus manos recuerdan la bufanda. Esta noche ella solo se la ha vuelto a dar (あげて), porque Hayato se lo pidió."
+      },
+      "lineId": "c16-worker-who"
+    },
+    {
+      "id": "c16-try",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "yaru",
+      "prompt": {
+        "es": "Interpreta: ¿qué quiere decir Hayato con やってみます?"
+      },
+      "options": [
+        {
+          "es": "Que va a intentarlo, sin saber si saldrá bien."
+        },
+        {
+          "es": "Que ya lo ha hecho muchas veces."
+        },
+        {
+          "es": "Que no piensa hacerlo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "やってみます: V-て + みる es «probar a hacer algo» para ver qué pasa. Hayato no promete nada: comprueba si la bufanda todavía recuerda a Yuki."
+      },
+      "lineId": "c16-hayato-try"
+    },
+    {
+      "id": "c16-build-back",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c16-worker-back",
+      "prompt": {
+        "es": "Reconstruye lo que dice Yuki."
+      },
+      "feedback": {
+        "es": "名前を、返してもらった: V-て + もらう, alguien hizo algo por él. Con 返してあげた sería Yuki quien devolvió el nombre a otro."
+      },
+      "distractors": [
+        "ageru",
+        "ga"
+      ]
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/hayato-serious.webp",
+          "alt": {
+            "es": "Hayato, serio, en el recibidor de un piso pequeño, con el farol apagado colgado del cinturón."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "A la misma hora, en el bloque de la madre de Yuki. Hayato ha traído a Yuki desde el sentō. La bufanda no puede salir de esta casa, así que es su dueño quien viene a ella. El sustituto llegará esta noche."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-mother-who"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La madre mira a su hijo como a un desconocido. Él tampoco la reconoce. Ella sostiene la bufanda gris contra el pecho."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "morau",
+            "ageru"
+          ],
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-hayato-give"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/worker.webp",
+          "alt": {
+            "es": "Yuki, el empleado de la lavandería, sostiene con las dos manos una bufanda gris de lana, demasiado larga."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La madre duda. Después le tiende la bufanda. Yuki la sostiene con las dos manos y algo se le mueve en la cara."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-worker-got",
+            "c16-worker-who"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-who-gave"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Llaman a la puerta. En el pasillo espera otro Yuki, con la sonrisa fija de la lavandería. Hayato no se vuelve hacia él."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [],
+          "grammarIds": [
+            "te-miru"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-hayato-try"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-try"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato alza su farol y, cosa rara en él, lo enciende. La luz roja llena el recibidor y se posa sobre la bufanda. La bufanda todavía recuerda un nombre."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-mother-name"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En el pasillo, el sustituto pierde la forma humana. Se deshace en etiquetas de papel que ruedan escaleras abajo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-worker-back"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-build-back"
+        }
+      ]
+    }
+  ]
+}

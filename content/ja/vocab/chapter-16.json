@@ -1,0 +1,826 @@
+[
+  {
+    "id": "anotoki",
+    "surface": "あの時",
+    "reading": "あのとき",
+    "meaning": {
+      "es": "aquella vez, en aquel momento (un momento del pasado que los dos conocen)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "あの時",
+            "reading": "あのとき",
+            "lemmaId": "anotoki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "いた",
+            "reading": "いた",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquella vez, mi hermano estaba allí."
+        },
+        "grammarIds": [
+          "existence",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "あの時",
+            "reading": "あのとき",
+            "lemmaId": "anotoki"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "歌",
+            "reading": "うた",
+            "lemmaId": "uta"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la canción de aquella vez."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genjitsu",
+    "surface": "現実",
+    "reading": "げんじつ",
+    "meaning": {
+      "es": "la realidad, lo real (現実じゃない: no puede ser real)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "現実",
+            "reading": "げんじつ",
+            "lemmaId": "genjitsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es real."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "現実",
+            "reading": "げんじつ",
+            "lemmaId": "genjitsu"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "みたい",
+            "reading": "みたい",
+            "lemmaId": "mitai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Parece que no es real."
+        },
+        "grammarIds": [
+          "mitai",
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kou",
+    "surface": "こう",
+    "reading": "こう",
+    "meaning": {
+      "es": "así, de esta manera (mostrando cómo se hace)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "こう",
+            "reading": "こう",
+            "lemmaId": "kou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "する",
+            "reading": "する",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Se hace así."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morau",
+    "surface": "もらう",
+    "reading": "もらう",
+    "meaning": {
+      "es": "recibir (N に もらう: recibirlo de N); V-て + もらう: que alguien haga algo por uno"
+    },
+    "forms": [
+      {
+        "surface": "もらった",
+        "reading": "もらった"
+      },
+      {
+        "surface": "もらって",
+        "reading": "もらって"
+      },
+      {
+        "surface": "もらいました",
+        "reading": "もらいました"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "フミ",
+            "reading": "フミ",
+            "lemmaId": "fumi"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "もらった",
+            "reading": "もらった",
+            "lemmaId": "morau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto me lo dio Fumi."
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "返して",
+            "reading": "かえして",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "もらった",
+            "reading": "もらった",
+            "lemmaId": "morau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me devolvieron el nombre."
+        },
+        "grammarIds": [
+          "giving-receiving",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ageru",
+    "surface": "あげる",
+    "reading": "あげる",
+    "meaning": {
+      "es": "dar (a otra persona); V-て + あげる: hacer algo por otro"
+    },
+    "forms": [
+      {
+        "surface": "あげて",
+        "reading": "あげて"
+      },
+      {
+        "surface": "あげた",
+        "reading": "あげた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ユウ",
+            "reading": "ユウ",
+            "lemmaId": "yuu"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "あげる",
+            "reading": "あげる",
+            "lemmaId": "ageru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto se lo doy a Yū."
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "返して",
+            "reading": "かえして",
+            "lemmaId": "kaesu"
+          },
+          {
+            "surface": "あげる",
+            "reading": "あげる",
+            "lemmaId": "ageru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo te lo devuelvo."
+        },
+        "grammarIds": [
+          "giving-receiving",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "viran",
+    "surface": "ヴィラン",
+    "reading": "ヴィラン",
+    "meaning": {
+      "es": "villano (el malo de una historia de héroes; lo contrario de ヒーロー)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ヒルコ",
+            "reading": "ヒルコ",
+            "lemmaId": "hiruko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ヴィラン",
+            "reading": "ヴィラン",
+            "lemmaId": "viran"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hiruko es un villano."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ヴィラン",
+            "reading": "ヴィラン",
+            "lemmaId": "viran"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ヒーロー",
+            "reading": "ヒーロー",
+            "lemmaId": "hiiroo"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "嫌い",
+            "reading": "きらい",
+            "lemmaId": "kirai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Al villano no le gustan los héroes."
+        },
+        "grammarIds": [
+          "like-dislike",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "souyoutai",
+    "surface": "強そう",
+    "reading": "つよそう",
+    "meaning": {
+      "es": "que parece fuerte; A sin い + そう: parece… (por lo que se ve)"
+    },
+    "forms": [
+      {
+        "surface": "悪そう",
+        "reading": "わるそう"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強そう",
+            "reading": "つよそう",
+            "lemmaId": "souyoutai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Kai parece fuerte."
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hayato",
+    "surface": "ハヤト",
+    "reading": "ハヤト",
+    "meaning": {
+      "es": "Hayato (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ハヤト",
+            "reading": "ハヤト",
+            "lemmaId": "hayato"
+          },
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El maestro Hayato es fuerte."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sei",
+    "surface": "所為",
+    "reading": "せい",
+    "meaning": {
+      "es": "culpa (N の所為だ: es culpa de N; se suele escribir せい)"
+    },
+    "forms": [
+      {
+        "surface": "せい",
+        "reading": "せい"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "せい",
+            "reading": "せい",
+            "lemmaId": "sei"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es culpa mía."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "せい",
+            "reading": "せい",
+            "lemmaId": "sei"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es culpa de Kai."
+        },
+        "grammarIds": [
+          "possession",
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shi",
+    "surface": "死",
+    "reading": "し",
+    "meaning": {
+      "es": "la muerte"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "死",
+            "reading": "し",
+            "lemmaId": "shi"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto no es la muerte."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "死",
+            "reading": "し",
+            "lemmaId": "shi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "怖い",
+            "reading": "こわい",
+            "lemmaId": "kowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La muerte da miedo."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  }
+]

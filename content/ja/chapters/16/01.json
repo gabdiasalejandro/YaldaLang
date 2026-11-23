@@ -1,0 +1,610 @@
+{
+  "id": "ja-c16-01",
+  "title": {
+    "es": "La manga del abrigo"
+  },
+  "goal": {
+    "es": "Decide si Ren puede saber si el hombre del cuarto es su hermano."
+  },
+  "intro": {
+    "es": "Esa misma noche, de vuelta en el depósito."
+  },
+  "vocab": [
+    "anotoki",
+    "genjitsu",
+    "kou"
+  ],
+  "cards": [
+    "anotoki",
+    "genjitsu"
+  ],
+  "grammar": [
+    "kadouka"
+  ],
+  "story": [
+    {
+      "id": "c16-boy-here",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "開けて",
+          "reading": "あけて",
+          "lemmaId": "akeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es aquí. Abre."
+      },
+      "grammarIds": [
+        "identity",
+        "te-request"
+      ]
+    },
+    {
+      "id": "c16-ren-whether",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "どう",
+          "reading": "どう",
+          "lemmaId": "dou"
+        },
+        {
+          "surface": "か",
+          "reading": "か",
+          "lemmaId": "ka"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "分からない",
+          "reading": "わからない",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No sé si es mi hermano."
+      },
+      "grammarIds": [
+        "kadouka",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c16-sui-look",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "よく",
+          "reading": "よく",
+          "lemmaId": "yoku"
+        },
+        {
+          "surface": "見て",
+          "reading": "みて",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Míralo bien."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c16-ren-then",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "あの時",
+          "reading": "あのとき",
+          "lemmaId": "anotoki"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "こう",
+          "reading": "こう",
+          "lemmaId": "kou"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Esto lo hice yo, aquella vez. Así."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c16-ren-real",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "現実",
+          "reading": "げんじつ",
+          "lemmaId": "genjitsu"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "みたい",
+          "reading": "みたい",
+          "lemmaId": "mitai"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Parece mentira."
+      },
+      "grammarIds": [
+        "mitai",
+        "negation"
+      ]
+    },
+    {
+      "id": "c16-sui-real",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "現実",
+          "reading": "げんじつ",
+          "lemmaId": "genjitsu"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es real. Es tu hermano."
+      },
+      "grammarIds": [
+        "identity",
+        "possession"
+      ]
+    },
+    {
+      "id": "c16-ren-call",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "レン",
+          "reading": "レン",
+          "lemmaId": "ren"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Nao. Soy yo. Soy Ren."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c16-boy-still",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "まだ",
+          "reading": "まだ",
+          "lemmaId": "mada"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "持っている",
+          "reading": "もっている",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Su nombre todavía lo tengo yo."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "te-iru"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c16-whether",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "ani",
+      "prompt": {
+        "es": "Interpreta: ¿qué dice Ren al ver al hombre?"
+      },
+      "options": [
+        {
+          "es": "Que no sabe si es su hermano o no."
+        },
+        {
+          "es": "Que ese hombre no es su hermano."
+        },
+        {
+          "es": "Que su hermano no quiere verlo."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "兄かどうか、分からない: 〜かどうか mete una pregunta de sí o no dentro de la frase, «si es o no es». Han pasado diez años, y el hombre no tiene nombre: ni él mismo sabe quién es."
+      },
+      "lineId": "c16-ren-whether"
+    },
+    {
+      "id": "c16-cloze-then",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "anotoki",
+      "prompt": {
+        "es": "Completa lo que recuerda Ren."
+      },
+      "options": [
+        {
+          "es": "あの時"
+        },
+        {
+          "es": "今"
+        },
+        {
+          "es": "昨日"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "あの時, «aquella vez»: un momento del pasado que Ren y su hermano conocen. La costura es la prueba que buscaba: ya no hace falta preguntarse 兄かどうか."
+      },
+      "lineId": "c16-ren-then"
+    },
+    {
+      "id": "c16-no-answer",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mada",
+      "prompt": {
+        "es": "Decide: ¿por qué Nao no reacciona a su nombre?"
+      },
+      "options": [
+        {
+          "es": "Porque el nombre todavía lo lleva el muchacho."
+        },
+        {
+          "es": "Porque no oye a Ren."
+        },
+        {
+          "es": "Porque está enfadado con Ren."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "まだ、僕が持っている: «todavía lo tengo yo». Mientras el muchacho lleve el nombre de Nao, la palabra ナオ no es de nadie más, y Nao no se reconoce en ella."
+      },
+      "lineId": "c16-boy-still"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/nao.webp",
+          "alt": {
+            "es": "Un hombre joven sentado entre cajas etiquetadas, con la mirada vacía y un abrigo gastado que le queda grande. Tiene los rasgos del muchacho, pero es mayor."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Esa misma noche. Hayato se ha llevado a Yuki a casa de su madre, porque allí irá el sustituto. Kai vigila la calle. El muchacho vuelve a abrir la puerta lateral y guía a Ren y a Sui hasta el último cuarto del pasillo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-boy-here"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Entre cajas etiquetadas, un hombre sentado mira la pared. No se vuelve hacia la luz. Tiene la cara del muchacho, pero con diez años más."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [],
+          "grammarIds": [
+            "kadouka"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-ren-whether",
+            "c16-sui-look"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-whether"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch16-sleeve-seam.webp",
+          "alt": {
+            "es": "Las manos de Ren sobre la manga de un abrigo viejo. Una costura torcida, de puntadas grandes y desiguales, cruza el codo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren se arrodilla junto a él. En el codo del abrigo hay una costura torcida, de puntadas enormes. Ren era un niño cuando la hizo, con hilo de su madre. Nao se puso el abrigo al día siguiente y nunca lo deshizo."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "anotoki",
+            "kou"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-ren-then"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-cloze-then"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren no consigue soltar la manga."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "genjitsu"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-ren-real",
+            "c16-sui-real",
+            "c16-ren-call"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El hombre sigue mirando la pared. A su lado, el muchacho baja la vista."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-boy-still"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-no-answer"
+        }
+      ]
+    }
+  ]
+}

@@ -389,6 +389,49 @@ nadie recuerda a Hayato? Pistas: el precio del lazo (c6-05 y c16-04) y el nanash
 testimonio permite recuperar un objeto (〜かどうか), quién se lo dio a quién (あげた／もらった) y qué conserva cada
 casa. Fumi cuida al hermano. Sobre la mesa queda el farol apagado de Hayato.
 
+**Producido (2026-11-23).** 6 sesiones y 6 tarjetas, en `content/ja/chapters/16/`. Diferencias con la tabla:
+
+- Entradas por sesión: c16-01 あの時 y 現実 (T, `anotoki`, `genjitsu`) y こう (F, `kou`) (`kadouka`); c16-02 もらう y あげる
+  (T, `morau`, `ageru`) (`giving-receiving`, `te-miru`); c16-03 ヴィラン (T, `viran`) y 強そう (F, `souyoutai`, con la forma
+  悪そう) (`sou-appearance`); c16-04 所為 (T, `sei`, con la forma せい), 死 (F, `shi`) y **ハヤト (F, `hayato`, extra)**. Los 8
+  lemas del CSV previstos entran todos.
+- **死 pasa de T a F**: Piper Plus no encuentra la pausa antes del relleno en し (cuatro intentos por separador), como con
+  手, 名 y 自分. Se enseña en 死じゃない. ハヤト entra como nombre propio porque Ren lo grita cuando se lo roban: es la
+  primera vez que alguien lo llama por su nombre. El capítulo 18 puede reutilizar `hayato`.
+- **〜かどうか se tokeniza か + どう + か** con las entradas existentes (`ka`, `dou`); **〜てみる usa las formas みる y
+  みます de `miru`**, como おく en `oku`. 所為 se escribe せい en los diálogos (forma de `sei`); la tarjeta conserva 所為.
+- c16-01: el muchacho guía a Ren y a Sui de vuelta al último cuarto del depósito; Kai vigila y Hayato se ha llevado a Yuki
+  a casa de su madre. Ren duda (兄かどうか、分からない) hasta que toca la costura que cosió de niño (あの時、僕が、こう
+  した). Nao no reacciona a su nombre porque el muchacho todavía lo lleva (まだ、僕が持っている). **Nao no habla en este
+  capítulo**: su única línea sigue siendo la de e18, así que `nao` no se añade aún a `cast.json` ni a las voces.
+- c16-02: **la bufanda no sale de casa; es Yuki quien va a ella**, respetando el reparto del capítulo 14. La madre no
+  reconoce a su hijo (この人は、誰ですか); Hayato le pide que se la dé (あげてください), Yuki recuerda haberla recibido de
+  ella (この人に、もらった) y Hayato enciende su farol (やってみます). La madre lo llama ユキ y el sustituto, en el pasillo,
+  se deshace en etiquetas. No se usa 母 (no enseñado): la madre es この人.
+- c16-03: Yū ve desde la escalera de su bloque cómo Hiruko enseña a la silueta el plano con las tres casas, la suya
+  incluida, y cómo esta le paga **con un nombre** (名で、払いましょう). Yū juzga por la apariencia (強そうだし、悪そうだ).
+- c16-04: Ren llamó a Hayato por la radio para cubrir la salida (僕が、来てって言った). Los nanashi que salen del depósito
+  van a por Yuki, cuyo nombre acaba de volver; Hayato le ata el lazo y el ladrón se lleva el suyo. En e16 Hayato pregunta
+  quién es (私は、誰ですか) y se aleja hacia la niebla; Yuki solo recuerda que «alguien» lo salvó y Kai ya no sabe quién es
+  ハヤト. Sui le da a Ren el farol de Hayato, le quita la radio y ordena ir a casa de Fumi. **Hayato está solo en
+  algún lugar de la ciudad, sin nombre**: el capítulo 17 arranca sin él.
+- Práctica: en casa de Fumi, Kai ya dice あの人 en lugar del nombre de Hayato y duda (返せるかどうか); Ren responde que el
+  farol de Hayato todavía lo recuerda (R6) y que el suyo también se lo dio él. **El depósito queda vacío**; los tres objetos
+  siguen en sus casas y Hiruko ha vendido dónde están. El muchacho y Nao pasan la noche en casa de Fumi.
+- Formas nuevas en entradas heredadas: 持っている (`motsu`), 返せる (`kaesu`), やって (`yaru`), みる y みます (`miru`),
+  できました (`dekiru`) y 払いましょう (`harau`). Ningún ejemplo heredado se reescribió. Fichas de kanji nuevas: 現, 実, 所 y
+  為.
+- Sin hablantes nuevos (la madre, el empleado y Nazukeoya ya tenían perfil). Ninguna regla nueva en `world.md`.
+- Reapariciones dentro del capítulo: あの時 (e16), 現実 (e16), こう (cierre), もらう (e16, cierre), あげる (cierre), ヴィラン
+  (cierre), 強そう (e16), 所為 (e16), 死 (e16) y ハヤト (e16).
+- Imágenes nuevas: `arcs/arc-16.webp`, `characters/nao.webp`, `panels/ch16-sleeve-seam.webp`,
+  `panels/ch16-hayato-name-stolen.webp` y `monsters/thief-revealed.webp`. c16-04 abre con `scenes/lost-depot.webp` y deja
+  la viñeta del robo para el momento en que ocurre. Se reutilizan `characters/hayato-serious.webp`,
+  `characters/worker.webp`, `characters/hiruko-smirk.webp`, `characters/yuu.webp`, `characters/kai-angry.webp`,
+  `characters/sui-determined.webp` y `characters/fumi.webp`. No se tocó `docs/imagenes-pendientes.md`: hay que añadir allí
+  estas cinco.
+- Benchmark acumulado tras `arc-16`: MHA E2 contenido 51.2 %, JJK E2 contenido 44.8 % (211 lemas).
+
 ## 9. Capítulo 17 · La célula de Kai (`arc-17`, misión breve de recuperación)
 
 **Historia.** Sin Hayato, Ren se culpa. Kai reúne a su antigua célula en una escuela vacía: Mio, su antigua senpai,

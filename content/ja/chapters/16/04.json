@@ -1,0 +1,545 @@
+{
+  "id": "ja-c16-04",
+  "title": {
+    "es": "El precio del lazo"
+  },
+  "goal": {
+    "es": "Interpreta qué le cuesta a Hayato su lazo y qué le responde Sui a Ren."
+  },
+  "intro": {
+    "es": "Antes del amanecer, en la puerta de carga del depósito."
+  },
+  "vocab": [
+    "hayato",
+    "sei",
+    "shi"
+  ],
+  "cards": [
+    "sei"
+  ],
+  "grammar": [],
+  "story": [
+    {
+      "id": "c16-kai-out",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出た",
+          "reading": "でた",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Salen nanashi!"
+      },
+      "grammarIds": [
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c16-hayato-hand",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出して",
+          "reading": "だして",
+          "lemmaId": "dasu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Deme la mano."
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c16-hayato-run",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "大丈夫",
+          "reading": "だいじょうぶ",
+          "lemmaId": "daijoubu"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "逃げて",
+          "reading": "にげて",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tranquilo. Corra."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c16-ren-hayato",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ハヤト",
+          "reading": "ハヤト",
+          "lemmaId": "hayato"
+        },
+        {
+          "surface": "先生",
+          "reading": "せんせい",
+          "lemmaId": "sensei"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Maestro Hayato! ¡Un nanashi!"
+      },
+      "grammarIds": [
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c16-ren-fault",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "せい",
+          "reading": "せい",
+          "lemmaId": "sei"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "来て",
+          "reading": "きて",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "って",
+          "reading": "って",
+          "lemmaId": "tte"
+        },
+        {
+          "surface": "言った",
+          "reading": "いった",
+          "lemmaId": "iu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es culpa mía. Yo le pedí que viniera."
+      },
+      "grammarIds": [
+        "possession",
+        "quote-tte"
+      ]
+    },
+    {
+      "id": "c16-sui-not-death",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "死",
+          "reading": "し",
+          "lemmaId": "shi"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返せる",
+          "reading": "かえせる",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No es la muerte. Un nombre se puede devolver."
+      },
+      "grammarIds": [
+        "negation",
+        "potential"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c16-price",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "te",
+      "prompt": {
+        "es": "Decide: ¿qué arriesga Hayato al atar el hilo a Yuki?"
+      },
+      "options": [
+        {
+          "es": "Su propio nombre, que queda a la vista de todos los nanashi."
+        },
+        {
+          "es": "Su farol, que se apaga para siempre."
+        },
+        {
+          "es": "Nada: el lazo no tiene precio."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "手を、出してください: Hayato le pide la mano para atarle el hilo rojo. Mientras lo vea, nadie puede robarle el nombre a Yuki. El precio es el de siempre: el nombre del tōmori queda expuesto."
+      },
+      "lineId": "c16-hayato-hand"
+    },
+    {
+      "id": "c16-fault",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "sei",
+      "prompt": {
+        "es": "Interpreta: ¿qué dice Ren?"
+      },
+      "options": [
+        {
+          "es": "Que es culpa suya, porque él llamó a Hayato."
+        },
+        {
+          "es": "Que es culpa de Yuki."
+        },
+        {
+          "es": "Que nadie tiene la culpa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "僕のせいだ: N + のせいだ, «es culpa de N». 来てって言った: Ren le pidió por la radio que viniera a cubrirlos. Se escribe 所為, pero casi siempre se ve en hiragana."
+      },
+      "lineId": "c16-ren-fault"
+    },
+    {
+      "id": "c16-not-death",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "shi",
+      "prompt": {
+        "es": "Interpreta: ¿qué le responde Sui?"
+      },
+      "options": [
+        {
+          "es": "Que perder el nombre no es morir: un nombre se puede devolver."
+        },
+        {
+          "es": "Que Hayato ha muerto."
+        },
+        {
+          "es": "Que Ren tiene razón y es culpa suya."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "死じゃない: 死 es «la muerte», como sustantivo. 返せる, potencial de 返す: un nombre robado todavía puede volver, si algo lo recuerda."
+      },
+      "lineId": "c16-sui-not-death"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/lost-depot.webp",
+          "alt": {
+            "es": "El depósito a oscuras, con sus estanterías hasta el techo. La puerta de carga está abierta a la calle."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Antes del amanecer. Kai saca a Nao a la espalda por la puerta de carga; Ren, Sui y el muchacho van detrás. Ren ha llamado a Hayato por la radio para que los cubra. Hayato llega con Yuki: con el nombre recién devuelto, no ha querido dejarlo solo."
+          }
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Detrás de ellos, el depósito se vacía. Los sustitutos salen en fila hacia la ciudad, y entre sus piernas se arrastran nanashi sin forma."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-kai-out"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Los nanashi no buscan al equipo. Buscan a Yuki: un nombre recién devuelto brilla como un farol."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-hayato-hand"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-price"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato ata el hilo rojo a la muñeca de Yuki sin dudarlo un segundo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-hayato-run"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch16-hayato-name-stolen.webp",
+          "alt": {
+            "es": "Hayato sostiene un hilo rojo que se pierde calle abajo. A su espalda, un nanashi alargado y sin cara se aleja arrastrando un trazo de tinta con forma de nombre."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Yuki corre calle abajo. Hayato no le quita la vista de encima hasta que dobla la esquina. A su espalda, algo largo y sin cara se aleja con un trazo de tinta. Tiene la forma de un nombre."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "hayato"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-ren-hayato"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Es la primera vez que Ren lo llama por su nombre. Hayato se vuelve despacio, como si no supiera de dónde viene la voz. El hilo rojo cae al suelo."
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren aprieta la radio hasta que le duelen los dedos."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "sei"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-ren-fault"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-fault"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "shi"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c16-sui-not-death"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c16-not-death"
+        }
+      ]
+    }
+  ]
+}
