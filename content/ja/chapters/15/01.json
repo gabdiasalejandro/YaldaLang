@@ -1,0 +1,507 @@
+{
+  "id": "ja-c15-01",
+  "title": {
+    "es": "Apagón"
+  },
+  "goal": {
+    "es": "Decide qué le da miedo a cada uno en el depósito a oscuras."
+  },
+  "intro": {
+    "es": "La noche del apagón, en el depósito municipal de objetos perdidos."
+  },
+  "vocab": [
+    "kowai",
+    "eeh"
+  ],
+  "cards": [
+    "kowai"
+  ],
+  "grammar": [
+    "no-nominalizer"
+  ],
+  "story": [
+    {
+      "id": "c15-sui-nothing",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なに",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見えない",
+          "reading": "みえない",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No se ve nada."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c15-ren-afraid",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "見えない",
+          "reading": "みえない",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya. Lo que me da miedo es no ver."
+      },
+      "grammarIds": [
+        "no-nominalizer"
+      ]
+    },
+    {
+      "id": "c15-kai-eeh",
+      "speaker": "kai",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "えー",
+          "reading": "えー",
+          "lemmaId": "eeh"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "これ",
+          "reading": "これ",
+          "lemmaId": "kore"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Qué? ¿Todo esto es de gente?"
+      },
+      "grammarIds": [
+        "possession",
+        "question"
+      ]
+    },
+    {
+      "id": "c15-sui-remember",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "皆",
+          "reading": "みんな",
+          "lemmaId": "mina"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "覚えている",
+          "reading": "おぼえている",
+          "lemmaId": "oboeru"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Son cosas que todavía recuerdan un nombre. Todas."
+      },
+      "grammarIds": [
+        "relative-clause",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c15-kai-see",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "見える",
+          "reading": "みえる",
+          "lemmaId": "mieru"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pues verlo también da miedo."
+      },
+      "grammarIds": [
+        "no-nominalizer",
+        "additive-mo"
+      ]
+    },
+    {
+      "id": "c15-hayato-me-too",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "calm",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "行きましょう",
+          "reading": "いきましょう",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo también tengo miedo. Vamos."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "invitation"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c15-cloze-afraid",
+      "after": "scene",
+      "kind": "cloze",
+      "wordId": "kowai",
+      "prompt": {
+        "es": "Completa lo que confiesa Ren."
+      },
+      "options": [
+        {
+          "es": "怖い"
+        },
+        {
+          "es": "強い"
+        },
+        {
+          "es": "いい"
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見えないのが、怖い: の convierte 見えない en «el no ver», y 怖い dice que eso da miedo. Ren lleva el único farol encendido y aun así no ve el final del pasillo."
+      },
+      "lineId": "c15-ren-afraid"
+    },
+    {
+      "id": "c15-what-scares",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "kowai",
+      "prompt": {
+        "es": "Decide: ¿qué le da miedo a Ren y qué a Kai?"
+      },
+      "options": [
+        {
+          "es": "A Ren, no ver nada; a Kai, lo que el farol deja ver."
+        },
+        {
+          "es": "A los dos, la luz del farol."
+        },
+        {
+          "es": "A Ren, Kai; a Kai, Hayato."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "見えないのが怖い, dice Ren; 見えるのも怖い, contesta Kai: «verlo también». Cada objeto de las estanterías recuerda un nombre que alguien ha perdido."
+      },
+      "lineId": "c15-kai-see"
+    },
+    {
+      "id": "c15-hayato-fear",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "mo",
+      "prompt": {
+        "es": "Interpreta: ¿qué hace Hayato con su miedo?"
+      },
+      "options": [
+        {
+          "es": "Lo admite y sigue adelante."
+        },
+        {
+          "es": "Lo esconde para no asustar a nadie."
+        },
+        {
+          "es": "Decide volver al sentō."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "私も、怖いです: con も, «yo también». Y enseguida 行きましょう, «vamos». Hayato no finge que no tiene miedo: avanza igual."
+      },
+      "lineId": "c15-hayato-me-too"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/scenes/lost-depot.webp",
+          "alt": {
+            "es": "Un depósito municipal a oscuras, con estanterías de metal hasta el techo llenas de objetos etiquetados. Solo una luz roja ilumina el pasillo central."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La noche del apagón, todo el barrio del depósito está a oscuras. Kai fuerza la puerta de carga. Hayato pide que solo arda un farol, el de Ren, para que nadie sepa cuántos son."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-sui-nothing"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "kowai"
+          ],
+          "grammarIds": [
+            "no-nominalizer"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-ren-afraid"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-cloze-afraid"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren alza el farol. La luz roja corre por las estanterías: paraguas, zapatos, mochilas, un peluche sin ojos. Cada objeto lleva atada una etiqueta de cartón, como las del andén."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "eeh"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-kai-eeh",
+            "c15-sui-remember",
+            "c15-kai-see"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-what-scares"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren lo entiende de golpe: si todo lo que recuerda un nombre acaba aquí, ningún farol podrá devolverlo. Hayato camina delante, con su farol apagado colgado del cinturón. En un cruce de pasillos se detiene. Al fondo, algo cruje."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-hayato-me-too"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-hayato-fear"
+        }
+      ]
+    }
+  ]
+}

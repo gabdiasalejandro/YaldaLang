@@ -1,0 +1,659 @@
+{
+  "id": "ja-c15-03",
+  "title": {
+    "es": "La puerta lateral"
+  },
+  "goal": {
+    "es": "Interpreta la confesión del muchacho: quién le quitó el nombre a quién y qué sabe de verdad."
+  },
+  "intro": {
+    "es": "Unos segundos después, en un pasillo lateral del depósito."
+  },
+  "vocab": [
+    "toru",
+    "jibun",
+    "zenzen"
+  ],
+  "cards": [
+    "toru",
+    "zenzen"
+  ],
+  "grammar": [
+    "passive"
+  ],
+  "story": [
+    {
+      "id": "c15-boy-out",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "から",
+          "reading": "から",
+          "lemmaId": "kara"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "出て",
+          "reading": "でて",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Salid por aquí."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c15-sui-nanashi",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Es un nanashi."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c15-boy-yes",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "うん",
+          "reading": "うん",
+          "lemmaId": "un"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Sí. Soy un nanashi."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c15-ren-not-nao",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "じゃない",
+          "reading": "じゃない",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Entonces no eres Nao."
+      },
+      "grammarIds": [
+        "n-da",
+        "negation"
+      ]
+    },
+    {
+      "id": "c15-boy-taken",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "取られた",
+          "reading": "とられた",
+          "lemmaId": "toru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "A Nao le quitó el nombre un nanashi."
+      },
+      "grammarIds": [
+        "passive"
+      ]
+    },
+    {
+      "id": "c15-boy-mine",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "物",
+          "reading": "もの",
+          "lemmaId": "mono"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "なった",
+          "reading": "なった",
+          "lemmaId": "naru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Aquella noche, ese nombre se quedó conmigo."
+      },
+      "grammarIds": [
+        "become",
+        "possession"
+      ]
+    },
+    {
+      "id": "c15-boy-own",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "lemmaId": "jibun"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ない",
+          "reading": "ない",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No tengo un nombre propio."
+      },
+      "grammarIds": [
+        "existence",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c15-boy-hand",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "手",
+          "reading": "て",
+          "lemmaId": "te"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "こと",
+          "reading": "こと",
+          "lemmaId": "koto"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "全然",
+          "reading": "ぜんぜん",
+          "lemmaId": "zenzen"
+        },
+        {
+          "surface": "知らない",
+          "reading": "しらない",
+          "lemmaId": "shiru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Lo de tu mano no lo sé. Nunca lo he sabido."
+      },
+      "grammarIds": [
+        "possession",
+        "verb-negative"
+      ]
+    },
+    {
+      "id": "c15-ren-song",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Y la canción?"
+      },
+      "grammarIds": [
+        "question"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c15-who-took",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "toru",
+      "prompt": {
+        "es": "Interpreta: ¿quién le quitó el nombre a quién?"
+      },
+      "options": [
+        {
+          "es": "Un nanashi, Sen'na, se lo quitó a Nao; al caer ella, el muchacho se quedó con él."
+        },
+        {
+          "es": "Nao se lo quitó al muchacho."
+        },
+        {
+          "es": "Ren se lo quitó a su hermano sin querer."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "取られた es la pasiva de 取る: Nao recibe la acción, y に marca quién la hizo (化け物に). Después, あの夜, la noche en que cayó Sen'na, el nombre 僕の物になった: pasó a ser del muchacho."
+      },
+      "lineId": "c15-boy-mine"
+    },
+    {
+      "id": "c15-own-name",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "jibun",
+      "prompt": {
+        "es": "Interpreta: ¿qué quiere decir el muchacho?"
+      },
+      "options": [
+        {
+          "es": "Que no tiene un nombre propio: el único que lleva es el de Nao."
+        },
+        {
+          "es": "Que ha olvidado el nombre de Nao."
+        },
+        {
+          "es": "Que no quiere decir cómo se llama."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "自分の名前は、ない: 自分の es «propio, de uno mismo». Los nanashi nacen sin nombre; este solo tiene el que se quedó."
+      },
+      "lineId": "c15-boy-own"
+    },
+    {
+      "id": "c15-hand",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "zenzen",
+      "prompt": {
+        "es": "Decide: ¿qué sabe el muchacho de la cicatriz de Ren?"
+      },
+      "options": [
+        {
+          "es": "Nada en absoluto."
+        },
+        {
+          "es": "Un poco: que fue de niño."
+        },
+        {
+          "es": "Todo: estaba allí cuando pasó."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "全然知らない: 全然 con negación es «nada en absoluto». Por eso no contestó en el puente: el nombre de Nao no trae sus recuerdos."
+      },
+      "lineId": "c15-boy-hand"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch15-boy-confesses.webp",
+          "alt": {
+            "es": "El muchacho en un pasillo estrecho, bajo la luz roja del farol. Los bordes de su cara tiemblan como tinta mojada."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Uno de los sustitutos gira la cabeza hacia ellos. Antes de que dé un paso, se abre una puerta lateral y una mano tira de la manga de Ren. Es el muchacho del puente."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-boy-out"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al otro lado hay un pasillo estrecho. Ren levanta el farol hacia el muchacho. Bajo la luz roja, los bordes de su cara tiemblan como tinta mojada."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-sui-nanashi",
+            "c15-boy-yes",
+            "c15-ren-not-nao"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho no se aparta de la luz. Habla despacio, con la voz de Nao."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "toru"
+          ],
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-boy-taken"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "La noche en que Ren ató a Sen'na sobre las torres, los nombres que había comido salieron volando. Uno no llegó a su dueño."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-boy-mine"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-who-took"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "intro",
+          "wordIds": [
+            "jibun"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-boy-own"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-own-name"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Ren saca la mano izquierda del bolsillo. El muchacho mira la cicatriz y niega despacio con la cabeza."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "zenzen"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-boy-hand",
+            "c15-ren-song"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-hand"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+[
+  {
+    "id": "kowai",
+    "surface": "怖い",
+    "reading": "こわい",
+    "meaning": {
+      "es": "que da miedo; tener miedo (N が 怖い: N me da miedo)"
+    },
+    "forms": [
+      {
+        "surface": "怖くない",
+        "reading": "こわくない"
+      },
+      {
+        "surface": "怖かった",
+        "reading": "こわかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "夜",
+            "reading": "よる",
+            "lemmaId": "yoru"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "怖い",
+            "reading": "こわい",
+            "lemmaId": "kowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me da miedo la noche."
+        },
+        "grammarIds": [
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "怖くない",
+            "reading": "こわくない",
+            "lemmaId": "kowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Los nanashi no me dan miedo."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eeh",
+    "surface": "えー",
+    "reading": "えー",
+    "meaning": {
+      "es": "¿qué?, ¡anda ya! (sorpresa o protesta alargada); eh… (al dudar)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "えー",
+            "reading": "えー",
+            "lemmaId": "eeh"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "本当",
+            "reading": "ほんとう",
+            "lemmaId": "hontou"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué? ¿En serio?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "na",
+    "surface": "名",
+    "reading": "な",
+    "meaning": {
+      "es": "nombre (formal o antiguo; en el habla de cada día se dice 名前)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名",
+            "reading": "な",
+            "lemmaId": "na"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "何",
+            "reading": "なん",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuál es su nombre?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "名",
+            "reading": "な",
+            "lemmaId": "na"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este nombre es mío."
+        },
+        "grammarIds": [
+          "possession",
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "norou",
+    "surface": "呪う",
+    "reading": "のろう",
+    "meaning": {
+      "es": "maldecir, echar una maldición"
+    },
+    "forms": [
+      {
+        "surface": "呪っている",
+        "reading": "のろっている"
+      },
+      {
+        "surface": "呪っていません",
+        "reading": "のろっていません"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "呪う",
+            "reading": "のろう",
+            "lemmaId": "norou"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un nanashi que maldice a la gente."
+        },
+        "grammarIds": [
+          "relative-clause",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "呪っている",
+            "reading": "のろっている",
+            "lemmaId": "norou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Maldice a la gente con su nombre."
+        },
+        "grammarIds": [
+          "place-de",
+          "te-iru"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ugoku",
+    "surface": "動く",
+    "reading": "うごく",
+    "meaning": {
+      "es": "moverse"
+    },
+    "forms": [
+      {
+        "surface": "動いて",
+        "reading": "うごいて"
+      },
+      {
+        "surface": "動いた",
+        "reading": "うごいた"
+      },
+      {
+        "surface": "動いている",
+        "reading": "うごいている"
+      },
+      {
+        "surface": "動かない",
+        "reading": "うごかない"
+      },
+      {
+        "surface": "動かないで",
+        "reading": "うごかないで"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "動かないで",
+            "reading": "うごかないで",
+            "lemmaId": "ugoku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No te muevas."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "動いた",
+            "reading": "うごいた",
+            "lemmaId": "ugoku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquella persona se ha movido."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toru",
+    "surface": "取る",
+    "reading": "とる",
+    "meaning": {
+      "es": "quitar, tomar (algo a alguien); 〜に取られる: que alguien te lo quite"
+    },
+    "forms": [
+      {
+        "surface": "取った",
+        "reading": "とった"
+      },
+      {
+        "surface": "取って",
+        "reading": "とって"
+      },
+      {
+        "surface": "取らない",
+        "reading": "とらない"
+      },
+      {
+        "surface": "取られた",
+        "reading": "とられた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "取る",
+            "reading": "とる",
+            "lemmaId": "toru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Los nanashi quitan nombres."
+        },
+        "grammarIds": [
+          "object-wo",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "取って",
+            "reading": "とって",
+            "lemmaId": "toru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Pásame eso."
+        },
+        "grammarIds": [
+          "te-request",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jibun",
+    "surface": "自分",
+    "reading": "じぶん",
+    "meaning": {
+      "es": "uno mismo; 自分の: propio; 自分で: por sí mismo, sin ayuda"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "自分",
+            "reading": "じぶん",
+            "lemmaId": "jibun"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "言って",
+            "reading": "いって",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Di tu propio nombre."
+        },
+        "grammarIds": [
+          "possession",
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "自分",
+            "reading": "じぶん",
+            "lemmaId": "jibun"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "やる",
+            "reading": "やる",
+            "lemmaId": "yaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo hago yo solo."
+        },
+        "grammarIds": [
+          "place-de",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zenzen",
+    "surface": "全然",
+    "reading": "ぜんぜん",
+    "meaning": {
+      "es": "nada, en absoluto (con negación: 全然分からない, «no entiendo nada»)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "全然",
+            "reading": "ぜんぜん",
+            "lemmaId": "zenzen"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No entiendo nada."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "全然",
+            "reading": "ぜんぜん",
+            "lemmaId": "zenzen"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "怖くない",
+            "reading": "こわくない",
+            "lemmaId": "kowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No da ni pizca de miedo."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  }
+]

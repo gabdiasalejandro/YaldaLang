@@ -317,6 +317,50 @@ Pregunta: ¿qué pide el muchacho a cambio? Pistas: lo que no sabía de la mano 
 recorrido de la llave con pasivas (落とされた, 開けられた), explica un propósito (〜ために) y decide qué acuerdo
 mantener: el de Hiruko o el del muchacho. Sale del depósito con el equipo.
 
+**Producido (2026-11-23).** 5 sesiones y 5 tarjetas, en `content/ja/chapters/15/`. Diferencias con la tabla:
+
+- Entradas por sesión: c15-01 怖い (T) y えー (F, `eeh`) (`no-nominalizer`); c15-02 動く y 呪う (T, `ugoku`, `norou`) y
+  名 (F, `na`) (`tame-ni-purpose`); c15-03 取る y 全然 (T, `toru`, `zenzen`) y 自分 (F, `jibun`) (`passive`). Los 7 lemas
+  del CSV previstos entran todos, más **取る (P207, adelanto)**, que pide la confesión con la pasiva (取られた). El bloque
+  3 debe saltarlo.
+- **名 y 自分 pasan de T a F.** Piper Plus no encuentra la pausa antes del relleno en な ni en じぶん (cuatro intentos por
+  separador en varias pasadas), como con 手 y 気. 名 se enseña en 名は、ユキです y その名を、返してください; 自分, en
+  自分の名前は、ない y 自分で返す.
+- **El nominalizador usa el token の de `no`** (見えないのが、怖い); no se registra の como forma. El propósito con ために
+  lleva el mismo sujeto (帰るためです, 守るために); para lo que no controla el hablante, ように (見られないように).
+- Nazukeoya habla de espaldas, siempre en formal, y dice 名 donde el equipo dice 名前. Su oficio es 名をつける (つける,
+  «poner»): ata una etiqueta con un nombre robado y el nanashi se convierte en sustituto. En c15-02 pone en marcha al
+  sustituto de Yuki (名は、ユキです。動いてください); Kai lo llama 呪っている y él lo niega en e15 (呪っていません。名を、
+  つけているんです). Hayato lo identifica como antiguo tōmori por el hilo rojo (あの人も、灯を持っていました). Los
+  sustitutos irán a las ventanillas de denuncias y a las casas de los desaparecidos (人の家に、帰るためです; Ren piensa
+  en la madre de Yuki). Su pasado está en `docs/world.md` §3.2; R8 queda para el capítulo 18.
+- **El depósito guarda todo lo que recuerda un nombre** (皆、名前を覚えている物だ), así que ningún farol puede devolver
+  esos nombres (R6). Explica a posteriori el reparto de objetos de los capítulos 13 y 14. Hayato admite su miedo y
+  avanza (私も、怖いです。行きましょう).
+- **La confesión** (c15-03) se dispara con la luz del farol, que muestra la forma real del muchacho. Nao perdió su
+  nombre con Sen'na (化け物に名前を取られた); la noche en que cayó, el nombre se quedó con el muchacho (僕の物になった).
+  No tiene nombre propio y no sabe nada de la mano (全然知らない). En e15 dice que la canción se la oyó a Nao, que
+  sigue en un cuarto del depósito (ナオは、この中にいる): detrás de la puerta alguien la tararea. Pide quedarse con el
+  nombre un poco más y devolverlo él mismo (もう少し、この名前で、いたい。名前は、自分で返す); la leyenda lo sitúa al
+  amanecer y añade que promete sacar a Nao. Ren responde 待っている, eco de c11-02. **El capítulo 16 debe arrancar con
+  Nao todavía en el depósito** y el muchacho fuera, con el equipo.
+- La práctica no usa 落とす: el recorrido de la llave se cuenta con 置かれた物だった, 僕が、置いた y 駅の物も、ここから
+  取ったんだ; el propósito, con ナオの名前を、守るために y あの人に、見られないように. Hayato elige la palabra del
+  muchacho sobre la de Hiruko (ヒルコの話より、この少年の話を、聞きます) y la última leyenda muestra a alguien con abrigo
+  largo y carpeta alejándose del depósito (gancho para la lista vendida de c16-03).
+- Formas nuevas en entradas heredadas: 見られた y 見られない (`miru`), 置かれた (`oku`), いたい (`iru`), 行きましょう
+  (`iku`), つけている (`tsukeru`), 持っていました (`motsu`) y 聞きます (`kiku`). Ningún ejemplo heredado se reescribió.
+  Fichas de kanji nuevas: 怖, 動, 取, 自, 全 y 然.
+- Hablante nuevo `nazukeoya` («Nazukeoya»), perfil `nazukeoya` (Tsukuyomi-chan, tono 0.64, ritmo 1.41, `noise_scale`
+  0.15; ver `tools/tts/VOICES.md`). No se instaló ningún modelo.
+- Reapariciones dentro del capítulo: 怖い (e15), えー (cierre), 名 (e15), 動く (e15), 呪う (e15), 取る (cierre), 自分
+  (e15) y 全然 (e15).
+- Imágenes nuevas: `arcs/arc-15.webp`, `scenes/lost-depot.webp`, `characters/nazukeoya.webp`,
+  `panels/ch15-substitutes-line.webp` y `panels/ch15-boy-confesses.webp` (c15-03 y e15). Se reutilizan
+  `panels/ch11-dropped-key.webp` y `characters/ren-shaken.webp`. No se tocó `docs/imagenes-pendientes.md` (trabajo sin
+  confirmar del responsable): hay que añadir allí estas cinco.
+- Benchmark acumulado tras `arc-15`: MHA E2 contenido 49.0 %, JJK E2 contenido 43.3 % (201 lemas).
+
 ## 8. Capítulo 16 · Lo que cuesta devolver (`arc-16`, troncal)
 
 **Historia.** Ren encuentra a su hermano vivo y sin nombre en un cuarto del depósito. Lo reconoce por una costura en

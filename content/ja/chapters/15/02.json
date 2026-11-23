@@ -1,0 +1,617 @@
+{
+  "id": "ja-c15-02",
+  "title": {
+    "es": "Los sustitutos"
+  },
+  "goal": {
+    "es": "Reconstruye qué hace la silueta del fondo y para qué prepara a los sustitutos."
+  },
+  "intro": {
+    "es": "Al fondo del depósito, bajo una claraboya."
+  },
+  "vocab": [
+    "na",
+    "ugoku",
+    "norou"
+  ],
+  "cards": [
+    "ugoku",
+    "norou"
+  ],
+  "grammar": [
+    "tame-ni-purpose"
+  ],
+  "story": [
+    {
+      "id": "c15-naz-name",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Su nombre es Yuki."
+      },
+      "grammarIds": [
+        "identity"
+      ]
+    },
+    {
+      "id": "c15-naz-move",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "動いて",
+          "reading": "うごいて",
+          "lemmaId": "ugoku"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya puede moverse."
+      },
+      "grammarIds": [
+        "te-request"
+      ]
+    },
+    {
+      "id": "c15-sui-moved",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "動いた",
+          "reading": "うごいた",
+          "lemmaId": "ugoku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Se ha movido. Es Yuki."
+      },
+      "grammarIds": [
+        "past-verb",
+        "identity"
+      ]
+    },
+    {
+      "id": "c15-kai-curse",
+      "speaker": "kai",
+      "register": "casual",
+      "expression": "angry",
+      "tokens": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "化け物",
+          "reading": "ばけもの",
+          "lemmaId": "bakemono"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "呪っている",
+          "reading": "のろっている",
+          "lemmaId": "norou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Está maldiciendo a los nanashi con nombres de gente."
+      },
+      "grammarIds": [
+        "place-de",
+        "object-wo",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c15-hayato-lantern",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "あの",
+          "reading": "あの",
+          "lemmaId": "ano"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "灯",
+          "reading": "あかり",
+          "lemmaId": "akari"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持っていました",
+          "reading": "もっていました",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ese hombre también llevaba un farol."
+      },
+      "grammarIds": [
+        "additive-mo",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "c15-sui-why",
+      "speaker": "sui",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "何",
+          "reading": "なん",
+          "lemmaId": "nani"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Para qué?"
+      },
+      "grammarIds": [
+        "for-tame"
+      ]
+    },
+    {
+      "id": "c15-hayato-purpose",
+      "speaker": "hayato",
+      "register": "formal",
+      "expression": "serious",
+      "tokens": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "lemmaId": "hito"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "家",
+          "reading": "いえ",
+          "lemmaId": "ie"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "ため",
+          "reading": "ため",
+          "lemmaId": "tame"
+        },
+        {
+          "surface": "です",
+          "reading": "です",
+          "lemmaId": "desu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Para volver a casa de la gente. En su lugar."
+      },
+      "grammarIds": [
+        "tame-ni-purpose",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c15-ren-mother",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "ユキ",
+          "reading": "ユキ",
+          "lemmaId": "yuki"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "うち",
+          "reading": "うち",
+          "lemmaId": "uchi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "も",
+          "reading": "も",
+          "lemmaId": "mo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "帰る",
+          "reading": "かえる",
+          "lemmaId": "kaeru"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Así que también volverá a casa de Yuki."
+      },
+      "grammarIds": [
+        "n-da",
+        "additive-mo"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "c15-give-name",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "na",
+      "prompt": {
+        "es": "Interpreta: ¿qué hace la silueta con la etiqueta?"
+      },
+      "options": [
+        {
+          "es": "Le da al sustituto un nombre robado, el de Yuki, y con él lo pone en marcha."
+        },
+        {
+          "es": "Le pregunta al sustituto cómo se llama."
+        },
+        {
+          "es": "Le devuelve su nombre a Yuki."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "名は、ユキです: no pregunta, lo afirma. 名 es «nombre», como 名前, pero más formal y antiguo. Con ese nombre, el sustituto obedece: 動いてください."
+      },
+      "lineId": "c15-naz-move"
+    },
+    {
+      "id": "c15-build-curse",
+      "after": "scene",
+      "kind": "build",
+      "lineId": "c15-kai-curse",
+      "prompt": {
+        "es": "Reconstruye lo que susurra Kai."
+      },
+      "feedback": {
+        "es": "人の名前で、化け物を呪っている: で marca con qué (los nombres de la gente) y を, a quién (los nanashi). 呪っている: lo está haciendo ahora mismo."
+      },
+      "distractors": [
+        "ga",
+        "ni"
+      ]
+    },
+    {
+      "id": "c15-purpose",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "tame",
+      "prompt": {
+        "es": "Reconstruye: ¿para qué prepara la silueta a los sustitutos?"
+      },
+      "options": [
+        {
+          "es": "Para que vuelvan a casa de la gente, ocupando su lugar."
+        },
+        {
+          "es": "Para devolver los nombres a sus dueños."
+        },
+        {
+          "es": "Para que vigilen el depósito."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "帰るためです: V + ために da el propósito de quien actúa. El sustituto de Yuki volverá a su casa por la noche, y su madre ya no recuerda a quién esperaba."
+      },
+      "lineId": "c15-ren-mother"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/nazukeoya.webp",
+          "alt": {
+            "es": "Una silueta a contraluz, sin rostro, con un traje de corte antiguo. Entre los dedos sostiene un hilo rojo."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Al fondo, bajo una claraboya, alguien trabaja sin luz. Está de espaldas. Ata etiquetas de cartón con hilo rojo y habla en voz baja, con una cortesía de otra época."
+          }
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "na"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-naz-name"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "ugoku"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-naz-move"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch15-substitutes-line.webp",
+          "alt": {
+            "es": "Una fila de figuras inmóviles con uniformes de oficina municipal. La silueta ata una etiqueta en la muñeca de la primera, que abre los ojos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Delante de la silueta espera una fila de figuras quietas, con uniformes de oficina municipal. La primera abre los ojos y da un paso. Tiene la cara del empleado de la lavandería."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-sui-moved"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-give-name"
+        },
+        {
+          "kind": "intro",
+          "wordIds": [
+            "norou"
+          ],
+          "grammarIds": []
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-kai-curse"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-build-curse"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Hayato no mira las caras. Mira el hilo rojo entre los dedos de la silueta: es el mismo hilo del lazo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-hayato-lantern"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Uno a uno, los sustitutos se colocan junto a la puerta de carga. Mañana ocuparán ventanillas y archivos, justo donde se reciben las denuncias de desaparecidos. Y por la noche volverán a casas ajenas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-sui-why"
+          ]
+        },
+        {
+          "kind": "intro",
+          "wordIds": [],
+          "grammarIds": [
+            "tame-ni-purpose"
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "c15-hayato-purpose",
+            "c15-ren-mother"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "c15-purpose"
+        }
+      ]
+    }
+  ]
+}

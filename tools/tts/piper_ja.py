@@ -38,6 +38,8 @@ VOICE_PROFILES = {
     "worker": {"model": "tsukuyomi", "length_scale": 0.92, "pitch_ratio": 0.72, "noise_scale": 0.4},
     # Mother: Yuki's mother, a tired woman in her fifties; between Fumi and Sui in pitch, soft and slow.
     "mother": {"model": "tsukuyomi", "length_scale": 1.15, "pitch_ratio": 0.92, "noise_scale": 0.4},
+    # Nazukeoya: a former tomori who names nanashi; low like Hayato, very flat and measured, old-fashioned.
+    "nazukeoya": {"model": "tsukuyomi", "length_scale": 0.9, "pitch_ratio": 0.64, "noise_scale": 0.15},
     "narrator": {"model": "tsukuyomi", "length_scale": 1.3, "pitch_ratio": 1.0},
 }
 

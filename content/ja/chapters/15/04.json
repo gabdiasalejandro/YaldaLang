@@ -1,0 +1,701 @@
+{
+  "id": "ja-e15",
+  "title": {
+    "es": "Hasta el amanecer"
+  },
+  "goal": {
+    "es": "Escucha la confesión entera y decide qué pide el muchacho a cambio de su ayuda."
+  },
+  "intro": {
+    "es": "En el pasillo lateral, mientras la fila de sustitutos espera."
+  },
+  "kind": "episode",
+  "vocab": [],
+  "cards": [],
+  "grammar": [],
+  "story": [
+    {
+      "id": "e15-boy-song",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "歌",
+          "reading": "うた",
+          "lemmaId": "uta"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "聞いた",
+          "reading": "きいた",
+          "lemmaId": "kiku"
+        },
+        {
+          "surface": "んだ",
+          "reading": "んだ",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La canción se la oí a Nao."
+      },
+      "grammarIds": [
+        "n-da",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "e15-boy-here",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "ナオ",
+          "reading": "ナオ",
+          "lemmaId": "nao"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "中",
+          "reading": "なか",
+          "lemmaId": "naka"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "いる",
+          "reading": "いる",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Nao está aquí dentro."
+      },
+      "grammarIds": [
+        "position",
+        "existence"
+      ]
+    },
+    {
+      "id": "e15-ren-brother",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "兄",
+          "reading": "あに",
+          "lemmaId": "ani"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ここ",
+          "reading": "ここ",
+          "lemmaId": "koko"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Mi hermano, aquí?"
+      },
+      "grammarIds": [
+        "subject-ga",
+        "existence"
+      ]
+    },
+    {
+      "id": "e15-boy-scary",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "僕",
+          "reading": "ぼく",
+          "lemmaId": "boku"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖い",
+          "reading": "こわい",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "？",
+          "reading": "？",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¿Te doy miedo?"
+      },
+      "grammarIds": [
+        "subject-ga",
+        "question"
+      ]
+    },
+    {
+      "id": "e15-ren-not-at-all",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "全然",
+          "reading": "ぜんぜん",
+          "lemmaId": "zenzen"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怖くない",
+          "reading": "こわくない",
+          "lemmaId": "kowai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ni pizca."
+      },
+      "grammarIds": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "e15-naz-return",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "その",
+          "reading": "その",
+          "lemmaId": "sono"
+        },
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "返して",
+          "reading": "かえして",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "lemmaId": "kudasai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Devuélvame ese nombre, por favor."
+      },
+      "grammarIds": [
+        "te-request",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "e15-naz-curse",
+      "speaker": "nazukeoya",
+      "register": "formal",
+      "tokens": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "lemmaId": "watashi"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "呪っていません",
+          "reading": "のろっていません",
+          "lemmaId": "norou"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名",
+          "reading": "な",
+          "lemmaId": "na"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "つけている",
+          "reading": "つけている",
+          "lemmaId": "tsukeru"
+        },
+        {
+          "surface": "んです",
+          "reading": "んです",
+          "lemmaId": "nda"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Yo no maldigo a nadie. Solo les pongo nombre."
+      },
+      "grammarIds": [
+        "te-iru",
+        "n-da"
+      ]
+    },
+    {
+      "id": "e15-sui-seen",
+      "speaker": "sui",
+      "register": "casual",
+      "expression": "shaken",
+      "tokens": [
+        {
+          "surface": "見られた",
+          "reading": "みられた",
+          "lemmaId": "miru"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "動いている",
+          "reading": "うごいている",
+          "lemmaId": "ugoku"
+        },
+        {
+          "surface": "！",
+          "reading": "！",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "¡Nos han visto! ¡Se mueven!"
+      },
+      "grammarIds": [
+        "passive",
+        "te-iru"
+      ]
+    },
+    {
+      "id": "e15-boy-ask",
+      "speaker": "boy",
+      "register": "casual",
+      "tokens": [
+        {
+          "surface": "もう",
+          "reading": "もう",
+          "lemmaId": "mou"
+        },
+        {
+          "surface": "少し",
+          "reading": "すこし",
+          "lemmaId": "sukoshi"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "この",
+          "reading": "この",
+          "lemmaId": "kono"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "いたい",
+          "reading": "いたい",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "名前",
+          "reading": "なまえ",
+          "lemmaId": "namae"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "lemmaId": "jibun"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "返す",
+          "reading": "かえす",
+          "lemmaId": "kaesu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Quiero quedarme un poco más con este nombre. Lo devolveré yo mismo."
+      },
+      "grammarIds": [
+        "want-tai",
+        "place-de"
+      ]
+    },
+    {
+      "id": "e15-ren-wait",
+      "speaker": "ren",
+      "register": "casual",
+      "expression": "determined",
+      "tokens": [
+        {
+          "surface": "分かった",
+          "reading": "わかった",
+          "lemmaId": "wakaru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "待っている",
+          "reading": "まっている",
+          "lemmaId": "matsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "De acuerdo. Te espero."
+      },
+      "grammarIds": [
+        "past-verb",
+        "te-iru"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e15-what-he-asks",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "jibun",
+      "prompt": {
+        "es": "Decide: ¿qué pide el muchacho a cambio de sacar a Nao?"
+      },
+      "options": [
+        {
+          "es": "Llevar el nombre de Nao hasta el amanecer y devolverlo él mismo, sin que Ren lo ate."
+        },
+        {
+          "es": "Que Ren lo ate ahora con el farol."
+        },
+        {
+          "es": "Quedarse con el nombre de Nao para siempre."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "もう少し、この名前でいたい: «quiero estar un poco más con este nombre». 自分で返す: lo devolverá por sí mismo. No es Nao (no sabía nada de la mano) y lo ha dicho él: solo pide despedirse a su manera."
+      },
+      "lineId": "e15-boy-ask"
+    },
+    {
+      "id": "e15-curse",
+      "after": "scene",
+      "kind": "comprehension",
+      "wordId": "norou",
+      "prompt": {
+        "es": "Interpreta: ¿cómo ve la silueta lo que hace?"
+      },
+      "options": [
+        {
+          "es": "Dice que no maldice a nadie: solo pone nombres."
+        },
+        {
+          "es": "Admite que maldice a la gente."
+        },
+        {
+          "es": "Dice que devuelve los nombres a sus dueños."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "呪っていません。名を、つけているんです: para él, dar un nombre robado a un nanashi no es una maldición. Kai acaba de llamarlo así: 呪っている."
+      },
+      "lineId": "e15-naz-curse"
+    }
+  ],
+  "reading": [],
+  "pages": [
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/panels/ch15-boy-confesses.webp",
+          "alt": {
+            "es": "El muchacho en el pasillo estrecho, bajo la luz roja del farol, con la cara temblando como tinta."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho habla deprisa, en voz baja. Señala una puerta al fondo del pasillo, con una etiqueta atada al pomo. Detrás, alguien tararea una melodía lenta."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-boy-song",
+            "e15-boy-here",
+            "e15-ren-brother"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Con la cara de Nao, el muchacho parece más joven que Ren. Espera la respuesta sin mirarlo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-boy-scary",
+            "e15-ren-not-at-all"
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/nazukeoya.webp",
+          "alt": {
+            "es": "La silueta sin rostro, de espaldas, con el hilo rojo entre los dedos."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "Una voz atraviesa la pared, tranquila y sin eco. La silueta no se ha vuelto: sigue atando etiquetas."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-naz-return",
+            "e15-naz-curse"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En la fila, todas las cabezas se giran a la vez hacia el pasillo."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-sui-seen"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e15-curse"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "kind": "panel",
+          "image": "/characters/ren-shaken.webp",
+          "alt": {
+            "es": "Ren con los ojos muy abiertos y la mirada baja, el farol temblándole en la mano."
+          },
+          "fit": "full"
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "El muchacho abre la puerta de la calle. Antes de salir, se vuelve hacia Ren. Promete sacar a Nao del depósito. A cambio, pide que nadie lo ate con el farol: al amanecer se despedirá él mismo, con su propia voz."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-boy-ask"
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "es": "En el puente, el muchacho le dijo a Ren que lo esperaría. Ahora es Ren quien espera."
+          }
+        },
+        {
+          "kind": "dialogue",
+          "lineIds": [
+            "e15-ren-wait"
+          ]
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "e15-what-he-asks"
+        }
+      ]
+    }
+  ]
+}

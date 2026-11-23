@@ -86,6 +86,21 @@ Los rasgos de continuidad visual están en `docs/design/assets.md`.
   extremo). Nadie comenta que lo hizo.
 - Nunca humilla a Kai ni a Hiruko. Contrasta con Hiruko, que solo es «fuerte» contra los débiles.
 
+### 3.2 Nazukeoya: antiguo tōmori (se revela en N4, capítulo 15)
+
+- **Fue tōmori.** Lleva entre los dedos el mismo hilo rojo del lazo (結ぶ), y Hayato lo reconoce por eso:
+  あの人も、灯を持っていました. Ya no enciende ningún farol; trabaja a oscuras.
+- **Su oficio es poner nombres (名をつける).** Ata a un nanashi una etiqueta con un nombre robado, y el nanashi
+  toma la forma y el sitio de su dueño: es un **sustituto**. Él no lo llama maldición (呪っていません); los tōmori sí
+  (呪っている).
+- **El depósito de objetos perdidos es suyo.** Allí reúne todo lo que todavía recuerda un nombre, para que ningún
+  farol pueda devolverlo (R6), y retiene a los dueños que se quedaron sin nombre.
+- **Para qué.** Coloca a los sustitutos en las ventanillas donde se reciben las denuncias de desaparecidos y se
+  llevan los registros, y en las casas de quienes faltan, para que nadie los busque.
+- **Cómo habla.** Siempre en formal, en voz baja y de espaldas. Dice 名 donde los demás dicen 名前.
+- **Por qué dejó el farol** (se cuenta en el capítulo 18): una noche no pudo devolver un nombre porque ya no quedaba
+  nada que lo recordara. Desde entonces cree que un nombre olvidado sirve más en otro cuerpo que perdido.
+
 ## 4. Historia de N5: viaje del héroe de Ren
 
 | Arco | Título | Etapa | Qué pasa | Reglas y poderes |

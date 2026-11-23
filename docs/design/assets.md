@@ -240,3 +240,16 @@ lana gris, de punto grueso y muy larga; en su recibidor hay unas zapatillas de h
 - [ ] `arcs/arc-14.webp`: portada. Tres ventanas encendidas en distintos edificios de 裏町 de noche; en cada una se adivina un objeto (un cuaderno, un reloj de bolsillo, una bufanda gris). Abajo, en la calle, Sui y Ren con el farol.
 - [ ] `panels/ch14-sui-door.webp`: Sui ante una puerta de un bloque de pisos, entreabierta con la cadena puesta; por la rendija asoma media cara de una mujer de unos cincuenta años. Ren espera un paso atrás, con el farol apagado.
 - [ ] `characters/mother.webp`: retrato de la madre de Yuki para sus globos. Mujer de unos cincuenta años, cansada y amable, con una rebeca y una bufanda de lana gris muy larga entre las manos.
+
+## Capítulo 15 · El depósito a oscuras
+
+Pendientes de generar. Se reutilizan `panels/ch11-dropped-key.webp` y `characters/ren-shaken.webp`. Continuidad:
+Nazukeoya nunca muestra la cara; viste un traje de corte antiguo y lleva entre los dedos el mismo hilo rojo del lazo
+de los tōmori. Las etiquetas del depósito son de cartón atadas con hilo, iguales a las del andén y la consigna. Los
+sustitutos visten uniformes genéricos de oficina municipal, sin emblemas.
+
+- [ ] `arcs/arc-15.webp`: portada. Un depósito de objetos perdidos a oscuras, con estanterías altas; una sola luz roja de farol avanza por el pasillo central.
+- [ ] `scenes/lost-depot.webp`: depósito municipal con estanterías de metal hasta el techo llenas de objetos con etiquetas de cartón (paraguas, zapatos, mochilas, un peluche), a oscuras salvo por un resplandor rojo en el pasillo. Sin personajes.
+- [ ] `characters/nazukeoya.webp`: retrato de Nazukeoya para sus globos. Silueta a contraluz sin rostro, de espaldas o de tres cuartos, con un traje de corte antiguo y un hilo rojo entre los dedos.
+- [ ] `panels/ch15-substitutes-line.webp`: bajo una claraboya, una fila de figuras inmóviles con uniformes de oficina municipal; la silueta de Nazukeoya ata una etiqueta en la muñeca de la primera, que tiene la cara del empleado de la lavandería y acaba de abrir los ojos.
+- [ ] `panels/ch15-boy-confesses.webp`: el muchacho en un pasillo estrecho bajo la luz roja del farol; los bordes de su cara (la de Nao) tiemblan y se corren como tinta mojada. Al fondo, una puerta con una etiqueta atada al pomo.
