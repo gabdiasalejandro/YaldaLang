@@ -33,6 +33,11 @@ Abre la aplicación una vez con conexión para que el service worker descargue e
 - `pnpm content` comprueba, entre otras cosas, que las frases solo usen vocabulario y gramática introducidos hasta esa lección.
 - Con la vista previa anterior activa y Chromium instalado, ejecuta `PREVIEW_URL=http://127.0.0.1:4187 pnpm test:offline` desde otra terminal. Puedes indicar el ejecutable mediante `CHROMIUM_PATH`. La prueba completa la lección sin red y comprueba el repaso después de cerrar y reabrir la página.
 
+## Despliegue
+
+La PWA se publica con Rosemary. La guía cubre cómo generar el audio, empaquetar
+el build con sus ilustraciones y verificar el sitio. [Guía de despliegue](docs/deploy.md)
+
 ## Dónde trabajar
 
 | Ruta | Contenido |

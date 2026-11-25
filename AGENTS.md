@@ -326,6 +326,7 @@ caches de Python y de build.
 - `pnpm content:gen <guion.json> [--out ruta]` expande un guion compacto de sesión al JSON de capítulo (ver `tools/content/README.md`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
+- La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
 
 ## 12. Decisiones pendientes
 
@@ -341,7 +342,6 @@ caches de Python y de build.
 - Voces concretas de Piper por personaje y su licencia.
 - Si el audio generado se versiona, se guarda en almacenamiento de objetos o se regenera en CI.
 - Si es comercial o no (por ahora: MVP, pero sin decisiones que lo impidan).
-- Hosting de producción.
 
 ### 12.1 Decididas (2026-11-21)
 
