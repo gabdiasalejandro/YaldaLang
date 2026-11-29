@@ -382,3 +382,19 @@ caches de Python y de build.
   rojo de linterna, verde de semáforo) y neón cian/magenta muy sutil, reservado para elementos
   activos (nodo actual, racha). Medio oscuro, pero animado. Los ejercicios y flashcards siguen
   limpios (§3.1). Tokens y mockups en `docs/design/`.
+
+### 12.2 Decididas (2026-11-29): prioridad didáctica y expansión
+
+- El [roadmap vigente](docs/roadmap-anime.md) es la referencia de prioridades. Tokio se amplía
+  a unos **40–50 capítulos totales**, con más gramática y vocabulario. Los capítulos 1–18 cierran
+  un arco; no se ha fijado aún el nivel ni la gramática de llegada de la ampliación. Los relatos
+  de lore vienen después de esa ampliación.
+- La primera entrega es soporte de explicaciones didácticas con tablas en preparación y al
+  consultar la respuesta de las tarjetas de gramática. Las tablas no adelantan contenido de
+  unidades posteriores ni revelan la respuesta antes del drill. Esta entrega está pendiente.
+- El roadmap separa vocabulario, gramática y formas (conjugaciones/declinaciones). Los filtros
+  y el tercer tipo de tarjeta son fases posteriores; sus contratos aún no están implementados.
+  Las reglas de inflexión siguen perteneciendo a los paquetes de idioma.
+- Primer hito léxico: completar los pendientes de la lista editorial de 314 lemas; después
+  avanzar hacia los 1.000 más frecuentes del corpus. Los conteos y presupuestos se actualizan
+  sobre el contenido del remake; no se heredan sus porcentajes del piloto legacy.

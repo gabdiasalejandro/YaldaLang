@@ -1,10 +1,10 @@
 # Plan pedagógico y de progresión
 
-Objetivo: entender episodios sencillos de anime shōnen lo antes posible. Este documento fija
-cómo se construye cada lección y en qué orden se enseña el japonés de N5 y N4.
+Objetivo: entender episodios sencillos de anime shōnen lo antes posible. Este documento conserva
+el molde de lección anterior al remake y su mapa de formas N5 y N4.
 Complementa `AGENTS.md` §2 y §3.
 
-> El piloto activo usa el [formato de capítulos de manga](propuesta-n5-n4.md). Esta página conserva el mapa de formas de N5 y N4 y documenta el recorrido del piloto anterior.
+> Mapa histórico de formas N5/N4 y del piloto anterior. El orden actual lo define `content/languages/ja/syllabus.json`; el formato vigente está en [dirección del remake](direccion-remake.md) y las prioridades en el [roadmap](roadmap-anime.md). No usar el molde antiguo de esta página para escribir capítulos nuevos.
 
 ---
 

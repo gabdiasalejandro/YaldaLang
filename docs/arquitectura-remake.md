@@ -354,16 +354,20 @@ el idioma (`<story>/<lang>/<lineId>`, `<lang>/word/<slug>`). Las voces y sus lic
 
 ## 9. Roadmap
 
-| Fase | Contenido | Estado |
+La prioridad vigente está en [el roadmap de aprendizaje](roadmap-anime.md), actualizado tras la
+entrevista del 2026-11-29. Los contratos de este documento describen lo ya implementado; los
+bloques didácticos y las tarjetas de formas siguientes todavía no forman parte de esos contratos.
+
+| Entrega | Estado | Alcance |
 |---|---|---|
-| 0 | Dirección, biblia de fantasía, guía de historias y dirección de arte | en curso |
-| 1 | Legacy + IDs con namespace + inventario + prueba de preservación del mazo | hecho |
-| 2 | Esquemas v2, `LanguagePack`, compilador por historia × idioma, nueva estructura de carpetas | hecho (contenido semilla mínimo) |
-| 3 | Motor: tarjetas de gramática, eventos nuevos, diagnóstico, modo lectura | pendiente |
-| 4 | Paquetes `lang-de` y `lang-ru`; adaptadores TTS de/ru | pendiente |
-| 5 | Contenido: temario ja (N5 inicial), Tokio cap. 1 remake, fantasía cap. 1 en ja/de/ru, temarios A1 iniciales, diagnósticos | pendiente |
-| 6 | Web: selección, reproductor de capítulo, diagnóstico, repaso de gramática | hecho |
-| 7 | Más capítulos de Tokio en formato nuevo; temarios hasta N2 y B2 | futuro |
+| Legacy, contenido por historia/idioma y paquetes ja/de/ru | Implementado | IDs estables, validación, ayudas de lectura y audio por idioma |
+| Motor y web de gramática | Implementado | FSRS, drills, diagnóstico, modo lectura y reproductor |
+| Tokio 1–18 y fantasía inicial ja/de/ru | Implementado | Tokio recorre las 75 unidades locales N5/N4; esto no acredita un nivel JLPT |
+| Bloques de explicación y tablas | **Siguiente entrega** | Preparación y consulta después de responder; compatibilidad con párrafos actuales |
+| Filtros de vocabulario/gramática | Planificado | Filtrar colas sin duplicar progreso |
+| Tarjetas de formas | Planificado | Identidad, requisitos e inflexión por paquete de idioma; no cambiar IDs existentes |
+| Tokio 19–40/50 | Planificado | Ampliar temario y biblia antes de escribir; nivel final pendiente |
+| Relatos de lore | Posterior a la ampliación de Tokio | Expansión léxica y pruebas de transferencia diferenciadas |
 
 Arte pendiente:
 - Tokio: `docs/imagenes-pendientes.md`.

@@ -1,6 +1,6 @@
 # Propuesta de YaldaLang como manga por capítulos
 
-El piloto activo incluye los dos primeros capítulos. Los capítulos 3–5 de N5 y el bloque N4 quedan en el mapa de producción. El [roadmap léxico](roadmap-anime.md) proyecta la cobertura del corpus en dos episodios.
+> Documento histórico anterior al remake. Los capítulos 1–18 ya están producidos. El [roadmap vigente](roadmap-anime.md) prevé ampliar Tokio a 40–50 capítulos con más gramática; el formato actual está en [dirección del remake](direccion-remake.md) y la continuidad en [la biblia](world.md).
 
 La unidad del curso sería el **capítulo de manga**. En el camino se abre una portada y se vuelve a la última viñeta leída. Una sesión ocupa unas pocas páginas del capítulo. La primera imagen muestra qué está pasando antes de pedirle al lector que estudie. La sesión termina cuando cambia algo en la historia y la siguiente empieza con la consecuencia.
 

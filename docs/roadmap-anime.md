@@ -1,8 +1,213 @@
-# Roadmap de vocabulario para dos episodios
+# Roadmap de aprendizaje y expansión de Tokio
+
+Actualizado el 2026-11-29 tras la entrevista con el usuario. Esta es la fuente de verdad para
+prioridades de producto y producción; los contratos que ya funcionan están en
+[arquitectura](arquitectura-remake.md) y la continuidad de Tokio en [su biblia](world.md).
+
+## 1. Decisiones de la entrevista
+
+- **Primero, explicaciones didácticas con tablas:** en la preparación y al consultar la respuesta
+  de las tarjetas de gramática. La primera entrega no incluye filtros ni una tercera categoría
+  de tarjetas.
+- **Separación prevista:** vocabulario, gramática y formas. «Formas» abarca conjugaciones y
+  declinaciones, con contenido propio de cada idioma. La separación no elimina las sesiones mixtas.
+- **Vocabulario:** completar primero los lemas pendientes de la lista editorial de 314 y después
+  avanzar hacia los 1.000 más frecuentes del corpus. No se exige alcanzar los 1.000 en Tokio.
+- **Tokio continúa hasta unos 40–50 capítulos totales**, introduciendo más gramática y vocabulario.
+  El capítulo 18 cierra un arco, no toda la historia del producto. Los relatos de lore se producen
+  después de esa ampliación, no sustituyen ahora a los capítulos 19 en adelante.
+- Ningún hito de contenido se presenta como nivel JLPT acreditado ni como comprensión demostrada
+  de anime. Los porcentajes del corpus siguen siendo herramientas editoriales internas.
+
+## 2. Línea base actual
+
+| Medida | Estado del remake de Tokio 1–18 |
+|---|---:|
+| Capítulos y lecciones | 18 capítulos, 76 lecciones |
+| Gramática introducida | 75 puntos: 46 etiquetados N5 y 29 N4 en el temario local |
+| Vocabulario preparado, incluidas partículas y auxiliares | 165 entradas |
+| Tarjetas de vocabulario | 138 |
+| Coincidencia aproximada con el top 1.000 del corpus | 149 lemas; faltan 851 |
+| Coincidencia con la lista editorial de 314 | 87 lemas; faltan 227 |
+
+Los cruces léxicos usan superficies de `prep.vocab` sin nombres propios, normalizadas con
+Fugashi/UniDic Lite, y los CSV derivados de `tools/corpus/`. No incluyen palabras solo presentes
+en el catálogo o en legacy. Son una foto del contenido, no del dominio de una persona. El ranking
+incluye función gramatical y particularidades de extracción; no es una lista de japonés general.
+
+El catálogo completo contiene aproximadamente 213 de los primeros 1.000 lemas, pero la presencia
+en un archivo no significa que ya se enseñen. Las cifras de cobertura de episodios del anexo
+pertenecen al piloto anterior y no se trasladan al remake.
+
+## 3. Orden de trabajo
+
+| Fase | Entrega | Estado y dependencia |
+|---|---|---|
+| 1 | Explicaciones por bloques y tablas consultables | **Siguiente entrega definida** |
+| 2 | Filtros de repaso: todo, vocabulario y gramática | Planificada después de la fase 1 |
+| 3 | Datos y repaso independiente de formas en ja/de/ru | Planificada; requiere definir granularidad e introducciones |
+| 4 | Ampliar temario y planificar Tokio 19–40/50 con presupuesto léxico | Planificada; antes de escribir el capítulo 19 |
+| 5 | Producir los nuevos arcos y completar primero la lista editorial | Planificada; entregas pequeñas y validadas |
+| 6 | Relatos de lore para expansión léxica y pruebas de transferencia | Después de la ampliación de Tokio |
+
+Los cambios de interfaz y contratos de las fases 1–3 se hacen con las comprobaciones del repo,
+sin cambiar los IDs existentes ni perder eventos o estados FSRS. Los capítulos ya producidos
+siguen reproducibles durante la transición.
+
+## 4. Primera entrega: tablas y explicaciones didácticas
+
+### Experiencia acordada
+
+- Preparación: conservar vocabulario antes de gramática. Dividir la explicación en piezas breves:
+  **qué comunica**, **cómo se construye**, tabla cuando aclare un contraste, ejemplos y comprobación
+  de concepto. No añadir tablas por obligación cuando una frase basta.
+- Repaso de gramática: mantener el drill como primer paso. Tras responder, ofrecer la consulta de
+  la explicación y sus tablas; no adelantar una tabla que revele la respuesta. Consultarla no
+  registra otro repaso ni modifica la calificación ya guardada.
+- La misma explicación se reutiliza en preparación y consulta. El repaso debe poder continuar
+  rápidamente sin abrir toda la ficha.
+- Mantener los contenidos actuales que solo tienen `explanation`, notas y ejemplos. No reescribir
+  de golpe los 75 puntos para estrenar el formato.
+
+### Diseño técnico propuesto para implementar
+
+Añadir bloques de explicación tipados y ordenados: párrafo, lista y tabla. Evitar HTML libre y
+un intérprete general de Markdown. Las etiquetas y la prosa se localizan; los ejemplos en el
+idioma estudiado conservan tokens, lecturas y referencias de gramática. Los patrones abstractos
+se distinguen de las oraciones: no se usa una celda de texto libre para eludir i+1.
+
+El esquema exacto se fija al implementar y se documenta en arquitectura en el mismo cambio.
+El renderer será compartido por preparación y consulta, con tablas HTML semánticas, cabeceras
+claras y adaptación móvil. Cada tarjeta debe seguir siendo breve; una tabla grande puede ser
+una pieza propia de la preparación.
+
+Las tablas muestran **solo el contraste que se está introduciendo y lo ya visto**. Una tabla de
+forma de diccionario no adelanta pasados, potenciales o condicionales de unidades posteriores.
+Los ejemplos de tabla deben pasar i+1 también en fantasía y en cualquier otra historia que
+introduzca el mismo punto. No se modifica el reparto de tarjetas ni el calendario de FSRS.
+
+### Primer lote de contenido propuesto
+
+| Idioma | Primeros contrastes | Límite del lote |
+|---|---|---|
+| Japonés | Identidad/negación nominal; diccionario/cortesía; negativo verbal; pasado verbal/adjetival | Repartir las formas entre sus puntos actuales, respetando el orden de introducción |
+| Alemán | Artículos y género; contrastes ya presentes en A1 | No enseñar cuatro casos antes de incorporarlos al temario |
+| Ruso | Pronombres y formas ya presentes en A1; pauta de acento | No adelantar el paradigma completo de casos |
+
+### Criterios de cierre
+
+- Un punto puede combinar párrafos, listas y tablas; los puntos antiguos se siguen mostrando.
+- La explicación se ve tanto en preparación como al consultar el resultado del drill.
+- La tabla permanece oculta antes de responder al repaso, y abrirla no genera eventos de repaso.
+- Contenido legible a 320 y 390 px, con cabeceras accesibles; si hace falta desplazamiento, se
+  limita a la tabla, sin desbordar la página.
+- Ejemplos tokenizados, traducciones e i+1 validados por historia e idioma.
+- Lint, pruebas pertinentes, typecheck, contenido y build pasan. La experiencia compilada mantiene
+  disponibilidad sin conexión.
+
+**Fuera de esta primera entrega:** filtros de mazo, nuevas tarjetas de formas, generación de
+paradigmas completos, un temario A1 ampliado de ruso/alemán y capítulos nuevos de Tokio.
+
+## 5. Separar vocabulario, gramática y formas
+
+### Fase 2: categorías visibles
+
+Vocabulario y gramática ya tienen identidades y progreso separados. Añadir filtros y conteos de
+pendientes por categoría, incluyendo «Todo». La elección filtra la cola; no duplica tarjetas,
+reinicia estabilidad ni altera los eventos anteriores. «Practicar más» respeta el filtro.
+
+### Fase 3: formas
+
+| Categoría | Aprendizaje que representa | Ejemplo de tarea |
+|---|---|---|
+| Vocabulario | Significado y reconocimiento de una palabra | Identificar el significado de un verbo en contexto |
+| Gramática | Función y elección de una estructura | Distinguir petición, permiso y prohibición |
+| Formas | Construcción y selección de una inflexión | Producir o reconocer una forma verbal, un artículo o un caso requerido |
+
+**Propuesta de partida:** progreso FSRS independiente para formas, con ejercicios cortos en contexto.
+Empezar por familias de transformaciones y un conjunto pequeño de irregularidades. No crear de
+oficio una tarjeta por cada combinación de palabra, caso, número, género, persona y tiempo.
+
+Los rasgos, reglas y excepciones pertenecen a cada paquete de idioma. En alemán se contemplan
+artículos, adjetivos, pronombres y sustantivos; en ruso, casos, concordancia y acento, además de
+verbos; en japonés, grupos verbales, irregularidades y contrastes casual/formal. El motor solo
+recibe contratos genéricos de tarjeta y ejercicio.
+
+Antes de implementar esta fase hay que definir:
+
+1. Granularidad de una tarjeta: regla/familia, irregularidad o dificultad de una palabra concreta.
+2. Identidad estable para las nuevas tarjetas y compatibilidad de los eventos antiguos; no se
+   convierten tarjetas de vocabulario en tarjetas de formas.
+3. Requisitos de desbloqueo: palabra aprendida más forma introducida en el temario. Tener una forma
+   escrita en `word.forms` no la convierte en aprendida; hoy ese array no tiene rasgos pedagógicos.
+4. Datos que puedan alimentar tanto la tabla como el drill, sin mantener paradigmas contradictorios.
+5. Cómo separar errores de significado, elección gramatical y construcción de forma sin penalizar
+   automáticamente tres tarjetas por una sola respuesta.
+
+## 6. Tokio hasta 40–50 capítulos
+
+Los capítulos 1–18 conservan sus cierres y se abren arcos posteriores en el mismo mundo. Quedan
+**22–32 capítulos** para el objetivo de extensión. Las franjas siguientes son presupuestos de
+trabajo, no sinopsis ni unidades ya escritas:
+
+| Franja propuesta | Trabajo antes de producir |
+|---|---|
+| 19–26 | Revisar huecos de N5/N4 y comenzar el siguiente tramo de gramática; definir el nuevo arco y sus consecuencias |
+| 27–34 | Desarrollar ese tramo con nuevas situaciones, más vocabulario y recuperación de formas anteriores |
+| 35–40/50 | Cerrar los arcos nuevos y el tramo pedagógico que se haya aprobado; validar transferencia antes de darlo por cubierto |
+
+**Propuesta a concretar:** avanzar hacia N3 tras auditar la base N5/N4. El usuario ha decidido
+ampliar gramática, pero aún no se ha fijado el nivel de llegada, el inventario de puntos ni su
+asignación por capítulo. No se promete completar N3 o N2 por llegar al capítulo 50.
+
+Antes del capítulo 19 se necesita una tabla de unidad → gramática → vocabulario → capítulo y
+una ampliación de la biblia con nuevos arcos. El reparto se ajusta a i+1 y al ritmo; no se llena
+cada capítulo por alcanzar un número de puntos. La forma casual sigue siendo base y la formal,
+complemento; el habla brusca se trabaja para reconocimiento.
+
+### Presupuesto de vocabulario
+
+El primer hito tiene aproximadamente **227 lemas pendientes** de la lista editorial. Repartidos
+en 22–32 capítulos, equivalen a unos 7–11 lemas objetivo por capítulo, antes de extras narrativos.
+Es una referencia de planificación; habrá que contar por separado entradas, lemas normalizados,
+acepciones, nombres y formas. A ocho lemas por capítulo harían falta unas 29 entregas.
+
+Después se avanza hacia el top 1.000. Completar la lista editorial actual llevaría el conjunto
+aproximado de lemas del remake a 392, incluidas funciones; no bastaría para completar ese top.
+No se fuerzan términos de las series ni nombres propios para mejorar un porcentaje.
+
+Las herramientas `benchmark.py` y `roadmap.py` y parte de sus instrucciones conservan rutas del
+formato anterior. Antes de publicar métricas de episodios para la ampliación se deben adaptar
+al contenido compilado del remake y fijar una nueva línea base. No es necesario acceder a los
+PDF para el cruce de los CSV ya derivados con el inventario de vocabulario.
+
+## 7. Lore y comprensión después de Tokio
+
+Los relatos de lore llegan después de ampliar Tokio a 40–50 capítulos. Pueden introducir
+vocabulario sin gramática nueva, preparado antes de la lectura, y usar las tres categorías de
+repaso. La comprensión se puede observar durante toda la producción: no se aplazan hasta ese
+momento las pruebas con alumnos ni las evaluaciones de los capítulos.
+
+**Propuesta de evaluación a pilotar:** distinguir relatos para aprender de pruebas de transferencia.
+Las pruebas usan escenas inéditas con vocabulario y gramática ya estudiados. Registrar primer
+intento, lectura o escucha, ayudas consultadas, repeticiones y versión del contenido. Separar
+idea general, detalles, causas e inferencias. La ilustración y el conocimiento previo del lore no
+deben bastar para acertar. Los reintentos didácticos siguen disponibles después de medir la
+primera respuesta. No se ha fijado todavía un umbral de dominio.
+
+## 8. Historia de las métricas
+
+El anexo conserva la proyección y los resultados anteriores por trazabilidad. Sus porcentajes,
+ritmo de ocho altas y final en el capítulo 42 **no son el compromiso vigente**. La entrevista de
+esta página sustituye ese orden de producción. Las mediciones históricas no prueban comprensión.
+
+---
+
+## Anexo: proyección léxica anterior al remake
 
 El objetivo editorial es cubrir el **60 % de las apariciones de palabras de contenido** en dos episodios con el mismo vocabulario de YaldaLang. Los episodios de control son *My Hero Academia* E2 y *Jujutsu Kaisen* E2. El piloto cubre 84 de 918 apariciones en el primero y 114 de 1.235 en el segundo. Los porcentajes de esta página se usan para planificar el curso.
 
-## Inventario y ritmo de producción
+### Inventario y ritmo de producción
 
 El ranking agrega palabras de contenido de los diez PDF de referencia. Cada lema cuenta por sus apariciones, y se ordena por frecuencia global. Se saltan los lemas que ya aparecen en el currículo y los que solo se detectan como nombres propios. Los nombres propios siguen en los denominadores. La lista conserva interjecciones porque son parte de la escucha coloquial. El inventario describe lemas, así que el guion debe comprobar que la acepción y la forma que se enseñan corresponden al uso objetivo.
 
@@ -19,7 +224,7 @@ El mismo prefijo de **314 lemas adicionales** da **66,7 % en MHA E2 y 60,0 % en 
 
 Los tres próximos capítulos troncales siguen la plaza de las caras iguales, el coste del hilo y la voz de Sen’na. Para iniciar la primera tanda editorial se revisan los puestos prioritarios de verbos, reacciones y referencias. Por ejemplo, する, 言う, いる, いい y なる se pueden repartir entre los testimonios de la plaza y las decisiones del equipo. Las palabras muy asociadas a un solo episodio, como 個性 o 呪い, llevan una escena original con una acepción explícita. Si su acepción relevante queda fuera del guion, se registra como pendiente y se vuelve a calcular la cobertura real antes de cerrar la entrega.
 
-## Cómo se cierra cada entrega
+### Cómo se cierra cada entrega
 
 - Cada sesión presenta una o dos palabras en contexto y admite tres cuando el guion lo necesita. Cada tarjeta tiene audio, una aparición en diálogo y al menos una recuperación en una sesión posterior. El mazo permite empezar a repasar tras la primera sesión.
 - Cada forma tiene un patrón y una explicación visible de una línea. Los ejemplos ampliados quedan desplegables. Se cruza el [mapa de formas N5 y N4](curriculum.md#4-progresión) con las escenas de presentación y práctica antes de pasar a producción.
@@ -27,7 +232,7 @@ Los tres próximos capítulos troncales siguen la plaza de las caras iguales, el
 - Al cerrar cada bloque se mide el **contenido realmente compilado** con `benchmark.py`. El inventario ordenado se puede regenerar con `roadmap.py`. Los lemas programados son un presupuesto y el resultado del compilador es el que cuenta como avance.
 - Se conserva la meta de comprensión de **seis de diez hechos** del episodio con subtítulos japoneses al cerrar N5. Esa meta se evalúa con alumnos. Los capítulos 3–5 de N5 siguen siendo el primer corte gramatical y el programa posterior amplía el vocabulario para el 60 % léxico. [Protocolo de prueba](../tools/corpus/README.md#prueba-con-personas)
 
-## Resultados por bloque
+### Resultados por bloque
 
 Cada fila se completa al cerrar el bloque con `tools/corpus/benchmark.py` sobre el contenido compilado (MHA E2 y JJK E2, cifras acumuladas). Las filas «Contenido» son el porcentaje de apariciones de palabras de contenido.
 
