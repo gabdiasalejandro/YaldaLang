@@ -173,3 +173,7 @@ del guardián, solo protege a una persona y no se puede atar a uno mismo.
 La reja del remake sale de sus bisagras oxidadas, observadas al entrar, mientras Kai ilumina el
 perno. El farol no gana un poder de abrir cerraduras. El lazo protege lo que queda del nombre de
 Sui; no deshace el robo que ya ocurrió.
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 9 | La cinta responde al farol aunque Sui no la recuerde: se explica R6. Fumi desmiente la llamada; Ren reconoce la voz de su hermano pero decide no seguirla. El corte eléctrico prepara la subida. | ¿Qué nombre guarda Sen'na detrás de todas las voces? |

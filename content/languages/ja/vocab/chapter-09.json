@@ -28,21 +28,6 @@
       {
         "tokens": [
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "名前",
             "reading": "なまえ",
             "lemmaId": "namae"
@@ -64,35 +49,19 @@
           }
         ],
         "translation": {
-          "es": "Sui no recuerda su nombre."
+          "es": "No recuerdo el nombre."
         },
         "grammarIds": [
           "te-iru",
-          "verb-negative",
           "object-wo"
         ]
       },
       {
         "tokens": [
           {
-            "surface": "物",
-            "reading": "もの",
-            "lemmaId": "mono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
           },
           {
             "surface": "を",
@@ -111,7 +80,7 @@
           }
         ],
         "translation": {
-          "es": "Las cosas recuerdan los nombres."
+          "es": "Recuerdo a Ren."
         },
         "grammarIds": [
           "te-iru",
@@ -137,19 +106,19 @@
       {
         "tokens": [
           {
-            "surface": "フミ",
-            "reading": "フミ",
-            "lemmaId": "fumi"
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
           },
           {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
           },
           {
-            "surface": "声",
-            "reading": "こえ",
-            "lemmaId": "koe"
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
           },
           {
             "surface": "だ",
@@ -173,47 +142,11 @@
           }
         ],
         "translation": {
-          "es": "Creo que es la voz de Fumi."
+          "es": "Creo que Sui está bien."
         },
         "grammarIds": [
           "to-omou",
-          "possession"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "本当",
-            "reading": "ほんとう",
-            "lemmaId": "hontou"
-          },
-          {
-            "surface": "じゃない",
-            "reading": "じゃない",
-            "lemmaId": "janai"
-          },
-          {
-            "surface": "と",
-            "reading": "と",
-            "lemmaId": "to"
-          },
-          {
-            "surface": "思う",
-            "reading": "おもう",
-            "lemmaId": "omou"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Creo que no es verdad."
-        },
-        "grammarIds": [
-          "to-omou",
-          "negation"
+          "adjectives"
         ]
       }
     ]
@@ -229,9 +162,9 @@
       {
         "tokens": [
           {
-            "surface": "そう",
-            "reading": "そう",
-            "lemmaId": "sou"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
             "surface": "だ",
@@ -255,7 +188,7 @@
           }
         ],
         "translation": {
-          "es": "Creo que sí."
+          "es": "Creo que es un monstruo."
         },
         "grammarIds": [
           "to-omou"
@@ -274,24 +207,9 @@
       {
         "tokens": [
           {
-            "surface": "カイ",
-            "reading": "カイ",
-            "lemmaId": "kai"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "だめ",
-            "reading": "だめ",
-            "lemmaId": "dame"
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
           },
           {
             "surface": "って",
@@ -310,11 +228,11 @@
           }
         ],
         "translation": {
-          "es": "Kai dijo que no."
+          "es": "Dijo «espera»."
         },
         "grammarIds": [
           "quote-tte",
-          "past-verb"
+          "te-request"
         ]
       }
     ]
@@ -375,44 +293,9 @@
       {
         "tokens": [
           {
-            "surface": "兄",
-            "reading": "あに",
-            "lemmaId": "ani"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "強い",
-            "reading": "つよい",
-            "lemmaId": "tsuyoi"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Mi hermano mayor es fuerte."
-        },
-        "grammarIds": [
-          "adjectives"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
           },
           {
             "surface": "の",
@@ -436,7 +319,7 @@
           }
         ],
         "translation": {
-          "es": "Es el hermano mayor de Ren."
+          "es": "Es mi hermano mayor."
         },
         "grammarIds": [
           "possession",

@@ -11452,7 +11452,7 @@
     },
     "pattern": "V る · V ない · V た · A い · N だ",
     "explanation": {
-      "es": "Entre amigos, la frase acaba en forma simple: 覚えていない, 大丈夫だ, いい. です y ます quedan para hablar con cortesía."
+      "es": "Entre amigos, la frase acaba en forma simple: 覚えていない, 大丈夫だ, いい. です y ます quedan para hablar con cortesía. Es la forma de diccionario y sus variantes: 覚える, 覚えていない, 言った, いい, 物だ. Con la familia, los amigos y el equipo. La misma frase con です／ます: 覚えていません, 大丈夫です. Hiruko y los desconocidos hablan así."
     },
     "notes": [
       {
@@ -11537,6 +11537,187 @@
           "verb-negative"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "casual-style-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué determina elegir forma simple o cortés en una conversación?"
+        },
+        "options": [
+          {
+            "es": "La relación y la situación, no que la afirmación sea verdadera o falsa."
+          },
+          {
+            "es": "La forma simple siempre expresa pasado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Las formas simples pueden ser presentes, negativas o pasadas; la cortesía es otro eje."
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "casual-style-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "El cuerpo está bien."
+          },
+          {
+            "es": "Lo contrario: El cuerpo está bien."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Entre amigos, la frase acaba en forma simple: 覚えていない, 大丈夫だ, いい. です y ます quedan para hablar con cortesía."
+        },
+        "grammarIds": [
+          "casual-style"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "体",
+              "reading": "からだ",
+              "lemmaId": "karada"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El cuerpo está bien."
+          },
+          "grammarIds": [
+            "casual-style",
+            "adjectives"
+          ]
+        }
+      },
+      {
+        "id": "casual-style-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: No recuerdo el nombre."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えていない",
+              "reading": "おぼえていない",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No recuerdo el nombre."
+          },
+          "grammarIds": [
+            "casual-style",
+            "te-iru",
+            "verb-negative"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V る · V ない · V た · A い · N だ"
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      },
+      {
+        "id": "casual-style-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えていない",
+              "reading": "おぼえていない",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No recuerdo el nombre."
+          },
+          "grammarIds": [
+            "casual-style",
+            "te-iru",
+            "verb-negative"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "覚えていない",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 覚えていない; V る · V ない · V た · A い · N だ"
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      }
     ]
   },
   {
@@ -11547,7 +11728,7 @@
     },
     "pattern": "[frase en forma simple] + N",
     "explanation": {
-      "es": "Una frase simple delante de un nombre lo describe: スイが覚えていない物, «la cosa que Sui no recuerda»."
+      "es": "Una frase simple delante de un nombre lo describe: スイが覚えていない物, «la cosa que Sui no recuerda». La frase va entera delante, sin です: 名前を覚えている物, «una cosa que recuerda el nombre». Dentro, el sujeto lleva が. La frase de delante sigue en forma simple; la cortesía va al final: スイが覚えていない物です."
     },
     "notes": [
       {
@@ -11666,6 +11847,235 @@
           "existence"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "relative-clause-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿A qué se refiere 覚えていない en スイが覚えていない物?"
+        },
+        "options": [
+          {
+            "es": "Describe 物: una cosa que Sui no recuerda."
+          },
+          {
+            "es": "Es una orden dirigida a Sui."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La frase anterior al sustantivo lo describe; no lleva un pronombre relativo como «que»."
+        },
+        "grammarIds": [
+          "relative-clause"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "relative-clause-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Esto es una cosa que Sui no recuerda."
+          },
+          {
+            "es": "Lo contrario: Esto es una cosa que Sui no recuerda."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Una frase simple delante de un nombre lo describe: スイが覚えていない物, «la cosa que Sui no recuerda»."
+        },
+        "grammarIds": [
+          "relative-clause"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "覚えていない",
+              "reading": "おぼえていない",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto es una cosa que Sui no recuerda."
+          },
+          "grammarIds": [
+            "relative-clause",
+            "identity"
+          ]
+        }
+      },
+      {
+        "id": "relative-clause-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Hay una cosa que recuerda el nombre."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay una cosa que recuerda el nombre."
+          },
+          "grammarIds": [
+            "relative-clause",
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón [frase en forma simple] + N"
+        },
+        "grammarIds": [
+          "relative-clause"
+        ]
+      },
+      {
+        "id": "relative-clause-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay una cosa que recuerda el nombre."
+          },
+          "grammarIds": [
+            "relative-clause",
+            "existence"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "ある",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ある; [frase en forma simple] + N"
+        },
+        "grammarIds": [
+          "relative-clause"
+        ]
+      }
     ]
   },
   {
@@ -11676,7 +12086,7 @@
     },
     "pattern": "[forma simple] と 思う",
     "explanation": {
-      "es": "Forma simple + と思う da una opinión: フミの声じゃないと思う, «creo que no es la voz de Fumi»."
+      "es": "Forma simple + と思う da una opinión: フミの声じゃないと思う, «creo que no es la voz de Fumi». Detrás de un nombre o un adjetivo en な va だ: 本当だと思う. En negativo: 本当じゃないと思う. 思う pasa a 思います: 化け物の声だと思います."
     },
     "notes": [
       {
@@ -11696,9 +12106,19 @@
       {
         "tokens": [
           {
-            "surface": "本当",
-            "reading": "ほんとう",
-            "lemmaId": "hontou"
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
           },
           {
             "surface": "だ",
@@ -11722,10 +12142,11 @@
           }
         ],
         "translation": {
-          "es": "Creo que es verdad."
+          "es": "Creo que Sui está bien."
         },
         "grammarIds": [
-          "to-omou"
+          "to-omou",
+          "adjectives"
         ]
       },
       {
@@ -11774,6 +12195,225 @@
           "possession"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "to-omou-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué añade と思う a una afirmación?"
+        },
+        "options": [
+          {
+            "es": "La presenta como una opinión del hablante."
+          },
+          {
+            "es": "La transforma en un hecho comprobado por todos."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Forma simple más と思う permite expresar una creencia sin certificarla."
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "to-omou-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Creo que Sui está bien."
+          },
+          {
+            "es": "Lo contrario: Creo que Sui está bien."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Forma simple + と思う da una opinión: フミの声じゃないと思う, «creo que no es la voz de Fumi»."
+        },
+        "grammarIds": [
+          "to-omou"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "思う",
+              "reading": "おもう",
+              "lemmaId": "omou"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Creo que Sui está bien."
+          },
+          "grammarIds": [
+            "to-omou",
+            "adjectives"
+          ]
+        }
+      },
+      {
+        "id": "to-omou-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Creo que es la voz del nanashi."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "思います",
+              "reading": "おもいます",
+              "lemmaId": "omou"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Creo que es la voz del nanashi."
+          },
+          "grammarIds": [
+            "to-omou",
+            "possession"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón [forma simple] と 思う"
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      },
+      {
+        "id": "to-omou-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "思います",
+              "reading": "おもいます",
+              "lemmaId": "omou"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Creo que es la voz del nanashi."
+          },
+          "grammarIds": [
+            "to-omou",
+            "possession"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "思います",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 思います; [forma simple] と 思う"
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      }
     ]
   },
   {
@@ -11784,7 +12424,7 @@
     },
     "pattern": "〜 って 言う · 〜 と 言う",
     "explanation": {
-      "es": "って (casual) o と (formal) + 言う citan lo que alguien dijo: 待ってくださいって言った."
+      "es": "って (casual) o と (formal) + 言う citan lo que alguien dijo: 待ってくださいって言った. En la conversación se usa って: だめって言った, «dijo que no». A veces 言う ni aparece: だめだって, «dice que no». Al escribir o con cortesía se usa と: ごめんと言いました, «dijo que lo sentía»."
     },
     "notes": [
       {
@@ -11820,11 +12460,6 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "待って",
             "reading": "まって",
             "lemmaId": "matsu"
@@ -11855,8 +12490,7 @@
         },
         "grammarIds": [
           "quote-tte",
-          "te-request",
-          "past-verb"
+          "te-request"
         ]
       },
       {
@@ -11872,14 +12506,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "ごめん",
-            "reading": "ごめん",
-            "lemmaId": "gomen"
+            "surface": "行かない",
+            "reading": "いかない",
+            "lemmaId": "iku"
           },
           {
             "surface": "と",
@@ -11887,8 +12516,8 @@
             "lemmaId": "to"
           },
           {
-            "surface": "言いました",
-            "reading": "いいました",
+            "surface": "言った",
+            "reading": "いった",
             "lemmaId": "iu"
           },
           {
@@ -11898,11 +12527,220 @@
           }
         ],
         "translation": {
-          "es": "Ren dijo que lo sentía."
+          "es": "Ren dijo que no iría."
         },
         "grammarIds": [
           "quote-tte",
-          "past-verb"
+          "verb-negative"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "quote-tte-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué aparece って antes de 言った?"
+        },
+        "options": [
+          {
+            "es": "Marca las palabras o el contenido que alguien dijo."
+          },
+          {
+            "es": "Marca el destino de un viaje."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "って es una marca casual de cita; と es la alternativa neutra."
+        },
+        "grammarIds": [
+          "quote-tte"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "quote-tte-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Hiruko dijo «esperen, por favor»."
+          },
+          {
+            "es": "Lo contrario: Hiruko dijo «esperen, por favor»."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "って (casual) o と (formal) + 言う citan lo que alguien dijo: 待ってくださいって言った."
+        },
+        "grammarIds": [
+          "quote-tte"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "って",
+              "reading": "って",
+              "lemmaId": "tte"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko dijo «esperen, por favor»."
+          },
+          "grammarIds": [
+            "quote-tte",
+            "te-request"
+          ]
+        }
+      },
+      {
+        "id": "quote-tte-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Ren dijo que no iría."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren dijo que no iría."
+          },
+          "grammarIds": [
+            "quote-tte",
+            "verb-negative"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón 〜 って 言う · 〜 と 言う"
+        },
+        "grammarIds": [
+          "quote-tte"
+        ]
+      },
+      {
+        "id": "quote-tte-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren dijo que no iría."
+          },
+          "grammarIds": [
+            "quote-tte",
+            "verb-negative"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "言った",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 言った; 〜 って 言う · 〜 と 言う"
+        },
+        "grammarIds": [
+          "quote-tte"
         ]
       }
     ]
