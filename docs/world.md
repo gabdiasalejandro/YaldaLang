@@ -145,3 +145,7 @@ farol se cuentan todavía en la narración española del mentor.
 | Capítulo | Preparación o recompensa | Pregunta abierta |
 |---|---|---|
 | 3 | El muro del plano da a la plaza; Fumi conserva su cara. Dos criaturas obligan a Ren y Kai a cooperar: R3. Fumi entrega el croquis del río. | ¿Quién escucha desde el portal con un abrigo marrón? |
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 4 | La nota explica la ausencia de Fumi; Yū reconoce la copia del croquis. Los tres testimonios llevan al río, pero Hayato abre el entrenamiento antes de perseguir al hombre. | Kai reconoce al desconocido: ¿por qué calla su nombre? |

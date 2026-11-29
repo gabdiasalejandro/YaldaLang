@@ -1,0 +1,2496 @@
+{
+  "id": "tokyo-ja-c04",
+  "title": {
+    "es": "Testigos de la plaza"
+  },
+  "cover": "/arcs/arc-4.webp",
+  "recap": [
+    {
+      "id": "c04-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Una linterna de juguete ilumina una puerta abierta. Detrás no contesta nadie."
+      }
+    },
+    {
+      "id": "c04-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El camino que faltaba en el plano nos llevó a una plaza de caras iguales. Ren y Kai necesitaron dos faroles para mantener abiertas las salidas."
+      }
+    },
+    {
+      "id": "c04-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Fumi les dio un croquis del paso del río. Ren vio a alguien con un abrigo marrón escuchando desde un portal."
+      }
+    },
+    {
+      "id": "c04-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Les pedí que volvieran a hablar con los vecinos antes de seguir ese abrigo. Una sospecha todavía no es un nombre."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c04-l1",
+      "unit": "n5-16",
+      "title": {
+        "es": "Los vecinos"
+      },
+      "prep": {
+        "grammar": [
+          "subject-ga",
+          "invitation"
+        ],
+        "vocab": [
+          "ga",
+          "taberu",
+          "matsu",
+          "tsuku",
+          "mina"
+        ],
+        "cards": [
+          "taberu",
+          "matsu",
+          "tsuku",
+          "mina"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/urami-plaza.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c04-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui vuelve a la plaza con pan de la cena. Fumi la recibe: los vecinos tienen sus caras otra vez. Al reconocer al equipo, levanta su lámpara."
+            }
+          },
+          {
+            "id": "c04-l1-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つく",
+                "reading": "つく",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El farol se enciende."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c04-l1-d2",
+            "kind": "dialogue",
+            "speaker": "fumi",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "食べない",
+                "reading": "たべない",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Comemos aquí?"
+            },
+            "grammarIds": [
+              "invitation",
+              "place-de"
+            ]
+          },
+          {
+            "id": "c04-l1-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Fumi reparte el pan y señala el portal de enfrente. Cuenta que un hombre amable saludó a todos antes del ataque. Después se lleva su lámpara a casa para buscar una nota."
+            }
+          },
+          {
+            "id": "c04-l1-d4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "食べましょう",
+                "reading": "たべましょう",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Comamos aquí."
+            },
+            "grammarIds": [
+              "invitation",
+              "place-de"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué cuenta Fumi sobre el desconocido?"
+          },
+          "options": [
+            {
+              "es": "Saludó a los vecinos antes del ataque."
+            },
+            {
+              "es": "Llegó después de que huyeran las criaturas."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El saludo precedió al ataque; aún falta saber quién era."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "invitation"
+          ]
+        },
+        {
+          "id": "c04-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "El farol se enciende."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 灯がつく。"
+          },
+          "grammarIds": [
+            "subject-ga",
+            "invitation"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つく",
+                "reading": "つく",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El farol se enciende."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c04-l2",
+      "unit": "n5-18",
+      "title": {
+        "es": "La puerta abierta"
+      },
+      "prep": {
+        "grammar": [
+          "existence",
+          "adjectives"
+        ],
+        "vocab": [
+          "iru",
+          "aru",
+          "ii",
+          "tsuyoi",
+          "sugoi",
+          "warui",
+          "kowai",
+          "daijoubu"
+        ],
+        "cards": [
+          "iru",
+          "aru",
+          "ii",
+          "tsuyoi",
+          "sugoi",
+          "warui",
+          "kowai",
+          "daijoubu"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/yuu.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c04-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un niño con gorra alumbra los zapatos de Sui con una linterna de juguete. Se llama Yū y dice que vio al hombre del abrigo. Los conduce hasta la casa de Fumi."
+            }
+          },
+          {
+            "id": "c04-l2-d1",
+            "kind": "dialogue",
+            "speaker": "yuu",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Hay alguien aquí?"
+            },
+            "grammarIds": [
+              "existence",
+              "question"
+            ]
+          },
+          {
+            "id": "c04-l2-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí hay un farol."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c04-l2-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La puerta está abierta, pero Fumi no responde. La lámpara de aceite sigue en el umbral. Kai la aparta con cuidado para no derramarla y entra primero."
+            }
+          },
+          {
+            "id": "c04-l2-d4",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Fumi está bien?"
+            },
+            "grammarIds": [
+              "adjectives",
+              "question"
+            ]
+          },
+          {
+            "id": "c04-l2-d5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "怖い",
+                "reading": "こわい",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tengo miedo."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué los inquieta al llegar a la casa?"
+          },
+          "options": [
+            {
+              "es": "La puerta está abierta y Fumi no responde."
+            },
+            {
+              "es": "Yū ha roto el farol de Kai."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La lámpara quedó en el umbral, pero su dueña no contesta."
+          },
+          "grammarIds": [
+            "existence",
+            "adjectives"
+          ]
+        },
+        {
+          "id": "c04-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Hay alguien aquí?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: ここに人がいる？"
+          },
+          "grammarIds": [
+            "existence",
+            "adjectives"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Hay alguien aquí?"
+            },
+            "grammarIds": [
+              "existence",
+              "question"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c04-l3",
+      "unit": "n5-20",
+      "title": {
+        "es": "La nota"
+      },
+      "prep": {
+        "grammar": [
+          "like-dislike",
+          "dou-question"
+        ],
+        "vocab": [
+          "suki",
+          "kirai",
+          "dou"
+        ],
+        "cards": [
+          "suki",
+          "kirai",
+          "dou"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch04-empty-house.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c04-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Dentro hay una mesa vacía, la marca de un papel arrancado y una nota doblada. Sui la abre. Fumi dejó escrito que iba a avisarme de la desaparición del croquis."
+            }
+          },
+          {
+            "id": "c04-l3-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué tal está Fumi?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c04-l3-d2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Fumi está bien."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l3-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Les contesto por radio: Fumi acaba de llegar al sentō. Ren baja el farol. Kai sigue mirando la marca del papel que falta."
+            }
+          },
+          {
+            "id": "c04-l3-d4",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me gusta la gente buena."
+            },
+            "grammarIds": [
+              "like-dislike",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l3-d5",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquel hombre no es buena persona."
+            },
+            "grammarIds": [
+              "adjectives",
+              "negation"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde está Fumi?"
+          },
+          "options": [
+            {
+              "es": "En el sentō, avisando a Hayato."
+            },
+            {
+              "es": "Atrapada debajo de la plaza."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Su nota y la radio explican por qué salió de casa."
+          },
+          "grammarIds": [
+            "like-dislike",
+            "dou-question"
+          ]
+        },
+        {
+          "id": "c04-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Qué tal está Fumi?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: フミはどう？"
+          },
+          "grammarIds": [
+            "like-dislike",
+            "dou-question"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué tal está Fumi?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c04-l4",
+      "unit": "n5-22",
+      "title": {
+        "es": "La copia"
+      },
+      "prep": {
+        "grammar": [
+          "reason-kara",
+          "counters"
+        ],
+        "vocab": [
+          "hitotsu",
+          "futatsu",
+          "hitori"
+        ],
+        "cards": [
+          "hitotsu",
+          "futatsu",
+          "hitori"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc1-kai-watching.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c04-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai sube al depósito de agua. Ve el abrigo marrón bajo el puente y se prepara para saltar. Sui lo toma de la manga antes de que se separe del grupo."
+            }
+          },
+          {
+            "id": "c04-l4-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "行かない",
+                "reading": "いかない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No voy porque estoy sola."
+            },
+            "grammarIds": [
+              "reason-kara",
+              "counters"
+            ]
+          },
+          {
+            "id": "c04-l4-n2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui despliega el croquis que Fumi le dio. Yū lo reconoce: el hombre llevaba uno igual bajo el brazo. No se llevó el único camino; se llevó una copia."
+            }
+          },
+          {
+            "id": "c04-l4-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "二つ",
+                "reading": "ふたつ",
+                "lemmaId": "futatsu"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay dos fotos."
+            },
+            "grammarIds": [
+              "counters",
+              "existence"
+            ]
+          },
+          {
+            "id": "c04-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren coloca las dos fotos junto al dibujo: una de la escuela y otra del andén. Yū señala el paso del río en las dos. Kai ya ha bajado; esta vez escucha antes de correr."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué reconoce Yū?"
+          },
+          "options": [
+            {
+              "es": "El hombre llevaba una copia del croquis."
+            },
+            {
+              "es": "El abrigo era de Hayato."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El papel arrancado y el dibujo del hombre son la misma pista."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "counters"
+          ]
+        },
+        {
+          "id": "c04-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "No voy porque estoy sola."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 一人だから、行かない。"
+          },
+          "grammarIds": [
+            "reason-kara",
+            "counters"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "行かない",
+                "reading": "いかない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No voy porque estoy sola."
+            },
+            "grammarIds": [
+              "reason-kara",
+              "counters"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c04-l5",
+      "unit": "n5-24",
+      "title": {
+        "es": "Tres testimonios"
+      },
+      "prep": {
+        "grammar": [
+          "donna",
+          "position"
+        ],
+        "vocab": [
+          "donna",
+          "mae",
+          "naka"
+        ],
+        "cards": [
+          "donna",
+          "mae",
+          "naka"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/base-sento.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c04-l5-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "En el sentō, Fumi tiene las manos alrededor de un cuenco caliente. Yū se sienta a su lado. Sui pone el croquis entre ambos; Kai señala la salida del puente."
+            }
+          },
+          {
+            "id": "c04-l5-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué tipo de persona?"
+            },
+            "grammarIds": [
+              "donna"
+            ]
+          },
+          {
+            "id": "c04-l5-d2",
+            "kind": "dialogue",
+            "speaker": "fumi",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Una persona amable."
+            },
+            "grammarIds": [
+              "adjectives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c04-l5-d3",
+            "kind": "dialogue",
+            "speaker": "yuu",
+            "tokens": [
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "前",
+                "reading": "まえ",
+                "lemmaId": "mae"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay alguien delante de la casa."
+            },
+            "grammarIds": [
+              "position",
+              "existence"
+            ]
+          },
+          {
+            "id": "c04-l5-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Cada uno aporta una parte: Fumi recuerda el saludo, Yū la copia, Kai el abrigo. Nadie tiene aún el nombre. Cierro el plano antes de que Ren se levante."
+            }
+          },
+          {
+            "id": "c04-l5-d5",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "今",
+                "reading": "いま",
+                "lemmaId": "ima"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "行かない",
+                "reading": "いかない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ahora no vamos."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c04-l5-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Los llevo a la sala de calderas. Sobre una tubería hay una caja cerrada. Algo golpea la tapa tres veces: antes del río, aprenderán a esperar."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l5-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Hayato pospone la persecución?"
+          },
+          "options": [
+            {
+              "es": "Todavía necesitan entrenamiento."
+            },
+            {
+              "es": "Ha decidido entregar el croquis al desconocido."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Los testimonios dan una ruta, pero el equipo aún no está preparado."
+          },
+          "grammarIds": [
+            "donna",
+            "position"
+          ]
+        },
+        {
+          "id": "c04-l5-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Qué tipo de persona?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: どんな人？"
+          },
+          "grammarIds": [
+            "donna",
+            "position"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué tipo de persona?"
+            },
+            "grammarIds": [
+              "donna"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy todos van a casa de Fumi."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つく",
+              "reading": "つく",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La lámpara de Fumi se enciende."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べない",
+              "reading": "たべない",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Comemos aquí?"
+          },
+          "grammarIds": [
+            "invitation",
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "食べる",
+              "reading": "たべる",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos comen."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Allí hay alguien."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es Yū."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Yū le gusta la gente fuerte."
+          },
+          "grammarIds": [
+            "like-dislike",
+            "adjectives"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En casa de Fumi hay una lámpara."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いない",
+              "reading": "いない",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Fumi no está."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tal está Fumi?"
+          },
+          "grammarIds": [
+            "dou-question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Fumi está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いない",
+              "reading": "いない",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como Fumi no está, esperamos aquí."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence",
+            "place-de"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "二つ",
+              "reading": "ふたつ",
+              "lemmaId": "futatsu"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay dos fotos."
+          },
+          "grammarIds": [
+            "counters",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "二つ",
+              "reading": "ふたつ",
+              "lemmaId": "futatsu"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "También hay dos faroles."
+          },
+          "grammarIds": [
+            "counters",
+            "existence",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tipo de persona es aquel hombre?"
+          },
+          "grammarIds": [
+            "donna",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Buena persona?"
+          },
+          "grammarIds": [
+            "adjectives",
+            "question"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "lemmaId": "mae"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay alguien delante de la casa."
+          },
+          "grammarIds": [
+            "position",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "いない",
+              "reading": "いない",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dentro de la casa no está Fumi."
+          },
+          "grammarIds": [
+            "position",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos vienen aquí."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ahora no vamos."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c04-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué cuenta Fumi sobre el desconocido?"
+        },
+        "options": [
+          {
+            "es": "Saludó a los vecinos antes del ataque."
+          },
+          {
+            "es": "Llegó después de que huyeran las criaturas."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El saludo precedió al ataque; aún falta saber quién era."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "invitation"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つく",
+              "reading": "つく",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La lámpara de Fumi se enciende."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        }
+      },
+      {
+        "id": "c04-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué los inquieta al llegar a la casa?"
+        },
+        "options": [
+          {
+            "es": "La puerta está abierta y Fumi no responde."
+          },
+          {
+            "es": "Yū ha roto el farol de Kai."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La lámpara quedó en el umbral, pero su dueña no contesta."
+        },
+        "grammarIds": [
+          "existence",
+          "adjectives"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Allí hay alguien."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        }
+      },
+      {
+        "id": "c04-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde está Fumi?"
+        },
+        "options": [
+          {
+            "es": "En el sentō, avisando a Hayato."
+          },
+          {
+            "es": "Atrapada debajo de la plaza."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Su nota y la radio explican por qué salió de casa."
+        },
+        "grammarIds": [
+          "like-dislike",
+          "dou-question"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Yū le gusta la gente fuerte."
+          },
+          "grammarIds": [
+            "like-dislike",
+            "adjectives"
+          ]
+        }
+      },
+      {
+        "id": "c04-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué reconoce Yū?"
+        },
+        "options": [
+          {
+            "es": "El hombre llevaba una copia del croquis."
+          },
+          {
+            "es": "El abrigo era de Hayato."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El papel arrancado y el dibujo del hombre son la misma pista."
+        },
+        "grammarIds": [
+          "reason-kara",
+          "counters"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いない",
+              "reading": "いない",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como Fumi no está, esperamos aquí."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence",
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "c04-eval4",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Hayato pospone la persecución?"
+        },
+        "options": [
+          {
+            "es": "Todavía necesitan entrenamiento."
+          },
+          {
+            "es": "Ha decidido entregar el croquis al desconocido."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Los testimonios dan una ruta, pero el equipo aún no está preparado."
+        },
+        "grammarIds": [
+          "donna",
+          "position"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tipo de persona es aquel hombre?"
+          },
+          "grammarIds": [
+            "donna",
+            "question"
+          ]
+        }
+      }
+    ]
+  }
+}

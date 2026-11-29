@@ -4198,7 +4198,7 @@
     },
     "pattern": "Sujeto が Verbo",
     "explanation": {
-      "es": "Pon が después de lo que realiza la acción. 灯がつく indica que se enciende el farol."
+      "es": "Pon が después de lo que realiza la acción. 灯がつく indica que se enciende el farol. En 灯がつく, が señala qué se enciende. Ren usa は cuando ya está hablando del mismo farol. が no cambia con la forma cortés. 灯がつく pasa a 灯がつきます."
     },
     "notes": [
       {
@@ -4242,8 +4242,7 @@
           "es": "El farol se enciende."
         },
         "grammarIds": [
-          "subject-ga",
-          "verb-dictionary"
+          "subject-ga"
         ]
       },
       {
@@ -4273,8 +4272,178 @@
           "es": "El farol se enciende."
         },
         "grammarIds": [
-          "subject-ga",
-          "verb-dictionary"
+          "subject-ga"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "subject-ga-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué usar が al señalar qué se enciende?"
+        },
+        "options": [
+          {
+            "es": "Presenta el elemento que realiza la acción."
+          },
+          {
+            "es": "Indica el destino del movimiento."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "が identifica el sujeto; no es una marca de destino."
+        },
+        "grammarIds": [
+          "subject-ga"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "subject-ga-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "El farol se enciende."
+          },
+          {
+            "es": "Lo contrario: El farol se enciende."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Pon が después de lo que realiza la acción. 灯がつく indica que se enciende el farol."
+        },
+        "grammarIds": [
+          "subject-ga"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つく",
+              "reading": "つく",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El farol se enciende."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        }
+      },
+      {
+        "id": "subject-ga-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: El farol se enciende."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つきます",
+              "reading": "つきます",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El farol se enciende."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Sujeto が Verbo"
+        },
+        "grammarIds": [
+          "subject-ga"
+        ]
+      },
+      {
+        "id": "subject-ga-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つきます",
+              "reading": "つきます",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El farol se enciende."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "つきます",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es つきます; Sujeto が Verbo"
+        },
+        "grammarIds": [
+          "subject-ga"
         ]
       }
     ]
@@ -4287,7 +4456,7 @@
     },
     "pattern": "Verbo-ない？ ／ Verbo-ませんか ／ Verbo-ましょう",
     "explanation": {
-      "es": "食べない？ puede ser una invitación a comer."
+      "es": "食べない？ puede ser una invitación a comer. En casual se puede invitar con una pregunta en negativo. 食べない？, dicho mientras ofreces comida, significa «¿comemos?». 食べませんか pregunta con cortesía si les apetece comer. 食べましょう propone empezar juntos."
     },
     "notes": [
       {
@@ -4367,6 +4536,181 @@
           "place-de"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "invitation-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo 食べない？ invita en vez de rechazar?"
+        },
+        "options": [
+          {
+            "es": "Cuando se ofrece comer juntos con entonación de pregunta."
+          },
+          {
+            "es": "Siempre que aparece ない, incluso sin contexto."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El contexto de propuesta y la pregunta permiten la invitación."
+        },
+        "grammarIds": [
+          "invitation"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "invitation-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¿Comemos aquí?"
+          },
+          {
+            "es": "Lo contrario: ¿Comemos aquí?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "食べない？ puede ser una invitación a comer."
+        },
+        "grammarIds": [
+          "invitation"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べない",
+              "reading": "たべない",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Comemos aquí?"
+          },
+          "grammarIds": [
+            "invitation",
+            "place-de",
+            "question"
+          ]
+        }
+      },
+      {
+        "id": "invitation-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Comamos aquí."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べましょう",
+              "reading": "たべましょう",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Comamos aquí."
+          },
+          "grammarIds": [
+            "invitation",
+            "place-de"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Verbo-ない？ ／ Verbo-ませんか ／ Verbo-ましょう"
+        },
+        "grammarIds": [
+          "invitation"
+        ]
+      },
+      {
+        "id": "invitation-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べましょう",
+              "reading": "たべましょう",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Comamos aquí."
+          },
+          "grammarIds": [
+            "invitation",
+            "place-de"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "食べましょう",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 食べましょう; Verbo-ない？ ／ Verbo-ませんか ／ Verbo-ましょう"
+        },
+        "grammarIds": [
+          "invitation"
+        ]
+      }
     ]
   },
   {
@@ -4377,7 +4721,7 @@
     },
     "pattern": "Lugar に N が いる ／ ある",
     "explanation": {
-      "es": "いる se usa con personas y seres; ある, con cosas. に marca el lugar."
+      "es": "いる se usa con personas y seres; ある, con cosas. に marca el lugar. ここに人がいる significa «aquí hay alguien». La negación es いない para seres y ない para cosas: 何もない, «no hay nada». La forma formal es います／あります, y la negación, いません／ありません."
     },
     "notes": [
       {
@@ -4514,6 +4858,207 @@
           "existence"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "existence-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se usa いる con 人 y ある con 灯?"
+        },
+        "options": [
+          {
+            "es": "Distinguen seres animados de cosas."
+          },
+          {
+            "es": "Distinguen cerca de lejos."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "いる presenta personas y seres; ある presenta cosas."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "existence-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Aquí hay alguien."
+          },
+          {
+            "es": "Lo contrario: Aquí hay alguien."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "いる se usa con personas y seres; ある, con cosas. に marca el lugar."
+        },
+        "grammarIds": [
+          "existence"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquí hay alguien."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        }
+      },
+      {
+        "id": "existence-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Allí hay un farol."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Allí hay un farol."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Lugar に N が いる ／ ある"
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "id": "existence-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "いません",
+              "reading": "いません",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquí no hay nadie."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "いません",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es いません; Lugar に N が いる ／ ある"
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
     ]
   },
   {
@@ -4524,7 +5069,7 @@
     },
     "pattern": "いい ／ よくない · 大丈夫だ ／ 大丈夫じゃない",
     "explanation": {
-      "es": "Los adjetivos en い se niegan con 〜くない; los adjetivos en な, con じゃない."
+      "es": "Los adjetivos en い se niegan con 〜くない; los adjetivos en な, con じゃない. いい es irregular y su negación es よくない. 大丈夫 funciona como 学生: 大丈夫だ, 大丈夫じゃない. En formal se añade です: いいです, 大丈夫です. La negación de 大丈夫 es 大丈夫じゃありません."
     },
     "notes": [
       {
@@ -4637,6 +5182,183 @@
           "adjectives"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "adjectives-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 強くない no acaba en じゃない?"
+        },
+        "options": [
+          {
+            "es": "強い es un adjetivo en い: cambia い por くない."
+          },
+          {
+            "es": "Todos los predicados se niegan con くない."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Los adjetivos en い y en な forman la negación de manera distinta."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "adjectives-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Es una buena foto."
+          },
+          {
+            "es": "Lo contrario: Es una buena foto."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Los adjetivos en い se niegan con 〜くない; los adjetivos en な, con じゃない."
+        },
+        "grammarIds": [
+          "adjectives"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es una buena foto."
+          },
+          "grammarIds": [
+            "adjectives",
+            "identity"
+          ]
+        }
+      },
+      {
+        "id": "adjectives-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Este lugar no es bueno."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "よくない",
+              "reading": "よくない",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este lugar no es bueno."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón いい ／ よくない · 大丈夫だ ／ 大丈夫じゃない"
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "id": "adjectives-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui no está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "じゃない",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es じゃない; いい ／ よくない · 大丈夫だ ／ 大丈夫じゃない"
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
     ]
   },
   {
@@ -4647,7 +5369,7 @@
     },
     "pattern": "(私は) N が 好き／嫌い だ · N が 分かる",
     "explanation": {
-      "es": "El objeto de 好き, 嫌い y 分かる va con が, no con を."
+      "es": "El objeto de 好き, 嫌い y 分かる va con が, no con を. 私は灯が好きだ significa «me gustan los faroles». 名前が分からない significa «no sé el nombre». En formal: 好きです, 嫌いです, 分かります. La negación es 好きじゃありません y 分かりません."
     },
     "notes": [
       {
@@ -4774,6 +5496,197 @@
           "like-dislike"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "like-dislike-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué señala が en 灯が好きだ?"
+        },
+        "options": [
+          {
+            "es": "Lo que gusta."
+          },
+          {
+            "es": "El destino al que se va."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con 好き, が marca lo que gusta; no se usa を como con una acción transitiva."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "like-dislike-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Me gustan los faroles."
+          },
+          {
+            "es": "Lo contrario: Me gustan los faroles."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El objeto de 好き, 嫌い y 分かる va con が, no con を."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me gustan los faroles."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        }
+      },
+      {
+        "id": "like-dislike-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: No me gusta la luz eléctrica."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me gusta la luz eléctrica."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón (私は) N が 好き／嫌い だ · N が 分かる"
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      },
+      {
+        "id": "like-dislike-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No sé el nombre."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "分からない",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 分からない; (私は) N が 好き／嫌い だ · N が 分かる"
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      }
     ]
   },
   {
@@ -4784,7 +5697,7 @@
     },
     "pattern": "N は どう？ ／ N は どうですか",
     "explanation": {
-      "es": "どう pregunta cómo es algo o qué te parece."
+      "es": "どう pregunta cómo es algo o qué te parece. 灯はどう？ pregunta qué tal está el farol. La respuesta suele ser un adjetivo: いい, よくない. En formal se dice どうですか."
     },
     "notes": [
       {
@@ -4872,6 +5785,199 @@
           "question"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "dou-question-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo preguntas どう？"
+        },
+        "options": [
+          {
+            "es": "Para pedir una valoración o preguntar qué tal."
+          },
+          {
+            "es": "Para preguntar cuántas cosas hay."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "どう pide una descripción o una valoración."
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "dou-question-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¿Qué tal el farol?"
+          },
+          {
+            "es": "Lo contrario: ¿Qué tal el farol?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "どう pregunta cómo es algo o qué te parece."
+        },
+        "grammarIds": [
+          "dou-question"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tal el farol?"
+          },
+          "grammarIds": [
+            "dou-question"
+          ]
+        }
+      },
+      {
+        "id": "dou-question-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: ¿Qué tal este lugar?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tal este lugar?"
+          },
+          "grammarIds": [
+            "dou-question",
+            "question"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N は どう？ ／ N は どうですか"
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      },
+      {
+        "id": "dou-question-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tal este lugar?"
+          },
+          "grammarIds": [
+            "dou-question",
+            "question"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "か",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es か; N は どう？ ／ N は どうですか"
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      }
     ]
   },
   {
@@ -4882,7 +5988,7 @@
     },
     "pattern": "Motivo から、resultado",
     "explanation": {
-      "es": "から detrás de una oración da el motivo de la siguiente."
+      "es": "から detrás de una oración da el motivo de la siguiente. 電気がつかないから、灯を持つ significa «como no hay luz, llevo el farol». Ya conoces から con horas; detrás de un verbo o de un adjetivo indica la causa. En formal, el verbo de delante puede ir en 〜ます: 化け物がいますから、行きません."
     },
     "notes": [
       {
@@ -5001,6 +6107,235 @@
           "existence"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "reason-kara-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué parte va antes de から?"
+        },
+        "options": [
+          {
+            "es": "El motivo de lo que sigue."
+          },
+          {
+            "es": "Siempre el resultado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "から enlaza motivo y resultado: primero el motivo."
+        },
+        "grammarIds": [
+          "reason-kara"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "reason-kara-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Como la luz no se enciende, llevo el farol."
+          },
+          {
+            "es": "Lo contrario: Como la luz no se enciende, llevo el farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "から detrás de una oración da el motivo de la siguiente."
+        },
+        "grammarIds": [
+          "reason-kara"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つかない",
+              "reading": "つかない",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como la luz no se enciende, llevo el farol."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "verb-negative"
+          ]
+        }
+      },
+      {
+        "id": "reason-kara-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Como hay un monstruo, no voy."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como hay un monstruo, no voy."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Motivo から、resultado"
+        },
+        "grammarIds": [
+          "reason-kara"
+        ]
+      },
+      {
+        "id": "reason-kara-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como hay un monstruo, no voy."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "行かない",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 行かない; Motivo から、resultado"
+        },
+        "grammarIds": [
+          "reason-kara"
+        ]
+      }
     ]
   },
   {
@@ -5011,7 +6346,7 @@
     },
     "pattern": "N が 一つ／二つ ある",
     "explanation": {
-      "es": "〜つ cuenta cosas: 一つ es «uno» y 二つ, «dos»."
+      "es": "〜つ cuenta cosas: 一つ es «uno» y 二つ, «dos». El número va detrás de lo que cuentas y su partícula: 灯が二つある, «hay dos faroles». En formal solo cambia el verbo: 灯が一つあります."
     },
     "notes": [
       {
@@ -5100,6 +6435,195 @@
           "existence"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "counters-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se dice 一人 y no 一つ al contar una persona?"
+        },
+        "options": [
+          {
+            "es": "Porque el contador depende de lo que cuentas."
+          },
+          {
+            "es": "Porque 一つ significa dos."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "一人 cuenta personas; 一つ y 二つ cuentan cosas de forma general."
+        },
+        "grammarIds": [
+          "counters"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "counters-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Hay un farol."
+          },
+          {
+            "es": "Lo contrario: Hay un farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜つ cuenta cosas: 一つ es «uno» y 二つ, «dos»."
+        },
+        "grammarIds": [
+          "counters"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一つ",
+              "reading": "ひとつ",
+              "lemmaId": "hitotsu"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay un farol."
+          },
+          "grammarIds": [
+            "counters",
+            "existence"
+          ]
+        }
+      },
+      {
+        "id": "counters-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Hay dos fotos."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "二つ",
+              "reading": "ふたつ",
+              "lemmaId": "futatsu"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay dos fotos."
+          },
+          "grammarIds": [
+            "counters",
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N が 一つ／二つ ある"
+        },
+        "grammarIds": [
+          "counters"
+        ]
+      },
+      {
+        "id": "counters-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "二つ",
+              "reading": "ふたつ",
+              "lemmaId": "futatsu"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay dos fotos."
+          },
+          "grammarIds": [
+            "counters",
+            "existence"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "ある",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ある; N が 一つ／二つ ある"
+        },
+        "grammarIds": [
+          "counters"
+        ]
+      }
     ]
   },
   {
@@ -5110,7 +6634,7 @@
     },
     "pattern": "どんな + N？ → Adjetivo + N",
     "explanation": {
-      "es": "どんな va delante de un nombre y pregunta de qué tipo es; se responde con un adjetivo delante del nombre."
+      "es": "どんな va delante de un nombre y pregunta de qué tipo es; se responde con un adjetivo delante del nombre. どんな人？ significa «¿qué tipo de persona?». La respuesta pone el adjetivo delante: いい人だ, «es buena persona». どう pregunta por algo que ya está delante; どんな pide una descripción. En formal: どんな人ですか. La respuesta es いい人です."
     },
     "notes": [
       {
@@ -5221,6 +6745,181 @@
           "question"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "donna-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué どんな necesita un sustantivo detrás?"
+        },
+        "options": [
+          {
+            "es": "Pregunta por el tipo de una cosa o persona concreta."
+          },
+          {
+            "es": "Sustituye por sí solo a cualquier sustantivo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "どんな人 pregunta qué tipo de persona; どう pregunta qué tal."
+        },
+        "grammarIds": [
+          "donna"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "donna-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¿Qué tipo de persona?"
+          },
+          {
+            "es": "Lo contrario: ¿Qué tipo de persona?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "どんな va delante de un nombre y pregunta de qué tipo es; se responde con un adjetivo delante del nombre."
+        },
+        "grammarIds": [
+          "donna"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tipo de persona?"
+          },
+          "grammarIds": [
+            "donna",
+            "question"
+          ]
+        }
+      },
+      {
+        "id": "donna-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Es buena persona."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es buena persona."
+          },
+          "grammarIds": [
+            "donna",
+            "identity"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón どんな + N？ → Adjetivo + N"
+        },
+        "grammarIds": [
+          "donna"
+        ]
+      },
+      {
+        "id": "donna-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tipo de persona te gusta?"
+          },
+          "grammarIds": [
+            "donna",
+            "like-dislike",
+            "question"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "好き",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 好き; どんな + N？ → Adjetivo + N"
+        },
+        "grammarIds": [
+          "donna"
+        ]
+      }
     ]
   },
   {
@@ -5231,7 +6930,7 @@
     },
     "pattern": "N の 前／中 に いる・ある",
     "explanation": {
-      "es": "N の前 es «delante de N» y N の中, «dentro de N»; に marca dónde está."
+      "es": "N の前 es «delante de N» y N の中, «dentro de N»; に marca dónde está. 駅の前に人がいる significa «hay alguien delante de la estación». El punto de referencia va primero, unido con の. Solo cambia el verbo: 駅の前に人がいます, 家の中に灯があります."
     },
     "notes": [
       {
@@ -5348,6 +7047,240 @@
         "grammarIds": [
           "position",
           "existence"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "position-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace の en 家の前?"
+        },
+        "options": [
+          {
+            "es": "Une el punto de referencia con la posición."
+          },
+          {
+            "es": "Niega que haya una casa."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "家の前 es delante de la casa; に sitúa allí a alguien."
+        },
+        "grammarIds": [
+          "position"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "position-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Hay alguien delante de la estación."
+          },
+          {
+            "es": "Lo contrario: Hay alguien delante de la estación."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "N の前 es «delante de N» y N の中, «dentro de N»; に marca dónde está."
+        },
+        "grammarIds": [
+          "position"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "lemmaId": "mae"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay alguien delante de la estación."
+          },
+          "grammarIds": [
+            "position",
+            "existence"
+          ]
+        }
+      },
+      {
+        "id": "position-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Dentro de la casa hay un farol."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dentro de la casa hay un farol."
+          },
+          "grammarIds": [
+            "position",
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N の 前／中 に いる・ある"
+        },
+        "grammarIds": [
+          "position"
+        ]
+      },
+      {
+        "id": "position-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dentro de la casa hay un farol."
+          },
+          "grammarIds": [
+            "position",
+            "existence"
+          ]
+        },
+        "blank": 6,
+        "options": [
+          "ある",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ある; N の 前／中 に いる・ある"
+        },
+        "grammarIds": [
+          "position"
         ]
       }
     ]

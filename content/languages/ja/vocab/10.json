@@ -418,24 +418,14 @@
       {
         "tokens": [
           {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
           },
           {
             "surface": "待つ",
@@ -449,30 +439,40 @@
           }
         ],
         "translation": {
-          "es": "Espero a Ren."
+          "es": "Espero aquí."
         },
         "grammarIds": [
-          "object-wo"
+          "place-de"
         ]
       },
       {
         "tokens": [
           {
-            "surface": "待って",
-            "reading": "まって",
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "待つ",
+            "reading": "まつ",
             "lemmaId": "matsu"
           },
           {
-            "surface": "！",
-            "reading": "！",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "¡Espera!"
+          "es": "Sui espera."
         },
         "grammarIds": [
-          "te-request"
+          "verb-dictionary"
         ]
       }
     ]
