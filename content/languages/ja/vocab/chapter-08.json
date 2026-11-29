@@ -18,6 +18,10 @@
       {
         "surface": "入らない",
         "reading": "はいらない"
+      },
+      {
+        "surface": "入った",
+        "reading": "はいった"
       }
     ],
     "examples": [
@@ -64,31 +68,20 @@
             "lemmaId": "ni"
           },
           {
-            "surface": "入って",
-            "reading": "はいって",
+            "surface": "入る",
+            "reading": "はいる",
             "lemmaId": "hairu"
           },
           {
-            "surface": "も",
-            "reading": "も",
-            "lemmaId": "mo"
-          },
-          {
-            "surface": "いい",
-            "reading": "いい",
-            "lemmaId": "ii"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "¿Puedo entrar en la casa?"
+          "es": "Entro en la casa."
         },
         "grammarIds": [
-          "permission",
           "destination-ni"
         ]
       }
@@ -123,16 +116,6 @@
       {
         "tokens": [
           {
-            "surface": "家",
-            "reading": "いえ",
-            "lemmaId": "ie"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
             "surface": "出る",
             "reading": "でる",
             "lemmaId": "deru"
@@ -144,38 +127,38 @@
           }
         ],
         "translation": {
-          "es": "Salgo de casa."
+          "es": "Salgo."
         },
         "grammarIds": [
-          "object-wo"
+          "verb-dictionary"
         ]
       },
       {
         "tokens": [
           {
-            "surface": "出て",
-            "reading": "でて",
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "待つ",
+            "reading": "まつ",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "出ない",
+            "reading": "でない",
             "lemmaId": "deru"
-          },
-          {
-            "surface": "も",
-            "reading": "も",
-            "lemmaId": "mo"
-          },
-          {
-            "surface": "いい",
-            "reading": "いい",
-            "lemmaId": "ii"
-          },
-          {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
-          },
-          {
-            "surface": "か",
-            "reading": "か",
-            "lemmaId": "ka"
           },
           {
             "surface": "。",
@@ -184,11 +167,11 @@
           }
         ],
         "translation": {
-          "es": "¿Puedo salir?"
+          "es": "Espero aquí. No salgo."
         },
         "grammarIds": [
-          "permission",
-          "question"
+          "place-de",
+          "verb-negative"
         ]
       }
     ]
@@ -290,45 +273,9 @@
             "lemmaId": "daijoubu"
           },
           {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Estás bien del cuerpo?"
-        },
-        "grammarIds": [
-          "adjectives",
-          "question"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "カイ",
-            "reading": "カイ",
-            "lemmaId": "kai"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "体",
-            "reading": "からだ",
-            "lemmaId": "karada"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "強い",
-            "reading": "つよい",
-            "lemmaId": "tsuyoi"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
             "surface": "。",
@@ -337,11 +284,10 @@
           }
         ],
         "translation": {
-          "es": "Kai tiene un cuerpo fuerte."
+          "es": "El cuerpo está bien."
         },
         "grammarIds": [
-          "adjectives",
-          "subject-ga"
+          "adjectives"
         ]
       }
     ]
@@ -371,18 +317,8 @@
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "殺す",
-            "reading": "ころす",
+            "surface": "殺さない",
+            "reading": "ころさない",
             "lemmaId": "korosu"
           },
           {
@@ -392,30 +328,10 @@
           }
         ],
         "translation": {
-          "es": "Mato al nanashi."
+          "es": "No lo mato."
         },
         "grammarIds": [
-          "object-wo"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "殺さないで",
-            "reading": "ころさないで",
-            "lemmaId": "korosu"
-          },
-          {
-            "surface": "！",
-            "reading": "！",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¡No lo mates!"
-        },
-        "grammarIds": [
-          "naide"
+          "verb-negative"
         ]
       }
     ]
@@ -441,18 +357,8 @@
       {
         "tokens": [
           {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "死ぬ",
-            "reading": "しぬ",
+            "surface": "死なない",
+            "reading": "しなない",
             "lemmaId": "shinu"
           },
           {
@@ -462,30 +368,10 @@
           }
         ],
         "translation": {
-          "es": "Las personas mueren."
+          "es": "No muero."
         },
         "grammarIds": [
-          "verb-dictionary"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "死なないで",
-            "reading": "しなないで",
-            "lemmaId": "shinu"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "No te mueras."
-        },
-        "grammarIds": [
-          "naide"
+          "verb-negative"
         ]
       }
     ]

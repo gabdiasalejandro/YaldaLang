@@ -1,0 +1,2049 @@
+{
+  "id": "tokyo-ja-c08",
+  "title": {
+    "es": "La puerta del túnel"
+  },
+  "cover": "/arcs/arc-8.webp",
+  "recap": [
+    {
+      "id": "c08-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La reja golpea el marco. Esta vez el equipo está dentro y Hiruko tiene la llave del otro lado."
+      }
+    },
+    {
+      "id": "c08-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Ren protegió a Yū junto al río. La luz mostró al sabueso, pero no pudieron atarlo sin conocer su nombre."
+      }
+    },
+    {
+      "id": "c08-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Yū llevaba una tarjeta de Hiruko con la entrada de un túnel. Kai la guardó: el guía los había citado a todos en la misma zona."
+      }
+    },
+    {
+      "id": "c08-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Sigo sin voz. Les pedí que trajeran primero al niño; después volvieron al puente, donde Hiruko ya esperaba junto a una cerradura nueva."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c08-l1",
+      "unit": "n5-36",
+      "title": {
+        "es": "La cerradura nueva"
+      },
+      "prep": {
+        "grammar": [
+          "permission"
+        ],
+        "vocab": [
+          "hairu",
+          "deru",
+          "karada"
+        ],
+        "cards": [
+          "hairu",
+          "deru",
+          "karada"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/tunnel-gate.webp",
+        "background": "/scenes/tunnel-gate.webp",
+        "lines": [
+          {
+            "id": "c08-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La reja es vieja, pero la cerradura brilla. Hiruko abre antes de que Kai pueda examinarla. Ren se queda en el umbral y mira las bisagras comidas por el óxido."
+            }
+          },
+          {
+            "id": "c08-l1-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "入って",
+                "reading": "はいって",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Podemos entrar?"
+            },
+            "grammarIds": [
+              "permission"
+            ]
+          },
+          {
+            "id": "c08-l1-d2",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "入って",
+                "reading": "はいって",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pueden entrar."
+            },
+            "grammarIds": [
+              "permission"
+            ]
+          },
+          {
+            "id": "c08-l1-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "出て",
+                "reading": "でて",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Podemos salir?"
+            },
+            "grammarIds": [
+              "permission",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l1-d4",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "出て",
+                "reading": "でて",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, pueden salir."
+            },
+            "grammarIds": [
+              "permission"
+            ]
+          },
+          {
+            "id": "c08-l1-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui deja a Kai entrar antes que ella para vigilar su brazo. Hiruko espera a que todos bajen y cruza el umbral el último. Ren vuelve a mirar la llave que lleva en la mano."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué detalle contrasta con la reja oxidada?"
+          },
+          "options": [
+            {
+              "es": "La cerradura es nueva."
+            },
+            {
+              "es": "El puente acaba de construirse."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Hiruko controla un cierre nuevo en una entrada vieja."
+          },
+          "grammarIds": [
+            "permission"
+          ]
+        },
+        {
+          "id": "c08-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Podemos entrar?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 入ってもいい？"
+          },
+          "grammarIds": [
+            "permission"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "入って",
+                "reading": "はいって",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Podemos entrar?"
+            },
+            "grammarIds": [
+              "permission"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c08-l2",
+      "unit": "n5-37",
+      "title": {
+        "es": "El farol apagado"
+      },
+      "prep": {
+        "grammar": [
+          "prohibition"
+        ],
+        "vocab": [
+          "dame"
+        ],
+        "cards": [
+          "dame"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/hiruko-smirk.webp",
+        "background": "/scenes/tunnel-gate.webp",
+        "lines": [
+          {
+            "id": "c08-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El túnel huele a agua quieta. Ren levanta el farol. Hiruko le sujeta la muñeca y señala la oscuridad como si encenderlo fuera a llamar a la criatura."
+            }
+          },
+          {
+            "id": "c08-l2-d1",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけて",
+                "reading": "つけて",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No deben encender el farol."
+            },
+            "grammarIds": [
+              "prohibition",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c08-l2-d2",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけちゃ",
+                "reading": "つけちゃ",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿No se puede encender el farol?"
+            },
+            "grammarIds": [
+              "prohibition",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "カイ",
+                "reading": "カイ",
+                "lemmaId": "kai"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "体",
+                "reading": "からだ",
+                "lemmaId": "karada"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Kai, ¿estás bien físicamente?"
+            },
+            "grammarIds": [
+              "adjectives",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-d4",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持って",
+                "reading": "もって",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estoy bien. Sostén el farol."
+            },
+            "grammarIds": [
+              "adjectives",
+              "te-request"
+            ]
+          },
+          {
+            "id": "c08-l2-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai no suelta el asa de su propio farol. Hiruko aparta los ojos de él y le ofrece a Ren un amuleto: asegura que así no necesitarán la luz."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué les exige Hiruko dentro del túnel?"
+          },
+          "options": [
+            {
+              "es": "Mantener apagado el farol."
+            },
+            {
+              "es": "Volver inmediatamente al sentō."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La prohibición los deja sin la luz que revela al sabueso."
+          },
+          "grammarIds": [
+            "prohibition"
+          ]
+        },
+        {
+          "id": "c08-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "No deben encender el farol."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 灯をつけてはだめです。"
+          },
+          "grammarIds": [
+            "prohibition"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけて",
+                "reading": "つけて",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No deben encender el farol."
+            },
+            "grammarIds": [
+              "prohibition",
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c08-l3",
+      "unit": "n5-38",
+      "title": {
+        "es": "El golpe de hierro"
+      },
+      "prep": {
+        "grammar": [
+          "naide"
+        ],
+        "vocab": [
+          "korosu",
+          "shinu"
+        ],
+        "cards": [
+          "korosu",
+          "shinu"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch08-tunnel-trap.webp",
+        "background": "/scenes/tunnel-gate.webp",
+        "lines": [
+          {
+            "id": "c08-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko extiende el amuleto hacia Ren y le indica que lo arroje a lo que respira al fondo. Sui retiene su mano: quieren recuperar nombres, no destruir a sus portadores."
+            }
+          },
+          {
+            "id": "c08-l3-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "殺さないで",
+                "reading": "ころさないで",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo mates."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c08-l3-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "殺さない",
+                "reading": "ころさない",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo mato."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c08-l3-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "行かないで",
+                "reading": "いかないで",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hiruko, no te vayas."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c08-l3-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko ya está subiendo. La reja se cierra antes de que Kai lo alcance. Desde fuera explica que el sabueso quiere nombres y él quiere el poder que recibe a cambio de entregárselos."
+            }
+          },
+          {
+            "id": "c08-l3-d5",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "出て",
+                "reading": "でて",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Podemos salir?"
+            },
+            "grammarIds": [
+              "permission",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l3-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La promesa de la entrada era una mentira. Hiruko guarda la llave y se aleja. El ruido del río tapa sus pasos; las respiraciones del túnel se acercan."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Para qué los ha encerrado Hiruko?"
+          },
+          "options": [
+            {
+              "es": "Para entregarlos al sabueso a cambio de poder."
+            },
+            {
+              "es": "Para protegerlos de la lluvia."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Su oferta y su promesa de salida eran parte de la trampa."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        {
+          "id": "c08-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "No lo mates."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 殺さないで。"
+          },
+          "grammarIds": [
+            "naide"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "殺さないで",
+                "reading": "ころさないで",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo mates."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c08-l4",
+      "unit": "n5-38",
+      "title": {
+        "es": "El primer nudo"
+      },
+      "prep": {
+        "grammar": [],
+        "vocab": [
+          "mada"
+        ],
+        "cards": [
+          "mada"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch08-first-knot.webp",
+        "background": "/scenes/tunnel-gate.webp",
+        "lines": [
+          {
+            "id": "c08-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El sabueso salta desde el techo. Ren enciende el farol, pero una boca alcanza a Sui antes que la luz. Su cara se emborrona y empieza a preguntar por su propio nombre."
+            }
+          },
+          {
+            "id": "c08-l4-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Mi nombre?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "死なないで",
+                "reading": "しなないで",
+                "lemmaId": "shinu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui, no te mueras."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c08-l4-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "結ぶ",
+                "reading": "むすぶ",
+                "lemmaId": "musubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo ato el lazo."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c08-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren ata el hilo a la muñeca de Sui como me vio hacerlo en el callejón. La mantiene a la vista. El sabueso se vuelve hacia él: ahora el nombre expuesto es el de Ren. La luz lo hace retroceder y huye por una grieta hacia las torres, con parte del nombre de Sui."
+            }
+          },
+          {
+            "id": "c08-l4-d5",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "まだ",
+                "reading": "まだ",
+                "lemmaId": "mada"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Todavía soy Sui."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c08-l4-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai ilumina las bisagras oxidadas que Ren vio al entrar. Entre los dos levantan la hoja hasta sacarla del perno; la cerradura nueva no sujeta esa parte. En la orilla, Hiruko los ve salir y huye entre los pilares."
+            }
+          },
+          {
+            "id": "c08-l4-n7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "De vuelta en el sentō reviso el hilo. Sui deja una cinta de pelo vieja sobre el banco. Dice que el cuerpo está bien, pero no reconoce la cinta ni recuerda de quién era."
+            }
+          },
+          {
+            "id": "c08-l4-d8",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui está aquí."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c08-l4-d9",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No sabe el nombre."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué el lazo no devuelve todo el nombre a Sui?"
+          },
+          "options": [
+            {
+              "es": "Protege lo que queda; el sabueso ya robó una parte."
+            },
+            {
+              "es": "Porque Ren lo ató a su propia muñeca."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Proteger y devolver son funciones distintas; la pérdida anterior sigue pendiente."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko estaba aquí."
+          },
+          "grammarIds": [
+            "past-verb",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "入って",
+              "reading": "はいって",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Podemos entrar?"
+          },
+          "grammarIds": [
+            "permission",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "出て",
+              "reading": "でて",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pueden salir."
+          },
+          "grammarIds": [
+            "permission"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "入った",
+              "reading": "はいった",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren entró."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "入った",
+              "reading": "はいった",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai también entró."
+          },
+          "grammarIds": [
+            "past-verb",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけて",
+              "reading": "つけて",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "だめ",
+              "reading": "だめ",
+              "lemmaId": "dame"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No deben encender el farol."
+          },
+          "grammarIds": [
+            "prohibition",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけちゃ",
+              "reading": "つけちゃ",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "だめ",
+              "reading": "だめ",
+              "lemmaId": "dame"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿No se puede encender el farol?"
+          },
+          "grammarIds": [
+            "prohibition",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持った",
+              "reading": "もった",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai sostuvo el farol."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "体",
+              "reading": "からだ",
+              "lemmaId": "karada"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El cuerpo está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "殺さないで",
+              "reading": "ころさないで",
+              "lemmaId": "korosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No lo mates."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "殺さない",
+              "reading": "ころさない",
+              "lemmaId": "korosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren no mata."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行かないで",
+              "reading": "いかないで",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko, no te vayas."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "出た",
+              "reading": "でた",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko salió."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo vino."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Falta el nombre de Sui."
+          },
+          "grammarIds": [
+            "existence",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "死なないで",
+              "reading": "しなないで",
+              "lemmaId": "shinu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui, no te mueras."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "結ぶ",
+              "reading": "むすぶ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo ato el lazo."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui está aquí."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "出た",
+              "reading": "でた",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos salieron."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es esto?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c08-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué detalle contrasta con la reja oxidada?"
+        },
+        "options": [
+          {
+            "es": "La cerradura es nueva."
+          },
+          {
+            "es": "El puente acaba de construirse."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Hiruko controla un cierre nuevo en una entrada vieja."
+        },
+        "grammarIds": [
+          "permission"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "入って",
+              "reading": "はいって",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Podemos entrar?"
+          },
+          "grammarIds": [
+            "permission",
+            "question"
+          ]
+        }
+      },
+      {
+        "id": "c08-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué les exige Hiruko dentro del túnel?"
+        },
+        "options": [
+          {
+            "es": "Mantener apagado el farol."
+          },
+          {
+            "es": "Volver inmediatamente al sentō."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La prohibición los deja sin la luz que revela al sabueso."
+        },
+        "grammarIds": [
+          "prohibition"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけて",
+              "reading": "つけて",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "だめ",
+              "reading": "だめ",
+              "lemmaId": "dame"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No deben encender el farol."
+          },
+          "grammarIds": [
+            "prohibition",
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "c08-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Para qué los ha encerrado Hiruko?"
+        },
+        "options": [
+          {
+            "es": "Para entregarlos al sabueso a cambio de poder."
+          },
+          {
+            "es": "Para protegerlos de la lluvia."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Su oferta y su promesa de salida eran parte de la trampa."
+        },
+        "grammarIds": [
+          "naide"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "殺さないで",
+              "reading": "ころさないで",
+              "lemmaId": "korosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No lo mates."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        }
+      }
+    ]
+  }
+}

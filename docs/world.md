@@ -165,3 +165,11 @@ del guardián, solo protege a una persona y no se puede atar a uno mismo.
 | Capítulo | Preparación o recompensa | Pregunta abierta |
 |---|---|---|
 | 7 | Ren protege a Yū sin adivinar el nombre del sabueso. El niño también esperaba a Hiruko; su tarjeta dibuja la entrada del túnel. | ¿Por qué Hiruko citó al niño y al equipo en la misma zona? |
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 8 | Hiruko entrega al equipo a cambio de poder. El sabueso roba parte del nombre de Sui; Ren aplica el lazo que vio en el capítulo 6. La criatura huye hacia las torres; Hiruko escapa. | Sui conserva una cinta que no reconoce: ¿puede recordar por ella? |
+
+La reja del remake sale de sus bisagras oxidadas, observadas al entrar, mientras Kai ilumina el
+perno. El farol no gana un poder de abrir cerraduras. El lazo protege lo que queda del nombre de
+Sui; no deshace el robo que ya ocurrió.
