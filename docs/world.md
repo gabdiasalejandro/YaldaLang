@@ -129,3 +129,15 @@ hermano de Ren es la pieza del giro de N4. Hiruko sigue libre. La [propuesta de 
   (ver `docs/design/assets.md`).
 - El diálogo siempre respeta i+1. La épica sale del ritmo, del audio y de la imagen, no de un
   vocabulario que todavía no se ha enseñado.
+
+## 6. Continuidad del remake
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 1 | Foto de Mika y emblema de la estación; Kai ayuda sin integrarse. | ¿Qué hay detrás del segundo emblema? |
+| 2 | El emblema lleva al empleado; Ren elige quedarse y recibe su farol. Se muestran R1 y R2. El pasadizo paga la pista de la foto. | ¿Cómo se llega al edificio que el plano no conecta con ninguna calle? |
+
+En el capítulo 2, Hayato lleva el farol hasta la salida del sentō y se lo entrega a Ren antes de
+entrar en la estación. La cena y el plano conectan la retirada con la búsqueda del capítulo 3.
+El diálogo y la prosa usan las unidades `n5-07`–`n5-10`; el horario del empleado y las reglas del
+farol se cuentan todavía en la narración española del mentor.

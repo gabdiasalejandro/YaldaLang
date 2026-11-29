@@ -1,0 +1,2081 @@
+{
+  "id": "tokyo-ja-c02",
+  "title": {
+    "es": "La luz del otro lado"
+  },
+  "cover": "/arcs/arc-2.webp",
+  "recap": [
+    {
+      "id": "c02-recap-0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Una mano con gorra perfora el mismo billete una y otra vez. Todavía no sabemos quién lleva ese uniforme."
+      }
+    },
+    {
+      "id": "c02-recap-1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "En nuestra primera guardia, Ren y Sui encontraron la foto de Mika y descubrieron un nanashi detrás de su cara."
+      }
+    },
+    {
+      "id": "c02-recap-2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Kai nos ayudó, aunque no quiso quedarse con nosotros. Yo até a la criatura al decir el nombre que llevaba robado."
+      }
+    },
+    {
+      "id": "c02-recap-3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La foto tenía otra pista: el emblema de una estación. Antes de seguirla, Ren se detuvo en el cruce."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c02-l1",
+      "unit": "n5-07",
+      "title": {
+        "es": "La esquina"
+      },
+      "prep": {
+        "grammar": [
+          "location"
+        ],
+        "vocab": [
+          "koko",
+          "soko",
+          "asoko",
+          "doko"
+        ],
+        "cards": [
+          "koko",
+          "soko",
+          "asoko",
+          "doko"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/street-lamps.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c02-l1-0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren tiene un pie orientado hacia casa y otro hacia la estación. Sui se detiene a su lado, sin tirar de él."
+            }
+          },
+          {
+            "id": "c02-l1-1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Aquí?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui señala el emblema del reverso de la foto y después una entrada al otro lado de la calle."
+            }
+          },
+          {
+            "id": "c02-l1-4",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es allí."
+            },
+            "grammarIds": [
+              "location",
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l1-5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "そこ",
+                "reading": "そこ",
+                "lemmaId": "soko"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Ahí?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La mano de Ren tiembla al devolver la foto. No lo apuro. Primero los llevo al sentō cerrado que usamos como base."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l1-meaning",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice sui?"
+          },
+          "options": [
+            {
+              "es": "¿Dónde?"
+            },
+            {
+              "es": "Que ya ha terminado la misión."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La frase expresa: ¿Dónde?"
+          },
+          "grammarIds": [
+            "location"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c02-l2",
+      "unit": "n5-08",
+      "title": {
+        "es": "Una salida"
+      },
+      "prep": {
+        "grammar": [
+          "verb-dictionary"
+        ],
+        "vocab": [
+          "suru",
+          "kuru",
+          "iku",
+          "miru",
+          "kaeru"
+        ],
+        "cards": [
+          "suru",
+          "kuru",
+          "iku",
+          "miru",
+          "kaeru"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/base-sento.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c02-l2-0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "En el banco dejo un farol plegado, sin ponérselo en las manos. Ren mira la puerta. Puede irse; la decisión tiene que ser suya."
+            }
+          },
+          {
+            "id": "c02-l2-1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me voy a casa."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l2-2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo voy."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l2-3",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "行きます",
+                "reading": "いきます",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también voy."
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c02-l2-4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui deja la foto junto al farol. Ren sigue con los ojos el borde gastado de la imagen."
+            }
+          },
+          {
+            "id": "c02-l2-5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo miro."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l2-6",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren, ¿vienes?"
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l2-7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren abre la puerta, pero no sale. En vez de llamar a Sui, vuelve a mirar la foto."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l2-meaning",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice ren?"
+          },
+          "options": [
+            {
+              "es": "Me voy a casa."
+            },
+            {
+              "es": "Que ya ha terminado la misión."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La frase expresa: Me voy a casa."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me voy a casa."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c02-l3",
+      "unit": "n5-09",
+      "title": {
+        "es": "No me voy"
+      },
+      "prep": {
+        "grammar": [
+          "verb-negative"
+        ],
+        "vocab": [
+          "wakaru",
+          "shiru",
+          "yameru"
+        ],
+        "cards": [
+          "wakaru",
+          "shiru",
+          "yameru"
+        ]
+      },
+      "scene": {
+        "panel": "/monsters/gate-disguise.webp",
+        "background": "/scenes/station-gates.webp",
+        "lines": [
+          {
+            "id": "c02-l3-0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren sacude la cabeza. Le asusta ponerse otra vez frente a una cara vacía."
+            }
+          },
+          {
+            "id": "c02-l3-1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "行かない",
+                "reading": "いかない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo no voy."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-2",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "帰りません",
+                "reading": "かえりません",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo no me voy a casa."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui guarda la foto y espera junto a la puerta. Ren ve que le reserva un sitio a su lado."
+            }
+          },
+          {
+            "id": "c02-l3-4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "帰らない",
+                "reading": "かえらない",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me voy a casa."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también voy."
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c02-l3-6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Llegamos a la estación. Desde el principio hasta el final del turno, el empleado perfora el mismo billete. Cuando termina, vuelve a empezar. Sui pasa el torniquete y la barra se cierra entre ella y Ren."
+            }
+          },
+          {
+            "id": "c02-l3-7",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es esta persona?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l3-8",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "知らない",
+                "reading": "しらない",
+                "lemmaId": "shiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo sé."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-9",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El empleado extiende la mano hacia Sui. Ren busca a tientas el farol que le he dado antes de salir."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l3-meaning",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice ren?"
+          },
+          "options": [
+            {
+              "es": "Yo no voy."
+            },
+            {
+              "es": "Que ya ha terminado la misión."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La frase expresa: Yo no voy."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "行かない",
+                "reading": "いかない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo no voy."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c02-l4",
+      "unit": "n5-10",
+      "title": {
+        "es": "El farol de Ren"
+      },
+      "prep": {
+        "grammar": [
+          "object-wo"
+        ],
+        "vocab": [
+          "wo",
+          "mamoru",
+          "tasukeru",
+          "motsu",
+          "tsukau",
+          "akari"
+        ],
+        "cards": [
+          "mamoru",
+          "tasukeru",
+          "motsu",
+          "tsukau",
+          "akari"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc2-first-light.webp",
+        "background": "/scenes/station-gates.webp",
+        "lines": [
+          {
+            "id": "c02-l4-0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El farol no prende bajo el fluorescente. Le señalo a Ren el tramo a oscuras: solo enciende donde la ciudad olvida; la luz eléctrica fuerte no lo deja arder."
+            }
+          },
+          {
+            "id": "c02-l4-1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持つ",
+                "reading": "もつ",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Llevaré el farol."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c02-l4-2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren, ¿mi farol?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l4-3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui estira la mano, pero el empleado se interpone. Ren entra en la sombra. El papel brilla un instante y vuelve a oscurecerse cuando él retrocede."
+            }
+          },
+          {
+            "id": "c02-l4-4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守る",
+                "reading": "まもる",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Yo voy a proteger a Sui?"
+            },
+            "grammarIds": [
+              "object-wo",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l4-5",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守る",
+                "reading": "まもる",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también te voy a proteger, Ren."
+            },
+            "grammarIds": [
+              "object-wo",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c02-l4-6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren salta la barra hacia ella. La luz roja prende y el uniforme del empleado se deshace en tiras de papel. El farol arde con la convicción de quien lo lleva: cuando Ren duda de sí mismo, su luz baja."
+            }
+          },
+          {
+            "id": "c02-l4-7",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "助ける",
+                "reading": "たすける",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ayudaré a Sui."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c02-l4-8",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La criatura retrocede por un pasadizo tras los torniquetes. No corremos detrás: primero sacamos a Sui. En el sentō sirvo la cena mientras ella dibuja los escalones en el plano."
+            }
+          },
+          {
+            "id": "c02-l4-9",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持ちます",
+                "reading": "もちます",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me llevo el farol."
+            },
+            "grammarIds": [
+              "object-wo",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l4-10",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren deja la foto junto al plano. El edificio coincide con el otro extremo del pasadizo, pero en el mapa no hay ninguna calle que llegue hasta él. Mañana buscaremos esa entrada."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l4-meaning",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice ren?"
+          },
+          "options": [
+            {
+              "es": "Llevaré el farol."
+            },
+            {
+              "es": "Que ya ha terminado la misión."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La frase expresa: Llevaré el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持つ",
+                "reading": "もつ",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Llevaré el farol."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Dónde estamos?"
+          },
+          "grammarIds": [
+            "location",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Aquello es un monstruo?"
+          },
+          "grammarIds": [
+            "location",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "lemmaId": "soko"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es ahí."
+          },
+          "grammarIds": [
+            "location",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la foto de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "identity"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me voy a casa."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo voy."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también voy."
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren, ¿vienes?"
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "question"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no voy."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰りません",
+              "reading": "かえりません",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no me voy a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "帰らない",
+              "reading": "かえらない",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me voy a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también voy."
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "additive-mo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es esta persona?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "identity",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "知らない",
+              "reading": "しらない",
+              "lemmaId": "shiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No lo sé."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es el farol de Ren."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren lleva el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo protejo a Sui."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también protejo a Ren."
+          },
+          "grammarIds": [
+            "object-wo",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo está allí."
+          },
+          "grammarIds": [
+            "location",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren mira la foto."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c02-eval-0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué corrige la frase?"
+        },
+        "options": [
+          {
+            "es": "El lugar señalado."
+          },
+          {
+            "es": "La identidad de Ren."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "そこ señala un lugar; じゃない rechaza esa ubicación."
+        },
+        "grammarIds": [
+          "location"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "lemmaId": "soko"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es ahí."
+          },
+          "grammarIds": [
+            "location",
+            "negation"
+          ]
+        }
+      },
+      {
+        "id": "c02-eval-1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué decisión expresa Ren?"
+        },
+        "options": [
+          {
+            "es": "Se queda."
+          },
+          {
+            "es": "Se marcha a casa."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "帰らない niega volver a casa."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "帰らない",
+              "reading": "かえらない",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me voy a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        }
+      },
+      {
+        "id": "c02-eval-2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Quién protege a quién?"
+        },
+        "options": [
+          {
+            "es": "Sui también protege a Ren."
+          },
+          {
+            "es": "Ren protege al farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も añade a Sui; レンを indica a quién protege."
+        },
+        "grammarIds": [
+          "object-wo",
+          "additive-mo"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también protejo a Ren."
+          },
+          "grammarIds": [
+            "object-wo",
+            "additive-mo"
+          ]
+        }
+      },
+      {
+        "id": "c02-eval-3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace Ren con la foto?"
+        },
+        "options": [
+          {
+            "es": "La mira."
+          },
+          {
+            "es": "La rompe."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "写真を es el objeto de 見る."
+        },
+        "grammarIds": [
+          "verb-dictionary",
+          "object-wo"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren mira la foto."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -250,9 +250,14 @@
       {
         "tokens": [
           {
-            "surface": "もう",
-            "reading": "もう",
-            "lemmaId": "mou"
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
           },
           {
             "surface": "やめる",
@@ -266,7 +271,7 @@
           }
         ],
         "translation": {
-          "es": "Lo dejo."
+          "es": "Yo lo dejo."
         },
         "grammarIds": [
           "verb-dictionary"
@@ -357,42 +362,21 @@
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "知っている",
-            "reading": "しっている",
+            "surface": "知りません",
+            "reading": "しりません",
             "lemmaId": "shiru"
           },
           {
-            "surface": "？",
-            "reading": "？",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "¿Sabes cómo se llama Ren?"
+          "es": "No lo sé."
         },
         "grammarIds": [
-          "te-iru",
-          "question"
+          "verb-negative"
         ]
       }
     ]

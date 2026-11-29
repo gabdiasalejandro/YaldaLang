@@ -1673,7 +1673,7 @@
     },
     "pattern": "ここ／そこ／あそこ ・ どこ？",
     "explanation": {
-      "es": "ここ es «aquí», そこ es «ahí» y あそこ es «allí». Pregunta con どこ."
+      "es": "Con ここ, そこ y あそこ señalas un lugar según esté cerca de ti, cerca de tu interlocutor o lejos de ambos. どこ ocupa el lugar de la respuesta cuando aún no sabes dónde. No indican movimiento: そこだ identifica el sitio."
     },
     "notes": [
       {
@@ -1762,6 +1762,203 @@
           "es": "¿Dónde está el monstruo?"
         }
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "location-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Sui dice そこ cuando señala el lugar junto a Ren?"
+        },
+        "options": [
+          {
+            "es": "Porque el lugar está cerca de quien la escucha."
+          },
+          {
+            "es": "Porque Sui va hacia ese lugar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "そこ señala un lugar cercano al interlocutor; no expresa un destino."
+        },
+        "grammarIds": [
+          "location"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "location-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¿Dónde está el monstruo?"
+          },
+          {
+            "es": "No es eso."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fíjate en el patrón: ここ／そこ／あそこ ・ どこ？"
+        },
+        "grammarIds": [
+          "location"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "grammarIds": [
+            "location",
+            "question"
+          ],
+          "translation": {
+            "es": "¿Dónde está el monstruo?"
+          }
+        }
+      },
+      {
+        "id": "location-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase: ¿Dónde está el monstruo?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "grammarIds": [
+            "location",
+            "question"
+          ],
+          "translation": {
+            "es": "¿Dónde está el monstruo?"
+          }
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "El predicado cierra la frase."
+        },
+        "grammarIds": [
+          "location"
+        ]
+      },
+      {
+        "id": "location-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Sui dice そこ cuando señala el lugar junto a Ren?"
+        },
+        "options": [
+          {
+            "es": "Porque el lugar está cerca de quien la escucha."
+          },
+          {
+            "es": "Porque Sui va hacia ese lugar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "そこ señala un lugar cercano al interlocutor; no expresa un destino."
+        },
+        "grammarIds": [
+          "location"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "grammarIds": [
+            "location",
+            "question"
+          ],
+          "translation": {
+            "es": "¿Dónde está el monstruo?"
+          }
+        }
+      }
     ]
   },
   {
@@ -1772,7 +1969,7 @@
     },
     "pattern": "A は Verbo ／ Verbo-ます",
     "explanation": {
-      "es": "La forma de diccionario sirve para acciones habituales o futuras en conversación."
+      "es": "La forma de diccionario expresa una acción habitual o futura en una conversación casual. No necesita だ: 僕は帰る ya es una oración completa. El contexto distingue un hábito de una decisión para ahora. Con cortesía, usa la forma en ます."
     },
     "notes": [
       {
@@ -1849,6 +2046,180 @@
           "verb-dictionary"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "verb-dictionary-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "Ren decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
+        },
+        "options": [
+          {
+            "es": "El contexto permite interpretar la forma de diccionario como una decisión futura."
+          },
+          {
+            "es": "帰る siempre describe algo que ya ocurrió."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma de diccionario sirve para hábitos y acciones futuras; aquí la decisión da el contexto."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "verb-dictionary-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Me voy a casa."
+          },
+          {
+            "es": "No es eso."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fíjate en el patrón: A は Verbo ／ Verbo-ます"
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me voy a casa."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        }
+      },
+      {
+        "id": "verb-dictionary-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase: Yo voy."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo voy."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "El predicado cierra la frase."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "id": "verb-dictionary-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "Ren decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
+        },
+        "options": [
+          {
+            "es": "El contexto permite interpretar la forma de diccionario como una decisión futura."
+          },
+          {
+            "es": "帰る siempre describe algo que ya ocurrió."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma de diccionario sirve para hábitos y acciones futuras; aquí la decisión da el contexto."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo voy."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        }
+      }
     ]
   },
   {
@@ -1859,7 +2230,7 @@
     },
     "pattern": "Verbo-ない ／ Verbo-ません",
     "explanation": {
-      "es": "行く es «voy». 行かない es «no voy»."
+      "es": "Para negar una acción en casual se usa la forma en ない: 行く → 行かない, 帰る → 帰らない y 見る → 見ない. No se añade だ. Los verbos en る no forman todos el negativo igual: 帰る da 帰らない, pero 見る da 見ない. する y 来る son irregulares: しない y 来ない. En cortesía, usa ません."
     },
     "notes": [
       {
@@ -1936,6 +2307,180 @@
           "verb-negative"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "verb-negative-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usarías 行かない en vez de 行く？"
+        },
+        "options": [
+          {
+            "es": "Cuando decides que no vas a ir."
+          },
+          {
+            "es": "Cuando preguntas de quién es algo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ない niega la acción. El verbo cierra la frase sin だ."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "verb-negative-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Yo no voy."
+          },
+          {
+            "es": "No es eso."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fíjate en el patrón: Verbo-ない ／ Verbo-ません"
+        },
+        "grammarIds": [
+          "verb-negative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行かない",
+              "reading": "いかない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no voy."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        }
+      },
+      {
+        "id": "verb-negative-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase: No me voy a casa."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰りません",
+              "reading": "かえりません",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me voy a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "El predicado cierra la frase."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "id": "verb-negative-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usarías 行かない en vez de 行く？"
+        },
+        "options": [
+          {
+            "es": "Cuando decides que no vas a ir."
+          },
+          {
+            "es": "Cuando preguntas de quién es algo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ない niega la acción. El verbo cierra la frase sin だ."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰りません",
+              "reading": "かえりません",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me voy a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        }
+      }
     ]
   },
   {
@@ -1946,7 +2491,7 @@
     },
     "pattern": "B を Verbo",
     "explanation": {
-      "es": "Pon を después de la cosa o persona que recibe la acción."
+      "es": "を va detrás de la persona o cosa sobre la que recae una acción y se pronuncia お. En スイを守る, Sui recibe la protección; no es quien protege. Si aparece un tema con は, distingue sus funciones: 僕はスイを守る significa que yo protejo a Sui. Al cambiar a la forma cortés la partícula se conserva."
     },
     "notes": [
       {
@@ -2032,6 +2577,190 @@
         "grammarIds": [
           "object-wo"
         ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "object-wo-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Sui lleva を en 僕はスイを守る？"
+        },
+        "options": [
+          {
+            "es": "Porque recibe la protección."
+          },
+          {
+            "es": "Porque es quien protege a Ren."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "僕 es el tema y quien actúa; スイを indica a quién protege."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "object-wo-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Llevaré el farol."
+          },
+          {
+            "es": "No es eso."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fíjate en el patrón: B を Verbo"
+        },
+        "grammarIds": [
+          "object-wo"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Llevaré el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "object-wo-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase: Llevaré el farol."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持ちます",
+              "reading": "もちます",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Llevaré el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "El predicado cierra la frase."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "id": "object-wo-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Sui lleva を en 僕はスイを守る？"
+        },
+        "options": [
+          {
+            "es": "Porque recibe la protección."
+          },
+          {
+            "es": "Porque es quien protege a Ren."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "僕 es el tema y quien actúa; スイを indica a quién protege."
+        },
+        "grammarIds": [
+          "object-wo"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持ちます",
+              "reading": "もちます",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Llevaré el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
       }
     ]
   },
