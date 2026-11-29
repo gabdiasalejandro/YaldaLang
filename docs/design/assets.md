@@ -296,3 +296,11 @@ Hiruko sube al tren con su carpeta.
 - [x] `panels/ch18-nao-hears.webp`: Nao se vuelve al oír a Ren, con los ojos por fin vivos; detrás pasa el primer tren, borroso por la velocidad.
 - [x] `characters/haku.webp`: retrato de Haku para sus globos. El muchacho sin la cara de Nao: rasgos propios, más suaves, pelo claro y corto, abrigo claro; sonrisa tímida.
 - [x] `panels/ch18-haku-register.webp`: un cuaderno abierto sobre la mesa del sentō, con dos líneas escritas a mano sin texto legible; Ren sostiene el lápiz y Haku mira por encima de su hombro.
+
+## Fondos añadidos para el remake de Tokio
+
+Generados con ImageGen integrado; WebP 1080×1350, calidad 82. Sin texto ni personajes.
+
+- [x] `scenes/sento-boiler-room.webp`: Sala de calderas del sentō: caja de entrenamiento abierta, tuberías y caldera, sin personajes.
+- [x] `scenes/river-tunnel-interior.webp`: Interior del túnel del río, reja atrás, tuberías y grieta en el techo. Sin personajes.
+- [x] `scenes/fumi-home-interior.webp`: Casa de Fumi vista desde la puerta, mesa baja, nota y lámpara de aceite. Sin personajes.
