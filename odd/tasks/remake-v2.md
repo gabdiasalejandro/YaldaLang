@@ -16,6 +16,11 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 - S10: Diagnostic tests grammar only; known chapters enter reading mode (direction §6).
 - S11: Tokyo story ja-only remade in new format reusing beats and art (direction §8.1).
 - S12: Fantasy chapter 1 in de, ru, ja; de/ru mini modules (direction §8.2, §9).
+- S13 (user, verbatim): "el audio alemán solo funciona en Brunilde y el protagonista en los demás no se entiende nada."
+- S14 (user, verbatim): "los nombres no deberían estar en vocabulario"
+- S15 (user, verbatim): "Tanto en ruso como ademán las palabras no tienen espacios"
+- S16 (user, verbatim): "me gustaría que se diera primero vocabulario y después gramática, porque la gramática empieza usando palabras que se explican después, pero no en un bloque largo, en cards que vas pasando como en Busuu"
+- S17 (user, verbatim): "Excepto los circuitos con palomita cuando completas un nivel, sería mejor un pequeño sello de completado arriba a la derecha."
 
 ## Tasks
 
@@ -32,6 +37,9 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 | T8 | S12 | delegated (parallel): lang-de, lang-ru packs | done | 152acc6 |
 | T9 | S8, S10 | delegated (context backstop): web player, selection, diagnostic, grammar review, reading-aid fix, L4 wiring test | done | 9de6765 |
 | T10 | S3 | inline: audio for ja/de/ru, strict content build, pnpm check, preview + Cloudflare quick tunnel | done (tunnel is temporary) | 663674d, 9de6765 |
+| T11 | S13 | delegated (parallel): German voices intelligibility (ASR-checked) | in progress | — |
+| T12 | S14 | delegated (parallel): proper names out of vocabulary (schema, compiler, content) | in progress | — |
+| T13 | S15, S16, S17 | delegated (parallel): word spacing per pack, Busuu-style prep cards vocab→grammar, completed stamp | in progress | — |
 
 ## Log
 
@@ -42,3 +50,4 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 - L5 (2026-11-29, user, verbatim): "Cuando ya esté lista una primera versión, lanzar la versión de prueba y luego poner un Cloudflare Tunnel. Para que se pueda entrar a checar y ver cositas."
 - L6: Shared catalog examples must satisfy i+1 in every story that introduces the word, forcing a common core vocabulary and grammar order across stories of one language (finding from T7a).
 - L7 (2026-11-29): First version verified: `pnpm check` green (94 tests), `pnpm test:offline` green, strict content build with audio for ja/de/ru. Quick tunnel served the preview. Follow-ups: Brunhild portrait reads as male (regenerate art); closing prose has no audio (no sentence ids); cover domes may carry crosses; ja diagnostic only covers 6 points with items; settings written directly to IndexedDB from the web (engine has no settings API).
+- L8 (2026-11-29, user, verbatim): "Varias cosas, el audio alemán solo funciona en Brunilde y el protagonista en los demás no se entiende nada. Tanto en ruso como ademán las palabras no tienen espacios, y la otra, me gustaría que se diera primero vocabulario y después gramática, porque la gramática empieza usando palabras que se explican después, pero no en un bloque largo, en cards que vas pasando como en Busuu, los nombres no deberían estar en vocabulario, lo demás se ve muy bien. Excepto los circuitos con palomita cuando completas un nivel, sería mejor un pequeño sello de completado arriba a la derecha."
