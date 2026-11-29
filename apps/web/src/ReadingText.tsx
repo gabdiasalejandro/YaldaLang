@@ -6,11 +6,19 @@ import {
   type ReadingToken,
 } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
-import { japaneseReadingAid } from "@yalda/lang-ja";
 import type { Sentence, Word } from "@yalda/shared/content";
 
-/** The studied language's reading aid. Swapping languages means swapping this pack. */
-const languageAid: ReadingAid<ReactNode> = japaneseReadingAid;
+/** The studied language's reading aid and `lang` tag, taken from its language pack. */
+interface StudiedLanguage {
+  htmlLang: string;
+  readingAid: ReadingAid<ReactNode>;
+}
+const Studied = createContext<StudiedLanguage | null>(null);
+function useStudied(): StudiedLanguage {
+  const studied = useContext(Studied);
+  if (!studied) throw new Error("ReadingAidProvider is missing");
+  return studied;
+}
 
 /** A vocabulary entry seen as a token of its own lemma. */
 export const wordToken = (word: Pick<Word, "id" | "surface" | "reading">): ReadingToken => ({
@@ -22,16 +30,22 @@ export const wordToken = (word: Pick<Word, "id" | "surface" | "reading">): Readi
 const MasteredWords = createContext<ReadonlySet<string>>(new Set());
 
 export function ReadingAidProvider({
+  language,
   mastered,
   children,
 }: {
+  language: StudiedLanguage;
   mastered: readonly string[];
   children: ReactNode;
 }) {
   // Keep the set stable while the mastered list keeps the same content.
   const key = mastered.join("\n");
   const set = useMemo(() => new Set(key ? key.split("\n") : []), [key]);
-  return <MasteredWords.Provider value={set}>{children}</MasteredWords.Provider>;
+  return (
+    <Studied.Provider value={language}>
+      <MasteredWords.Provider value={set}>{children}</MasteredWords.Provider>
+    </Studied.Provider>
+  );
 }
 
 /** Temporarily reveals a hidden aid; tapping again or the timeout hides it. */
@@ -57,6 +71,7 @@ type WordProps = {
 
 export function ReadingWord({ token, showAid, onOpen, interactive = true }: WordProps) {
   const mastered = useContext(MasteredWords);
+  const { readingAid: languageAid } = useStudied();
   const [revealed, setRevealed] = useReveal();
   const state =
     showAid === undefined
@@ -96,8 +111,9 @@ export function ReadingText({
   /** Returns the opener of a token's detail, or nothing when the token has none. */
   open?: (token: ReadingToken) => (() => void) | undefined;
 }) {
+  const { htmlLang } = useStudied();
   return (
-    <div className="ja-line" lang="ja">
+    <div className="studied-line" lang={htmlLang}>
       {sentence.tokens.map((token, index) => (
         <ReadingWord key={index} token={token} onOpen={open?.(token)} />
       ))}

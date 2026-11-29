@@ -4,8 +4,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { completeLesson, deriveProgress, loadBookmark, loadEvents, masteryThreshold, reviewCard, saveBookmark, type Event } from './index'
 
 const lessonId = 'lesson-1'
-const wordIds = ['first', 'second'] as const
-const course = [{ id: lessonId, cards: wordIds }, { id: 'lesson-2', cards: ['third'] }]
+const wordIds = ['ja:w:first', 'ja:w:second'] as const
+const course = [{ id: lessonId, cards: wordIds }, { id: 'lesson-2', cards: ['ja:w:third'] }]
 
 describe('progress storage', () => {
   beforeEach(() => {
@@ -37,8 +37,8 @@ describe('progress storage', () => {
   it('stores the last comic panel independently of completion events', async () => {
     expect(await loadBookmark(lessonId)).toBeUndefined()
     await saveBookmark(lessonId, { step: 2, panel: '1-3' })
-    const [saved] = await completeLesson(lessonId, ['first'])
-    expect(saved?.payload).toMatchObject({ cards: ['first'] })
+    const [saved] = await completeLesson(lessonId, ['ja:w:first'])
+    expect(saved?.payload).toMatchObject({ cards: ['ja:w:first'] })
     expect(await loadBookmark(lessonId)).toEqual({ step: 2, panel: '1-3' })
   })
 
@@ -75,6 +75,7 @@ describe('progress derivation', () => {
       practice: [],
       mastery: {},
       mastered: [],
+      cards: {},
       streak: 0,
     })
 
@@ -84,8 +85,9 @@ describe('progress derivation', () => {
       unlocked: wordIds,
       due: wordIds,
       practice: wordIds,
-      mastery: { first: 0, second: 0 },
+      mastery: { 'ja:w:first': 0, 'ja:w:second': 0 },
       mastered: [],
+      cards: {},
       streak: 1,
     })
   })
@@ -94,30 +96,30 @@ describe('progress derivation', () => {
     const events = [completion('lesson-2', today)]
     expect(deriveProgress(events, course, { now: today })).toMatchObject({
       completed: ['lesson-2'],
-      due: ['third'],
+      due: ['ja:w:third'],
     })
   })
 
   it('preserves old cards while new sessions unlock only their explicit snapshots', () => {
-    const revised = [{ id: lessonId, cards: ['new'] }, { id: 'ending', cards: ['new'] }]
+    const revised = [{ id: lessonId, cards: ['ja:w:new'] }, { id: 'ending', cards: ['ja:w:new'] }]
     const freshStart = completion(lessonId, today)
     freshStart.payload = { lessonId, cards: [] }
     expect(deriveProgress([freshStart], revised, { now: today }).unlocked).toEqual([])
     const events = [freshStart, completion(lessonId, today), completion('removed', today)]
-    const legacyCards = new Map([[lessonId, ['first']], ['removed', ['second']]])
-    expect(deriveProgress(events, revised, { now: today, legacyCards }).unlocked).toEqual(wordIds)
+    const legacy = { pilotLessons: { [lessonId]: ['first'], removed: ['second'] }, chapters: {}, deferred: {} }
+    expect(deriveProgress(events, revised, { now: today, legacy }).unlocked).toEqual(wordIds)
   })
 
   it('recovers previously deferred cards without crediting new words retroactively', () => {
     const previous = completion(lessonId, today)
     previous.payload = { lessonId, cards: [] }
-    const revised = [{ id: lessonId, cards: ['first', 'new'] }]
-    const deferredCards = new Map([[lessonId, ['first']]])
-    expect(deriveProgress([previous], revised, { now: today, deferredCards }).due).toEqual(['first'])
+    const revised = [{ id: lessonId, cards: ['ja:w:first', 'ja:w:new'] }]
+    const legacy = { pilotLessons: {}, chapters: {}, deferred: { [lessonId]: ['first'] } }
+    expect(deriveProgress([previous], revised, { now: today, legacy }).due).toEqual(['ja:w:first'])
 
     const revisedCompletion = completion(lessonId, today)
-    revisedCompletion.payload = { lessonId, cards: ['first', 'new'] }
-    expect(deriveProgress([previous, revisedCompletion], revised, { now: today, deferredCards }).due).toEqual(['first', 'new'])
+    revisedCompletion.payload = { lessonId, cards: ['ja:w:first', 'ja:w:new'] }
+    expect(deriveProgress([previous, revisedCompletion], revised, { now: today, legacy }).due).toEqual(['ja:w:first', 'ja:w:new'])
   })
 
   it('replays FSRS reviews chronologically to derive due dates and mastery', () => {
@@ -154,15 +156,15 @@ describe('progress derivation', () => {
       type: 'card-reviewed',
       payload: { cardId, rating },
     })
-    const events = [completion(lessonId, today), review('first', 4), review('second', 1)]
+    const events = [completion(lessonId, today), review('ja:w:first', 4), review('ja:w:second', 1)]
     const progress = deriveProgress(events, course, { now: today })
 
     expect(progress.due).toEqual([])
-    expect(progress.practice).toEqual(['second', 'first'])
+    expect(progress.practice).toEqual(['ja:w:second', 'ja:w:first'])
   })
 
   it('masters a word from a recalled card plus enough story appearances', () => {
-    const story = [{ id: lessonId, cards: wordIds, exposures: { first: 8, particle: 30 } }]
+    const story = [{ id: lessonId, cards: wordIds, exposures: { 'ja:w:first': 8, 'ja:w:particle': 30 } }]
     const reviewedAt = new Date(2026, 10, 20, 12)
     const events: Event[] = [completion(lessonId, reviewedAt), ...wordIds.map(cardId => ({
       id: randomUUID(),
@@ -173,28 +175,28 @@ describe('progress derivation', () => {
     }))]
     const progress = deriveProgress(events, story, { now: today })
 
-    expect(progress.mastery.first).toBeGreaterThanOrEqual(masteryThreshold)
-    expect(progress.mastery.second).toBeLessThan(masteryThreshold)
-    expect(progress.mastered).toEqual(['first'])
+    expect(progress.mastery['ja:w:first']).toBeGreaterThanOrEqual(masteryThreshold)
+    expect(progress.mastery['ja:w:second']).toBeLessThan(masteryThreshold)
+    expect(progress.mastered).toEqual(['ja:w:first'])
     // Words without a card never master, however often they appear.
-    expect(progress.mastery.particle).toBeUndefined()
+    expect(progress.mastery['ja:w:particle']).toBeUndefined()
     // Appearances alone, without a recalled card, are not enough.
     const unreviewed = deriveProgress([completion(lessonId, today)], story, { now: today })
-    expect(unreviewed.mastery.first).toBeLessThan(masteryThreshold)
+    expect(unreviewed.mastery['ja:w:first']).toBeLessThan(masteryThreshold)
   })
 
   it('counts story appearances only from completed sessions', () => {
     const story = [
-      { id: lessonId, cards: wordIds, exposures: { first: 2 } },
-      { id: 'lesson-2', cards: ['third'], exposures: { first: 6 } },
+      { id: lessonId, cards: wordIds, exposures: { 'ja:w:first': 2 } },
+      { id: 'lesson-2', cards: ['ja:w:third'], exposures: { 'ja:w:first': 6 } },
     ]
     const early = deriveProgress([completion(lessonId, today)], story, { now: today })
     const later = deriveProgress([completion(lessonId, today), completion('lesson-2', today)], story, { now: today })
-    expect(later.mastery.first).toBeGreaterThan(early.mastery.first!)
+    expect(later.mastery['ja:w:first']).toBeGreaterThan(early.mastery['ja:w:first']!)
   })
 
   it('rotates extra practice: cards reviewed today go after the rest', () => {
-    const three = [{ id: lessonId, cards: ['first', 'second', 'third'] }]
+    const three = [{ id: lessonId, cards: ['ja:w:first', 'ja:w:second', 'ja:w:third'] }]
     const review = (cardId: string, at: Date, rating: 1 | 4 = 4): Event => ({
       id: randomUUID(),
       deviceId,
@@ -205,13 +207,13 @@ describe('progress derivation', () => {
     const yesterday = new Date(2026, 10, 20, 12)
     const events = [
       completion(lessonId, yesterday),
-      ...['first', 'second', 'third'].map(id => review(id, yesterday)),
-      review('first', today, 1),
+      ...['ja:w:first', 'ja:w:second', 'ja:w:third'].map(id => review(id, yesterday)),
+      review('ja:w:first', today, 1),
     ]
     const progress = deriveProgress(events, three, { now: new Date(2026, 10, 21, 12, 0, 30) })
 
     expect(progress.due).toEqual([])
-    expect(progress.practice.at(-1)).toBe('first')
+    expect(progress.practice.at(-1)).toBe('ja:w:first')
   })
 
   it('keeps the streak open through today and breaks it at a missed day', () => {

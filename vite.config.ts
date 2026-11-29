@@ -1,9 +1,11 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 
 const audioDir = resolve('generated/audio')
+/** Audio files of the manifest; none while `pnpm audio` has not run. */
 function audioFiles(): string[] {
+  if (!existsSync(resolve(audioDir, 'manifest.json'))) return []
   return [...new Set(Object.values<string>(JSON.parse(readFileSync(resolve(audioDir, 'manifest.json'), 'utf8'))))]
 }
 

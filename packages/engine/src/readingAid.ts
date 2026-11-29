@@ -14,10 +14,10 @@ export type ReadingAidState = 'none' | 'shown' | 'hidden'
 
 /** Implemented by each language pack; `Rendered` is the UI node type (e.g. a React node). */
 export interface ReadingAid<Rendered> {
-  /** Whether this token carries an aid at all in this language. */
-  needsAid(token: ReadingToken): boolean
+  /** Whether this token carries an aid at all in this language; `word` is the token's entry. */
+  needsAid(token: ReadingToken, word?: unknown): boolean
   /** Renders the token with its aid visible or not. */
-  render(token: ReadingToken, aidVisible: boolean): Rendered
+  render(token: ReadingToken, aidVisible: boolean, word?: unknown): Rendered
 }
 
 export interface ReadingAidContext {

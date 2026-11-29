@@ -172,10 +172,13 @@ Separación estricta:
 
 - **Motor (`packages/engine`):** SRS, reproductor de lecciones, tipos de ejercicio genéricos,
   progreso, camino, racha, ayudas de lectura, sincronización. **No conoce ningún idioma concreto.**
-- **Paquete de idioma (`content/<lang>/` + `packages/lang-<lang>/`):** lecciones, vocabulario,
-  personajes, voces y un módulo con lo específico del idioma: cómo se renderiza la ayuda de
-  lectura, la mini-ficha (kanji en ja), ejercicios exclusivos (ej. teclado de kana) y la
-  configuración del tokenizador y del TTS.
+- **Idioma (`content/languages/<lang>/` + `packages/lang-<lang>/`):** temario, gramática,
+  vocabulario y datos propios (kanji en ja), y un módulo `LanguagePack` con lo específico del idioma:
+  cómo se renderiza la ayuda de lectura, la mini-ficha (kanji en ja), la puntuación, el gancho que
+  enriquece las palabras al compilar y, más adelante, ejercicios exclusivos (ej. teclado de kana).
+  Los paquetes se registran en `packages/shared/src/languages.ts`.
+- **Historia (`content/stories/<story>/`):** personajes (nombre y voz por idioma) y capítulos por
+  idioma. Contrato completo en `docs/arquitectura-remake.md`.
 
 Regla: si un cambio en el motor necesita un `if (lang === 'ja')`, está en el lugar equivocado. Va
 detrás de una interfaz que implementa el paquete de idioma.
@@ -231,16 +234,21 @@ pagos ni planes en el MVP.
   corpus en lecciones o ejemplos.
 
 ### 8.2 Formato del contenido
-- El contenido versionado vive en `content/ja/`. Las sesiones activas son JSON en
-  `chapters/<capítulo>/` y se agrupan en `arcs.json`. Las carpetas `vocab/`, `kanji/`,
-  `grammar/` y `characters/` aportan los catálogos. `lessons/` conserva las sesiones anteriores
-  para reproducir qué tarjetas ganaron los usuarios del piloto.
+- El contenido versionado vive en `content/languages/<lang>/` (`language.json`, `syllabus.json`,
+  `grammar/`, `vocab/` y datos del paquete como `kanji/`) y en `content/stories/<story>/`
+  (`story.json`, `characters.json` y `<lang>/chapters/<NN>.json`). Formato en
+  `docs/arquitectura-remake.md` §2–§3.
+- Los capítulos 1–18 del piloto están archivados en `content/languages/ja/legacy/` y la app ya no los
+  reproduce. El build solo extrae de ellos el inventario de tarjetas que conservan los usuarios.
+- Los IDs de tarjeta llevan prefijo (`ja:w:<slug>`, `ja:g:<slug>`) y no cambian nunca. En los archivos
+  de contenido se escriben los slugs sin prefijo.
 - Las oraciones se guardan tokenizadas (superficie, lectura y `lemmaId` por token), para no
   depender de un tokenizador en tiempo de ejecución.
 - `tools/content/` compila el contenido a JSON estático para la app y **valida**:
   - el esquema (Zod);
-  - **i+1**: cada token de una oración ya fue introducido en una lección anterior o en la actual,
-    y lo mismo con cada punto gramatical;
+  - **i+1** por historia × idioma: cada token de una oración ya fue introducido en una lección
+    anterior de la historia, en la preparación actual o en una unidad del temario anterior al tramo
+    de la historia, y lo mismo con cada punto gramatical;
   - que cada palabra de vocabulario tenga 1–2 ejemplos que cumplan i+1;
   - que estén todas las traducciones de los idiomas de interfaz habilitados;
   - que exista el audio de cada línea que lo requiere.
@@ -259,7 +267,7 @@ pagos ni planes en el MVP.
 - Los audios se **pregeneran** en un pipeline (`tools/tts/`), no en tiempo de ejecución.
 - Cada archivo se nombra con un **hash de (texto + voz + parámetros)**, así que solo se regenera
   lo que cambió.
-- Cada personaje tiene una voz fija por idioma (mapeo en `content/<lang>/characters/`).
+- Cada personaje tiene una voz fija por idioma (mapeo en `content/stories/<story>/characters.json`).
 - El TTS va detrás de un **adaptador por idioma**, nunca amarrado a un modelo concreto.
 - **Ojo con Piper y japonés:** el Piper original (rhasspy/piper, ya archivado) no trae voces en
   japonés. Opciones dentro de la familia Piper:
@@ -287,9 +295,10 @@ pagos ni planes en el MVP.
 │   ├── engine/           # motor agnóstico de idioma (SRS, lecciones, sync, ayudas de lectura)
 │   ├── shared/           # esquemas Zod y tipos compartidos web/api
 │   ├── i18n/             # mensajes de interfaz (es como fuente de verdad)
-│   └── lang-ja/          # módulo específico de japonés (furigana, mini-ficha de kanji, kana input)
+│   └── lang-ja/          # LanguagePack de japonés (furigana, mini-ficha de kanji, puntuación)
 ├── content/
-│   └── ja/               # lecciones, vocab, kanji, gramática, personajes (fuente)
+│   ├── languages/ja/     # temario, gramática, vocab, kanji y legacy/ (piloto archivado)
+│   └── stories/tokyo/    # story.json, characters.json, ja/chapters/
 ├── tools/
 │   ├── corpus/           # análisis de frecuencia sobre references/
 │   ├── content/          # compilación + validación del contenido
@@ -322,8 +331,7 @@ caches de Python y de build.
 ### Comandos disponibles
 - Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
-- `pnpm dev` inicia la web. `pnpm content` valida y genera la lección. `pnpm check` ejecuta lint, pruebas, typecheck y build.
-- `pnpm content:gen <guion.json> [--out ruta]` expande un guion compacto de sesión al JSON de capítulo (ver `tools/content/README.md`).
+- `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Durante la transición del TTS lleva `--allow-missing-audio`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
 - La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).

@@ -1,11 +1,28 @@
 import { describe, expect, it } from 'vitest'
-import { japaneseReadingAid } from './index'
+import { japanese } from './index'
 
-describe('Japanese reading aid (furigana)', () => {
+const word = (surface: string, id = 'w') => ({ id, surface, reading: surface, meaning: { es: id }, examples: [] })
+
+describe('Japanese language pack', () => {
   it('needs furigana only for tokens written with kanji', () => {
-    expect(japaneseReadingAid.needsAid({ surface: '食べる', reading: 'たべる', lemmaId: 'taberu' })).toBe(true)
-    expect(japaneseReadingAid.needsAid({ surface: 'ね', reading: 'ね', lemmaId: 'ne' })).toBe(false)
-    expect(japaneseReadingAid.needsAid({ surface: 'カフェ', reading: 'かふぇ', lemmaId: 'cafe' })).toBe(false)
-    expect(japaneseReadingAid.needsAid({ surface: '。', reading: '。', lemmaId: 'punct' })).toBe(false)
+    const { needsAid } = japanese.readingAid
+    expect(needsAid({ surface: '食べる', reading: 'たべる', lemmaId: 'taberu' })).toBe(true)
+    expect(needsAid({ surface: 'ね', reading: 'ね', lemmaId: 'ne' })).toBe(false)
+    expect(needsAid({ surface: 'カフェ', reading: 'かふぇ', lemmaId: 'cafe' })).toBe(false)
+    expect(needsAid({ surface: '。', reading: '。', lemmaId: 'punct' })).toBe(false)
+  })
+
+  it('accepts only Japanese punctuation', () => {
+    expect(['、', '。', '！', '？'].every(mark => japanese.punctuation.test(mark))).toBe(true)
+    expect(japanese.punctuation.test('.')).toBe(false)
+  })
+
+  it('enriches a word with one kanji sheet per distinct kanji, at compile time', () => {
+    const sheet = (symbol: string) => ({ symbol, reading: 'x', meaning: { es: symbol }, hint: { es: symbol } })
+    const enrich = japanese.enrichment.createEnricher({ kanji: [sheet('仲'), sheet('間')] })
+    const extra = enrich(word('仲間仲', 'nakama'))
+    expect(japanese.wordExtra.parse(extra)).toEqual({ kanji: [sheet('仲'), sheet('間')] })
+    expect(enrich(word('ね'))).toEqual({ kanji: [] })
+    expect(() => enrich(word('私', 'watashi'))).toThrow('Falta ficha de kanji: 私 (watashi)')
   })
 })

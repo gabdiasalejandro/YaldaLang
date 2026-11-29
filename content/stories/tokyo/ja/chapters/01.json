@@ -1,0 +1,550 @@
+{
+  "id": "tokyo-ja-c01",
+  "title": {
+    "es": "Una persona de más"
+  },
+  "cover": "/arcs/arc-1.webp",
+  "recap": [
+    {
+      "id": "c01-recap",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Tokio tiene criaturas que nadie ve. Esta noche, dos aprendices hacen su primera guardia en la estación."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c01-l1",
+      "unit": "n5-01",
+      "title": {
+        "es": "El último andén"
+      },
+      "prep": {
+        "grammar": [
+          "identity"
+        ],
+        "vocab": [
+          "watashi",
+          "wa",
+          "da",
+          "desu",
+          "ren",
+          "sui",
+          "nakama",
+          "teki"
+        ],
+        "cards": [
+          "watashi",
+          "nakama",
+          "teki"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc1-empty-platform.webp",
+        "background": "/scenes/platform.webp",
+        "lines": [
+          {
+            "id": "c01-l1-arrive",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Medianoche en el andén vacío. Ren y Sui se presentan antes de empezar la guardia."
+            }
+          },
+          {
+            "id": "c01-l1-ren",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Ren."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-sui",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Sui."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-team",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui es del equipo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-enemy",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "expression": "shaken",
+            "tokens": [
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Es un enemigo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-mentor",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Al fondo del andén, una figura los mira sin parpadear."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l1-q-enemy",
+          "kind": "choice",
+          "lineId": "c01-l1-enemy",
+          "prompt": {
+            "es": "¿Qué grita Sui?"
+          },
+          "options": [
+            {
+              "es": "¡Es un enemigo!"
+            },
+            {
+              "es": "Es del equipo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "敵 significa «enemigo»."
+          }
+        },
+        {
+          "id": "c01-l1-q-topic",
+          "kind": "cloze",
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui es del equipo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          "blank": 1,
+          "prompt": {
+            "es": "Completa la frase de Ren."
+          },
+          "options": [
+            "は",
+            "だ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "は señala de quién se habla."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Ren."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui es del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un enemigo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c01-eval-meaning",
+        "kind": "choice",
+        "grammarIds": [
+          "identity"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren es del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Ren es del equipo."
+          },
+          {
+            "es": "Ren es un enemigo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "仲間 es «compañero de equipo»."
+        }
+      },
+      {
+        "id": "c01-eval-formal",
+        "kind": "cloze",
+        "grammarIds": [
+          "identity"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Sui."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 3,
+        "prompt": {
+          "es": "Completa con la forma formal."
+        },
+        "options": [
+          "です",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "です es la forma formal de だ."
+        }
+      },
+      {
+        "id": "c01-eval-build",
+        "kind": "build",
+        "grammarIds": [
+          "identity"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren es del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "distractors": [
+          "teki"
+        ],
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "feedback": {
+          "es": "A は B です."
+        }
+      }
+    ]
+  }
+}

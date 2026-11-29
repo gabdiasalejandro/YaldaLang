@@ -1,0 +1,5129 @@
+[
+  {
+    "id": "identity",
+    "level": "N5",
+    "title": {
+      "es": "Decir quién es alguien"
+    },
+    "pattern": "A は B だ ／ A は B です",
+    "explanation": {
+      "es": "Usa は para decir de quién hablas y だ para identificarlo."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "は señala de quién se habla y se pronuncia わ. Con だ, レンは仲間だ identifica a Ren como compañero de equipo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Cambia だ por です para decir lo mismo con cortesía. Si ya está claro de quién hablas, puedes omitir A は."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "identity"
+        ],
+        "translation": {
+          "es": "Ren es del equipo."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "identity"
+        ],
+        "translation": {
+          "es": "Ren es del equipo."
+        }
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "identity-why-wa",
+        "kind": "choice",
+        "prompt": {
+          "es": "En «私 は 仲間 だ», ¿qué hace は?"
+        },
+        "options": [
+          {
+            "es": "Señala de quién se habla."
+          },
+          {
+            "es": "Cierra la frase con cortesía."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "は marca el tema: de quién se habla. Se pronuncia わ."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "identity-drill-wa",
+        "kind": "cloze",
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 1,
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "options": [
+          "は",
+          "だ"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "A は B だ."
+        }
+      },
+      {
+        "id": "identity-drill-meaning",
+        "kind": "choice",
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy un enemigo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Soy un enemigo."
+          },
+          {
+            "es": "Soy del equipo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "敵 es «enemigo»."
+        }
+      },
+      {
+        "id": "identity-drill-build",
+        "kind": "build",
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "distractors": [
+          "teki"
+        ],
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "feedback": {
+          "es": "A は B です."
+        }
+      }
+    ]
+  },
+  {
+    "id": "negation",
+    "level": "N5",
+    "title": {
+      "es": "Negar una identidad"
+    },
+    "pattern": "B じゃない ／ B じゃありません",
+    "explanation": {
+      "es": "Cambia だ por じゃない para decir que alguien o algo no es lo que parece."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Cambia だ por じゃない para decir que alguien no es lo que parece. Si ya se sabe de quién hablas, basta con 学生じゃない."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Ante alguien a quien tratas con cortesía, cambia じゃない por じゃありません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "negation"
+        ],
+        "translation": {
+          "es": "No es estudiante."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
+          },
+          {
+            "surface": "じゃありません",
+            "reading": "じゃありません",
+            "lemmaId": "jaarimasen"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "negation"
+        ],
+        "translation": {
+          "es": "No es estudiante."
+        }
+      }
+    ]
+  },
+  {
+    "id": "question",
+    "level": "N5",
+    "title": {
+      "es": "Preguntar quién o qué"
+    },
+    "pattern": "誰？ ／ 何？ ／ B ですか",
+    "explanation": {
+      "es": "誰 pregunta por una persona y 何 por una cosa."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En conversación casual basta con subir la voz al final. 誰 pregunta por alguien y 何 por algo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Añade ですか. 誰ですか es «¿quién es?», y 何ですか se pronuncia なんですか."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "translation": {
+          "es": "¿Quién es?"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "question"
+        ],
+        "translation": {
+          "es": "¿Quién es?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "possession",
+    "level": "N5",
+    "title": {
+      "es": "Decir de quién es algo"
+    },
+    "pattern": "A の B ／ A の",
+    "explanation": {
+      "es": "Pon の después del dueño. レンの写真 es «la foto de Ren»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "A の B dice que B es de A. Si ya se sabe de qué objeto se habla, puedes dejar solo A の. ¿De quién? se dice 誰の？."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En una afirmación cortés, だ cambia a です. の conserva su posición."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "possession",
+          "identity"
+        ],
+        "translation": {
+          "es": "Esto es de Ren."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "possession",
+          "identity"
+        ],
+        "translation": {
+          "es": "Esto es de Ren."
+        }
+      }
+    ]
+  },
+  {
+    "id": "demonstratives",
+    "level": "N5",
+    "title": {
+      "es": "Señalar algo o a alguien"
+    },
+    "pattern": "これ／それ／あれ ・ この／その／あの + B",
+    "explanation": {
+      "es": "これ, それ y あれ señalan objetos según la distancia."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "これ apunta a algo cerca de quien habla, それ a algo cerca de quien escucha y あれ a algo lejos de ambos. Delante de un sustantivo se usa この, その o あの."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Los demostrativos conservan su forma. Para afirmar con cortesía, termina con です."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ],
+        "translation": {
+          "es": "Esto es una foto."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ],
+        "translation": {
+          "es": "Aquello es una foto."
+        }
+      }
+    ]
+  },
+  {
+    "id": "location",
+    "level": "N5",
+    "title": {
+      "es": "Ubicar algo o preguntar dónde está"
+    },
+    "pattern": "ここ／そこ／あそこ ・ どこ？",
+    "explanation": {
+      "es": "ここ es «aquí», そこ es «ahí» y あそこ es «allí». Pregunta con どこ."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "ここ es «aquí», そこ es «ahí» y あそこ es «allí». Con どこ preguntas en qué lugar está algo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Para preguntar con cortesía, usa どこですか. Para indicar el lugar, cambia だ por です."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "location",
+          "question"
+        ],
+        "translation": {
+          "es": "¿Dónde está el monstruo?"
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どこ",
+            "reading": "どこ",
+            "lemmaId": "doko"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "location",
+          "question"
+        ],
+        "translation": {
+          "es": "¿Dónde está el monstruo?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "verb-dictionary",
+    "level": "N5",
+    "title": {
+      "es": "Decir lo que haces"
+    },
+    "pattern": "A は Verbo ／ Verbo-ます",
+    "explanation": {
+      "es": "La forma de diccionario sirve para acciones habituales o futuras en conversación."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En casual se usa la forma de diccionario al hablar de algo que haces o harás. 帰る expresa volver a casa. 行く indica ir a otro lugar."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Al hablar con cortesía, 帰る pasa a 帰ります y 行く a 行きます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰る",
+            "reading": "かえる",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me voy a casa."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo voy."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verb-negative",
+    "level": "N5",
+    "title": {
+      "es": "Negar una acción con ない"
+    },
+    "pattern": "Verbo-ない ／ Verbo-ません",
+    "explanation": {
+      "es": "行く es «voy». 行かない es «no voy»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "行く pasa a 行かない, «no voy». 帰る pasa a 帰らない, «no vuelvo a casa»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Con cortesía se cambia ます por ません. 行きます pasa a 行きません y 帰ります a 帰りません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "行かない",
+            "reading": "いかない",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo no voy."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰りません",
+            "reading": "かえりません",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No me voy a casa."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object-wo",
+    "level": "N5",
+    "title": {
+      "es": "Indicar a quién o qué afecta una acción"
+    },
+    "pattern": "B を Verbo",
+    "explanation": {
+      "es": "Pon を después de la cosa o persona que recibe la acción."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "を se pronuncia お y va después de lo que recibe la acción. En 灯を持つ la acción recae en el farol."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "La partícula se conserva al hablar con cortesía. 灯を持つ pasa a 灯を持ちます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持つ",
+            "reading": "もつ",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Llevaré el farol."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持ちます",
+            "reading": "もちます",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Llevaré el farol."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "destination-ni",
+    "level": "N5",
+    "title": {
+      "es": "Decir adónde vas con に y へ"
+    },
+    "pattern": "Destino に／へ 行く",
+    "explanation": {
+      "es": "Pon に o へ después del lugar al que vas."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Con 行く, tanto に como へ pueden marcar el destino. へ se pronuncia え cuando funciona como partícula."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "El destino conserva su partícula con la forma cortés 行きます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "へ",
+            "reading": "え",
+            "lemmaId": "he"
+          },
+          {
+            "surface": "行きます",
+            "reading": "いきます",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Voy a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "place-de",
+    "level": "N5",
+    "title": {
+      "es": "Decir dónde y con qué actúas"
+    },
+    "pattern": "Lugar／medio で Verbo",
+    "explanation": {
+      "es": "Pon で después del lugar donde actúas o del objeto que usas."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "で tras un lugar indica dónde ocurre la acción. Tras una cosa indica con qué se hace, como 灯で si se usa el farol."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En la forma cortés, で se queda donde estaba. ここで食べる pasa a ここで食べます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べる",
+            "reading": "たべる",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Comemos aquí."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "守ります",
+            "reading": "まもります",
+            "lemmaId": "mamoru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Protegeré a Sui con el farol."
+        },
+        "grammarIds": [
+          "place-de",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "time-ni",
+    "level": "N5",
+    "title": {
+      "es": "Marcar cuándo con に"
+    },
+    "pattern": "Hora に Verbo ／ いつ Verbo？",
+    "explanation": {
+      "es": "Pon に después de la hora a la que ocurre una acción."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Pon に después de una hora concreta. Para preguntar cuándo, usa いつ sin に."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "La hora conserva に con la forma cortés. En una pregunta, いつ来る？ pasa a いつ来ますか？."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "来る",
+            "reading": "くる",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Vengo a las doce."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いつ",
+            "reading": "いつ",
+            "lemmaId": "itsu"
+          },
+          {
+            "surface": "来ます",
+            "reading": "きます",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuándo viene?"
+        },
+        "grammarIds": [
+          "time-ni",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "additive-mo",
+    "level": "N5",
+    "title": {
+      "es": "Añadir otra persona u objeto con も"
+    },
+    "pattern": "A も B だ ／ A も B です",
+    "explanation": {
+      "es": "Usa も para añadir a alguien o algo. Significa «también»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "も ocupa el lugar de は cuando añades otro caso. Si Mika sale en una foto y señalas otra con la misma chica, も equivale a «también»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "も conserva su posición. En habla cortés, だ pasa a です."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "その",
+            "reading": "その",
+            "lemmaId": "sono"
+          },
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "ミカ",
+            "reading": "ミカ",
+            "lemmaId": "mika"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "additive-mo",
+          "identity"
+        ],
+        "translation": {
+          "es": "Mika también aparece en esa foto."
+        }
+      },
+      {
+        "tokens": [
+          {
+            "surface": "その",
+            "reading": "その",
+            "lemmaId": "sono"
+          },
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "ミカ",
+            "reading": "ミカ",
+            "lemmaId": "mika"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "grammarIds": [
+          "demonstratives",
+          "additive-mo",
+          "identity"
+        ],
+        "translation": {
+          "es": "Mika también aparece en esa foto."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hours-range",
+    "level": "N5",
+    "title": {
+      "es": "Dar el horario con から y まで"
+    },
+    "pattern": "Inicio から Límite まで",
+    "explanation": {
+      "es": "から marca el inicio. まで marca el final."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "から va después de la hora de inicio. まで va después de la última hora del turno."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Al decir solo el horario puedes cerrar con だ en casual y です al hablar con cortesía."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "まで",
+            "reading": "まで",
+            "lemmaId": "made"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es de las ocho a las doce."
+        },
+        "grammarIds": [
+          "hours-range",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "八時",
+            "reading": "はちじ",
+            "lemmaId": "hachiji"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "まで",
+            "reading": "まで",
+            "lemmaId": "made"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es de las ocho a las doce."
+        },
+        "grammarIds": [
+          "hours-range",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subject-ga",
+    "level": "N5",
+    "title": {
+      "es": "Indicar qué cambia con が"
+    },
+    "pattern": "Sujeto が Verbo",
+    "explanation": {
+      "es": "Pon が después de lo que realiza la acción. 灯がつく indica que se enciende el farol."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En 灯がつく, が señala qué se enciende. Ren usa は cuando ya está hablando del mismo farol."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "が no cambia con la forma cortés. 灯がつく pasa a 灯がつきます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つく",
+            "reading": "つく",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol se enciende."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つきます",
+            "reading": "つきます",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El farol se enciende."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invitation",
+    "level": "N5",
+    "title": {
+      "es": "Invitar a hacer algo juntos"
+    },
+    "pattern": "Verbo-ない？ ／ Verbo-ませんか ／ Verbo-ましょう",
+    "explanation": {
+      "es": "食べない？ puede ser una invitación a comer."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En casual se puede invitar con una pregunta en negativo. 食べない？, dicho mientras ofreces comida, significa «¿comemos?»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "食べませんか pregunta con cortesía si les apetece comer. 食べましょう propone empezar juntos."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べない",
+            "reading": "たべない",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Comemos aquí?"
+        },
+        "grammarIds": [
+          "invitation",
+          "place-de",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "食べましょう",
+            "reading": "たべましょう",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Comamos aquí."
+        },
+        "grammarIds": [
+          "invitation",
+          "place-de"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "existence",
+    "level": "N5",
+    "title": {
+      "es": "Decir que hay algo o alguien: いる／ある"
+    },
+    "pattern": "Lugar に N が いる ／ ある",
+    "explanation": {
+      "es": "いる se usa con personas y seres; ある, con cosas. に marca el lugar."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "ここに人がいる significa «aquí hay alguien». La negación es いない para seres y ない para cosas: 何もない, «no hay nada»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "La forma formal es います／あります, y la negación, いません／ありません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquí hay alguien."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あそこ",
+            "reading": "あそこ",
+            "lemmaId": "asoko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Allí hay un farol."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "いません",
+            "reading": "いません",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquí no hay nadie."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adjectives",
+    "level": "N5",
+    "title": {
+      "es": "Describir con adjetivos y negarlos"
+    },
+    "pattern": "いい ／ よくない · 大丈夫だ ／ 大丈夫じゃない",
+    "explanation": {
+      "es": "Los adjetivos en い se niegan con 〜くない; los adjetivos en な, con じゃない."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "いい es irregular y su negación es よくない. 大丈夫 funciona como 学生: 大丈夫だ, 大丈夫じゃない."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se añade です: いいです, 大丈夫です. La negación de 大丈夫 es 大丈夫じゃありません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una buena foto."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "よくない",
+            "reading": "よくない",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este lugar no es bueno."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui no está bien."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "like-dislike",
+    "level": "N5",
+    "title": {
+      "es": "Lo que gusta, lo que disgusta y lo que se entiende"
+    },
+    "pattern": "(私は) N が 好き／嫌い だ · N が 分かる",
+    "explanation": {
+      "es": "El objeto de 好き, 嫌い y 分かる va con が, no con を."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "私は灯が好きだ significa «me gustan los faroles». 名前が分からない significa «no sé el nombre»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal: 好きです, 嫌いです, 分かります. La negación es 好きじゃありません y 分かりません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "好き",
+            "reading": "すき",
+            "lemmaId": "suki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me gustan los faroles."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "電気",
+            "reading": "でんき",
+            "lemmaId": "denki"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "嫌い",
+            "reading": "きらい",
+            "lemmaId": "kirai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No me gusta la luz eléctrica."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "分からない",
+            "reading": "わからない",
+            "lemmaId": "wakaru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No sé el nombre."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dou-question",
+    "level": "N5",
+    "title": {
+      "es": "Preguntar qué tal con どう"
+    },
+    "pattern": "N は どう？ ／ N は どうですか",
+    "explanation": {
+      "es": "どう pregunta cómo es algo o qué te parece."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "灯はどう？ pregunta qué tal está el farol. La respuesta suele ser un adjetivo: いい, よくない."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se dice どうですか."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どう",
+            "reading": "どう",
+            "lemmaId": "dou"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tal el farol?"
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どう",
+            "reading": "どう",
+            "lemmaId": "dou"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tal este lugar?"
+        },
+        "grammarIds": [
+          "dou-question",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reason-kara",
+    "level": "N5",
+    "title": {
+      "es": "Dar el motivo con から"
+    },
+    "pattern": "Motivo から、resultado",
+    "explanation": {
+      "es": "から detrás de una oración da el motivo de la siguiente."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "電気がつかないから、灯を持つ significa «como no hay luz, llevo el farol». Ya conoces から con horas; detrás de un verbo o de un adjetivo indica la causa."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal, el verbo de delante puede ir en 〜ます: 化け物がいますから、行きません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "電気",
+            "reading": "でんき",
+            "lemmaId": "denki"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つかない",
+            "reading": "つかない",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持つ",
+            "reading": "もつ",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Como la luz no se enciende, llevo el farol."
+        },
+        "grammarIds": [
+          "reason-kara",
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行かない",
+            "reading": "いかない",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Como hay un monstruo, no voy."
+        },
+        "grammarIds": [
+          "reason-kara",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "counters",
+    "level": "N5",
+    "title": {
+      "es": "Contar cosas con 〜つ"
+    },
+    "pattern": "N が 一つ／二つ ある",
+    "explanation": {
+      "es": "〜つ cuenta cosas: 一つ es «uno» y 二つ, «dos»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "El número va detrás de lo que cuentas y su partícula: 灯が二つある, «hay dos faroles»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal solo cambia el verbo: 灯が一つあります."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "一つ",
+            "reading": "ひとつ",
+            "lemmaId": "hitotsu"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay un farol."
+        },
+        "grammarIds": [
+          "counters",
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "二つ",
+            "reading": "ふたつ",
+            "lemmaId": "futatsu"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay dos fotos."
+        },
+        "grammarIds": [
+          "counters",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "donna",
+    "level": "N5",
+    "title": {
+      "es": "Preguntar cómo es alguien con どんな"
+    },
+    "pattern": "どんな + N？ → Adjetivo + N",
+    "explanation": {
+      "es": "どんな va delante de un nombre y pregunta de qué tipo es; se responde con un adjetivo delante del nombre."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "どんな人？ significa «¿qué tipo de persona?». La respuesta pone el adjetivo delante: いい人だ, «es buena persona». どう pregunta por algo que ya está delante; どんな pide una descripción."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal: どんな人ですか. La respuesta es いい人です."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "どんな",
+            "reading": "どんな",
+            "lemmaId": "donna"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tipo de persona?"
+        },
+        "grammarIds": [
+          "donna",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es buena persona."
+        },
+        "grammarIds": [
+          "donna",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "どんな",
+            "reading": "どんな",
+            "lemmaId": "donna"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "好き",
+            "reading": "すき",
+            "lemmaId": "suki"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tipo de persona te gusta?"
+        },
+        "grammarIds": [
+          "donna",
+          "like-dislike",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "position",
+    "level": "N5",
+    "title": {
+      "es": "Situar algo delante o dentro de otra cosa"
+    },
+    "pattern": "N の 前／中 に いる・ある",
+    "explanation": {
+      "es": "N の前 es «delante de N» y N の中, «dentro de N»; に marca dónde está."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "駅の前に人がいる significa «hay alguien delante de la estación». El punto de referencia va primero, unido con の."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Solo cambia el verbo: 駅の前に人がいます, 家の中に灯があります."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay alguien delante de la estación."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Dentro de la casa hay un farol."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rough-speech",
+    "level": "N5",
+    "title": {
+      "es": "Reconocer el habla brusca: 奴, おい y そんな"
+    },
+    "pattern": "おい、N！ · そんな N · 悪い奴",
+    "explanation": {
+      "es": "おい llama con brusquedad, 奴 dice «tipo» en lugar de 人 y そんな señala algo «así»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "そんな va delante de un nombre como この o その: そんな奴, «un tipo así». Sola, そんな！ expresa incredulidad: «¡no puede ser!»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se evitan おい y 奴: se usa el nombre de la persona y あの人. そんな sí aparece en formal: そんな人じゃありません."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "En el anime oirás おい para llamar a un compañero y 奴 para hablar de un rival (いい奴, «buen tipo»; 悪い奴, «mal tipo»). Reconócelos, pero no los uses con desconocidos."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "おい",
+            "reading": "おい",
+            "lemmaId": "oi"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Eh, Ren! ¡Ahora!"
+        },
+        "grammarIds": [
+          "rough-speech",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "そんな",
+            "reading": "そんな",
+            "lemmaId": "sonna"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "嫌い",
+            "reading": "きらい",
+            "lemmaId": "kirai"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No me gustan los tipos así."
+        },
+        "grammarIds": [
+          "rough-speech",
+          "like-dislike"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "悪い",
+            "reading": "わるい",
+            "lemmaId": "warui"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un mal tipo."
+        },
+        "grammarIds": [
+          "rough-speech",
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "past-verb",
+    "level": "N5",
+    "title": {
+      "es": "Contar lo que pasó: 〜た／〜なかった"
+    },
+    "pattern": "V-た／V-なかった · V-ました／V-ませんでした",
+    "explanation": {
+      "es": "El pasado cambia el final del verbo: 行く → 行った, 行かない → 行かなかった."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Los verbos que acaban en える／いる como 見る cambian る por た: 見た. する da した y 来る da 来た. Los demás cambian la última sílaba: 行く → 行った, 分かる → 分かった, 帰る → 帰った. En negativo, ない pasa a なかった: いない → いなかった."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal, ます pasa a ました y ません a ませんでした: 行きました, いませんでした. Ren lo usa para dar un informe a Hayato."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "した",
+            "reading": "した",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué hiciste ayer?"
+        },
+        "grammarIds": [
+          "past-verb",
+          "object-wo",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "駅",
+            "reading": "えき",
+            "lemmaId": "eki"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "行った",
+            "reading": "いった",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ayer fui a la estación."
+        },
+        "grammarIds": [
+          "past-verb",
+          "destination-ni"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "フミ",
+            "reading": "フミ",
+            "lemmaId": "fumi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "いなかった",
+            "reading": "いなかった",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Fumi no estaba."
+        },
+        "grammarIds": [
+          "past-verb",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "past-adjective",
+    "level": "N5",
+    "title": {
+      "es": "Cómo fue: 〜かった／だった"
+    },
+    "pattern": "Adj-い → 〜かった／〜くなかった · N／Adj-な → 〜だった",
+    "explanation": {
+      "es": "Para decir cómo fue algo, el adjetivo en い cambia い por かった; いい da よかった."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "すごい → すごかった, «fue increíble». En negativo, くない pasa a くなかった: よくない → よくなかった. Con だ, el pasado es だった: どうだった？, «¿qué tal fue?»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se añade です al adjetivo en pasado: すごかったです. だった pasa a でした."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "すごかった",
+            "reading": "すごかった",
+            "lemmaId": "sugoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Fue increíble."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "どう",
+            "reading": "どう",
+            "lemmaId": "dou"
+          },
+          {
+            "surface": "だった",
+            "reading": "だった",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tal fue?"
+        },
+        "grammarIds": [
+          "past-adjective",
+          "dou-question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "よくなかった",
+            "reading": "よくなかった",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No fue bien."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "become",
+    "level": "N5",
+    "title": {
+      "es": "Cambiar con なる: 〜くなる／〜になる"
+    },
+    "pattern": "Adj-い → 〜くなる · N／Adj-な + に + なる",
+    "explanation": {
+      "es": "なる indica un cambio: 強い → 強くなる, «hacerse fuerte»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "El adjetivo en い cambia い por く delante de なる: 強くなる. Un nombre o un adjetivo en な lleva に: 大丈夫になる, «ponerse bien». En pasado, なった: 強くなった."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal: 強くなります, 強くなりました."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "強く",
+            "reading": "つよく",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "なる",
+            "reading": "なる",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me haré fuerte."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "なる",
+            "reading": "なる",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Se pondrá bien."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "強く",
+            "reading": "つよく",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "なった",
+            "reading": "なった",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos se hicieron más fuertes."
+        },
+        "grammarIds": [
+          "become",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comparison",
+    "level": "N5",
+    "title": {
+      "es": "Comparar: より／の方が"
+    },
+    "pattern": "A は B より Adj · A の方が Adj",
+    "explanation": {
+      "es": "より marca con qué se compara y の方が, el lado que gana: 今の方が強い."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "B より強い: «más fuerte que B». A の方が強い: «A es más fuerte». Se pueden juntar: 灯の方が、呪術より強い."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se añade です al adjetivo: 今の方が強いです."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "より",
+            "reading": "より",
+            "lemmaId": "yori"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es más fuerte que el bicho de ayer."
+        },
+        "grammarIds": [
+          "comparison",
+          "possession"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "今",
+            "reading": "いま",
+            "lemmaId": "ima"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "方",
+            "reading": "ほう",
+            "lemmaId": "hou"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ahora es más fuerte."
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superlative",
+    "level": "N5",
+    "title": {
+      "es": "El que más: 一番"
+    },
+    "pattern": "(N の中で) X が 一番 Adj",
+    "explanation": {
+      "es": "一番 delante de un adjetivo es «el más»: 一番強い."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "一番 va justo delante del adjetivo: 一番悪い, «el peor». の中で dice entre qué se elige: 化け物の中で、あれが一番強い."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal: 一番強いです."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "一番",
+            "reading": "いちばん",
+            "lemmaId": "ichiban"
+          },
+          {
+            "surface": "すごい",
+            "reading": "すごい",
+            "lemmaId": "sugoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui es la más increíble."
+        },
+        "grammarIds": [
+          "superlative",
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "一番",
+            "reading": "いちばん",
+            "lemmaId": "ichiban"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "De todos los nanashi, ese es el más fuerte."
+        },
+        "grammarIds": [
+          "superlative",
+          "demonstratives",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "want-hoshii",
+    "level": "N5",
+    "title": {
+      "es": "Querer algo: ほしい"
+    },
+    "pattern": "N が ほしい",
+    "explanation": {
+      "es": "ほしい es querer tener algo: 灯がほしい, «quiero un farol»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Lo que se quiere va con が: 名前がほしい. ほしい se comporta como un adjetivo en い. Para preguntar a alguien de confianza basta la entonación: ほしい？"
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se añade です: ほしいです. Para preguntar, ほしいですか."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ほしい",
+            "reading": "ほしい",
+            "lemmaId": "hoshii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero un farol."
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ほしい",
+            "reading": "ほしい",
+            "lemmaId": "hoshii"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quiere un nombre?"
+        },
+        "grammarIds": [
+          "want-hoshii",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "want-tai",
+    "level": "N5",
+    "title": {
+      "es": "Querer hacer: 〜たい"
+    },
+    "pattern": "V(ます) → V-たい",
+    "explanation": {
+      "es": "Para decir lo que quieres hacer, cambia ます por たい: 使います → 使いたい."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Se quita ます y se añade たい: 行きます → 行きたい, 守ります → 守りたい. El resultado funciona como un adjetivo en い."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se añade です: 使いたいです. Para preguntar, 行きたいですか."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "使いたい",
+            "reading": "つかいたい",
+            "lemmaId": "tsukau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero usar el farol."
+        },
+        "grammarIds": [
+          "want-tai",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "守りたい",
+            "reading": "まもりたい",
+            "lemmaId": "mamoru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero proteger el nombre de todos."
+        },
+        "grammarIds": [
+          "want-tai",
+          "possession",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "te-request",
+    "level": "N5",
+    "title": {
+      "es": "Pedir algo con 〜て／〜てください"
+    },
+    "pattern": "V て · V て ください",
+    "explanation": {
+      "es": "La forma en て sola pide algo con confianza; con ください, con cortesía: 待って／待ってください."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Entre amigos basta la forma en て: 待って, «espera»; 見て, «mira»; 使って, «usa». Se forma desde el verbo: 待つ → 待って, 見る → 見て, 使う → 使って, する → して."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Con desconocidos o mayores se añade ください: ここで待ってください, «esperen aquí, por favor»."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Espera!"
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esperen aquí, por favor."
+        },
+        "grammarIds": [
+          "te-request",
+          "place-de"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "te-iru",
+    "level": "N5",
+    "title": {
+      "es": "Lo que está pasando: 〜ている"
+    },
+    "pattern": "V て いる · V て いた",
+    "explanation": {
+      "es": "〜ている dice lo que está pasando ahora: 見ている, «está mirando». En pasado, 〜ていた."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Se une いる a la forma en て: 見て + いる = 見ている, «está mirando». 待っていた: «estaba esperando». En la conversación, い se suele perder: 見てる."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal, いる pasa a います: 見ています, 待っていました."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "En el anime oirás casi siempre la forma corta: 見てる, 待ってる, 何してる？ Es la misma 〜ている sin la い."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "見ている",
+            "reading": "みている",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El nanashi nos está mirando."
+        },
+        "grammarIds": [
+          "te-iru",
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "皆",
+            "reading": "みんな",
+            "lemmaId": "mina"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "待っている",
+            "reading": "まっている",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos están esperando."
+        },
+        "grammarIds": [
+          "te-iru",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kureru-request",
+    "level": "N5",
+    "title": {
+      "es": "Pedir un favor con 〜てくれ"
+    },
+    "pattern": "V て くれ · V て くれた",
+    "explanation": {
+      "es": "〜てくれ pide un favor con confianza; 〜てくれた cuenta que alguien hizo algo por ti o por los tuyos."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "スイ、助けてくれ: «Sui, ayúdame (o ayúdalo)». レンが助けてくれた: «Ren me ayudó». La ayuda llega a quien habla o a su grupo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Con desconocidos se usa 〜てください: 助けてください. En formal, 〜てくれた pasa a 〜てくれました."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "助けてくれ！ y 待ってくれ！ son gritos típicos del anime entre compañeros. Reconócelos; con desconocidos, mejor 〜てください."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ユウ",
+            "reading": "ユウ",
+            "lemmaId": "yuu"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "助けて",
+            "reading": "たすけて",
+            "lemmaId": "tasukeru"
+          },
+          {
+            "surface": "くれ",
+            "reading": "くれ",
+            "lemmaId": "kureru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Sui, ayuda a Yū!"
+        },
+        "grammarIds": [
+          "kureru-request",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "助けて",
+            "reading": "たすけて",
+            "lemmaId": "tasukeru"
+          },
+          {
+            "surface": "くれた",
+            "reading": "くれた",
+            "lemmaId": "kureru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren me ayudó."
+        },
+        "grammarIds": [
+          "kureru-request",
+          "past-verb",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "permission",
+    "level": "N5",
+    "title": {
+      "es": "Dar y pedir permiso con 〜てもいい"
+    },
+    "pattern": "V て も いい · V て も いい です か",
+    "explanation": {
+      "es": "Forma en て + もいい da permiso; con ですか lo pide con cortesía: 入ってもいい／入ってもいいですか."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Entre amigos: 入ってもいい？, «¿puedo entrar?». Para contestar que sí: いいよ o 入ってもいい."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Con desconocidos: 入ってもいいですか, «¿se puede entrar?». La respuesta es はい、入ってもいいです."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "入って",
+            "reading": "はいって",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Puedo entrar?"
+        },
+        "grammarIds": [
+          "permission",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "はい",
+            "reading": "はい",
+            "lemmaId": "hai"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "出て",
+            "reading": "でて",
+            "lemmaId": "deru"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, pueden salir."
+        },
+        "grammarIds": [
+          "permission"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prohibition",
+    "level": "N5",
+    "title": {
+      "es": "Prohibir con 〜ちゃだめ／〜てはだめ"
+    },
+    "pattern": "V ちゃ だめ · V て は だめ です",
+    "explanation": {
+      "es": "Forma en て + はだめ prohíbe algo; en casual, 〜て は se contrae en 〜ちゃ: つけちゃだめ."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Entre amigos, la forma en て + は se contrae: つけては → つけちゃ, 入っては → 入っちゃ. 灯をつけちゃだめ: «no enciendas el farol»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "En formal se dice entera, con です: つけてはだめです. Muy formal y en carteles: つけてはいけません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つけちゃ",
+            "reading": "つけちゃ",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No enciendas el farol."
+        },
+        "grammarIds": [
+          "prohibition",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "入って",
+            "reading": "はいって",
+            "lemmaId": "hairu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No se puede entrar."
+        },
+        "grammarIds": [
+          "prohibition",
+          "destination-ni"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naide",
+    "level": "N5",
+    "title": {
+      "es": "Pedir que no hagan algo con 〜ないで"
+    },
+    "pattern": "V-ない で · V-ない で ください",
+    "explanation": {
+      "es": "La forma en ない + で pide que alguien no haga algo: 殺さないで, «no lo mates»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Entre amigos basta 〜ないで: 死なないで, «no te mueras»; 行かないで, «no te vayas»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Con cortesía se añade ください: 殺さないでください, «no lo mate, por favor»."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "殺さないで",
+            "reading": "ころさないで",
+            "lemmaId": "korosu"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡No lo mates!"
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "死なないで",
+            "reading": "しなないで",
+            "lemmaId": "shinu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sui, no te mueras."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "casual-style",
+    "level": "N5",
+    "title": {
+      "es": "Hablar en forma simple"
+    },
+    "pattern": "V る · V ない · V た · A い · N だ",
+    "explanation": {
+      "es": "Entre amigos, la frase acaba en forma simple: 覚えていない, 大丈夫だ, いい. です y ます quedan para hablar con cortesía."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Es la forma de diccionario y sus variantes: 覚える, 覚えていない, 言った, いい, 物だ. Con la familia, los amigos y el equipo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "La misma frase con です／ます: 覚えていません, 大丈夫です. Hiruko y los desconocidos hablan así."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "体",
+            "reading": "からだ",
+            "lemmaId": "karada"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El cuerpo está bien."
+        },
+        "grammarIds": [
+          "casual-style",
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "覚えていない",
+            "reading": "おぼえていない",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No recuerdo el nombre."
+        },
+        "grammarIds": [
+          "casual-style",
+          "te-iru",
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relative-clause",
+    "level": "N5",
+    "title": {
+      "es": "Describir un nombre con una frase"
+    },
+    "pattern": "[frase en forma simple] + N",
+    "explanation": {
+      "es": "Una frase simple delante de un nombre lo describe: スイが覚えていない物, «la cosa que Sui no recuerda»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "La frase va entera delante, sin です: 名前を覚えている物, «una cosa que recuerda el nombre». Dentro, el sujeto lleva が."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "La frase de delante sigue en forma simple; la cortesía va al final: スイが覚えていない物です."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "覚えていない",
+            "reading": "おぼえていない",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es una cosa que Sui no recuerda."
+        },
+        "grammarIds": [
+          "relative-clause",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "覚えている",
+            "reading": "おぼえている",
+            "lemmaId": "oboeru"
+          },
+          {
+            "surface": "物",
+            "reading": "もの",
+            "lemmaId": "mono"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay una cosa que recuerda el nombre."
+        },
+        "grammarIds": [
+          "relative-clause",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "to-omou",
+    "level": "N5",
+    "title": {
+      "es": "Dar tu opinión con と思う"
+    },
+    "pattern": "[forma simple] と 思う",
+    "explanation": {
+      "es": "Forma simple + と思う da una opinión: フミの声じゃないと思う, «creo que no es la voz de Fumi»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Detrás de un nombre o un adjetivo en な va だ: 本当だと思う. En negativo: 本当じゃないと思う."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "思う pasa a 思います: 化け物の声だと思います."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "本当",
+            "reading": "ほんとう",
+            "lemmaId": "hontou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思う",
+            "reading": "おもう",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Creo que es verdad."
+        },
+        "grammarIds": [
+          "to-omou"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "思います",
+            "reading": "おもいます",
+            "lemmaId": "omou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Creo que es la voz del nanashi."
+        },
+        "grammarIds": [
+          "to-omou",
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quote-tte",
+    "level": "N5",
+    "title": {
+      "es": "Contar lo que alguien dijo: って／と言う"
+    },
+    "pattern": "〜 って 言う · 〜 と 言う",
+    "explanation": {
+      "es": "って (casual) o と (formal) + 言う citan lo que alguien dijo: 待ってくださいって言った."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En la conversación se usa って: だめって言った, «dijo que no». A veces 言う ni aparece: だめだって, «dice que no»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Al escribir o con cortesía se usa と: ごめんと言いました, «dijo que lo sentía»."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "En el anime oirás mucho って sin verbo, para pasar un recado: 待ってって！ («¡que esperes!»)."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ヒルコ",
+            "reading": "ヒルコ",
+            "lemmaId": "hiruko"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "待って",
+            "reading": "まって",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "ください",
+            "reading": "ください",
+            "lemmaId": "kudasai"
+          },
+          {
+            "surface": "って",
+            "reading": "って",
+            "lemmaId": "tte"
+          },
+          {
+            "surface": "言った",
+            "reading": "いった",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hiruko dijo «esperen, por favor»."
+        },
+        "grammarIds": [
+          "quote-tte",
+          "te-request",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ごめん",
+            "reading": "ごめん",
+            "lemmaId": "gomen"
+          },
+          {
+            "surface": "と",
+            "reading": "と",
+            "lemmaId": "to"
+          },
+          {
+            "surface": "言いました",
+            "reading": "いいました",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren dijo que lo sentía."
+        },
+        "grammarIds": [
+          "quote-tte",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toki",
+    "level": "N5",
+    "title": {
+      "es": "Cuando… (とき)"
+    },
+    "pattern": "V る · V ない · V た + とき、…",
+    "explanation": {
+      "es": "とき detrás de una frase simple marca el momento: 電気がつかないとき, «cuando no hay luz»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "La frase va en forma simple delante de とき: 帰るとき, 見たとき, つかないとき."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "とき no cambia; solo el final de la frase pasa a です／ます: 帰るとき、灯を持ちます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "電気",
+            "reading": "でんき",
+            "lemmaId": "denki"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "つかない",
+            "reading": "つかない",
+            "lemmaId": "tsuku"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando no hay luz eléctrica, se enciende el farol."
+        },
+        "grammarIds": [
+          "toki",
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "とき",
+            "reading": "とき",
+            "lemmaId": "toki"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "使う",
+            "reading": "つかう",
+            "lemmaId": "tsukau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Al decir un nombre, se usa la voz."
+        },
+        "grammarIds": [
+          "toki",
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tara",
+    "level": "N5",
+    "title": {
+      "es": "Si… / en cuanto… (〜たら)"
+    },
+    "pattern": "V た + ら、…",
+    "explanation": {
+      "es": "La forma en た + ら pone una condición: 十二時になったら, «cuando sean las doce», «si pasa eso»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Se forma con el pasado simple: 見た → 見たら, 言った → 言ったら, なった → なったら."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "たら no cambia; la cortesía va al final: 十二時になったら、行きます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "十二時",
+            "reading": "じゅうにじ",
+            "lemmaId": "juuniji"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "なったら",
+            "reading": "なったら",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行く",
+            "reading": "いく",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando sean las doce, vamos."
+        },
+        "grammarIds": [
+          "tara",
+          "become"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "見たら",
+            "reading": "みたら",
+            "lemmaId": "miru"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言って",
+            "reading": "いって",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Si ves un nanashi, di su nombre."
+        },
+        "grammarIds": [
+          "tara",
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temo",
+    "level": "N5",
+    "title": {
+      "es": "Aunque… (〜ても)"
+    },
+    "pattern": "V て + も、…",
+    "explanation": {
+      "es": "La forma en て + も dice «aunque»: lo que sigue no cambia. 待っても、来ない, «aunque espere, no viene»."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Se forma con la forma en て: 言って → 言っても, 待って → 待っても."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "ても no cambia; la cortesía va al final: 待っても、来ません."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言っても",
+            "reading": "いっても",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "帰らない",
+            "reading": "かえらない",
+            "lemmaId": "kaeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque digas un nombre, el nanashi no se va."
+        },
+        "grammarIds": [
+          "temo",
+          "verb-negative"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "待っても",
+            "reading": "まっても",
+            "lemmaId": "matsu"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "来ない",
+            "reading": "こない",
+            "lemmaId": "kuru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque espere, no viene."
+        },
+        "grammarIds": [
+          "temo",
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koto-dekiru",
+    "level": "N5",
+    "title": {
+      "es": "Poder hacer algo (〜ことができる)"
+    },
+    "pattern": "V る + ことができる",
+    "explanation": {
+      "es": "V る + ことができる: poder hacer algo. こと convierte la acción en algo que se puede tener."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Con できない se niega: 言うことができない, «no puedo decirlo». Entre amigos también basta con できる solo."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "ことができます／ことができません: 名前を言うことができます."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できる",
+            "reading": "できる",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Puedo encender el farol."
+        },
+        "grammarIds": [
+          "koto-dekiru"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できない",
+            "reading": "できない",
+            "lemmaId": "dekiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No puedo decir el nombre."
+        },
+        "grammarIds": [
+          "koto-dekiru",
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+]

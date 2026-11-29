@@ -2,7 +2,7 @@ export const es = {
   brand: ["Yalda", "Lang"],
   path: "Camino",
   cards: "Flashcards",
-  courseLevel: "Japonés · N5",
+  courseLevel: (language: string, level: string) => language + " · " + level,
   lessonNumber: (n: number) => String(n).padStart(2, "0"),
   arc: (n: number) => "Arco " + String(n).padStart(2, "0"),
   chapter: (n: number) => "Capítulo " + String(n).padStart(2, "0"),
@@ -112,5 +112,6 @@ export const es = {
   reviewed: (n: number) => n + " tarjetas repasadas",
   combo: (n: number) => n + " aciertos seguidos",
   progress: "Progreso del capítulo",
+  chapterPlaceholder: "El nuevo reproductor de capítulos está en construcción. Mientras tanto, repasa tu mazo.",
 };
 export type Messages = typeof es;

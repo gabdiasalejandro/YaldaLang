@@ -559,18 +559,18 @@ progress::-moz-progress-bar {
 .panel p {
   margin: 6px 0;
 }
-.ja-line {
+.studied-line {
   font-size: 1.42rem;
   line-height: 2.1;
   overflow-wrap: anywhere;
 }
-.ja-line button {
+.studied-line button {
   min-height: 44px;
   color: inherit;
   font-weight: 600;
   padding: 0 1px;
 }
-.ja-line button:hover {
+.studied-line button:hover {
   text-decoration: underline;
   text-underline-offset: 0.24em;
 }
@@ -633,7 +633,7 @@ summary {
 .paper h2 {
   font-size: 1.4rem;
 }
-.paper .ja-line {
+.paper .studied-line {
   font-size: 1.15rem;
 }
 .card-word {
@@ -911,8 +911,8 @@ dialog p {
 .guided .coach {
   color: #cbd2df;
 }
-.model-line .ja-line,
-.final-reading .ja-line {
+.model-line .studied-line,
+.final-reading .studied-line {
   font-size: clamp(1.55rem, 4vw, 2rem);
 }
 .model-line p {
@@ -1465,7 +1465,7 @@ dialog p {
 .dialogue .speaker .audio {
   margin-left: auto;
 }
-.comic-bubble .ja-line {
+.comic-bubble .studied-line {
   margin: 6px 0 0;
   font-size: clamp(1.35rem, 4vw, 1.8rem);
 }

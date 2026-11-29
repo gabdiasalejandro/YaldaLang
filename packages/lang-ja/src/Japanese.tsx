@@ -1,9 +1,6 @@
 import type { ReactNode } from "react";
-import type { Word } from "@yalda/shared/content";
-
-type Token = { surface: string; reading: string; lemmaId: string };
-
-const kanji = /\p{Script=Han}/u;
+import type { Token, WordSource } from "@yalda/shared/content";
+import { hasKanji, wordKanji } from "./data";
 
 export function Furigana({
   surface,
@@ -14,7 +11,7 @@ export function Furigana({
   reading: string;
   show?: boolean;
 }) {
-  return show && kanji.test(surface) ? (
+  return show && hasKanji(surface) ? (
     <ruby lang="ja">
       {surface}
       <rt>{reading}</rt>
@@ -25,26 +22,29 @@ export function Furigana({
 }
 
 /**
- * Japanese implementation of the engine's `ReadingAid` contract: the aid is furigana,
+ * Japanese implementation of the `ReadingAid` contract: the aid is furigana,
  * and only tokens written with kanji carry it.
  */
 export const japaneseReadingAid = {
-  needsAid: (token: Token): boolean => kanji.test(token.surface),
+  needsAid: (token: Token): boolean => hasKanji(token.surface),
   render: (token: Token, aidVisible: boolean): ReactNode => (
     <Furigana surface={token.surface} reading={token.reading} show={aidVisible} />
   ),
 };
 
-export function KanjiNotes({ word }: { word: Word }) {
+/** The word's kanji mini-sheets (`word.extra.kanji`). */
+export function KanjiNotes({ word }: { word: Pick<WordSource, "extra"> }) {
+  const kanji = wordKanji(word);
+  if (!kanji.length) return null;
   return (
     <dl className="kanji-notes">
-      {word.kanji.map((kanji) => (
-        <div key={kanji.symbol}>
-          <dt lang="ja">{kanji.symbol}</dt>
+      {kanji.map((entry) => (
+        <div key={entry.symbol}>
+          <dt lang="ja">{entry.symbol}</dt>
           <dd>
-            <strong>{kanji.meaning.es}</strong>
-            <small lang="ja">{kanji.reading}</small>
-            <p>{kanji.hint.es}</p>
+            <strong>{entry.meaning.es}</strong>
+            <small lang="ja">{entry.reading}</small>
+            <p>{entry.hint.es}</p>
           </dd>
         </div>
       ))}

@@ -9,8 +9,9 @@ import {
 } from './index'
 
 const deviceId = '00000000-0000-4000-8000-000000000000'
-const course = [{ id: 'lesson-1', cards: ['taberu'] }]
-const taberu = { surface: '食べる', reading: 'たべる', lemmaId: 'taberu' }
+const course = [{ id: 'lesson-1', cards: ['ja:w:taberu'] }]
+const taberu = { surface: '食べる', reading: 'たべる', lemmaId: 'ja:w:taberu' }
+// v1 reviews stored the bare id; the engine reads it as the namespaced card.
 // Any token whose aid the language pack considers useful.
 const always = () => true
 
@@ -58,11 +59,11 @@ describe('adaptive reading aids', () => {
   })
 
   it('keeps the aid of words that never became cards visible', () => {
-    const name = { surface: '蓮', reading: 'れん', lemmaId: 'ren' }
+    const name = { surface: '蓮', reading: 'れん', lemmaId: 'ja:w:ren' }
     const progress = deriveProgress([...twoEasyReviews, review('ren', 4, new Date(2026, 11, 1, 13))], course, {
       now: new Date(2026, 11, 1, 14),
     })
-    expect(progress.mastered).not.toContain('ren')
+    expect(progress.mastered).not.toContain('ja:w:ren')
     expect(readingAidState(name, { mastered: new Set(progress.mastered), needsAid: always })).toBe('shown')
   })
 

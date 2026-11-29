@@ -1,101 +1,165 @@
 import { z } from 'zod'
 export { PUNCTUATION, isPunctuation } from './tokens'
+export * from './ids'
 
+/**
+ * Generic content contracts (docs/arquitectura-remake.md §3). Nothing here knows a concrete
+ * language: language packs validate `word.extra` and define grammar note kinds and punctuation.
+ * Source files write slugs without prefix; the compiler namespaces every id (§3.1).
+ */
 const text = z.string().trim().min(1)
+const slug = z.string().regex(/^[a-z0-9][a-z0-9-]*$/)
+/** Interface-language text. `es` is the source of truth; other interface languages join here. */
 export const localized = z.object({ es: text })
+export type Localized = z.infer<typeof localized>
+
 export const tokenSchema = z.object({ surface: text, reading: text, lemmaId: text })
 export const sentenceSchema = z.object({
   tokens: z.array(tokenSchema).min(1),
   translation: localized,
-  grammarIds: z.array(text).min(1),
+  grammarIds: z.array(text),
 })
-export const kanjiSchema = z.object({ symbol: text, reading: text, meaning: localized, hint: localized })
-export const wordSource = z.object({
-  id: text, surface: text, reading: text, meaning: localized,
-  forms: z.array(z.object({ surface: text, reading: text })).optional(),
-  examples: z.array(sentenceSchema).min(1).max(2),
-})
-export const wordSchema = wordSource.extend({ kanji: z.array(kanjiSchema), audio: text.optional() })
-export const grammarSchema = z.object({
-  id: text, title: localized, minnaLessons: z.array(z.number().int().min(1).max(50)).min(1),
-  pattern: text, brief: localized.optional(), casual: localized, formal: localized,
-  /** Optional note to recognize rougher anime speech; never required to produce it. */
-  anime: localized.optional(),
-  examples: z.array(sentenceSchema).min(2),
-})
-/** Illustration paths are served from the web app's public folder (see docs/design/assets.md). */
-const image = (folder: 'characters' | 'scenes' | 'panels' | 'monsters' | 'arcs') =>
-  z.string().regex(new RegExp(`^/${folder}/[a-z0-9-]+\\.webp$`))
-/** A speaker's face for one line; `neutral` is the character's own portrait. */
-export const expressions = ['neutral', 'determined', 'shaken', 'smirk', 'angry', 'calm', 'serious'] as const
-export const lineSource = sentenceSchema.extend({
-  id: text, speaker: text, register: z.enum(['casual', 'formal']),
-  expression: z.enum(expressions).optional(),
-  /** Key illustration shown inline at this line, the dramatic peak of a scene. */
-  panel: image('panels').optional(),
-  /** Hidden-creature illustration shown while this line plays. */
-  monster: image('monsters').optional(),
-})
-const portrait = image('characters')
-export const lineSchema = lineSource.extend({ audio: text, portrait })
-export const characterSchema = z.object({ id: text, name: text, voice: text, portrait })
 
-/** Where an exercise appears: right after a word card, after the scene, as grammar practice, or after the reading. */
-const stage = z.union([z.string().regex(/^word:[a-z0-9-]+$/), z.enum(['scene', 'practice', 'reading'])])
-const exerciseBase = { id: text, after: stage, prompt: localized, feedback: localized }
+/** Illustration paths are served from the web app's public folder, e.g. `/scenes/platform.webp`. */
+export const imagePath = z.string().regex(/^\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/)
+
+// ── Language and syllabus (§3.2) ────────────────────────────────────────────────────────────
+export const languageSchema = z.object({ id: slug, name: localized, levels: z.array(text).min(1) })
+export const unitSchema = z.object({
+  id: slug, level: text, title: localized, grammar: z.array(slug), vocab: z.array(slug),
+})
+export const syllabusSchema = z.object({ language: slug, units: z.array(unitSchema).min(1) })
+
+// ── Exercises ───────────────────────────────────────────────────────────────────────────────
+const exerciseBase = {
+  id: text, prompt: localized, feedback: localized,
+  /** Grammar points the exercise checks; required in a chapter evaluation. */
+  grammarIds: z.array(text).optional(),
+}
+/** Pick one option. It may quote a scene line (`lineId`) or carry its own sentence. */
 const choiceSchema = z.object({
-  ...exerciseBase,
-  kind: z.enum(['meaning', 'reading', 'listening', 'cloze', 'comprehension']), wordId: text, lineId: text.optional(),
+  ...exerciseBase, kind: z.literal('choice'),
+  lineId: text.optional(), sentence: sentenceSchema.optional(),
   options: z.array(localized).min(2), answer: z.number().int().nonnegative(),
 })
+/** Fill the token at `blank` choosing among surfaces. */
+const clozeSchema = z.object({
+  ...exerciseBase, kind: z.literal('cloze'), sentence: sentenceSchema,
+  blank: z.number().int().nonnegative(), options: z.array(text).min(2), answer: z.number().int().nonnegative(),
+})
+/** Order the tokens of the sentence; `distractors` are extra word slugs. */
 const buildSchema = z.object({
-  ...exerciseBase,
-  kind: z.literal('build'), lineId: text, distractors: z.array(text).default([]),
+  ...exerciseBase, kind: z.literal('build'), sentence: sentenceSchema, distractors: z.array(text).default([]),
 })
-const exerciseSchema = z.discriminatedUnion('kind', [choiceSchema, buildSchema])
-/**
- * A `lesson` (default) teaches 1–6 cards and one grammar point in a scene of up to 6 lines.
- * An `episode` closes an arc: a 10–15 line listening scene with nothing new. The compiler
- * enforces the per-kind limits.
- */
-const comicBlock = z.discriminatedUnion('kind', [
-  z.object({
-    kind: z.literal('panel'),
-    image: z.union([image('scenes'), image('panels'), image('monsters'), image('characters')]),
-    alt: localized,
-    fit: z.enum(['wide', 'full']).optional(),
-  }),
-  z.object({ kind: z.literal('caption'), text: localized }),
-  z.object({ kind: z.literal('intro'), wordIds: z.array(text), grammarIds: z.array(text) }),
-  z.object({ kind: z.literal('dialogue'), lineIds: z.array(text).min(1) }),
-  z.object({ kind: z.literal('exercise'), exerciseId: text }),
+export const exerciseSchema = z.discriminatedUnion('kind', [choiceSchema, clozeSchema, buildSchema])
+/** A drill always carries a tokenized sentence (§3.3). */
+export const drillSchema = z.discriminatedUnion('kind', [
+  choiceSchema.extend({ sentence: sentenceSchema }), clozeSchema, buildSchema,
 ])
-const comicPage = z.object({ blocks: z.array(comicBlock).min(1) })
-export type ComicBlock = z.infer<typeof comicBlock>
-export type ComicPage = z.infer<typeof comicPage>
+const evaluationSchema = z.discriminatedUnion('kind', [
+  choiceSchema.extend({ grammarIds: z.array(text).min(1) }),
+  clozeSchema.extend({ grammarIds: z.array(text).min(1) }),
+  buildSchema.extend({ grammarIds: z.array(text).min(1) }),
+])
 
-export const lessonKinds = ['lesson', 'episode', 'practice'] as const
-export const lessonSource = z.object({
-  id: text, title: localized, goal: localized, intro: localized,
-  kind: z.enum(lessonKinds).optional(),
-  /** Establishing illustration of the scene. */
-  scene: image('scenes').optional(),
-  pages: z.array(comicPage).min(1).optional(),
-  vocab: z.array(text), cards: z.array(text).max(6), grammar: z.array(text),
-  story: z.array(lineSource).min(1).max(15), exercises: z.array(exerciseSchema).min(1),
-  reading: z.array(sentenceSchema).max(4),
+// ── Grammar (§3.3) and words (§3.4) ─────────────────────────────────────────────────────────
+export const grammarNoteSchema = z.object({ kind: slug, text: localized })
+export const grammarSchema = z.object({
+  id: text, level: text, title: localized, pattern: text,
+  /** The preparation section of the lesson that introduces the point. */
+  explanation: localized,
+  /** Kinds are defined by the language pack (ja: casual, formal, anime). */
+  notes: z.array(grammarNoteSchema).optional(),
+  examples: z.array(sentenceSchema).min(2),
+  /**
+   * Optional at schema level so archived points still parse; the compiler requires them for
+   * every point a story lesson introduces.
+   */
+  conceptChecks: z.array(choiceSchema).min(1).optional(),
+  drills: z.array(drillSchema).min(3).optional(),
 })
-export const lessonSchema = lessonSource.extend({
-  vocab: z.array(wordSchema), grammar: z.array(grammarSchema), story: z.array(lineSchema),
+export const formSchema = z.object({ surface: text, reading: text })
+export const wordSchema = z.object({
+  id: text, surface: text, reading: text, meaning: localized,
+  forms: z.array(formSchema).optional(),
+  examples: z.array(sentenceSchema).min(1).max(2),
+  /** Validated by the language pack (`LanguagePack.wordExtra`). */
+  extra: z.unknown().optional(),
 })
-/** Groups lessons into the arcs of the path, in course order. */
-export const arcSchema = z.object({ id: text, title: localized, cover: image('arcs'), lessons: z.array(text).min(1) })
-export type Arc = z.infer<typeof arcSchema>
-export type Lesson = z.infer<typeof lessonSchema>
-export type Word = z.infer<typeof wordSchema>
+
+// ── Stories (§3.6) ──────────────────────────────────────────────────────────────────────────
+export const storySchema = z.object({
+  id: slug, title: localized,
+  languages: z.record(slug, z.object({ from: slug, to: slug })),
+})
+export const characterSchema = z.object({
+  id: slug,
+  portraits: z.record(slug, imagePath).refine(p => 'neutral' in p, 'Falta el retrato neutral'),
+  names: z.record(slug, text),
+  voices: z.record(slug, text),
+})
+const lineBase = { id: text, speaker: slug, expression: slug.optional() }
+/** A line in the studied language; dialogue is always this shape. */
+export const studiedLineSchema = sentenceSchema.extend({
+  ...lineBase, kind: z.enum(['dialogue', 'narration']),
+})
+/**
+ * Mentor narration in the interface language: no tokens, no i+1 and no studied-language audio.
+ * Narration shifts to the studied language as the grammar allows.
+ */
+export const interfaceLineSchema = z.object({ ...lineBase, kind: z.literal('narration'), text: localized })
+export const lineSchema = z.union([studiedLineSchema, interfaceLineSchema])
+export const isInterfaceLine = (line: z.infer<typeof lineSchema>): line is z.infer<typeof interfaceLineSchema> =>
+  'text' in line && !('tokens' in line)
+
+export const chapterLessonSchema = z.object({
+  id: text, unit: slug, title: localized,
+  prep: z.object({ grammar: z.array(slug), vocab: z.array(slug), cards: z.array(slug) }),
+  scene: z.object({ panel: imagePath.optional(), background: imagePath.optional(), lines: z.array(lineSchema).min(1) }),
+  questions: z.array(exerciseSchema).min(1).max(4),
+})
+export const chapterSchema = z.object({
+  id: text, title: localized, cover: imagePath,
+  recap: z.array(lineSchema).optional(),
+  lessons: z.array(chapterLessonSchema).min(1),
+  closing: z.object({
+    /** Each paragraph is a list of sentences; the prose introduces nothing new. */
+    prose: z.array(z.array(sentenceSchema).min(1)).min(1),
+    evaluation: z.array(evaluationSchema).min(3),
+  }),
+})
+
 export type Token = z.infer<typeof tokenSchema>
 export type Sentence = z.infer<typeof sentenceSchema>
-export type Line = z.infer<typeof lineSchema>
+export type Language = z.infer<typeof languageSchema>
+export type Unit = z.infer<typeof unitSchema>
+export type Syllabus = z.infer<typeof syllabusSchema>
 export type Exercise = z.infer<typeof exerciseSchema>
-export type ChoiceExercise = z.infer<typeof choiceSchema>
-export type BuildExercise = z.infer<typeof buildSchema>
+export type Drill = z.infer<typeof drillSchema>
+export type Grammar = z.infer<typeof grammarSchema>
+export type WordSource = z.infer<typeof wordSchema>
+export type Story = z.infer<typeof storySchema>
+export type Character = z.infer<typeof characterSchema>
+export type Line = z.infer<typeof lineSchema>
+export type ChapterSource = z.infer<typeof chapterSchema>
+export type ChapterLessonSource = z.infer<typeof chapterLessonSchema>
+
+// ── Compiled output (generated/, read by the web app) ──────────────────────────────────────
+/** A word with namespaced ids, its pack-enriched `extra` and, for card words, its audio. */
+export type Word = WordSource & { audio?: string }
+export type CompiledLine = Line & { speakerName: string; portrait: string; audio?: string }
+export type CompiledLesson = Omit<ChapterLessonSource, 'scene'> & {
+  scene: Omit<ChapterLessonSource['scene'], 'lines'> & { lines: CompiledLine[] }
+}
+export type Chapter = Omit<ChapterSource, 'recap' | 'lessons'> & {
+  story: string; language: string; recap?: CompiledLine[]; lessons: CompiledLesson[]
+}
+/** `generated/content/<lang>/language.json`. */
+export interface CompiledLanguage {
+  language: Language
+  syllabus: Syllabus
+  grammar: Grammar[]
+  words: Word[]
+}
+/** `generated/stories/index.json`. */
+export type StoryIndex = Story[]

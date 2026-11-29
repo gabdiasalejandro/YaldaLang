@@ -5,8 +5,7 @@
   "packageManager": "pnpm@12.17.0",
   "scripts": {
     "audio": "python tools/tts/generate.py",
-    "content": "node --import tsx tools/content/build.ts",
-    "content:gen": "node --import tsx tools/content/gen.ts",
+    "content": "node --import tsx tools/content/build.ts --allow-missing-audio",
     "dev": "pnpm content && vite --config vite.config.ts",
     "typecheck": "pnpm content && tsc --noEmit",
     "lint": "eslint .",

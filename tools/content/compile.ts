@@ -1,34 +1,57 @@
-import { z } from 'zod'
 import {
-  arcSchema, characterSchema, grammarSchema, isPunctuation, kanjiSchema, lessonSource, wordSource,
-  type Arc, type Lesson, type Sentence, type Word,
+  chapterId, chapterSchema, characterSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation, languageSchema,
+  lessonId, storySchema, syllabusSchema, wordId, wordSchema,
+  type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type Grammar,
+  type Line, type Sentence, type Story, type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
-
-export const catalogSchema = z.object({
-  lessons: z.array(lessonSource).min(1), words: z.array(wordSource),
-  grammar: z.array(grammarSchema), kanji: z.array(kanjiSchema), characters: z.array(characterSchema),
-})
-export type Catalog = z.infer<typeof catalogSchema>
+import type { LanguagePack } from '../../packages/shared/src/languagePack'
 
 /**
- * `images` lists the illustrations of docs/design/assets.md. When given, every scene, panel,
- * nanashi, expression portrait and arc cover must be on it; the files themselves may not exist
- * yet, because the app falls back while they are drawn. Cast portraits are always accepted.
+ * Content compiler (docs/arquitectura-remake.md §3.7). Pure functions: `build.ts` discovers the
+ * folders, reads the files and writes `generated/`. Validation works on source slugs; the output
+ * carries namespaced ids (§3.1).
  */
-export interface CompileOptions { images?: ReadonlySet<string> }
+export type Pack = Pick<LanguagePack, 'id' | 'punctuation' | 'wordExtra' | 'grammarNoteKinds' | 'enrichment'>
 
-function checkImage(path: string | undefined, options: CompileOptions) {
-  if (path !== undefined && options.images && !options.images.has(path)) throw new Error(`Imagen no registrada: ${path}`)
+/** Resolves an audio key of the manifest to its served path; `undefined` when it is missing. */
+export type AudioLookup = (key: string) => string | undefined
+
+export interface CompileOptions {
+  /**
+   * Registered illustrations (docs/design/assets.md and docs/stories/<story>/arte.md). When given,
+   * every cover, panel, background and expression portrait must be on it; cast portraits are
+   * always accepted. The files themselves may not exist yet: the app falls back while drawn.
+   */
+  images?: ReadonlySet<string>
+  /**
+   * Transition flag (`pnpm content --allow-missing-audio`): report missing line and card audio of
+   * v2 stories as warnings instead of errors until the TTS pipeline writes the new keys.
+   */
+  allowMissingAudio?: boolean
 }
 
-function requireValue<T>(map: Map<string,T>, key: string, label: string): T {
-  const value = map.get(key)
-  if (value === undefined) throw new Error(`${label}: ${key}`)
-  return value
+export interface LanguageSource {
+  language: unknown
+  syllabus: unknown
+  grammar: unknown[]
+  words: unknown[]
+  /** Pack data folders (e.g. `kanji`) as flat entry lists. */
+  data: Record<string, unknown[]>
 }
 
-function index<T>(items: T[], key: (item: T) => string) {
-  const map = new Map<string,T>()
+/** A validated language: source maps for i+1 checks plus the namespaced output. */
+export interface LanguageCatalog {
+  pack: Pack
+  units: Unit[]
+  words: ReadonlyMap<string, WordSource>
+  grammar: ReadonlyMap<string, Grammar>
+  /** Syllabus position of each grammar slug. */
+  grammarUnit: ReadonlyMap<string, number>
+  compiled: CompiledLanguage
+}
+
+function index<T>(items: readonly T[], key: (item: T) => string) {
+  const map = new Map<string, T>()
   for (const item of items) {
     const id = key(item)
     if (map.has(id)) throw new Error(`Identificador duplicado: ${id}`)
@@ -37,230 +60,281 @@ function index<T>(items: T[], key: (item: T) => string) {
   return map
 }
 
-export function compile(raw: unknown, audio: (id: string) => string, options: CompileOptions = {}): Lesson[] {
-  const catalog = catalogSchema.parse(raw)
-  const words = index(catalog.words, w => w.id)
-  const points = index(catalog.grammar, g => g.id)
-  const characters = index(catalog.characters, c => c.id)
-  const kanji = index(catalog.kanji, k => k.symbol)
-  const knownWords = new Set<string>()
-  const knownGrammar = new Set<string>()
-  index(catalog.lessons, l => l.id)
-  index(catalog.lessons.flatMap(l => l.story), line => line.id)
+function requireValue<T>(map: ReadonlyMap<string, T>, key: string, label: string): T {
+  const value = map.get(key)
+  if (value === undefined) throw new Error(`${label}: ${key}`)
+  return value
+}
 
-  function checkSentence(sentence: Sentence, vocabulary = knownWords, grammar = knownGrammar) {
+/** Prefixes lemma and grammar ids of a sentence; punctuation keeps its lemma id. */
+export function namespaceSentence(sentence: Sentence, language: string): Sentence {
+  return {
+    ...sentence,
+    tokens: sentence.tokens.map(token => isPunctuation(token) ? token : { ...token, lemmaId: wordId(language, token.lemmaId) }),
+    grammarIds: sentence.grammarIds.map(id => grammarId(language, id)),
+  }
+}
+
+function namespaceExercise<T extends Exercise>(exercise: T, language: string): T {
+  return {
+    ...exercise,
+    ...(exercise.sentence ? { sentence: namespaceSentence(exercise.sentence, language) } : {}),
+    ...(exercise.grammarIds ? { grammarIds: exercise.grammarIds.map(id => grammarId(language, id)) } : {}),
+    ...(exercise.kind === 'build' ? { distractors: exercise.distractors.map(id => wordId(language, id)) } : {}),
+  }
+}
+
+export function compileLanguage(source: LanguageSource, pack: Pack, audio: AudioLookup): LanguageCatalog {
+  const language = languageSchema.parse(source.language)
+  if (language.id !== pack.id) throw new Error(`El paquete ${pack.id} no corresponde al idioma ${language.id}`)
+  const syllabus = syllabusSchema.parse(source.syllabus)
+  if (syllabus.language !== language.id) throw new Error(`Temario de otro idioma: ${syllabus.language}`)
+  const grammar = index(grammarSchema.array().parse(source.grammar), point => point.id)
+  const words = index(wordSchema.array().parse(source.words), word => word.id)
+  const levels = new Set(language.levels)
+  for (const point of grammar.values()) {
+    if (!levels.has(point.level)) throw new Error(`Nivel desconocido: ${point.level} (${point.id})`)
+    for (const note of point.notes ?? []) {
+      if (!pack.grammarNoteKinds.includes(note.kind)) throw new Error(`Tipo de nota desconocido: ${note.kind} (${point.id})`)
+    }
+  }
+  index(syllabus.units, unit => unit.id)
+  const grammarUnit = new Map<string, number>()
+  syllabus.units.forEach((unit, position) => {
+    if (!levels.has(unit.level)) throw new Error(`Nivel desconocido: ${unit.level} (${unit.id})`)
+    for (const id of unit.grammar) {
+      requireValue(grammar, id, 'Gramática desconocida en el temario')
+      if (grammarUnit.has(id)) throw new Error(`Gramática en dos unidades: ${id}`)
+      grammarUnit.set(id, position)
+    }
+    for (const id of unit.vocab) requireValue(words, id, 'Palabra desconocida en el temario')
+  })
+
+  const enrich = pack.enrichment?.createEnricher(source.data)
+  const compiledWords: Word[] = [...words.values()].map(word => {
+    const extra = enrich ? enrich(word) : word.extra
+    if (extra !== undefined) pack.wordExtra.parse(extra)
+    const sound = audio(`${language.id}/word/${word.id}`) ?? audio(`word-${word.id}`)
+    return {
+      ...word,
+      id: wordId(language.id, word.id),
+      examples: word.examples.map(example => namespaceSentence(example, language.id)),
+      ...(extra !== undefined ? { extra } : {}),
+      ...(sound ? { audio: sound } : {}),
+    }
+  })
+  const compiledGrammar: Grammar[] = [...grammar.values()].map(point => ({
+    ...point,
+    id: grammarId(language.id, point.id),
+    examples: point.examples.map(example => namespaceSentence(example, language.id)),
+    ...(point.conceptChecks ? { conceptChecks: point.conceptChecks.map(check => namespaceExercise(check, language.id)) } : {}),
+    ...(point.drills ? { drills: point.drills.map(drill => namespaceExercise(drill, language.id)) } : {}),
+  }))
+  return {
+    pack, units: syllabus.units, words, grammar, grammarUnit,
+    compiled: {
+      language,
+      syllabus: {
+        ...syllabus,
+        units: syllabus.units.map(unit => ({
+          ...unit,
+          grammar: unit.grammar.map(id => grammarId(language.id, id)),
+          vocab: unit.vocab.map(id => wordId(language.id, id)),
+        })),
+      },
+      grammar: compiledGrammar,
+      words: compiledWords,
+    },
+  }
+}
+
+export interface StorySource {
+  story: unknown
+  characters: unknown[]
+  /** Chapter files of one language in order; `number` comes from the file name (`01.json`). */
+  chapters: { number: number; data: unknown }[]
+}
+
+export interface StoryResult { story: Story; chapters: Chapter[]; warnings: string[] }
+
+/** Compiles one story in one language with the i+1 rules of §3.7. */
+export function compileStory(
+  source: StorySource, catalog: LanguageCatalog, audio: AudioLookup, options: CompileOptions = {},
+): StoryResult {
+  const story = storySchema.parse(source.story)
+  const lang = catalog.pack.id
+  const range = story.languages[lang]
+  if (!range) throw new Error(`La historia ${story.id} no declara el idioma ${lang}`)
+  const characters = index(characterSchema.array().parse(source.characters), character => character.id)
+  const unitIndex = new Map(catalog.units.map((unit, position) => [unit.id, position]))
+  const from = requireValue(unitIndex, range.from, 'Unidad desconocida')
+  const to = requireValue(unitIndex, range.to, 'Unidad desconocida')
+  if (to < from) throw new Error(`Tramo del temario invertido: ${range.from}–${range.to}`)
+
+  const warnings: string[] = []
+  const missingAudio = (key: string) => {
+    if (!options.allowMissingAudio) throw new Error(`Falta audio para ${key}`)
+    warnings.push(key)
+  }
+  const checkImage = (path: string | undefined) => {
+    if (path !== undefined && options.images && !options.images.has(path)) throw new Error(`Imagen no registrada: ${path}`)
+  }
+
+  // Units before `from` are known; their core vocabulary and grammar can be used anywhere.
+  const knownWords = new Set(catalog.units.slice(0, from).flatMap(unit => unit.vocab))
+  const knownGrammar = new Set(catalog.units.slice(0, from).flatMap(unit => unit.grammar))
+  const lineIds = new Set<string>()
+
+  function checkSentence(sentence: Sentence, where: string) {
     for (const token of sentence.tokens) {
       if (isPunctuation(token)) {
-        if (!/^[、。！？]$/.test(token.surface) || token.reading !== token.surface) throw new Error(`Puntuación inválida: ${token.surface}`)
+        if (!catalog.pack.punctuation.test(token.surface) || token.reading !== token.surface) {
+          throw new Error(`Puntuación inválida: ${token.surface} (${where})`)
+        }
         continue
       }
-      if (!vocabulary.has(token.lemmaId)) throw new Error(`Lema no introducido: ${token.lemmaId}`)
-      const word = requireValue(words, token.lemmaId, 'Lema desconocido')
-      if (![word, ...(word.forms ?? [])].some(f => f.surface === token.surface && f.reading === token.reading))
+      const word = requireValue(catalog.words, token.lemmaId, 'Lema desconocido')
+      if (!knownWords.has(token.lemmaId)) throw new Error(`Lema no introducido: ${token.lemmaId} (${where})`)
+      if (![word, ...(word.forms ?? [])].some(form => form.surface === token.surface && form.reading === token.reading)) {
         throw new Error(`Forma sin registrar: ${token.surface} (${word.id})`)
+      }
     }
     for (const id of sentence.grammarIds) {
-      if (!grammar.has(id)) throw new Error(`Gramática no introducida: ${id}`)
+      requireValue(catalog.grammar, id, 'Gramática desconocida')
+      if (!knownGrammar.has(id)) throw new Error(`Gramática no introducida: ${id} (${where})`)
     }
   }
 
-  return catalog.lessons.map(lesson => {
-    const comic = lesson.pages !== undefined
-    const recap = lesson.kind === 'episode' || lesson.kind === 'practice'
-    if (recap && (lesson.vocab.length || lesson.cards.length || lesson.grammar.length)) {
-      const label = lesson.kind === 'episode' ? 'Episodio' : 'Práctica'
-      throw new Error(`${label} con contenido nuevo: ${lesson.id}`)
+  function checkExercise(exercise: Exercise, lines: ReadonlyMap<string, Line>) {
+    if (exercise.sentence) checkSentence(exercise.sentence, exercise.id)
+    for (const id of exercise.grammarIds ?? []) {
+      if (!knownGrammar.has(id)) throw new Error(`Gramática no introducida: ${id} (${exercise.id})`)
     }
-    if (lesson.kind === 'episode' && lesson.story.length < (comic ? 4 : 10)) {
-      throw new Error(`Episodio fuera de rango (${comic ? 4 : 10}–15 líneas): ${lesson.id}`)
+    if (exercise.kind === 'build') {
+      for (const id of exercise.distractors) {
+        if (!knownWords.has(id)) throw new Error(`Opción adelantada: ${id} (${exercise.id})`)
+        if (exercise.sentence.tokens.some(token => token.lemmaId === id)) throw new Error(`Distractor repetido: ${exercise.id}`)
+      }
+      return
     }
-    if (lesson.kind === 'practice' && (!comic || lesson.exercises.length !== 3)) {
-      throw new Error(`La práctica necesita un cómic y tres actividades: ${lesson.id}`)
+    const answers = exercise.kind === 'choice' ? exercise.options.map(option => option.es) : exercise.options
+    if (new Set(answers).size !== answers.length || exercise.answer >= answers.length) {
+      throw new Error(`Respuesta inválida: ${exercise.id}`)
     }
-    if (comic && lesson.cards.length > 3) throw new Error(`Más de tres tarjetas: ${lesson.id}`)
-    if (!comic && !recap) {
-      if (!lesson.vocab.length || !lesson.cards.length || !lesson.grammar.length) throw new Error(`Lección sin contenido nuevo: ${lesson.id}`)
-      if (lesson.story.length > 6) throw new Error(`Escena demasiado larga: ${lesson.id}`)
+    if (exercise.kind === 'choice') {
+      if (exercise.lineId !== undefined && !lines.has(exercise.lineId)) throw new Error(`Falta línea: ${exercise.id}`)
+      return
     }
-    if (!comic && !lesson.reading.length) throw new Error(`Lectura ausente: ${lesson.id}`)
-    checkImage(lesson.scene, options)
-    const before = new Set(knownWords)
-    const beforeGrammar = new Set(knownGrammar)
-    for (const id of lesson.vocab) {
-      if (knownWords.has(id)) throw new Error(`Lema reintroducido: ${id}`)
-      knownWords.add(id)
+    const target = exercise.sentence.tokens[exercise.blank]
+    if (!target || isPunctuation(target) || exercise.options[exercise.answer] !== target.surface) {
+      throw new Error(`Respuesta inválida: ${exercise.id}`)
     }
-    for (const id of lesson.grammar) {
-      if (knownGrammar.has(id)) throw new Error(`Gramática reintroducida: ${id}`)
-      knownGrammar.add(id)
-    }
-    index(lesson.cards, id => id)
-    const stages = new Map<string, Set<string>>()
-    const shown = new Set(before)
-    for (const id of lesson.cards) {
-      if (!lesson.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
-      shown.add(id)
-      stages.set(`word:${id}`, new Set(shown))
-    }
-    for (const id of ['scene', 'practice', 'reading']) stages.set(id, new Set(knownWords))
-    const vocab = lesson.vocab.map(id => {
-      const word = requireValue(words, id, 'Lema desconocido')
-      word.examples.forEach(example => {
-        checkSentence(example)
-        if (!example.tokens.some(t => t.lemmaId === id)) throw new Error(`Ejemplo sin lema: ${id}`)
-      })
-      return resolveWord(word, kanji, lesson.cards.includes(id) ? audio(`word-${id}`) : undefined)
+  }
+
+  function compileLine(line: Line): CompiledLine {
+    if (lineIds.has(line.id)) throw new Error(`Identificador duplicado: ${line.id}`)
+    lineIds.add(line.id)
+    const character = requireValue(characters, line.speaker, 'Personaje desconocido')
+    const speakerName = character.names[lang]
+    if (!speakerName) throw new Error(`Personaje sin nombre en ${lang}: ${character.id}`)
+    const portrait = portraitOf(character, line.expression)
+    // Cast portraits are always accepted; expression portraits must be registered art.
+    if (portrait !== character.portraits.neutral) checkImage(portrait)
+    if (isInterfaceLine(line)) return { ...line, speakerName, portrait }
+    checkSentence(line, line.id)
+    if (!character.voices[lang]) throw new Error(`Personaje sin voz en ${lang}: ${character.id}`)
+    const key = `${story.id}/${lang}/${line.id}`
+    const sound = audio(key)
+    if (!sound) missingAudio(key)
+    return { ...namespaceSentence(line, lang), ...lineFields(line), speakerName, portrait, ...(sound ? { audio: sound } : {}) }
+  }
+
+  const chapters = source.chapters.map(({ number, data }): Chapter => {
+    const chapter: ChapterSource = chapterSchema.parse(data)
+    const expectedId = chapterId(story.id, lang, number)
+    if (chapter.id !== expectedId) throw new Error(`Identificador de capítulo inesperado: ${chapter.id} (se esperaba ${expectedId})`)
+    checkImage(chapter.cover)
+    const recap = chapter.recap?.map(compileLine)
+    const lessons = chapter.lessons.map((lesson, position) => {
+      const expectedLesson = lessonId(chapter.id, position + 1)
+      if (lesson.id !== expectedLesson) throw new Error(`Identificador de lección inesperado: ${lesson.id} (se esperaba ${expectedLesson})`)
+      const unit = requireValue(unitIndex, lesson.unit, 'Unidad desconocida')
+      if (unit < from || unit > to) throw new Error(`Unidad fuera del tramo de la historia: ${lesson.unit} (${lesson.id})`)
+      for (const id of lesson.prep.grammar) {
+        const point = requireValue(catalog.grammar, id, 'Gramática desconocida')
+        const pointUnit = catalog.grammarUnit.get(id)
+        if (pointUnit === undefined) throw new Error(`Gramática fuera del temario: ${id}`)
+        if (pointUnit > unit) throw new Error(`Gramática de una unidad posterior: ${id} (${lesson.id})`)
+        if (knownGrammar.has(id)) throw new Error(`Gramática reintroducida: ${id}`)
+        if (!point.conceptChecks?.length || (point.drills?.length ?? 0) < 3) {
+          throw new Error(`La gramática necesita preguntas de concepto y tres ejercicios: ${id}`)
+        }
+        knownGrammar.add(id)
+      }
+      for (const id of lesson.prep.vocab) {
+        requireValue(catalog.words, id, 'Lema desconocido')
+        if (knownWords.has(id)) throw new Error(`Lema reintroducido: ${id}`)
+        knownWords.add(id)
+      }
+      index(lesson.prep.cards, id => id)
+      for (const id of lesson.prep.cards) {
+        if (!lesson.prep.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
+        const key = `${lang}/word/${id}`
+        if (!audio(key) && !audio(`word-${id}`)) missingAudio(key)
+      }
+      for (const id of lesson.prep.vocab) {
+        for (const example of catalog.words.get(id)!.examples) {
+          checkSentence(example, `ejemplo de ${id}`)
+          if (!example.tokens.some(token => token.lemmaId === id)) throw new Error(`Ejemplo sin lema: ${id}`)
+        }
+      }
+      for (const id of lesson.prep.grammar) {
+        const point = catalog.grammar.get(id)!
+        point.examples.forEach(example => checkSentence(example, `ejemplo de ${id}`))
+        for (const exercise of [...point.conceptChecks!, ...point.drills!]) checkExercise(exercise, new Map())
+      }
+      checkImage(lesson.scene.panel)
+      checkImage(lesson.scene.background)
+      const lines = lesson.scene.lines.map(compileLine)
+      const sceneLines = index(lesson.scene.lines, line => line.id)
+      lesson.questions.forEach(question => checkExercise(question, sceneLines))
+      return {
+        ...lesson,
+        prep: {
+          grammar: lesson.prep.grammar.map(id => grammarId(lang, id)),
+          vocab: lesson.prep.vocab.map(id => wordId(lang, id)),
+          cards: lesson.prep.cards.map(id => wordId(lang, id)),
+        },
+        scene: { ...lesson.scene, lines },
+        questions: lesson.questions.map(question => namespaceExercise(question, lang)),
+      }
     })
-    const grammar = lesson.grammar.map(id => {
-      const point = requireValue(points, id, 'Gramática desconocida')
-      point.examples.forEach(example => checkSentence(example))
-      return point
-    })
-    lesson.reading.forEach(sentence => checkSentence(sentence))
-    const story = lesson.story.map(line => {
-      checkSentence(line)
-      const character = requireValue(characters, line.speaker, 'Personaje desconocido')
-      const portrait = line.expression === undefined || line.expression === 'neutral'
-        ? character.portrait : `/characters/${character.id}-${line.expression}.webp`
-      if (portrait !== character.portrait) checkImage(portrait, options)
-      checkImage(line.panel, options)
-      checkImage(line.monster, options)
-      return { ...line, speaker: character.name, portrait, audio: audio(line.id) }
-    })
-    for (const id of lesson.cards) {
-      if (!story.some(line => line.tokens.some(t => t.lemmaId === id))) throw new Error(`Palabra ausente de la escena: ${id}`)
-      if (!comic && !lesson.exercises.some(e => e.after === `word:${id}`)) throw new Error(`Palabra sin práctica: ${id}`)
+    // The closing prose and its evaluation introduce nothing new.
+    chapter.closing.prose.flat().forEach((sentence, i) => checkSentence(sentence, `${chapter.id} cierre ${i + 1}`))
+    const allLines = new Map(chapter.lessons.flatMap(lesson => lesson.scene.lines.map(line => [line.id, line] as const)))
+    chapter.closing.evaluation.forEach(exercise => checkExercise(exercise, allLines))
+    return {
+      id: chapter.id, title: chapter.title, cover: chapter.cover,
+      story: story.id,
+      language: lang,
+      ...(recap ? { recap } : {}),
+      lessons,
+      closing: {
+        prose: chapter.closing.prose.map(paragraph => paragraph.map(sentence => namespaceSentence(sentence, lang))),
+        evaluation: chapter.closing.evaluation.map(exercise => namespaceExercise(exercise, lang)),
+      },
     }
-    const exercises = index(lesson.exercises, e => e.id)
-    const panelStages = new Map<string, Set<string>>()
-    if (lesson.pages) {
-      const blocks = lesson.pages.flatMap(page => page.blocks)
-      if (blocks[0]?.kind !== 'panel') throw new Error(`El cómic debe abrir con una viñeta: ${lesson.id}`)
-      if (lesson.exercises.some(exercise => !['scene', 'practice'].includes(exercise.after))) {
-        throw new Error(`Etapa de ejercicio incompatible con cómic: ${lesson.id}`)
-      }
-      const lines = index(story, line => line.id)
-      const shownLines = new Set<string>()
-      for (const block of blocks) {
-        switch (block.kind) {
-          case 'panel':
-            checkImage(block.image, options)
-            break
-          case 'intro':
-            for (const id of block.wordIds) {
-              if (before.has(id) || !lesson.vocab.includes(id)) throw new Error(`Introducción de lema inesperada: ${id}`)
-              before.add(id)
-            }
-            for (const id of block.grammarIds) {
-              if (beforeGrammar.has(id) || !lesson.grammar.includes(id)) throw new Error(`Introducción de gramática inesperada: ${id}`)
-              beforeGrammar.add(id)
-            }
-            for (const id of block.wordIds) {
-              requireValue(words, id, 'Lema desconocido').examples.forEach(example => checkSentence(example, before, beforeGrammar))
-            }
-            for (const id of block.grammarIds) {
-              requireValue(points, id, 'Gramática desconocida').examples.forEach(example => checkSentence(example, before, beforeGrammar))
-            }
-            break
-          case 'dialogue':
-            for (const id of block.lineIds) {
-              if (story[shownLines.size]?.id !== id) throw new Error(`Diálogo fuera de orden: ${id}`)
-              checkSentence(requireValue(lines, id, 'Línea desconocida'), before, beforeGrammar)
-              shownLines.add(id)
-            }
-            break
-          case 'exercise': {
-            const exercise = requireValue(exercises, block.exerciseId, 'Ejercicio desconocido')
-            if (panelStages.has(exercise.id)) throw new Error(`Ejercicio repetido en el cómic: ${exercise.id}`)
-            if (exercise.lineId && !shownLines.has(exercise.lineId)) throw new Error(`Ejercicio anterior a su línea: ${exercise.id}`)
-            panelStages.set(exercise.id, new Set(before))
-            break
-          }
-        }
-      }
-      if (before.size !== knownWords.size || beforeGrammar.size !== knownGrammar.size) {
-        throw new Error(`El cómic omite una introducción: ${lesson.id}`)
-      }
-      if (shownLines.size !== story.length) throw new Error(`El cómic omite una línea: ${lesson.id}`)
-    }
-    for (const exercise of lesson.exercises) {
-      const stage = panelStages.get(exercise.id) ?? requireValue(stages, exercise.after, 'Etapa desconocida')
-      const line = exercise.lineId === undefined ? undefined : story.find(l => l.id === exercise.lineId)
-      if (exercise.lineId !== undefined) {
-        if (!line) throw new Error(`Falta línea: ${exercise.id}`)
-        if (exercise.after.startsWith('word:')) throw new Error(`Escena adelantada: ${line.id}`)
-      }
-      if (exercise.kind === 'build') {
-        for (const id of exercise.distractors) {
-          if (!stage.has(id)) throw new Error(`Opción adelantada: ${id}`)
-          if (line!.tokens.some(t => t.lemmaId === id)) throw new Error(`Distractor repetido: ${exercise.id}`)
-        }
-        continue
-      }
-      if (!stage.has(exercise.wordId)) throw new Error(`Ejercicio con lema desconocido: ${exercise.id}`)
-      const word = requireValue(words, exercise.wordId, 'Lema desconocido')
-      if (new Set(exercise.options.map(option => option.es)).size !== exercise.options.length ||
-          exercise.answer >= exercise.options.length) throw new Error(`Respuesta inválida: ${exercise.id}`)
-      if (exercise.kind === 'comprehension') continue
-      let expected = word.meaning.es
-      if (exercise.kind === 'reading') {
-        expected = word.reading
-        for (const option of exercise.options) {
-          if (![...stage].some(id => words.get(id)?.reading === option.es))
-            throw new Error(`Lectura no introducida: ${option.es}`)
-        }
-      }
-      if (exercise.kind === 'listening' || exercise.kind === 'cloze') {
-        if (!line) throw new Error(`Falta línea: ${exercise.id}`)
-        expected = line.translation.es
-        if (exercise.kind === 'cloze') {
-          const target = line.tokens.filter(token => token.lemmaId === word.id)
-          if (target.length !== 1) throw new Error(`Hueco ambiguo o ausente: ${exercise.id}`)
-          expected = target[0]!.surface
-          for (const option of exercise.options) {
-            if (![...stage].some(id => words.get(id)?.surface === option.es)) throw new Error(`Opción adelantada: ${option.es}`)
-          }
-        }
-      }
-      if (exercise.options[exercise.answer]?.es !== expected) throw new Error(`Respuesta inválida: ${exercise.id}`)
-    }
-    return { ...lesson, vocab, grammar, story }
   })
+  return { story, chapters, warnings }
 }
 
-function resolveWord(
-  word: Catalog['words'][number], kanji: Map<string, Catalog['kanji'][number]>, audio?: string,
-): Word {
-  const symbols = new Set(word.surface.match(/\p{Script=Han}/gu) ?? [])
-  const notes = Array.from(symbols, symbol => requireValue(kanji, symbol, 'Falta ficha de kanji'))
-  return { ...word, kanji: notes, ...(audio ? { audio } : {}) }
+function lineFields(line: Exclude<Line, { text: unknown }>) {
+  const { id, kind, speaker, expression } = line
+  return { id, kind, speaker, ...(expression ? { expression } : {}) }
 }
 
-/** Retain the old card inventory so completed pilot sessions still confer their original cards. */
-export function compileLegacyDeck(
-  raw: unknown, catalog: Pick<Catalog, 'words' | 'kanji'>, audio: (id: string) => string,
-) {
-  const lessons = z.array(z.object({ id: z.string(), cards: z.array(z.string()) })).parse(raw)
-  const byId = index(catalog.words, word => word.id)
-  const kanji = index(catalog.kanji, entry => entry.symbol)
-  const ids = new Set(lessons.flatMap(lesson => lesson.cards))
-  const words = Array.from(ids, id => resolveWord(requireValue(byId, id, 'Tarjeta antigua desconocida'), kanji, audio(`word-${id}`)))
-  return { lessons, words }
-}
-
-/** Validates the arc grouping: known lessons, each in one arc only, following course order. */
-export function compileArcs(raw: unknown, lessons: Lesson[], options: CompileOptions = {}): Arc[] {
-  const arcs = z.array(arcSchema).parse(raw)
-  index(arcs, arc => arc.id)
-  const order = new Map(lessons.map((lesson, i) => [lesson.id, i]))
-  let last = -1
-  for (const arc of arcs) {
-    checkImage(arc.cover, options)
-    for (const id of arc.lessons) {
-      const position = requireValue(order, id, 'Lección desconocida en arco')
-      if (position <= last) throw new Error(`Arco fuera de orden: ${id}`)
-      last = position
-    }
-  }
-  return arcs
+function portraitOf(character: Character, expression = 'neutral'): string {
+  const portrait = character.portraits[expression]
+  if (!portrait) throw new Error(`Expresión sin retrato: ${character.id}-${expression}`)
+  return portrait
 }

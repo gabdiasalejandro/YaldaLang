@@ -1,48 +1,26 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
-  completeLesson,
   deriveProgress,
   loadEvents,
-  loadBookmark,
-  saveBookmark,
-  type ReadingBookmark,
   reviewCard,
 } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
-import { KanjiNotes } from "@yalda/lang-ja";
-import type { Arc, Lesson, Sentence, Word } from "@yalda/shared/content";
-import source from "../../../generated/lessons.json";
-import arcSource from "../../../generated/arcs.json";
-import legacy from "../../../generated/legacy-deck.json";
-import deferredCardSource from "../../../content/ja/pilot-deferred-cards.json";
+import type { Chapter, Sentence, Word } from "@yalda/shared/content";
 import { AudioButton } from "./AudioButton";
-import { arcPath, isEpisode } from "./course";
-import { imageVar } from "./Scene";
+import { defaultSelection, imageVar, studyContent } from "./course";
 import { Glyph, glyphs } from "./Icon";
-import { LessonPlayer } from "./LessonPlayer";
 import { City } from "./City";
 import { ReadingAidProvider, ReadingText, ReadingWord, wordToken } from "./ReadingText";
 import * as sfx from "./sfx";
 import "./styles.css";
 
-const lessons = source as Lesson[];
-const arcs = arcSource as Arc[];
-const lookup = new Map<string, Word>(legacy.words.map(word => [word.id, word]));
-for (const word of lessons.flatMap(lesson => lesson.vocab)) {
-  lookup.set(word.id, { ...word, audio: word.audio ?? lookup.get(word.id)?.audio });
-}
-const deferredCards = new Map<string, readonly string[]>(Object.entries(deferredCardSource));
-const legacyCards = new Map<string, readonly string[]>(legacy.lessons.map(lesson => [lesson.id, lesson.cards]));
-// Only words with a card enter the deck; function words and names do not.
-// Story appearances add to a word's mastery once its session is completed.
-const course = lessons.map((l) => {
-  const exposures: Record<string, number> = {};
-  for (const token of l.story.flatMap(line => line.tokens)) {
-    exposures[token.lemmaId] = (exposures[token.lemmaId] ?? 0) + 1;
-  }
-  return { id: l.id, cards: l.cards, exposures };
-});
-type Screen = "home" | "deck" | "lesson" | "review" | "done";
+const study = studyContent(defaultSelection);
+const { pack, chapters, words: lookup, course, legacy, grammarCards } = study;
+const WordNotes = pack.WordNotes;
+const storyLevel = study.language.syllabus.units.find(
+  unit => unit.id === study.chapters[0]?.lessons[0]?.unit,
+)?.level ?? study.language.syllabus.units[0]!.level;
+type Screen = "home" | "deck" | "chapter" | "review" | "done";
 type Rating = 1 | 2 | 3 | 4;
 const mainPages = ["home", "deck"] as const;
 /** Cards per extra-practice round once nothing is due. */
@@ -75,7 +53,7 @@ function WordDetail({ word, close }: { word: Word; close: () => void }) {
       </h2>
       <p>{word.meaning.es}</p>
       {word.audio && <AudioButton src={word.audio} label={m.listenWord} />}
-      <KanjiNotes word={word} />
+      {WordNotes && <WordNotes word={word} />}
       {word.examples.map((example, i) => (
         <div key={i} className="detail-example">
           <ReadingText sentence={example} />
@@ -88,9 +66,7 @@ function WordDetail({ word, close }: { word: Word; close: () => void }) {
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>("home");
-  const [events, setEvents] = useState<Awaited<ReturnType<typeof loadEvents>>>(
-    [],
-  );
+  const [events, setEvents] = useState<Awaited<ReturnType<typeof loadEvents>>>([]);
   const [ready, setReady] = useState(false);
   const [error, setError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -100,8 +76,7 @@ export default function App() {
   const [revealed, setRevealed] = useState(false);
   const [combo, setCombo] = useState(0);
   const [busy, setBusy] = useState(false);
-  const [learned, setLearned] = useState<string[]>([]);
-  const [reviewFromSession, setReviewFromSession] = useState(false);
+  const [chapter, setChapter] = useState<Chapter>();
   const saving = useRef(false);
   const home = screen === "home" || screen === "deck";
   useEffect(() => {
@@ -132,23 +107,11 @@ export default function App() {
       document.removeEventListener("visibilitychange", refreshVisible);
     };
   }, [home, retry]);
-  const progress = deriveProgress(events, course, { legacyCards, deferredCards });
+  const progress = deriveProgress(events, course, { legacy, knownCards: grammarCards });
   const done = new Set(progress.completed);
-  const revised = new Set(events.flatMap(event =>
-    event.type === "lesson-completed" && event.payload.cards !== undefined ? [event.payload.lessonId] : []));
-  // The next lesson to study is the first one not completed yet; later ones stay locked.
-  const path = arcPath(arcs, lessons, done);
-  const deck = progress.unlocked.map(id => lookup.get(id)!);
-  const [active, setActive] = useState(0);
-  const [bookmark, setBookmark] = useState<ReadingBookmark>();
-  const opening = useRef(false);
-  const lesson = lessons[active]!;
-  const chapter = arcs.find(arc => arc.lessons.includes(lesson.id))!;
-  const positionInChapter = chapter.lessons.indexOf(lesson.id);
-  const nextLesson = chapter.lessons[positionInChapter + 1];
-  const savePosition = useCallback((next: ReadingBookmark) => {
-    void saveBookmark(lesson.id, next).catch(() => undefined);
-  }, [lesson.id]);
+  // Grammar cards join the deck in a later phase; the deck shows the word cards.
+  const deck = progress.unlocked.flatMap(id => lookup.get(id) ?? []);
+  const due = progress.due.filter(id => lookup.has(id));
   const go = (page: Screen) => {
     if (page === "done") sfx.complete();
     setScreen(page);
@@ -157,52 +120,33 @@ export default function App() {
     if (ready) setError(false);
     window.scrollTo(0, 0);
   };
-  async function openSession(index: number, resume: boolean) {
-    if (opening.current) return;
-    opening.current = true;
-    try {
-      const saved = resume ? await loadBookmark(lessons[index]!.id).catch(() => undefined) : undefined;
-      setBookmark(saved);
-      setActive(index);
-      go("lesson");
-    } finally {
-      opening.current = false;
-    }
-  }
   const leave = () => go("home");
-  const startReview = (newCards?: string[]) => {
-    const due = newCards
-      ? newCards.filter(id => progress.due.includes(id))
-      : progress.due.length ? progress.due : progress.practice.slice(0, practiceRound);
-    if (!due.length) return;
-    setQueue(due);
-    setReviewFromSession(newCards !== undefined);
+  const openChapter = (next: Chapter) => {
+    setChapter(next);
+    go("chapter");
+  };
+  const startReview = () => {
+    const round = due.length ? due : progress.practice.filter(id => lookup.has(id)).slice(0, practiceRound);
+    if (!round.length) return;
+    setQueue(round);
     setCombo(0);
     go("review");
   };
-  async function save(rating?: Rating) {
+  async function save(rating: Rating) {
     if (saving.current) return;
     saving.current = true;
     setBusy(true);
     setError(false);
     try {
-      if (rating) {
-        setEvents(await reviewCard(queue[index]!, rating));
-        setCombo(rating > 1 ? combo + 1 : 0);
-        // A forgotten card comes back at the end of the round.
-        const next = rating === 1 ? [...queue, queue[index]!] : queue;
-        setQueue(next);
-        if (index + 1 < next.length) {
-          setIndex(index + 1);
-          setRevealed(false);
-        } else go("done");
-      } else {
-        setEvents(await completeLesson(lesson.id, lesson.cards));
-        setLearned(lesson.cards.filter(id => !progress.unlocked.includes(id)));
-        void saveBookmark(lesson.id, { step: 0 }).catch(() => undefined);
-        setQueue([]);
-        go("done");
-      }
+      setEvents(await reviewCard(queue[index]!, rating));
+      setCombo(rating > 1 ? combo + 1 : 0);
+      // A forgotten card comes back at the end of the round.
+      const next = rating === 1 ? [...queue, queue[index]!] : queue;
+      setQueue(next);
+      if (index + 1 < next.length) {
+        setIndex(index + 1);
+        setRevealed(false);
+      } else go("done");
     } catch {
       setError(true);
     } finally {
@@ -226,12 +170,12 @@ export default function App() {
       disabled={!ready || !deck.length}
       onClick={() => startReview()}
     >
-      {progress.due.length || !deck.length ? m.review : m.practiceMore}
+      {due.length || !deck.length ? m.review : m.practiceMore}
       <Glyph icon={glyphs.arrow} />
     </button>
   );
   return (
-    <ReadingAidProvider mastered={progress.mastered}>
+    <ReadingAidProvider language={pack} mastered={progress.mastered}>
     <div className={home ? "shell" : "session"}>
       {home ? (
         <>
@@ -242,7 +186,7 @@ export default function App() {
                 <em>{m.brand[1]}</em>
               </div>
               <div className="header-right">
-                <span>{m.courseLevel}</span>
+                <span>{m.courseLevel(study.language.language.name.es, storyLevel)}</span>
                 <strong className="streak">
                   <Glyph icon={glyphs.flame} />
                   {m.streak(progress.streak)}
@@ -256,109 +200,53 @@ export default function App() {
                 <h1 className="page-title">{m.course}</h1>
                 <div className="board">
                   <div className="arcs">
-                    {path.map(({ arc, number, nodes, done: finishedInArc }) => {
-                      const available = nodes.filter(node => node.state !== "locked");
-                      const unread = available.find(node => !revised.has(node.lesson.id));
-                      const start = unread ?? available[0];
+                    {chapters.map((item, number) => {
+                      const finished = item.lessons.filter(lesson => done.has(lesson.id)).length;
                       return (
-                      <section key={arc.id} className="arc">
-                        <header className="hero arc-banner" style={imageVar("--cover", arc.cover)}>
-                          <City />
-                          <div className="hero-content">
-                            <label>{m.chapter(number)}</label>
-                            <h2>{arc.title.es}</h2>
-                            {start && (
+                        <section key={item.id} className="arc">
+                          <header className="hero arc-banner" style={imageVar("--cover", item.cover)}>
+                            <City />
+                            <div className="hero-content">
+                              <label>{m.chapter(number + 1)}</label>
+                              <h2>{item.title.es}</h2>
                               <button
                                 className="primary chapter-open"
                                 disabled={!ready}
-                                onClick={() => void openSession(start.index, !!unread)}
+                                onClick={() => openChapter(item)}
                               >
-                                {unread ? (revised.has(nodes[0]!.lesson.id) ? m.resumeChapter : m.openChapter) : m.replayChapter}
+                                {m.openChapter}
                                 <Glyph icon={glyphs.arrow} />
                               </button>
-                            )}
+                            </div>
+                          </header>
+                          <div className="arc-progress">
+                            <label>{m.progress}</label>
+                            <progress max={item.lessons.length} value={finished} />
+                            <b>{m.percentage(Math.round((finished / item.lessons.length) * 100))}</b>
                           </div>
-                        </header>
-                        <div className="arc-progress">
-                          <label>{m.progress}</label>
-                          <progress max={nodes.length} value={finishedInArc} />
-                          <b>{m.percentage(Math.round((finishedInArc / nodes.length) * 100))}</b>
-                        </div>
-                        <div className="route">
-                          {nodes.map(({ lesson: l, index: i, state }) => {
-                            const finished = state === "done";
-                            const locked = state === "locked";
-                            const episode = isEpisode(l);
-                            const practice = l.kind === "practice";
-                            return (
-                              <div
-                                key={l.id}
-                                className={"route-row" + (locked ? " locked" : "") + (episode ? " episode" : "")}
-                              >
-                                <span
-                                  className={
-                                    "node" +
-                                    (episode ? " episode" : "") +
-                                    (state === "current" ? " current" : locked ? " future" : "")
-                                  }
-                                >
-                                  {finished ? (
-                                    <Glyph icon={glyphs.check} />
-                                  ) : episode ? (
-                                    m.episodeNode
-                                  ) : (
-                                    m.lessonNumber(i + 1)
-                                  )}
+                          <div className="route">
+                            {item.lessons.map((lesson, i) => (
+                              <div key={lesson.id} className="route-row">
+                                <span className="node">
+                                  {done.has(lesson.id) ? <Glyph icon={glyphs.check} /> : m.lessonNumber(i + 1)}
                                 </span>
-                                <article className={state === "current" ? "mission" : "mission compact"}>
-                                  <div className="row">
-                                    <label className="cyan">
-                                      {practice ? m.closingPractice : episode ? m.climax
-                                        : finished ? m.completed : locked ? m.locked : m.next}
-                                    </label>
-                                    <small>
-                                      <Glyph icon={glyphs.timer} /> {episode ? m.climaxTime : m.sessionTime}
-                                    </small>
-                                  </div>
-                                  <h2>{l.title.es}</h2>
-                                  <p>{l.goal.es}</p>
-                                  {finished && (
-                                    <button
-                                      className="ghost-button"
-                                      disabled={!ready}
-                                      onClick={() => void openSession(i, false)}
-                                    >
-                                      {m.replay}
-                                      <Glyph icon={glyphs.arrow} />
-                                    </button>
-                                  )}
+                                <article className="mission compact">
+                                  <h2>{lesson.title.es}</h2>
                                 </article>
                               </div>
-                            );
-                          })}
-                        </div>
-                      </section>
+                            ))}
+                          </div>
+                        </section>
                       );
                     })}
-                    <div className="route-row">
-                      <span className="node future">
-                        <Glyph icon={glyphs.cards} />
-                      </span>
-                      <div>
-                        <strong>{m.reviewArc}</strong>
-                        <p>{m.reviewInfo}</p>
-                      </div>
-                    </div>
                   </div>
                   <aside className="deck-panel">
                     <span className="stamp">
                       <Glyph icon={glyphs.cards} />
                     </span>
                     <h2>{m.deck}</h2>
-                    <strong>{m.pending(progress.due.length)}</strong>
-                    <p>
-                      {deck.length ? m.learned(deck.length) : m.cardsAfterSession}
-                    </p>
+                    <strong>{m.pending(due.length)}</strong>
+                    <p>{deck.length ? m.learned(deck.length) : m.cardsAfterSession}</p>
                     {reviewButton}
                   </aside>
                 </div>
@@ -368,11 +256,11 @@ export default function App() {
                 <h1 className="page-title">{m.deck}</h1>
                 <section className="panel">
                   <label>{m.cards}</label>
-                  <h2>{m.pending(progress.due.length)}</h2>
+                  <h2>{m.pending(due.length)}</h2>
                   <p>
                     {!deck.length
                       ? m.cardsAfterSession
-                      : progress.due.length
+                      : due.length
                         ? m.reviewInfo
                         : m.caughtUp}
                   </p>
@@ -404,20 +292,6 @@ export default function App() {
             ))}
           </nav>
         </>
-      ) : screen === "lesson" ? (
-        <LessonPlayer
-          key={lesson.id}
-          lesson={lesson}
-          number={positionInChapter + 1}
-          bookmark={bookmark}
-          savePosition={savePosition}
-          renderSentence={text}
-          openWord={setWordDetail}
-          findWord={(id) => lookup.get(id)}
-          leave={leave}
-          finish={() => void save()}
-          busy={busy}
-        />
       ) : (
         <main className="player">
           <header className="player-header">
@@ -429,15 +303,22 @@ export default function App() {
             >
               <Glyph icon={glyphs.back} />
             </button>
-            <strong>
-              {screen === "done" && queue.length === 0
-                ? m.session(positionInChapter + 1)
-                : m.cards}
-            </strong>
+            <strong>{screen === "chapter" ? chapter?.title.es : m.cards}</strong>
             <small>
               {screen === "review" ? m.step(index + 1, queue.length) : ""}
             </small>
           </header>
+          {screen === "chapter" && chapter && (
+            <section className="done">
+              <label>{m.chapter(chapters.indexOf(chapter) + 1)}</label>
+              <h1>{chapter.title.es}</h1>
+              <p>{m.chapterPlaceholder}</p>
+              <button className="primary" onClick={leave}>
+                {m.back}
+                <Glyph icon={glyphs.arrow} />
+              </button>
+            </section>
+          )}
           {screen === "review" && card && (
             <>
               <label>{m.cards}</label>
@@ -499,31 +380,15 @@ export default function App() {
               <div className="victory">
                 <Glyph icon={glyphs.check} />
               </div>
-              <label>
-                {queue.length ? m.cards : chapter.title.es}
-              </label>
-              <h1>{queue.length ? m.reviewDone : m.done}</h1>
-              <p>
-                {queue.length
-                  ? m.reviewed(queue.length)
-                  : learned.length
-                    ? m.newCards(learned.length)
-                    : lesson.kind === "practice" ? m.chapterDone : m.sessionDone}
-              </p>
+              <label>{m.cards}</label>
+              <h1>{m.reviewDone}</h1>
+              <p>{m.reviewed(queue.length)}</p>
               <strong className="streak">{m.streak(progress.streak)}</strong>
-              <button className="primary" onClick={() => {
-                if (!nextLesson || (queue.length && !reviewFromSession)) leave();
-                else void openSession(lessons.findIndex(item => item.id === nextLesson), !revised.has(nextLesson));
-              }}>
-                {nextLesson && (!queue.length || reviewFromSession) ? m.nextSession : m.back}
+              <button className="primary" onClick={leave}>
+                {m.back}
                 <Glyph icon={glyphs.arrow} />
               </button>
-              {!!queue.length && !reviewFromSession && (
-                <button className="ghost-button" onClick={() => startReview()}>{m.practiceMore}</button>
-              )}
-              {!queue.length && learned.some(id => progress.due.includes(id)) && (
-                <button className="ghost-button" onClick={() => startReview(learned)}>{m.reviewNew}</button>
-              )}
+              <button className="ghost-button" onClick={() => startReview()}>{m.practiceMore}</button>
             </section>
           )}
         </main>

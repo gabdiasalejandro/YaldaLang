@@ -1,78 +1,149 @@
-import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { z } from 'zod'
-import { kanjiSchema, wordSource } from '../../packages/shared/src/content'
-import { compile, compileArcs, compileLegacyDeck } from './compile'
+import { languagePack } from '../../packages/shared/src/languages'
+import { compileLanguage, compileStory, type AudioLookup, type LanguageCatalog } from './compile'
 import { imageStatus } from './images'
+import { compileLegacy } from './legacy'
 
-async function readDirectory(directory: string) {
-  const root = join('content/ja', directory)
-  const files = (await readdir(root)).filter(f => f.endsWith('.json')).sort()
-  return (await Promise.all(files.map(async file => JSON.parse(await readFile(join(root, file), 'utf8')) as unknown))).flat()
+/**
+ * `pnpm content`: discovers languages (`content/languages/<lang>/`) and stories
+ * (`content/stories/<story>/`), compiles every (story × language) pair and writes `generated/`.
+ * Output paths are listed in docs/arquitectura-remake.md §3.8.
+ */
+const allowMissingAudio = process.argv.includes('--allow-missing-audio')
+const contentRoot = 'content'
+const out = 'generated'
+
+const readJson = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, 'utf8'))
+async function exists(path: string) {
+  try { await stat(path); return true } catch { return false }
+}
+async function folders(path: string) {
+  if (!await exists(path)) return []
+  return (await readdir(path, { withFileTypes: true })).filter(entry => entry.isDirectory()).map(entry => entry.name).sort()
+}
+async function jsonFiles(path: string) {
+  if (!await exists(path)) return []
+  return (await readdir(path)).filter(file => file.endsWith('.json')).sort()
+}
+/** Every `.json` of a folder, concatenated in file-name order. */
+async function readList(path: string): Promise<unknown[]> {
+  const files = await jsonFiles(path)
+  return (await Promise.all(files.map(file => readJson(join(path, file))))).flat()
 }
 
-async function readChapters() {
-  const folders = await readdir('content/ja/chapters', { withFileTypes: true })
-  return (await Promise.all(folders.filter(folder => folder.isDirectory())
-    .map(folder => folder.name).sort().map(name => readDirectory(join('chapters', name))))).flat()
+// The manifest is optional: without it legacy words simply have no audio.
+const manifestPath = join(out, 'audio/manifest.json')
+const manifest: Record<string, string> = await exists(manifestPath)
+  ? z.record(z.string(), z.string().regex(/^[\w-]+\.(wav|mp3|ogg)$/)).parse(await readJson(manifestPath))
+  : {}
+if (!await exists(manifestPath)) console.warn(`No existe ${manifestPath}: se compila sin audio.`)
+const audio: AudioLookup = key => manifest[key] && '/audio/' + manifest[key]
+
+// Illustrations are registered by path in the art documents, e.g. `scenes/platform.webp`.
+const artDocs = ['docs/design/assets.md', ...(await folders('docs/stories')).map(story => `docs/stories/${story}/arte.md`)]
+const images = new Set<string>()
+for (const doc of artDocs) {
+  if (!await exists(doc)) continue
+  for (const match of (await readFile(doc, 'utf8')).matchAll(/`([a-z0-9-]+\/[a-z0-9-]+\.webp)`/g)) images.add('/' + match[1])
 }
 
-const [lessons, [words, grammar, kanji, characters, legacyLessons]] = await Promise.all([
-  readChapters(), Promise.all(['vocab','grammar','kanji','characters','lessons'].map(readDirectory)),
-])
-const manifest = z.record(z.string(), z.string().regex(/^[\w-]+\.(wav|mp3|ogg)$/)).parse(
-  JSON.parse(await readFile('generated/audio/manifest.json', 'utf8')),
-)
-// Illustrations are registered by name in docs/design/assets.md, e.g. `scenes/platform.webp`.
-const assetList = await readFile('docs/design/assets.md', 'utf8')
-const images = new Set(Array.from(assetList.matchAll(/`((?:characters|monsters|scenes|panels|arcs)\/[a-z0-9-]+\.webp)`/g), m => '/' + m[1]))
-function audio(id: string) {
-  const filename = manifest[id]
-  if (!filename) throw new Error(`Falta audio para ${id}`)
-  return '/audio/' + filename
+await rm(join(out, 'content'), { recursive: true, force: true })
+await rm(join(out, 'stories'), { recursive: true, force: true })
+const writeOut = async (path: string, data: unknown) => {
+  await mkdir(join(out, path, '..'), { recursive: true })
+  await writeFile(join(out, path), JSON.stringify(data))
 }
-const compiled = compile({ lessons, words, grammar, kanji, characters }, audio, { images })
-const legacy = compileLegacyDeck(legacyLessons, {
-  words: z.array(wordSource).parse(words), kanji: z.array(kanjiSchema).parse(kanji),
-}, audio)
-const arcs = compileArcs(JSON.parse(await readFile('content/ja/arcs.json', 'utf8')), compiled, { images })
-const byId = new Map(compiled.map(lesson => [lesson.id, lesson]))
-if (arcs.flatMap(arc => arc.lessons).length !== compiled.length) {
-  throw new Error('Cada sesión debe pertenecer a un capítulo')
-}
-for (const arc of arcs) {
-  const sessions = arc.lessons.map(id => byId.get(id)!)
-  if (sessions.some(lesson => !lesson.pages) ||
-      sessions.at(-2)?.kind !== 'episode' || sessions.at(-1)?.kind !== 'practice') {
-    throw new Error(`El capítulo necesita viñetas, clímax y una práctica final: ${arc.id}`)
+
+const catalogs = new Map<string, LanguageCatalog>()
+const audioFiles = new Set<string>()
+for (const lang of await folders(join(contentRoot, 'languages'))) {
+  const dir = join(contentRoot, 'languages', lang)
+  const pack = languagePack(lang)
+  const data: Record<string, unknown[]> = {}
+  for (const folder of pack.enrichment?.dataFolders ?? []) data[folder] = await readList(join(dir, folder))
+  const catalog = compileLanguage({
+    language: await readJson(join(dir, 'language.json')),
+    syllabus: await readJson(join(dir, 'syllabus.json')),
+    grammar: await readList(join(dir, 'grammar')),
+    words: await readList(join(dir, 'vocab')),
+    data,
+  }, pack, audio)
+  catalogs.set(lang, catalog)
+  await writeOut(`content/${lang}/language.json`, catalog.compiled)
+  if (await exists(join(dir, 'legacy'))) {
+    const legacyDir = join(dir, 'legacy')
+    const chapters = (await Promise.all((await folders(join(legacyDir, 'chapters')))
+      .map(chapter => readList(join(legacyDir, 'chapters', chapter))))).flat()
+    const inventory = compileLegacy({
+      pilotLessons: await readList(join(legacyDir, 'lessons')),
+      chapters,
+      arcs: await readJson(join(legacyDir, 'arcs.json')),
+      deferred: await readJson(join(legacyDir, 'pilot-deferred-cards.json')),
+    }, lang, catalog.compiled.words)
+    await writeOut(`content/${lang}/legacy-inventory.json`, inventory)
   }
+  for (const word of catalog.compiled.words) if (word.audio) audioFiles.add(word.audio)
 }
-const castPortraits = new Set((characters as { portrait: string }[]).map(c => c.portrait))
-const missing = new Set<string>()
-async function size(path: string) {
-  try { return (await stat(join('apps/web/public', path))).size } catch { return undefined }
+
+const index = []
+const pending = new Set<string>()
+const castPortraits = new Set<string>()
+const usedImages = new Set<string>()
+const missingAudio: string[] = []
+for (const storyId of await folders(join(contentRoot, 'stories'))) {
+  const dir = join(contentRoot, 'stories', storyId)
+  const story = await readJson(join(dir, 'story.json'))
+  const characters = z.array(z.unknown()).parse(await readJson(join(dir, 'characters.json')))
+  for (const character of characters as { portraits?: { neutral?: string } }[]) {
+    if (character.portraits?.neutral) castPortraits.add(character.portraits.neutral)
+  }
+  const languages = Object.keys(z.object({ languages: z.record(z.string(), z.unknown()) }).parse(story).languages)
+  let declared: ReturnType<typeof compileStory>['story'] | undefined
+  for (const lang of languages) {
+    const catalog = catalogs.get(lang)
+    if (!catalog) throw new Error(`La historia ${storyId} usa un idioma sin carpeta: ${lang}`)
+    const chapterDir = join(dir, lang, 'chapters')
+    const chapters = await Promise.all((await jsonFiles(chapterDir)).map(async file => {
+      const number = Number(/^(\d+)\.json$/.exec(file)?.[1])
+      if (!Number.isInteger(number)) throw new Error(`Nombre de capítulo inválido: ${join(chapterDir, file)}`)
+      return { number, data: await readJson(join(chapterDir, file)) }
+    }))
+    const result = compileStory({ story, characters, chapters }, catalog, audio, { images, allowMissingAudio })
+    if (result.story.id !== storyId) throw new Error(`La carpeta ${storyId} declara la historia ${result.story.id}`)
+    declared = result.story
+    missingAudio.push(...result.warnings)
+    await writeOut(`stories/${storyId}/${lang}/chapters.json`, result.chapters)
+    for (const chapter of result.chapters) {
+      usedImages.add(chapter.cover)
+      for (const line of [...chapter.recap ?? [], ...chapter.lessons.flatMap(lesson => lesson.scene.lines)]) {
+        usedImages.add(line.portrait)
+        if (line.audio) audioFiles.add(line.audio)
+      }
+      for (const lesson of chapter.lessons) {
+        if (lesson.scene.panel) usedImages.add(lesson.scene.panel)
+        if (lesson.scene.background) usedImages.add(lesson.scene.background)
+      }
+    }
+  }
+  if (declared) index.push(declared)
 }
+await writeOut('stories/index.json', index)
+
 // A missing illustration is pending (the reader falls back); an empty cast portrait is an error (see images.ts).
-for (const path of [...arcs.map(a => a.cover), ...compiled.flatMap(l => [l.scene, ...l.story.flatMap(s => [s.portrait, s.panel, s.monster]),
-    ...(l.pages ?? []).flatMap(page => page.blocks.flatMap(block => block.kind === 'panel' ? [block.image] : []))])]) {
-  if (!path) continue
-  const status = imageStatus(await size(path), castPortraits.has(path))
+for (const path of usedImages) {
+  let bytes: number | undefined
+  try { bytes = (await stat(join('apps/web/public', path))).size } catch { bytes = undefined }
+  const status = imageStatus(bytes, castPortraits.has(path))
   if (status === 'empty-portrait') throw new Error(`Retrato vacío: ${path}`)
-  if (status === 'pending') missing.add(path)
+  if (status === 'pending') pending.add(path)
 }
-if (missing.size) console.warn(`Ilustraciones pendientes (la app usa un respaldo): ${[...missing].sort().join(', ')}`)
-for (const word of [...legacy.words, ...compiled.flatMap(lesson => lesson.vocab)]) {
-  if (!word.audio) continue
-  const file = await stat(join('generated', word.audio))
-  if (!file.isFile() || !file.size) throw new Error(`Audio vacío: ${word.id}`)
+if (pending.size) console.warn(`Ilustraciones pendientes (la app usa un respaldo): ${[...pending].sort().join(', ')}`)
+for (const path of audioFiles) {
+  const file = await stat(join(out, path)).catch(() => undefined)
+  if (!file?.isFile() || !file.size) throw new Error(`Audio vacío o ausente: ${path}`)
 }
-for (const lesson of compiled) {
-  for (const line of lesson.story) {
-    const file = await stat(join('generated', line.audio))
-    if (!file.isFile() || !file.size) throw new Error(`Audio vacío: ${line.id}`)
-  }
+if (missingAudio.length) {
+  console.warn(`Audio pendiente (--allow-missing-audio, solo durante la transición): ${missingAudio.length} claves, p. ej. ${missingAudio.slice(0, 3).join(', ')}`)
 }
-await mkdir('generated', { recursive: true })
-await writeFile(join('generated', 'lessons.json'), JSON.stringify(compiled))
-await writeFile(join('generated', 'arcs.json'), JSON.stringify(arcs))
-await writeFile(join('generated', 'legacy-deck.json'), JSON.stringify(legacy))

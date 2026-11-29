@@ -12,13 +12,41 @@ export type Event = EventData & {
   occurredAt: string
 }
 
+/**
+ * Cards earned by archived content (docs/arquitectura-remake.md §5.3), keyed by lesson id.
+ * The content build compiles it from `content/languages/ja/legacy/`.
+ */
+export interface LegacyInventory {
+  /** The first pilot sessions (v1 `lessons/`), resolved before `chapters`. */
+  pilotLessons: Readonly<Record<string, readonly string[]>>
+  /** Archived chapters 1–18, in their old course order. */
+  chapters: Readonly<Record<string, readonly string[]>>
+  /** Cards of revised pilot sessions that were completed with an empty snapshot. */
+  deferred: Readonly<Record<string, readonly string[]>>
+  /** Story appearances of each card in an archived chapter session; they count towards mastery. */
+  exposures?: Readonly<Record<string, Readonly<Record<string, number>>>>
+}
+
 export interface ProgressOptions {
   now?: Date
-  legacyCards?: ReadonlyMap<string, readonly string[]>
-  deferredCards?: ReadonlyMap<string, readonly string[]>
+  legacy?: LegacyInventory
+  /** Further card ids the deck accepts besides inventory and lesson cards (e.g. grammar cards). */
+  knownCards?: Iterable<string>
   /** FSRS stability (days) at which a card earns all of its mastery points. */
   masteryStabilityDays?: number
 }
+
+/**
+ * v1 events stored bare word ids, and v1 only taught Japanese. Reading (never rewriting) them
+ * as `ja:w:<id>` keeps every stored review attached to its card (§5.2).
+ */
+const legacyCardNamespace = 'ja:w:'
+export function normalizeCardId(id: string): string {
+  return id.includes(':') ? id : legacyCardNamespace + id
+}
+const normalizeAll = (ids: readonly string[]) => ids.map(normalizeCardId)
+const normalizeLists = (lists: Readonly<Record<string, readonly string[]>> = {}) =>
+  new Map(Object.entries(lists).map(([lessonId, ids]) => [lessonId, normalizeAll(ids)]))
 
 const databaseName = 'yaldalang-progress'
 const scheduler = fsrs({ enable_fuzz: false })
@@ -165,7 +193,7 @@ export interface CourseLesson {
 export function deriveProgress(
   events: readonly Event[],
   lessons: readonly CourseLesson[],
-  { now = new Date(), masteryStabilityDays = defaultMasteryStabilityDays, legacyCards, deferredCards }: ProgressOptions = {},
+  { now = new Date(), masteryStabilityDays = defaultMasteryStabilityDays, legacy, knownCards = [] }: ProgressOptions = {},
 ): {
   completed: string[]
   unlocked: string[]
@@ -179,13 +207,22 @@ export function deriveProgress(
   mastery: Record<string, number>
   /** Card words whose score reached `masteryThreshold`. */
   mastered: string[]
+  /** FSRS state of every unlocked card that has been reviewed at least once. */
+  cards: Record<string, Card>
   streak: number
 } {
   const completedLessons = new Set<string>()
   const cards = new Map<string, Card>()
   const activeDays = new Set<string>()
-  const currentCards = new Map(lessons.map(lesson => [lesson.id, lesson.cards]))
-  const courseWords = new Set([...currentCards.values(), ...(legacyCards?.values() ?? [])].flat())
+  const currentCards = new Map(lessons.map(lesson => [lesson.id, normalizeAll(lesson.cards)]))
+  const pilotCards = normalizeLists(legacy?.pilotLessons)
+  const chapterCards = normalizeLists(legacy?.chapters)
+  const deferredCards = normalizeLists(legacy?.deferred)
+  // Archived chapters come first, as the course did in v1, so the deck keeps its order.
+  const knownIds = new Set([
+    ...chapterCards.values(), ...pilotCards.values(), ...deferredCards.values(), ...currentCards.values(),
+    normalizeAll([...knownCards]),
+  ].flat())
   const unlockedCards = new Set<string>()
   const lastReviewed = new Map<string, Date>()
 
@@ -196,17 +233,19 @@ export function deriveProgress(
     if (event.type === 'lesson-completed') {
       const { lessonId, cards: snapshot } = event.payload
       completedLessons.add(lessonId)
+      // Resolution order of §5.3: snapshot, deferred for an empty snapshot, then the inventory.
       const earned = snapshot === undefined
-        ? legacyCards?.get(lessonId) ?? currentCards.get(lessonId) ?? []
-        : snapshot.length === 0 ? deferredCards?.get(lessonId) ?? snapshot : snapshot
+        ? pilotCards.get(lessonId) ?? chapterCards.get(lessonId) ?? currentCards.get(lessonId) ?? []
+        : snapshot.length === 0 ? deferredCards.get(lessonId) ?? [] : normalizeAll(snapshot)
       for (const id of earned) {
-        if (courseWords.has(id)) unlockedCards.add(id)
+        if (knownIds.has(id)) unlockedCards.add(id)
       }
       continue
     }
 
-    const { cardId, rating } = event.payload
-    if (courseWords.has(cardId)) {
+    const { rating } = event.payload
+    const cardId = normalizeCardId(event.payload.cardId)
+    if (knownIds.has(cardId)) {
       const card = cards.get(cardId) ?? createEmptyCard<Card>(occurredAt)
       cards.set(cardId, scheduler.next(card, occurredAt, rating).card)
       lastReviewed.set(cardId, occurredAt)
@@ -214,13 +253,18 @@ export function deriveProgress(
   }
 
   const completed = lessons.filter((lesson) => completedLessons.has(lesson.id)).map((lesson) => lesson.id)
-  const unlocked = [...courseWords].filter(id => unlockedCards.has(id))
+  const unlocked = [...knownIds].filter(id => unlockedCards.has(id))
   const due = unlocked.filter(id => !cards.has(id) || cards.get(id)!.due <= now)
   const exposures = new Map<string, number>()
-  for (const lesson of lessons) {
-    if (!completedLessons.has(lesson.id)) continue
-    for (const [id, count] of Object.entries(lesson.exposures ?? {})) {
-      exposures.set(id, (exposures.get(id) ?? 0) + count)
+  const appearances = [
+    ...Object.entries(legacy?.exposures ?? {}),
+    ...lessons.map(lesson => [lesson.id, lesson.exposures ?? {}] as const),
+  ]
+  for (const [lessonId, counts] of appearances) {
+    if (!completedLessons.has(lessonId)) continue
+    for (const [id, count] of Object.entries(counts)) {
+      const cardId = normalizeCardId(id)
+      exposures.set(cardId, (exposures.get(cardId) ?? 0) + count)
     }
   }
   const mastery: Record<string, number> = {}
@@ -237,7 +281,12 @@ export function deriveProgress(
     mastery[first]! - mastery[second]! ||
     (lastReviewed.get(first)?.getTime() ?? 0) - (lastReviewed.get(second)?.getTime() ?? 0))
   const mastered = unlocked.filter(id => mastery[id]! >= masteryThreshold)
-  return { completed, unlocked, due, practice, mastery, mastered, streak: deriveStreak(activeDays, now) }
+  const states: Record<string, Card> = {}
+  for (const id of unlocked) {
+    const card = cards.get(id)
+    if (card) states[id] = card
+  }
+  return { completed, unlocked, due, practice, mastery, mastered, cards: states, streak: deriveStreak(activeDays, now) }
 }
 
 export * from './readingAid'

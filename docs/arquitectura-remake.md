@@ -32,6 +32,7 @@ content/
     kanji/*.json             # solo ja: datos del paquete
     diagnostic.json          # preguntas del diagnóstico por unidad
     legacy/                  # solo ja: contenido archivado (§6), no aparece en la app
+      lessons/ chapters/<NN>/ arcs.json pilot-deferred-cards.json
   stories/<story>/
     story.json               # idiomas que cubre y tramo del temario por idioma
     characters.json          # personajes compartidos; nombre y voz por idioma
@@ -80,10 +81,25 @@ grammar = {
   explanation: localized,                 // la sección de preparación
   notes?: [{ kind: string, text: localized }],  // las define el paquete: ja → casual/formal/anime
   examples: sentence[≥2],
-  conceptChecks: choice[≥1],              // «¿por qué は y no が?»: comprueba la comprensión
-  drills: drill[≥3],                      // ejercicios para la tarjeta de repaso
+  conceptChecks?: choice[≥1],             // «¿por qué は y no が?»: comprueba la comprensión
+  drills?: drill[≥3],                     // ejercicios para la tarjeta de repaso
 }
 drill = cloze | build | choice            // cada uno con una oración tokenizada
+```
+
+`conceptChecks` y `drills` son opcionales en el esquema para que los puntos convertidos del piloto
+sigan siendo válidos. El compilador los exige para cada punto que introduce una lección de historia.
+Los puntos de ja se convirtieron desde el formato anterior: `level` sale de `minnaLessons` (1–25 → N5,
+26–50 → N4), `explanation` del antiguo `brief` y las notas `casual`, `formal` y `anime` de los campos
+del mismo nombre. `minnaLessons` desaparece: el orden lo da el temario.
+
+Ejercicios (`packages/shared/src/content.ts`):
+
+```ts
+exercise = choice | cloze | build         // todos: { id, prompt, feedback, grammarIds? }
+choice = { kind: 'choice', lineId?, sentence?, options: localized[≥2], answer }
+cloze  = { kind: 'cloze', sentence, blank: índiceDeToken, options: text[≥2], answer }
+build  = { kind: 'build', sentence, distractors: slug[] }
 ```
 
 ### 3.4 Palabra
@@ -104,7 +120,7 @@ alemán se toma de `word.extra`.
 
 ```ts
 story = { id, title: localized, languages: { [lang]: { from: unitId, to: unitId } } }
-character = { id, portraits: { [expression]: path }, names: { [lang]: text }, voices: { [lang]: voiceId } }
+character = { id, portraits: { neutral: path, [expression]: path }, names: { [lang]: text }, voices: { [lang]: voiceId } }
 
 chapter = {
   id, title: localized, cover: path,
@@ -117,11 +133,22 @@ chapter = {
   }],
   closing: { prose: paragraph[], evaluation: exercise[≥3] },   // cada pregunta declara grammarIds
 }
-line = sentence + { id, kind: 'dialogue' | 'narration', speaker, expression? }
+paragraph = sentence[≥1]
+line = studiedLine | interfaceLine
+studiedLine   = sentence + { id, kind: 'dialogue' | 'narration', speaker, expression? }
+interfaceLine = { id, kind: 'narration', speaker, expression?, text: localized }
 ```
 
 La narración del mentor es `kind: 'narration'` con `speaker` igual al mentor, y aparece en la misma
-caja de texto de la escena.
+caja de texto de la escena. **Empieza en el idioma de la interfaz y pasa poco a poco al idioma que se
+estudia** conforme la gramática lo permite (decisión del 2026-11-29). Por eso una narración (y una línea
+del resumen) puede ser de dos formas:
+
+- **En el idioma que se estudia:** tokenizada, con las reglas normales de i+1 y con audio.
+- **En el idioma de la interfaz:** `text: localized`, sin tokens, sin comprobación de i+1 y sin audio
+  del idioma que se estudia. Sí se exige que la traducción esté completa.
+
+El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estudia.
 
 ### 3.7 Validaciones del compilador (por historia × idioma)
 
@@ -131,25 +158,68 @@ caja de texto de la escena.
 - Cada token coincide con su palabra o con una de sus formas.
 - La gramática que se introduce en una lección pertenece a su unidad o a una unidad anterior.
 - Las traducciones están completas para los idiomas de interfaz habilitados (hoy solo `es`).
-- Hay audio para cada línea.
+- Hay audio para cada línea en el idioma que se estudia (`<story>/<lang>/<lineId>`) y para cada
+  tarjeta de palabra (`<lang>/word/<slug>`; durante la transición también vale la clave antigua
+  `word-<slug>`). Las narraciones en el idioma de la interfaz no llevan audio.
 - La puntuación y los datos extra los define el paquete de idioma.
+- Los identificadores siguen §3.1: el capítulo `NN.json` debe tener el ID `<story>-<lang>-cNN` y sus
+  lecciones `…-l1`, `…-l2`… Las líneas no se repiten dentro de una historia × idioma.
+- Las imágenes (portada, viñeta, fondo y retratos de expresión) deben estar registradas en
+  `docs/design/assets.md` o en `docs/stories/<story>/arte.md`. Los retratos `neutral` siempre se
+  aceptan. Un archivo que aún no existe es un aviso, no un error.
+- Cada token, `grammarId` y distractor de las preguntas de concepto y de los drills también cumple i+1
+  en la lección que introduce el punto.
+
+**Transición del audio.** Mientras `tools/tts` no genere las claves nuevas, `pnpm content` se ejecuta
+con `--allow-missing-audio`, que convierte la falta de audio de las historias v2 en un aviso. Hay que
+quitar la bandera del script `content` de `package.json` en cuanto el pipeline de TTS escriba las claves
+nuevas. Sin `generated/audio/manifest.json` el build compila sin audio y lo avisa.
+
+### 3.8 Salidas del compilador
+
+`tools/content/build.ts` descubre los idiomas (`content/languages/*`) y las historias
+(`content/stories/*`) por carpeta; no hay rutas fijas de un idioma. Escribe:
+
+| Ruta | Contenido |
+|---|---|
+| `generated/content/<lang>/language.json` | `{ language, syllabus, grammar, words }` con IDs con prefijo; cada palabra lleva su `extra` del paquete y su audio si existe |
+| `generated/content/<lang>/legacy-inventory.json` | inventario legacy (§5.3), solo si existe `content/languages/<lang>/legacy/` |
+| `generated/stories/index.json` | historias declaradas (`story.json`) |
+| `generated/stories/<story>/<lang>/chapters.json` | capítulos compilados: tokens con `lemmaId` y `grammarIds` con prefijo, líneas con `speakerName`, `portrait` y `audio` |
+
+La web carga estos archivos con `import.meta.glob` (`apps/web/src/course.ts`).
 
 ## 4. Contrato `LanguagePack` (`packages/shared` + `packages/lang-<lang>`)
 
 ```ts
-interface LanguagePack {
-  id: 'ja' | 'de' | 'ru'
+interface LanguagePack<Node, Notes> {     // packages/shared/src/languagePack.ts
+  id: string
   htmlLang: string
   punctuation: RegExp
-  wordExtra: ZodType               // valida word.extra
+  wordExtra: ZodType               // valida word.extra ya enriquecido
   grammarNoteKinds: string[]       // ja: casual, formal, anime
-  readingAid: ReadingAid           // needsAid(token, word?), render(token, word?, visible)
-  WordNotes?: Component            // ja: mini-ficha de kanji
+  readingAid: ReadingAid           // needsAid(token, word?), render(token, visible, word?)
+  WordNotes?: Component            // ja: mini-ficha de kanji (lee word.extra.kanji)
+  enrichment?: WordEnrichment      // gancho de compilación para word.extra
+}
+interface WordEnrichment {
+  dataFolders: string[]            // ja: ['kanji']
+  createEnricher(data: { [folder]: unknown[] }): (word) => extra
 }
 ```
 
-La web y el compilador eligen el paquete en un **registro único** (`packages/shared/src/languages.ts`
-o equivalente). Fuera de `packages/lang-*` no puede existir `if (lang === 'ja')`.
+**Gancho de enriquecimiento.** El compilador lee cada carpeta de `dataFolders` dentro de
+`content/languages/<lang>/` como una lista plana de entradas JSON y llama a `createEnricher` con ellas.
+La función devuelta calcula el `extra` de cada palabra (combinándolo con el `extra` escrito en la
+fuente, si lo hay) o lanza un error si faltan datos. El resultado se valida con `wordExtra`. En ja,
+el `extra` es `{ kanji: [...] }`, una ficha por kanji distinto de la superficie
+(`packages/lang-ja/src/data.ts`); la puntuación `、。！？` y la expresión regular de kanji también viven ahí.
+
+La web y el compilador eligen el paquete en un **registro único**: `packages/shared/src/languages.ts`
+(`languagePack(id)`). El registro importa los paquetes por ruta relativa para no crear una dependencia
+circular entre `@yalda/shared` y `@yalda/lang-*`. Fuera de `packages/lang-*` no puede existir
+`if (lang === 'ja')`. La única excepción es la normalización de IDs del motor (§5.2), que es un hecho
+del historial y no una regla del idioma.
 
 Ayuda de lectura de cada idioma:
 - **ja:** furigana. Se oculta según el dominio de la palabra.
@@ -175,20 +245,30 @@ conserva todo el historial.
 
 ### 5.3 Inventario legacy
 
-`content/languages/ja/legacy/inventory.json` reúne en un solo lugar lo que hoy está repartido:
+El build compila el inventario a partir de los archivos archivados en `content/languages/ja/legacy/`
+(`tools/content/legacy.ts`) y lo escribe en `generated/content/ja/legacy-inventory.json`. No se versiona
+un `inventory.json` aparte: así no puede desincronizarse del archivo.
 
 ```ts
 { pilotLessons: { [lessonId]: cardId[] },    // antes content/ja/lessons
-  chapters:     { [lessonId]: cardId[] },    // capítulos 1–18 archivados
-  deferred:     { [lessonId]: cardId[] } }   // antes pilot-deferred-cards.json
+  chapters:     { [lessonId]: cardId[] },    // capítulos 1–18 archivados, en el orden del curso v1
+  deferred:     { [lessonId]: cardId[] },    // antes pilot-deferred-cards.json
+  exposures:    { [lessonId]: { [cardId]: n } } }  // apariciones en la historia (dominio, §5.3 de AGENTS.md)
 ```
+
+`exposures` no estaba en el contrato inicial, pero hace falta para conservar el puntaje de dominio:
+en v1 las apariciones de una palabra en las sesiones completadas sumaban hasta 40 puntos. Solo se
+guardan las de palabras con tarjeta. El motor recibe el inventario en `deriveProgress(events, lessons,
+{ legacy, knownCards })`. El filtro del mazo es el conjunto de todos los IDs conocidos, en este orden:
+capítulos archivados, sesiones del piloto, diferidas, contenido actual y `knownCards` (gramática).
 
 Resolución de `lesson-completed`, con el mismo orden que hoy:
 1. Si el evento trae un snapshot no vacío, se usa el snapshot.
 2. Si el snapshot está vacío, se usa `deferred`.
 3. Si no trae snapshot, se usa `pilotLessons`, luego `chapters` y por último el contenido actual.
 
-El catálogo de palabras legacy se sigue compilando para que el mazo pueda mostrarlas.
+El catálogo de palabras legacy es el mismo vocabulario del idioma (`content/languages/ja/vocab/`), que
+se compila completo en `language.json`. El build falla si una tarjeta del inventario no está en él.
 
 ### 5.4 Tarjetas de gramática
 
@@ -212,7 +292,12 @@ El catálogo de palabras legacy se sigue compilando para que el mazo pueda mostr
   `pilot-deferred-cards.json` → `content/languages/ja/legacy/`.
 - La web ya no los reproduce. Solo se compilan el inventario y el catálogo de palabras.
 - Prueba obligatoria: un registro de eventos de la versión actual produce **los mismos estados FSRS**
-  antes y después de la migración, salvo el prefijo de los IDs.
+  antes y después de la migración, salvo el prefijo de los IDs. Está en
+  `packages/engine/src/preservation.test.ts` (con el registro y la salida de v1 grabados en
+  `packages/engine/src/fixtures/v1-deck.json`) y en `tools/content/legacy.test.ts`, que compila el
+  inventario desde los archivos archivados y reproduce el mismo mazo.
+- `content:gen` (el generador de guiones del formato v1) se eliminó junto con el compilador v1. Se puede
+  recuperar del historial de git si se quiere un generador para el formato v2.
 
 ## 7. Web (`apps/web`)
 
@@ -238,8 +323,8 @@ el idioma (`<story>/<lang>/<lineId>`, `<lang>/word/<slug>`). Las voces y sus lic
 | Fase | Contenido | Estado |
 |---|---|---|
 | 0 | Dirección, biblia de fantasía, guía de historias y dirección de arte | en curso |
-| 1 | Legacy + IDs con namespace + inventario + prueba de preservación del mazo | pendiente |
-| 2 | Esquemas v2, `LanguagePack`, compilador por historia × idioma, nueva estructura de carpetas | pendiente |
+| 1 | Legacy + IDs con namespace + inventario + prueba de preservación del mazo | hecho |
+| 2 | Esquemas v2, `LanguagePack`, compilador por historia × idioma, nueva estructura de carpetas | hecho (contenido semilla mínimo) |
 | 3 | Motor: tarjetas de gramática, eventos nuevos, diagnóstico, modo lectura | pendiente |
 | 4 | Paquetes `lang-de` y `lang-ru`; adaptadores TTS de/ru | pendiente |
 | 5 | Contenido: temario ja (N5 inicial), Tokio cap. 1 remake, fantasía cap. 1 en ja/de/ru, temarios A1 iniciales, diagnósticos | pendiente |

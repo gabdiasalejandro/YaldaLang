@@ -1,26 +1,38 @@
 # tools/content
 
-- `build.ts` (`pnpm content`): valida y compila el contenido a JSON estático.
-- `gen.ts` (`pnpm content:gen <script.json> [--out ruta.json]`): expande un guion compacto de sesión al JSON
-  verboso de `content/ja/chapters/NN/NN.json` (sin `--out` imprime por stdout). El formato de salida es el
-  de los archivos existentes. Ejemplos reales en `fixtures/*.script.json`; `generate.test.ts` comprueba que
-  reproducen los JSON versionados byte a byte.
+`build.ts` (`pnpm content`) descubre los idiomas (`content/languages/*`) y las historias
+(`content/stories/*`), valida cada historia × idioma y escribe el JSON estático de `generated/`.
+El contrato completo está en `docs/arquitectura-remake.md` §3.
 
-## Guion compacto
+| Archivo | Función |
+|---|---|
+| `compile.ts` | `compileLanguage` (esquemas, temario, notas de gramática, enriquecimiento de palabras con el paquete de idioma) y `compileStory` (reglas i+1 de §3.7) |
+| `legacy.ts` | inventario de tarjetas del piloto archivado en `content/languages/<lang>/legacy/` |
+| `images.ts` | estado de cada ilustración referida: presente, pendiente o retrato vacío |
 
-```json
-{ "id": "ja-c10-01", "title": "…", "goal": "…", "intro": "…", "vocab": ["toki"], "cards": ["toki"], "grammar": ["toki"],
-  "story": [{ "id": "c10-kai-light", "speaker": "kai", "register": "casual", "expression": "angry",
-    "text": "電気 が すごい 。 何:nani|なん", "es": "Traducción.", "grammar": ["subject-ga"] }],
-  "exercises": [{ "id": "c10-why", "kind": "comprehension", "word": "jikan", "line": "c10-kai-light",
-    "prompt": "…", "options": ["A", "B"], "answer": 0, "feedback": "…" },
-    { "id": "c10-build", "kind": "build", "line": "c10-kai-light", "prompt": "…", "feedback": "…", "distractors": ["ni"] }],
-  "reading": [], "pages": [["panel full: /scenes/x.webp | alt", "caption: texto", "dialogue: id1 id2", "intro: w1 w2 ; g1", "exercise: c10-why"]] }
-```
+## Salidas
 
-- Textos `{es}` se escriben como cadenas. `kind` (`episode`/`practice`) y `after` (por defecto `scene`) son opcionales.
-- Tokens separados por espacios: `superficie[:lemaId][|lectura]`. La lectura se toma del catálogo
-  (`content/ja/vocab`, incluidas las `forms`); si la superficie es ambigua (何: なに/なん) el error lista las
-  opciones y se elige con `何:nani|なん`. Puntuación `、。！？` es automática (`punct`).
-- Bloques de página: `panel [full|wide]: ruta | alt`, `caption:`, `dialogue:`, `intro: palabras ; gramática`, `exercise:`.
-- El generador no valida i+1 ni imágenes: eso lo hace `pnpm content`.
+- `generated/content/<lang>/language.json`: idioma, temario, gramática y todas las palabras.
+- `generated/content/<lang>/legacy-inventory.json`: inventario legacy, si existe la carpeta `legacy/`.
+- `generated/stories/index.json` y `generated/stories/<story>/<lang>/chapters.json`.
+
+## Reglas principales
+
+- Se dan por sabidas las unidades del temario anteriores a `from` de la historia.
+- Cada lección introduce en su preparación la gramática y el vocabulario nuevos. La gramática debe
+  pertenecer a la unidad de la lección o a una anterior, y debe tener preguntas de concepto y al menos
+  tres drills.
+- Los ejemplos de cada palabra y de cada punto introducido, las líneas de la escena, las preguntas, la
+  prosa de cierre y la evaluación solo usan lo ya introducido.
+- La narración del mentor puede ir en el idioma de la interfaz (`text: { es }`): no se tokeniza ni
+  necesita audio.
+- La puntuación la define el paquete de idioma (ja: `、。！？` con `lemmaId: "punct"`).
+- Los IDs de capítulo y lección siguen el nombre del archivo: `01.json` → `<story>-<lang>-c01`,
+  lecciones `…-l1`, `…-l2`.
+
+## Audio
+
+Cada línea en el idioma que se estudia necesita la clave `<story>/<lang>/<lineId>` del manifiesto
+(`generated/audio/manifest.json`), y cada tarjeta `<lang>/word/<slug>` (o la clave antigua
+`word-<slug>`). Con `--allow-missing-audio` la falta de audio es un aviso; la bandera solo existe
+mientras el pipeline de TTS adopta las claves nuevas. Sin manifiesto, el build compila sin audio.
