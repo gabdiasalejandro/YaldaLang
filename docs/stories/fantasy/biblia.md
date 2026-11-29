@@ -298,7 +298,7 @@ japonés, por ejemplo).
 
 ## 9. Preguntas abiertas
 
-- **Q1.** ¿La narración de Vasilisa en A1 va en el idioma de la interfaz o en el idioma estudiado?
+- **Q1 (resuelta, 2026-11-29).** La narración empieza en el idioma de la interfaz y pasa poco a poco al idioma estudiado.
 - **Q2.** ¿A quién protege Tanya?
 - **Q3.** ¿Quién narra «Antes, en…» después de la muerte de Vasilisa?
 - **Q4.** ¿Quién le da el amuleto a Aljoscha y dónde estaba el otro antes de que Tanya lo robara?
