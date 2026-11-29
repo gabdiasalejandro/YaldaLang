@@ -1,0 +1,2065 @@
+{
+  "id": "tokyo-ja-c06",
+  "title": {
+    "es": "El precio del hilo"
+  },
+  "cover": "/arcs/arc-6.webp",
+  "recap": [
+    {
+      "id": "c06-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Los hilos rojos se rompen y el nanashi crece hasta tapar el callejón. Ren sigue con la boca abierta ante la placa del suelo."
+      }
+    },
+    {
+      "id": "c06-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "En la sala de calderas, Ren aprendió a esperar. Kai terminó dejándole sitio, aunque todavía calla el nombre del hombre del abrigo."
+      }
+    },
+    {
+      "id": "c06-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Esta noche les acompaño en su primera caza después del entrenamiento. El nombre de la víctima está escrito en una placa, pero una mancha cubre el final."
+      }
+    },
+    {
+      "id": "c06-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Les dije que miraran bien antes de hablar. Ren ha visto las primeras letras y cree que bastan."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c06-l1",
+      "unit": "n5-29",
+      "title": {
+        "es": "Una letra de más"
+      },
+      "prep": {
+        "grammar": [
+          "comparison"
+        ],
+        "vocab": [
+          "yori",
+          "hou",
+          "iu"
+        ],
+        "cards": [
+          "yori",
+          "hou",
+          "iu"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch06-wrong-name.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c06-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren alza el farol y llama Haruka a la figura del callejón. La placa solo deja leer el principio. El nanashi crece en cuanto oye el nombre equivocado; Sui tira de Ren hacia la salida."
+            }
+          },
+          {
+            "id": "c06-l1-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "より",
+                "reading": "より",
+                "lemmaId": "yori"
+              },
+              {
+                "surface": "強い",
+                "reading": "つよい",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es más fuerte que el monstruo de ayer."
+            },
+            "grammarIds": [
+              "comparison",
+              "possession",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c06-l1-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "今",
+                "reading": "いま",
+                "lemmaId": "ima"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "方",
+                "reading": "ほう",
+                "lemmaId": "hou"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "強い",
+                "reading": "つよい",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Ahora es más fuerte?"
+            },
+            "grammarIds": [
+              "comparison",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un nombre equivocado alimenta al nanashi. Se lo digo después de que ve el resultado: no puede completar con una suposición lo que la tinta oculta. Ren baja la mirada hacia la placa."
+            }
+          },
+          {
+            "id": "c06-l1-d4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "言わない",
+                "reading": "いわない",
+                "lemmaId": "iu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No digo el nombre."
+            },
+            "grammarIds": [
+              "object-wo",
+              "verb-negative"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué crece la criatura?"
+          },
+          "options": [
+            {
+              "es": "Ren ha dicho un nombre equivocado."
+            },
+            {
+              "es": "Sui apagó la luz eléctrica."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "R4: un nombre equivocado alimenta al nanashi."
+          },
+          "grammarIds": [
+            "comparison"
+          ]
+        },
+        {
+          "id": "c06-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Es más fuerte que el monstruo de ayer."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 昨日の化け物より強い。"
+          },
+          "grammarIds": [
+            "comparison"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "より",
+                "reading": "より",
+                "lemmaId": "yori"
+              },
+              {
+                "surface": "強い",
+                "reading": "つよい",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es más fuerte que el monstruo de ayer."
+            },
+            "grammarIds": [
+              "comparison",
+              "possession",
+              "adjectives"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c06-l2",
+      "unit": "n5-30",
+      "title": {
+        "es": "El aplauso"
+      },
+      "prep": {
+        "grammar": [
+          "superlative"
+        ],
+        "vocab": [
+          "ichiban"
+        ],
+        "cards": [
+          "ichiban"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/hiruko.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c06-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un brazo de tinta alcanza la entrada. Kai empuja a Ren y recibe el golpe en el brazo. La criatura se hunde en una alcantarilla. Desde un portal llegan aplausos lentos."
+            }
+          },
+          {
+            "id": "c06-l2-d1",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estoy bien."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c06-l2-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "一番",
+                "reading": "いちばん",
+                "lemmaId": "ichiban"
+              },
+              {
+                "surface": "悪い",
+                "reading": "わるい",
+                "lemmaId": "warui"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo soy el que tiene más culpa."
+            },
+            "grammarIds": [
+              "superlative",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c06-l2-d3",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "おい",
+                "reading": "おい",
+                "lemmaId": "oi"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eh, Hiruko."
+            },
+            "grammarIds": [
+              "rough-speech"
+            ]
+          },
+          {
+            "id": "c06-l2-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El hombre del abrigo sale con las manos juntas. Kai acaba de dar el nombre que no quiso decir en la base. Ren lo mira: es humano y no lleva farol."
+            }
+          },
+          {
+            "id": "c06-l2-d5",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Hiruko."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué confirma el saludo de Kai?"
+          },
+          "options": [
+            {
+              "es": "Reconocía a Hiruko."
+            },
+            {
+              "es": "Creía que el hombre era Hayato."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El nombre que callaba pertenece al hombre del abrigo."
+          },
+          "grammarIds": [
+            "superlative"
+          ]
+        },
+        {
+          "id": "c06-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Yo soy el que tiene más culpa."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 僕が一番悪い。"
+          },
+          "grammarIds": [
+            "superlative"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "一番",
+                "reading": "いちばん",
+                "lemmaId": "ichiban"
+              },
+              {
+                "surface": "悪い",
+                "reading": "わるい",
+                "lemmaId": "warui"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo soy el que tiene más culpa."
+            },
+            "grammarIds": [
+              "superlative",
+              "adjectives"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c06-l3",
+      "unit": "n5-31",
+      "title": {
+        "es": "Lo que se ofrece"
+      },
+      "prep": {
+        "grammar": [
+          "want-hoshii"
+        ],
+        "vocab": [
+          "hoshii",
+          "musubu"
+        ],
+        "cards": [
+          "hoshii",
+          "musubu"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch06-hayato-thread.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c06-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko abre el forro del abrigo y ofrece el nombre exacto a cambio del farol de Ren. Sonríe como si solo vendiera una herramienta. Sui se coloca entre ellos."
+            }
+          },
+          {
+            "id": "c06-l3-d1",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quieren un nombre?"
+            },
+            "grammarIds": [
+              "want-hoshii",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l3-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quiero el nombre."
+            },
+            "grammarIds": [
+              "want-hoshii"
+            ]
+          },
+          {
+            "id": "c06-l3-d3",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "使わない",
+                "reading": "つかわない",
+                "lemmaId": "tsukau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El farol no se usa."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c06-l3-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko deja una tarjeta y se aparta. Un oficinista entra en el callejón sin ver la tinta que sube a su espalda. Le ato un hilo rojo a la muñeca. La criatura deja al hombre y se vuelve hacia mí."
+            }
+          },
+          {
+            "id": "c06-l3-d5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "結ぶ",
+                "reading": "むすぶ",
+                "lemmaId": "musubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo ato el lazo."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c06-l3-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Mientras veo al oficinista, el lazo protege su nombre. A cambio deja el mío expuesto. Solo puedo proteger a una persona y no puedo atármelo a mí mismo. Ren ve cómo cambia el blanco del ataque."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuál es el precio del lazo?"
+          },
+          "options": [
+            {
+              "es": "Expone el nombre de quien lo ata."
+            },
+            {
+              "es": "Le roba el nombre a quien recibe el hilo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El lazo protege a otro exponiendo al guardián."
+          },
+          "grammarIds": [
+            "want-hoshii"
+          ]
+        },
+        {
+          "id": "c06-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Quieren un nombre?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 名前がほしいですか？"
+          },
+          "grammarIds": [
+            "want-hoshii"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quieren un nombre?"
+            },
+            "grammarIds": [
+              "want-hoshii",
+              "question"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c06-l4",
+      "unit": "n5-32",
+      "title": {
+        "es": "La voz prestada"
+      },
+      "prep": {
+        "grammar": [
+          "want-tai"
+        ],
+        "vocab": [
+          "koe"
+        ],
+        "cards": [
+          "koe"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc1-hayato-binds.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c06-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Levanto la placa bajo la farola y limpio el final con la manga. Harumi. Digo el nombre; la criatura queda sujeta, pero aún tira de los hilos. Intento repetirlo y no sale voz."
+            }
+          },
+          {
+            "id": "c06-l4-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ない",
+                "reading": "ない",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No tiene voz."
+            },
+            "grammarIds": [
+              "existence",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c06-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守りたい",
+                "reading": "まもりたい",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quiero proteger los nombres de todos."
+            },
+            "grammarIds": [
+              "want-tai",
+              "object-wo",
+              "possession"
+            ]
+          },
+          {
+            "id": "c06-l4-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El farol se alimenta de la voz: después de nombrar no puedo volver a alzarla todavía. Ren me mira, vuelve a leer cada letra y dice Harumi. Sus hilos se suman a los míos; la figura se encoge."
+            }
+          },
+          {
+            "id": "c06-l4-d4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "使いたい",
+                "reading": "つかいたい",
+                "lemmaId": "tsukau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quiero usar el farol."
+            },
+            "grammarIds": [
+              "want-tai",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c06-l4-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La mujer se detiene al otro lado de la calle y recuerda su nombre. Pongo la mano sobre la cabeza de Ren. Hiruko regresa con otra oferta: sabe dónde se esconde el sabueso. Kai no aparta los ojos de él."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Ren tiene que pronunciar el nombre al final?"
+          },
+          "options": [
+            {
+              "es": "Hayato se ha quedado sin voz."
+            },
+            {
+              "es": "Hayato no pudo leer ninguna letra de la placa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "R5: nombrar consume la voz; Ren verifica el nombre antes de apoyar el lazo."
+          },
+          "grammarIds": [
+            "want-tai"
+          ]
+        },
+        {
+          "id": "c06-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Quiero proteger los nombres de todos."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 皆の名前を守りたい。"
+          },
+          "grammarIds": [
+            "want-tai"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守りたい",
+                "reading": "まもりたい",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quiero proteger los nombres de todos."
+            },
+            "grammarIds": [
+              "want-tai",
+              "object-wo",
+              "possession"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren dijo un nombre."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ハルカ",
+              "reading": "ハルカ",
+              "lemmaId": "haruka"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es Haruka."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ハルカ",
+              "reading": "ハルカ",
+              "lemmaId": "haruka"
+            },
+            {
+              "surface": "じゃなかった",
+              "reading": "じゃなかった",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No era Haruka."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なった",
+              "reading": "なった",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo se hizo más fuerte."
+          },
+          "grammarIds": [
+            "become",
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "より",
+              "reading": "より",
+              "lemmaId": "yori"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es más fuerte que el de ayer."
+          },
+          "grammarIds": [
+            "comparison",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "方",
+              "reading": "ほう",
+              "lemmaId": "hou"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ahora es más fuerte."
+          },
+          "grammarIds": [
+            "comparison"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守った",
+              "reading": "まもった",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai protegió a Ren."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko llegó."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai odia a Hiruko más que a nadie."
+          },
+          "grammarIds": [
+            "superlative",
+            "like-dislike"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quieres el nombre?"
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quieres el farol?"
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使いたい",
+              "reading": "つかいたい",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo quiero usar el farol."
+          },
+          "grammarIds": [
+            "want-tai",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守りたい",
+              "reading": "まもりたい",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero proteger los nombres de todos."
+          },
+          "grammarIds": [
+            "want-tai",
+            "object-wo",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "結ぶ",
+              "reading": "むすぶ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro ata el lazo."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo viene."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ハルミ",
+              "reading": "ハルミ",
+              "lemmaId": "harumi"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es Harumi."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro no tiene voz."
+          },
+          "grammarIds": [
+            "existence",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo digo el nombre."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ハルミ",
+              "reading": "ハルミ",
+              "lemmaId": "harumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es el nombre de Harumi."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Dónde está Hiruko?"
+          },
+          "grammarIds": [
+            "location",
+            "question"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c06-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué crece la criatura?"
+        },
+        "options": [
+          {
+            "es": "Ren ha dicho un nombre equivocado."
+          },
+          {
+            "es": "Sui apagó la luz eléctrica."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "R4: un nombre equivocado alimenta al nanashi."
+        },
+        "grammarIds": [
+          "comparison"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "より",
+              "reading": "より",
+              "lemmaId": "yori"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es más fuerte que el de ayer."
+          },
+          "grammarIds": [
+            "comparison",
+            "possession"
+          ]
+        }
+      },
+      {
+        "id": "c06-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué confirma el saludo de Kai?"
+        },
+        "options": [
+          {
+            "es": "Reconocía a Hiruko."
+          },
+          {
+            "es": "Creía que el hombre era Hayato."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El nombre que callaba pertenece al hombre del abrigo."
+        },
+        "grammarIds": [
+          "superlative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai odia a Hiruko más que a nadie."
+          },
+          "grammarIds": [
+            "superlative",
+            "like-dislike"
+          ]
+        }
+      },
+      {
+        "id": "c06-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuál es el precio del lazo?"
+        },
+        "options": [
+          {
+            "es": "Expone el nombre de quien lo ata."
+          },
+          {
+            "es": "Le roba el nombre a quien recibe el hilo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El lazo protege a otro exponiendo al guardián."
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quieres el nombre?"
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "question"
+          ]
+        }
+      },
+      {
+        "id": "c06-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Ren tiene que pronunciar el nombre al final?"
+        },
+        "options": [
+          {
+            "es": "Hayato se ha quedado sin voz."
+          },
+          {
+            "es": "Hayato no pudo leer ninguna letra de la placa."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "R5: nombrar consume la voz; Ren verifica el nombre antes de apoyar el lazo."
+        },
+        "grammarIds": [
+          "want-tai"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使いたい",
+              "reading": "つかいたい",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo quiero usar el farol."
+          },
+          "grammarIds": [
+            "want-tai",
+            "object-wo"
+          ]
+        }
+      }
+    ]
+  }
+}

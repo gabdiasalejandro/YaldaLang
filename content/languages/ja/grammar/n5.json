@@ -8486,7 +8486,7 @@
     },
     "pattern": "A は B より Adj · A の方が Adj",
     "explanation": {
-      "es": "より marca con qué se compara y の方が, el lado que gana: 今の方が強い."
+      "es": "より marca con qué se compara y の方が, el lado que gana: 今の方が強い. B より強い: «más fuerte que B». A の方が強い: «A es más fuerte». Se pueden juntar: 灯の方が、呪術より強い. En formal se añade です al adjetivo: 今の方が強いです."
     },
     "notes": [
       {
@@ -8584,6 +8584,208 @@
           "comparison"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "comparison-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué marca より en 昨日の化け物より強い?"
+        },
+        "options": [
+          {
+            "es": "El término con el que se compara."
+          },
+          {
+            "es": "El elemento que siempre es el más fuerte."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "より introduce la referencia; la frase afirma que algo la supera."
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "comparison-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Es más fuerte que el bicho de ayer."
+          },
+          {
+            "es": "Lo contrario: Es más fuerte que el bicho de ayer."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "より marca con qué se compara y の方が, el lado que gana: 今の方が強い."
+        },
+        "grammarIds": [
+          "comparison"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "より",
+              "reading": "より",
+              "lemmaId": "yori"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es más fuerte que el bicho de ayer."
+          },
+          "grammarIds": [
+            "comparison",
+            "possession"
+          ]
+        }
+      },
+      {
+        "id": "comparison-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Ahora es más fuerte."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "方",
+              "reading": "ほう",
+              "lemmaId": "hou"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ahora es más fuerte."
+          },
+          "grammarIds": [
+            "comparison"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón A は B より Adj · A の方が Adj"
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      },
+      {
+        "id": "comparison-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "方",
+              "reading": "ほう",
+              "lemmaId": "hou"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ahora es más fuerte."
+          },
+          "grammarIds": [
+            "comparison"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "強い",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 強い; A は B より Adj · A の方が Adj"
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
     ]
   },
   {
@@ -8594,7 +8796,7 @@
     },
     "pattern": "(N の中で) X が 一番 Adj",
     "explanation": {
-      "es": "一番 delante de un adjetivo es «el más»: 一番強い."
+      "es": "一番 delante de un adjetivo es «el más»: 一番強い. 一番 va justo delante del adjetivo: 一番悪い, «el peor». の中で dice entre qué se elige: 化け物の中で、あれが一番強い. En formal: 一番強いです."
     },
     "notes": [
       {
@@ -8709,6 +8911,247 @@
           "subject-ga"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "superlative-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usar 一番 en vez de より?"
+        },
+        "options": [
+          {
+            "es": "Para señalar el máximo dentro de un grupo."
+          },
+          {
+            "es": "Para expresar únicamente una comparación entre dos sin grupo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "一番 presenta el grado máximo; el contexto delimita el grupo."
+        },
+        "grammarIds": [
+          "superlative"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "superlative-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Sui es la más increíble."
+          },
+          {
+            "es": "Lo contrario: Sui es la más increíble."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "一番 delante de un adjetivo es «el más»: 一番強い."
+        },
+        "grammarIds": [
+          "superlative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "すごい",
+              "reading": "すごい",
+              "lemmaId": "sugoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui es la más increíble."
+          },
+          "grammarIds": [
+            "superlative",
+            "subject-ga"
+          ]
+        }
+      },
+      {
+        "id": "superlative-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: De todos los nanashi, ese es el más fuerte."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "are"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "De todos los nanashi, ese es el más fuerte."
+          },
+          "grammarIds": [
+            "superlative",
+            "demonstratives",
+            "subject-ga"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón (N の中で) X が 一番 Adj"
+        },
+        "grammarIds": [
+          "superlative"
+        ]
+      },
+      {
+        "id": "superlative-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "are"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "De todos los nanashi, ese es el más fuerte."
+          },
+          "grammarIds": [
+            "superlative",
+            "demonstratives",
+            "subject-ga"
+          ]
+        },
+        "blank": 8,
+        "options": [
+          "強い",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 強い; (N の中で) X が 一番 Adj"
+        },
+        "grammarIds": [
+          "superlative"
+        ]
+      }
     ]
   },
   {
@@ -8719,7 +9162,7 @@
     },
     "pattern": "N が ほしい",
     "explanation": {
-      "es": "ほしい es querer tener algo: 灯がほしい, «quiero un farol»."
+      "es": "ほしい es querer tener algo: 灯がほしい, «quiero un farol». Lo que se quiere va con が: 名前がほしい. ほしい se comporta como un adjetivo en い. Para preguntar a alguien de confianza basta la entonación: ほしい？ En formal se añade です: ほしいです. Para preguntar, ほしいですか."
     },
     "notes": [
       {
@@ -8807,6 +9250,199 @@
           "question"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "want-hoshii-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 名前がほしい no usa たい?"
+        },
+        "options": [
+          {
+            "es": "Se desea tener un sustantivo, no realizar una acción."
+          },
+          {
+            "es": "たい siempre niega un deseo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ほしい se refiere a lo que quieres tener y suele llevar が."
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "want-hoshii-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Quiero un farol."
+          },
+          {
+            "es": "Lo contrario: Quiero un farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ほしい es querer tener algo: 灯がほしい, «quiero un farol»."
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero un farol."
+          },
+          "grammarIds": [
+            "want-hoshii"
+          ]
+        }
+      },
+      {
+        "id": "want-hoshii-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: ¿Quiere un nombre?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quiere un nombre?"
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "question"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N が ほしい"
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ]
+      },
+      {
+        "id": "want-hoshii-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quiere un nombre?"
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "question"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "か",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es か; N が ほしい"
+        },
+        "grammarIds": [
+          "want-hoshii"
+        ]
+      }
     ]
   },
   {
@@ -8817,7 +9453,7 @@
     },
     "pattern": "V(ます) → V-たい",
     "explanation": {
-      "es": "Para decir lo que quieres hacer, cambia ます por たい: 使います → 使いたい."
+      "es": "Para decir lo que quieres hacer, cambia ます por たい: 使います → 使いたい. Se quita ます y se añade たい: 行きます → 行きたい, 守ります → 守りたい. El resultado funciona como un adjetivo en い. En formal se añade です: 使いたいです. Para preguntar, 行きたいですか."
     },
     "notes": [
       {
@@ -8905,6 +9541,202 @@
           "want-tai",
           "possession",
           "object-wo"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "want-tai-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 守りたい no significa que ya protegiste a alguien?"
+        },
+        "options": [
+          {
+            "es": "Expresa el deseo de hacer la acción."
+          },
+          {
+            "es": "Porque たい es la forma de pasado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La raíz de ます más たい expresa lo que uno quiere hacer."
+        },
+        "grammarIds": [
+          "want-tai"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "want-tai-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Quiero usar el farol."
+          },
+          {
+            "es": "Lo contrario: Quiero usar el farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para decir lo que quieres hacer, cambia ます por たい: 使います → 使いたい."
+        },
+        "grammarIds": [
+          "want-tai"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使いたい",
+              "reading": "つかいたい",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero usar el farol."
+          },
+          "grammarIds": [
+            "want-tai",
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "want-tai-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Quiero proteger el nombre de todos."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守りたい",
+              "reading": "まもりたい",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero proteger el nombre de todos."
+          },
+          "grammarIds": [
+            "want-tai",
+            "possession",
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V(ます) → V-たい"
+        },
+        "grammarIds": [
+          "want-tai"
+        ]
+      },
+      {
+        "id": "want-tai-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守りたい",
+              "reading": "まもりたい",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero proteger el nombre de todos."
+          },
+          "grammarIds": [
+            "want-tai",
+            "possession",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "守りたい",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 守りたい; V(ます) → V-たい"
+        },
+        "grammarIds": [
+          "want-tai"
         ]
       }
     ]

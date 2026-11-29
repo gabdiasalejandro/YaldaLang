@@ -434,14 +434,44 @@
       {
         "tokens": [
           {
-            "surface": "僕",
-            "reading": "ぼく",
-            "lemmaId": "boku"
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Digo el nombre."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
           },
           {
             "surface": "言わない",
@@ -455,39 +485,10 @@
           }
         ],
         "translation": {
-          "es": "No lo diré."
-        },
-        "grammarIds": [
-          "verb-negative"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "言いません",
-            "reading": "いいません",
-            "lemmaId": "iu"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
           "es": "No digo el nombre."
         },
         "grammarIds": [
+          "object-wo",
           "verb-negative"
         ]
       }

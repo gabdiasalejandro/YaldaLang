@@ -611,34 +611,14 @@
       {
         "tokens": [
           {
-            "surface": "この",
-            "reading": "この",
-            "lemmaId": "kono"
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
           },
           {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "ため",
-            "reading": "ため",
-            "lemmaId": "tame"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
           },
           {
             "surface": "結ぶ",
@@ -652,11 +632,40 @@
           }
         ],
         "translation": {
-          "es": "Lo ato por esta persona."
+          "es": "Yo ato el lazo."
         },
         "grammarIds": [
-          "for-tame",
-          "demonstratives"
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "結ぶ",
+            "reading": "むすぶ",
+            "lemmaId": "musubu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren ata el lazo."
+        },
+        "grammarIds": [
+          "verb-dictionary"
         ]
       }
     ]
@@ -672,9 +681,9 @@
       {
         "tokens": [
           {
-            "surface": "灯",
-            "reading": "あかり",
-            "lemmaId": "akari"
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
           },
           {
             "surface": "は",
@@ -682,19 +691,24 @@
             "lemmaId": "wa"
           },
           {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
             "surface": "声",
             "reading": "こえ",
             "lemmaId": "koe"
           },
           {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "使う",
-            "reading": "つかう",
-            "lemmaId": "tsukau"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
             "surface": "。",
@@ -703,41 +717,12 @@
           }
         ],
         "translation": {
-          "es": "El farol usa la voz."
+          "es": "Esta es mi voz."
         },
         "grammarIds": [
-          "object-wo"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "声",
-            "reading": "こえ",
-            "lemmaId": "koe"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "ない",
-            "reading": "ない",
-            "lemmaId": "aru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "No tiene voz."
-        },
-        "grammarIds": [
-          "existence",
-          "subject-ga"
+          "demonstratives",
+          "possession",
+          "identity"
         ]
       }
     ]

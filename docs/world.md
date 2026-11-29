@@ -153,3 +153,11 @@ farol se cuentan todavía en la narración española del mentor.
 | Capítulo | Preparación o recompensa | Pregunta abierta |
 |---|---|---|
 | 5 | El informe distingue observación y deducción. Ren falla al precipitarse y atrapa al último pequeño esperando; Kai le deja espacio. | La marca del río anuncia al sabueso: ¿qué lo vincula con el hombre del croquis? |
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 6 | Kai nombra al hombre del abrigo: Hiruko. El error de Ren muestra R4; Hayato protege al oficinista con el lazo y paga su exposición. R5 le deja sin voz y Ren verifica Harumi para terminar la caza. | Hiruko ofrece la ruta del sabueso a cambio del acceso al equipo. |
+
+En el remake, R4 y R5 se explican por separado, después de que su coste se ve en acción. El lazo
+se muestra entre ambas: proteger exige mantener a la otra persona a la vista, expone el nombre
+del guardián, solo protege a una persona y no se puede atar a uno mismo.
