@@ -1,0 +1,310 @@
+# Biblia de la historia de fantasía
+
+Historia 2 de YaldaLang. Se cuenta en alemán, ruso y japonés con la misma trama, y más adelante
+será la historia principal de alemán y ruso. Por ahora solo se produce el capítulo 1 (ver
+`docs/direccion-remake.md` §8.2 y §9). El arte está en [arte.md](arte.md) y las reglas de
+escritura en [la guía de historias](../../guia-historias.md).
+
+**Cómo leer este documento.** Lo que no lleva marca es **decisión del usuario** y no se cambia sin
+consultarlo. Lo marcado **Propuesta:** es una sugerencia de quien escribió este documento y se
+puede vetar. Las **Preguntas abiertas** (§9) no se resuelven inventando: se le preguntan al usuario.
+
+> Todo es original. Los nombres de los personajes son un homenaje a cuentos y cantares de dominio
+> público; no se toman sus tramas, rasgos ni escenas. El nombre del demonio solo imita el estilo de
+> *El paraíso perdido*, sin copiar ninguno de sus nombres.
+
+---
+
+## 1. Premisa
+
+Un continente de reinos inspirados en Eurasia. Hace siglos, dos reyes conquistaron el mundo con
+dos amuletos que les daban una fuerza sobrehumana y murieron jóvenes. Después, un héroe legendario
+cuya espada deshacía cualquier hechizo protegió a los pueblos. Hoy aparecen por todo el continente
+los **signos** de un demonio antiguo, y una secta trabaja para revivirlo.
+
+Un rey con una corte de magos reúne un grupo pequeño de jóvenes de varios reinos, bajo el mando de
+una capitana veterana de su guardia. Al principio resuelven problemas menores, casi siempre obra de
+Tanya, una bruja que prefiere cobrar a trabajar. Pero el demonio renace, la capitana muere para que
+el grupo pueda enfrentarlo, y detrás de todo aparece un señor oscuro que mueve los hilos.
+
+**Propuesta: tema central.** Lo que cuesta proteger a otros. Los amuletos cuestan años de vida, la
+capitana paga con la suya y Tanya hace todo lo que hace por amor a una persona. El grupo aprende
+que la fuerza tiene precio y decide quién lo paga.
+
+## 2. Reinos
+
+El multiculturalismo sirve para introducir palabras de varios idiomas: en cada versión aparecen,
+como préstamos naturales, palabras del reino del que viene cada personaje. Los nombres de los reinos
+son inventados y funcionan igual en los tres idiomas.
+
+| Reino | Inspiración | Nombre (de / ru / ja) |
+|---|---|---|
+| **Rhenmark** | Europa, sobre todo Alemania | Rhenmark / Ренмарк / レンマルク |
+| **Zarjana** | Rusia | Zarjana / Заряна / ザリャーナ |
+| **Akitsu** | Japón | Akitsu / Акицу / あきつ |
+
+**Propuesta: origen de los nombres.** *Rhenmark* evoca el Rin, donde transcurre el *Cantar de los
+nibelungos*, más la terminación *-mark* (tierra fronteriza). *Zarjana* viene de *заря* («aurora»).
+*Akitsu* viene de *Akitsushima*, un nombre poético antiguo del Japón.
+
+### 2.1 Rhenmark
+- **Paisaje:** ríos anchos entre acantilados, bosques de robles, castillos de piedra, aldeas de
+  entramado de madera, molinos de agua y viñedos en las laderas.
+- **Propuesta: cultura.** Gremios y oficios muy respetados, cerveza como orgullo local, juramentos
+  de caballería. Gente directa y puntual.
+- **Préstamos naturales:** *Burg*, *Ritter*, *Bier*, *Mühle*, *Kapitän*.
+
+### 2.2 Zarjana
+- **Paisaje:** llanuras nevadas, bosques de abedules, ciudades de madera tallada con cúpulas de
+  bulbo, ríos helados en invierno.
+- **Propuesta: cultura.** Corte del rey en la capital, banias, hospitalidad con pan y sal, canciones
+  de héroes (bogatyri) que todos saben de memoria.
+- **Préstamos naturales:** *богатырь* (bogatyr), *терем* (terem), *квас* (kvas), *баня* (bania),
+  *царь* (zar).
+- **Propuesta:** el rey y su guardia son de Zarjana, así que la historia empieza allí.
+
+### 2.3 Akitsu
+- **Paisaje:** montañas con niebla, bosques de cedros, terrazas de arroz, puentes de madera,
+  santuarios pequeños en los caminos.
+- **Propuesta: cultura.** Archipiélago de clanes de artesanos y sanadores; tradición de médicos
+  itinerantes; respeto por los objetos viejos.
+- **Préstamos naturales:** *先生* (sensei), *おにぎり* (onigiri), *刀* (katana), *鳥居* (torii),
+  *お茶* (té).
+
+> Regla: en la versión japonesa, las palabras de Rhenmark y Zarjana van en katakana; en las versiones
+> alemana y rusa, las de Akitsu se transcriben. Un préstamo nunca lleva el peso de una escena: si el
+> lector no lo conoce, la escena se entiende igual.
+
+## 3. Personajes
+
+Todos los nombres funcionan en los tres idiomas y se escriben así:
+
+| Personaje | de | ru | ja |
+|---|---|---|---|
+| Aljoscha | Aljoscha | Алёша | アリョーシャ |
+| Brunhild | Brunhild | Брунгильда | ブリュンヒルト |
+| Tsuru | Tsuru | Цуру | つる |
+| Volker | Volker | Фолькер | フォルカー |
+| Vasilisa | Wassilissa | Василиса | ワシリーサ |
+| Tanya | Tanja | Таня | ターニャ |
+
+### 3.1 Grupo protagonista
+
+| Personaje | Papel | Origen | Fuente del nombre (propuesta) |
+|---|---|---|---|
+| **Aljoscha** | Caballero de espada, protagonista | Zarjana | Aliosha Popóvich, el más joven de los tres bogatyri de las bylinas, conocido por su ingenio y buen humor. |
+| **Brunhild** | Tanque | Rhenmark | Brunilda, la reina guerrera del *Cantar de los nibelungos*, famosa por su fuerza. |
+| **Tsuru** | Sanadora | Akitsu | La grulla de *Tsuru no ongaeshi* (la grulla agradecida), que da de sí misma para ayudar. |
+| **Volker** | Mago a distancia con escudos | Rhenmark | Volker de Alzey, el músico y guerrero del *Cantar de los nibelungos*. |
+
+- **Aljoscha.** Hombre, optimista, caballero de espada. **Propuesta:** unos 18 años, recién admitido
+  en la guardia. Confía en todos demasiado pronto y se ríe cuando tiene miedo. Al principio pierde
+  siempre contra Vasilisa. **Arco (propuesta):** pasa de querer ser un héroe de canción a entender el
+  precio de la fuerza; el amuleto le quita 6–7 años y eso lo obliga a crecer de golpe.
+  *Visual:* pelo castaño rizado, pecas, sonrisa abierta, cota ligera y espada recta.
+- **Brunhild.** Mujer, tanque. **Propuesta:** unos 20 años, hija de herreros. Habla poco y seco, se
+  pone siempre delante y odia que la protejan. **Arco (propuesta):** aprende a aceptar ayuda.
+  *Visual:* alta y ancha de hombros, trenza rubia corta, armadura de placas y escudo torre con un
+  roble grabado.
+- **Tsuru.** Sanadora. **Propuesta:** mujer de unos 19 años, médica itinerante. Tranquila y curiosa,
+  pregunta todo y anota todo. Su magia cura heridas, pero no puede devolver lo que el tiempo quita
+  (los años del amuleto). **Arco (propuesta):** de observadora a quien decide.
+  *Visual:* pelo negro largo atado con un cordón blanco, ropa de viaje gris claro con mangas de
+  plumas de grulla, morral de hierbas.
+- **Volker.** Mago a distancia que conjura escudos pequeños. **Propuesta:** hombre de unos 22 años,
+  estudiante expulsado de la corte de magos por indisciplina. Nervioso, bromista, brillante.
+  **Arco (propuesta):** deja de esconderse detrás de sus escudos.
+  *Visual:* delgado y alto, coleta larga, gafas redondas, abrigo verde musgo, escudos hexagonales
+  de luz que flotan alrededor de su mano.
+
+### 3.2 Mentora y narradora
+
+| Personaje | Papel | Origen | Fuente del nombre (propuesta) |
+|---|---|---|---|
+| **Vasilisa** | Capitana veterana de la guardia real | Zarjana | Vasilisa Mikúlishna, la heroína de las bylinas que vence a los guerreros del zar, y Vasilisa la Sabia de los cuentos. |
+
+- Al inicio es **mejor espadachina que Aljoscha** y **sabe más magia que todo el grupo**, sin ser
+  maga experta.
+- **Muere conteniendo a la secta justo después de que el demonio renace**, para que el grupo pueda
+  enfrentarlo.
+- **Función narrativa:** como Hayato en la historia de Tokio, explica las reglas del mundo a los
+  protagonistas y al lector. Narra el resumen «Antes, en…» de cada capítulo e interviene en las
+  escenas cuando hace falta una regla (ver §6).
+- **Propuesta: personalidad.** Seca, irónica y paciente. No da discursos: pone una prueba y explica
+  después. Cuenta las leyendas del héroe como si no se las creyera del todo.
+- **Propuesta: cómo se muestra su fuerza.** Desarma a Aljoscha sin desenvainar; nunca alza la voz;
+  admite lo que no sabe de magia y lo dice delante de Volker.
+- *Visual:* unos 45 años, trenza gris, cicatriz que cruza la ceja izquierda, cota de malla bajo una
+  sobreveste blanca con bordados rojos, sable curvo.
+
+### 3.3 Antagonistas y figuras del lore
+
+| Personaje | Papel | Fuente del nombre (propuesta) |
+|---|---|---|
+| **Tanya** | Bruja, villana recurrente | Nombre fijado por el usuario. |
+| **Berendéi** | Rey de Zarjana, con corte de magos | El zar Berendéi de los cuentos rusos. |
+| **Iliá** | Héroe legendario | Iliá Múromets, el bogatyr más fuerte de las bylinas. |
+| **Adramor** | El demonio del continente | Inventado al estilo de los demonios de *El paraíso perdido* (mezcla sonora de *Adramelech* y *Moloch*). |
+| **El señor oscuro** | Villano final | **Propuesta:** «Hagen», por Hagen de Tronje, quien mueve los hilos en el *Cantar de los nibelungos*. El nombre se revela tarde. |
+
+- **Tanya.** Bruja perezosa: no le gusta trabajar. Congela molinos, frena cosechas o amarga la
+  cerveza de las tabernas, y luego cobra oro por deshacer el hechizo. Es escurridiza: unos aretes
+  disfrazados ocultan una **reliquia robada a un reino vecino** que la vuelve intangible unos
+  segundos. Esconde muchos más objetos poderosos. Todo lo hace **por amor, para proteger a una
+  persona**. Cuando el demonio se libera, **ayuda al grupo** a detenerlo. En la batalla final crea una
+  **versión reducida del demonio** con la esencia que fue recolectando y la usa contra el señor
+  oscuro.
+  - **Propuesta: origen en Zarjana.** *Tania* es el diminutivo ruso de *Tatiana*, el nombre de la
+    heroína de *Eugenio Oneguin*, la novela en verso de Pushkin: encaja con el reino de inspiración
+    rusa sin cambiar el nombre que eligió el usuario. Que sea del reino del rey explica que el grupo
+    se cruce con ella desde el capítulo 1.
+  - **Propuesta:** la reliquia de los aretes fue robada en Akitsu.
+  - **Propuesta: personalidad.** Encantadora, perezosa, regatea por todo, nunca hace daño grave a
+    nadie. Habla como si todo le aburriera.
+  - *Visual:* unos 30 años, ojos entornados y sonrisa de lado, pañuelo bordado sobre el pelo cobrizo,
+    abrigo con ribete de piel, aretes de plata en forma de media luna.
+- **Berendéi.** Rey al que los héroes sirven al principio. Tiene una corte de magos. **Propuesta:**
+  anciano, prudente, confía demasiado en su corte.
+- **Iliá.** El héroe más fuerte que ha existido del lado de los buenos. Su espada deshacía cualquier
+  hechizo al primer contacto. **Propuesta:** solo existe en leyendas y canciones al inicio.
+- **Adramor.** Deja signos por todo el continente; una secta busca revivirlo y lo consigue.
+- **El señor oscuro.** Distinto del demonio. Mueve hilos desde las sombras y lleva una armadura con
+  sellos que lo hace casi invulnerable. Cómo se le vence se descubre en la batalla final.
+- **Villanos menores:** se inventan conforme avance la trama.
+
+## 4. Lore
+
+### 4.1 Los dos amuletos
+Pertenecieron a dos reyes antiguos que conquistaron el mundo gracias a ellos y murieron jóvenes.
+Dan una **fuerza física extrema a cambio de años de vida**. Aljoscha recibe uno y lo pierde, junto con
+**6–7 años de vida**, en una batalla importante. En esa misma batalla, **Tanya roba el otro**, que usará
+en la batalla final.
+
+### 4.2 La espada de Iliá
+Deshacía cualquier hechizo al primer contacto.
+
+### 4.3 Los signos del demonio
+Adramor deja signos por todo el continente. **Propuesta:** son marcas quemadas con una forma
+geométrica (un círculo roto con siete puntas) que aparecen en piedra, hielo o madera, donde el
+ganado se niega a pasar. Cada signo nuevo marca un lugar que la secta necesita.
+
+### 4.4 Propuesta: reglas de la magia
+
+Reglas duras y pocas, para que el lector pueda anticipar (ver la guía, «Magia con reglas»). Cada
+regla se presenta cuando le cuesta algo a alguien, y la explica Vasilisa.
+
+| # | Regla (propuesta) | Se presenta |
+|---|---|---|
+| M1 | La magia es un **sello**: una forma que se traza (con la mano, la voz o un objeto) y contiene un efecto. Sin sello no hay hechizo. | Capítulo 1 |
+| M2 | Sostener un sello cansa como correr. Cuanto más grande, más corto dura. Por eso los escudos de Volker son pequeños. | Acto I |
+| M3 | Un sello roto deja escapar lo que contenía. | Acto I |
+| M4 | Curar cierra heridas, pero no devuelve tiempo, sangre perdida ni años. | Acto II |
+| M5 | Un hechizo deja **esencia** en el lugar. Se puede recoger y guardar (Tanya lo hace). | Acto II |
+| M6 | Algunos objetos guardan sellos que ya nadie sabe trazar (los amuletos, la reliquia de Tanya, la armadura del señor oscuro). | Acto II |
+
+La espada de Iliá rompía sellos al primer contacto: por eso era la mayor amenaza para cualquier
+hechicero. Esta regla no resuelve cómo vencer al señor oscuro: eso queda abierto (§9).
+
+## 5. Arco mayor
+
+**Propuesta:** un acto por nivel del temario, para que la historia crezca con el idioma.
+
+| Acto | Tramo (propuesta) | Hitos |
+|---|---|---|
+| **I. Al servicio del rey** | A1 | El grupo se forma en Zarjana bajo Vasilisa. Casos pequeños de Tanya (molinos, cosechas, cerveza). Aparecen los primeros signos de Adramor. El grupo oye las leyendas de Iliá y de los reyes de los amuletos. |
+| **II. La secta** | A2 | El grupo descubre la secta. Aljoscha recibe un amuleto. En una batalla importante lo pierde junto con 6–7 años de vida, y en esa batalla Tanya roba el otro. |
+| **III. El renacer** | B1 | La secta revive a Adramor. Vasilisa muere conteniendo a la secta para que el grupo pueda enfrentar al demonio. Tanya ayuda al grupo a detenerlo. El señor oscuro empieza a mostrarse. |
+| **IV. El señor oscuro** | B2 | Batalla final. Se descubre cómo vencerlo. Tanya usa el amuleto robado y crea un demonio reducido con la esencia que recolectó, y lo lanza contra el señor oscuro. Probablemente mueran varios personajes. |
+
+Más allá del capítulo 1, los hitos quedan en este nivel. Los giros que no están aquí se deciden con
+el usuario.
+
+## 6. La narradora
+
+- Vasilisa narra en la misma caja de texto que el diálogo, con su retrato.
+- **«Antes, en…»:** abre cada capítulo con un resumen breve, en su voz.
+- **Reglas del mundo:** las explica en la escena, en el momento en que se necesitan, nunca antes.
+  Una regla por intervención.
+- **Leyendas:** las cuenta ella, con un poco de escepticismo, para que el lector las reciba como
+  rumor y no como hecho.
+- **Tras su muerte:** ver pregunta abierta Q3.
+
+## 7. Restricciones multi-idioma
+
+- La trama, las escenas y el arte son los mismos en alemán, ruso y japonés. Solo cambia el texto.
+- Nada depende de un juego de palabras, una rima, el género gramatical, la forma de un carácter o
+  la pronunciación de un idioma concreto.
+- Cada línea de diálogo se escribe primero como **intención** (en español, en este documento) y se
+  redacta en cada idioma con lo que permita su temario.
+- La forma de tratamiento (tú/usted, casual/formal) se fija por relación entre personajes, y cada
+  idioma la expresa con sus recursos. **Propuesta:** el grupo se tutea; todos hablan de usted a
+  Vasilisa; Vasilisa tutea al grupo.
+
+## 8. Capítulo 1: «El molino helado»
+
+**Tramo:** primera lección de A1 / N5. **Gramática:** saludos y presentarse; «X es Y»; «me llamo X»;
+«soy de X»; preguntas con quién y de dónde. **Diálogo:** frases de 2–5 palabras, sin subordinadas,
+solo presente.
+
+**Vocabulario del capítulo (intención, se ajusta por idioma):** hola, adiós, sí, no, gracias, yo,
+tú, nombre, caballero, sanadora, mago, capitana, escudo, espada, reino, aldea, molino, carta,
+bruja, esto/eso, quién, de dónde, ser, llamarse, venir de. Los nombres propios no van al mazo.
+
+**Propuesta: idioma de la narración en A1.** El diálogo va en el idioma que se estudia. Las
+intervenciones de Vasilisa como narradora van en el idioma de la interfaz durante los primeros
+capítulos, con palabras clave en el idioma estudiado, y pasan al idioma estudiado conforme lo
+permita el temario. Ver Q1.
+
+### 8.1 Gancho (apertura en frío)
+Viñeta grande, de noche, sin texto: una rueda de molino cubierta de hielo en una aldea dormida.
+En el tejado, una mujer de espaldas cuyos aretes brillan. Vasilisa (narración): «Esa noche, en una
+aldea de Zarjana, el agua dejó de moverse.» Corte a la mañana en la capital.
+
+### 8.2 Lecciones
+
+| # | Escena | Gramática nueva | Intención del diálogo |
+|---|---|---|---|
+| L1 | **La puerta del cuartel.** Aljoscha llega a la guardia real con su espada y su sonrisa. En la puerta, Brunhild, enorme, con su escudo. | Saludos; «yo soy X» | Aljoscha: «¡Hola! Soy Aljoscha.» Brunhild: «Hola.» Aljoscha: «¿Y tú?» Brunhild: «Brunhild.» Aljoscha: «Brunhild, ¿eres caballero?» Brunhild: «No. Esto es un escudo.» |
+| L2 | **El patio.** Volker hace flotar un escudo pequeño de luz; Tsuru le venda la mano a Aljoscha tras un tropiezo. Llega Vasilisa. | «Me llamo X»; «X es Y» (papeles) | Tsuru: «Me llamo Tsuru. Soy sanadora.» Volker: «Me llamo Volker. Soy mago.» Aljoscha: «¿Mago? ¡Eso es un escudo!» Volker: «Sí. Es un escudo de mago.» Vasilisa: «Me llamo Vasilisa. Soy la capitana.» |
+| L3 | **El mapa.** En una sala del cuartel, Vasilisa extiende un mapa sin letras y pregunta a cada uno de dónde viene. Narración: el rey forma un grupo con jóvenes de los tres reinos porque aparecen signos extraños. | «Soy de X»; «¿de dónde eres?» | Vasilisa: «Aljoscha, ¿de dónde eres?» Aljoscha: «Soy de Zarjana.» Vasilisa: «¿Y tú, Tsuru?» Tsuru: «Soy de Akitsu.» Brunhild: «Volker y yo somos de Rhenmark.» Vasilisa: «Esto es Zarjana. Esto es Akitsu. Esto es Rhenmark.» |
+| L4 | **La carta.** Un mensajero trae una carta de la aldea. Vasilisa la lee. Primera misión. | «¿Quién es?»; «esto/eso es X» (repaso con lo anterior) | Volker: «¿Qué es eso?» Vasilisa: «Es una carta. Es de una aldea.» Aljoscha: «¿De quién es?» Vasilisa: «Del molinero. El molino… es hielo.» Tsuru: «¿Es una bruja?» Vasilisa: «Sí. Es Tanya.» Aljoscha (sonríe): «¡Primera misión!» |
+
+**Regla de mundo en el capítulo (M1).** En L2, Vasilisa explica que el escudo de Volker es un sello:
+una forma que contiene un efecto. Sin sello no hay magia. Lo demuestra trazando uno pequeño con dos
+dedos, mejor que Volker, y lo deshace de un golpe de su sable.
+
+**Preguntas por escena (ejemplos).** L1: ¿Cómo se llama el caballero? L2: ¿Quién es sanadora?
+L3: ¿De dónde es Tsuru? L4: ¿Quién escribe la carta?
+
+### 8.3 Prosa de cierre
+**Intención:** Vasilisa escribe en su diario la presentación del grupo antes de partir. Solo frases
+de la gramática del capítulo, en tercera persona por nombre: «Este es Aljoscha. Es caballero. Es de
+Zarjana. Esta es Brunhild. Es de Rhenmark. Su escudo es grande…» (el adjetivo solo si el temario lo
+admite). Termina en la aldea: el molino es hielo; en el tejado hay una mujer; Aljoscha pregunta
+«¿Quién es?» y la mujer sonríe.
+
+**Evaluación:** relacionar a cada personaje con su papel y su reino; responder quién escribió la
+carta y qué le pasa al molino; reconocer la pregunta «¿de dónde eres?» en una línea nueva.
+
+### 8.4 Ejemplo de factibilidad (una línea en los tres idiomas)
+
+| Intención | de | ru | ja |
+|---|---|---|---|
+| «Me llamo Tsuru. Soy sanadora.» | Ich heiße Tsuru. Ich bin Heilerin. | Меня зовут Цуру. Я целительница. | つるです。いしゃです。 |
+| «¿De dónde eres?» «Soy de Zarjana.» | Woher kommst du? Ich komme aus Zarjana. | Откуда ты? Я из Заряны. | どこから？ザリャーナから。 |
+
+La redacción final de cada línea la decide el temario de cada idioma (forma casual o formal en
+japonés, por ejemplo).
+
+## 9. Preguntas abiertas
+
+- **Q1.** ¿La narración de Vasilisa en A1 va en el idioma de la interfaz o en el idioma estudiado?
+- **Q2.** ¿A quién protege Tanya?
+- **Q3.** ¿Quién narra «Antes, en…» después de la muerte de Vasilisa?
+- **Q4.** ¿Quién le da el amuleto a Aljoscha y dónde estaba el otro antes de que Tanya lo robara?
+- **Q5.** ¿Qué pasó con la espada de Iliá? ¿Tiene un papel en la trama?
+- **Q6.** ¿Cómo se vence al señor oscuro y quiénes mueren en la batalla final? (El usuario lo dejó
+  para la batalla final; se decide antes de escribir el acto IV.)
+- **Q7.** ¿El señor oscuro tiene relación con el rey, con la corte de magos o con los reyes de los
+  amuletos?
+- **Q8.** ¿Cómo se notan en Aljoscha los 6–7 años perdidos: envejece a la vista o solo los pierde?
