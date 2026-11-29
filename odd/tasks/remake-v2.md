@@ -37,9 +37,9 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 | T8 | S12 | delegated (parallel): lang-de, lang-ru packs | done | 152acc6 |
 | T9 | S8, S10 | delegated (context backstop): web player, selection, diagnostic, grammar review, reading-aid fix, L4 wiring test | done | 9de6765 |
 | T10 | S3 | inline: audio for ja/de/ru, strict content build, pnpm check, preview + Cloudflare quick tunnel | done (tunnel is temporary) | 663674d, 9de6765 |
-| T11 | S13 | delegated (parallel): German voices intelligibility (ASR-checked) | in progress | — |
-| T12 | S14 | delegated (parallel): proper names out of vocabulary (schema, compiler, content) | in progress | — |
-| T13 | S15, S16, S17 | delegated (parallel): word spacing per pack, Busuu-style prep cards vocab→grammar, completed stamp | in progress | — |
+| T11 | S13 | delegated: German voices (ASR-checked: MLS unintelligible, now Thorsten + Kerstin) | done | see git log fix(tts) |
+| T12 | S14 | delegated: proper names out of vocabulary | done | 9efac03 |
+| T13 | S15, S16, S17 | delegated: spacing, Busuu prep cards, completed stamp | done | dc3f8c3 |
 
 ## Log
 
