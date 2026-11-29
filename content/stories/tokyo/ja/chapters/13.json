@@ -1,0 +1,2019 @@
+{
+  "id": "tokyo-ja-c13",
+  "title": {
+    "es": "El trato de Hiruko"
+  },
+  "cover": "/arcs/arc-13.webp",
+  "recap": [
+    {
+      "id": "c13-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Hiruko deja su carpeta en la mesa. Kai mantiene la mano sobre la tapa para impedir que vuelva a guardarla."
+      }
+    },
+    {
+      "id": "c13-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "En la lavandería aparecieron dos empleados con la misma cara. Ren eligió sacar al verdadero de la secadora y perdió al muchacho."
+      }
+    },
+    {
+      "id": "c13-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El hombre rescatado duerme ahora en nuestra base. Hiruko ha llegado con registros de nombres tachados y una oferta."
+      }
+    },
+    {
+      "id": "c13-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Lo dejo entrar para escuchar. Escuchar a un vendedor no obliga a aceptar su precio."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c13-l1",
+      "unit": "n4-08",
+      "title": {
+        "es": "La visita"
+      },
+      "prep": {
+        "grammar": [
+          "volitional"
+        ],
+        "vocab": [
+          "kangaeru"
+        ],
+        "cards": [
+          "kangaeru"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch13-hiruko-deal.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c13-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko se inclina ante mí y abre la carpeta. Las tachaduras tienen la misma tinta que la lista de la lavandería y llevan sellos municipales. Kai quiere cerrar la conversación antes de que el vendedor llegue al precio."
+            }
+          },
+          {
+            "id": "c13-l1-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "考えよう",
+                "reading": "かんがえよう",
+                "lemmaId": "kangaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pensémoslo entre todos."
+            },
+            "grammarIds": [
+              "volitional"
+            ]
+          },
+          {
+            "id": "c13-l1-d2",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "帰ろう",
+                "reading": "かえろう",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vámonos."
+            },
+            "grammarIds": [
+              "volitional"
+            ]
+          },
+          {
+            "id": "c13-l1-d3",
+            "kind": "dialogue",
+            "speaker": "hiruko",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quieren nombres?"
+            },
+            "grammarIds": [
+              "want-hoshii"
+            ]
+          },
+          {
+            "id": "c13-l1-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Señalo la silla del empleado dormido. Hiruko mira hacia allí y deja de sonreír un instante. Quien habla de nombres tendrá que mirar también a sus dueños."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c13-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Para qué escucha Hayato a Hiruko?"
+          },
+          "options": [
+            {
+              "es": "Porque ya aceptó entregarle todos los faroles."
+            },
+            {
+              "es": "Para comprobar qué información trae antes de decidir."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "Escuchar permite verificar; no convierte la oferta en un acuerdo."
+          },
+          "grammarIds": [
+            "volitional"
+          ]
+        },
+        {
+          "id": "c13-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Pensémoslo entre todos."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 皆で考えよう。"
+          },
+          "grammarIds": [
+            "volitional"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "考えよう",
+                "reading": "かんがえよう",
+                "lemmaId": "kangaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pensémoslo entre todos."
+            },
+            "grammarIds": [
+              "volitional"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c13-l2",
+      "unit": "n4-09",
+      "title": {
+        "es": "La intención de Kai"
+      },
+      "prep": {
+        "grammar": [
+          "tsumori"
+        ],
+        "vocab": [
+          "tsumori"
+        ],
+        "cards": [
+          "tsumori"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/kai-angry.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c13-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko coloca un plano del río sobre las hojas. Señala la reja donde encerró al equipo. Dice que allí puede mostrar el siguiente registro. Kai cierra la carpeta y acepta ir solo con él."
+            }
+          },
+          {
+            "id": "c13-l2-d1",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "つもり",
+                "reading": "つもり",
+                "lemmaId": "tsumori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pienso vigilar a Hiruko."
+            },
+            "grammarIds": [
+              "tsumori",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c13-l2-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también voy."
+            },
+            "grammarIds": [
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c13-l2-d3",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "つもり",
+                "reading": "つもり",
+                "lemmaId": "tsumori"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ない",
+                "reading": "ない",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No tengo intención de volver a casa."
+            },
+            "grammarIds": [
+              "tsumori"
+            ]
+          },
+          {
+            "id": "c13-l2-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Cuando Hiruko sale, Kai se agacha junto a Ren. No piensa fiarse del vendedor: quiere ver adónde lleva las etiquetas. Ren toma su farol, pero Kai le pone la mano en el hombro."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c13-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué se propone Kai?"
+          },
+          "options": [
+            {
+              "es": "Vigilar la ruta de Hiruko."
+            },
+            {
+              "es": "Cambiar su farol por un amuleto."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Su intención es comprobar el destino de las entregas."
+          },
+          "grammarIds": [
+            "tsumori"
+          ]
+        },
+        {
+          "id": "c13-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Pienso vigilar a Hiruko."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: ヒルコを見るつもりだ。"
+          },
+          "grammarIds": [
+            "tsumori"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "つもり",
+                "reading": "つもり",
+                "lemmaId": "tsumori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pienso vigilar a Hiruko."
+            },
+            "grammarIds": [
+              "tsumori",
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c13-l3",
+      "unit": "n4-10",
+      "title": {
+        "es": "No vengas"
+      },
+      "prep": {
+        "grammar": [
+          "imperative"
+        ],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/scenes/tunnel-gate.webp",
+        "background": "/scenes/tunnel-gate.webp",
+        "lines": [
+          {
+            "id": "c13-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Esa noche, Kai llega a la reja y exige a Hiruko que abra con su llave. La hoja sigue torcida desde la fuga de Sui; no hace falta que un farol transforme el hierro. Ren observa detrás de un pilar."
+            }
+          },
+          {
+            "id": "c13-l3-d1",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待て",
+                "reading": "まて",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Espera aquí."
+            },
+            "grammarIds": [
+              "imperative",
+              "place-de"
+            ]
+          },
+          {
+            "id": "c13-l3-d2",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来るな",
+                "reading": "くるな",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No vengas aquí."
+            },
+            "grammarIds": [
+              "imperative",
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c13-l3-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "分かった",
+                "reading": "わかった",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Entendido."
+            },
+            "grammarIds": [
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c13-l3-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Hiruko baja primero. Kai lo sigue después de contar hasta diez. Al pasar junto al pilar ve a Ren y señala la orilla: alguien debe quedarse para contar lo que vio si él no regresa."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c13-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Kai deja a Ren fuera?"
+          },
+          "options": [
+            {
+              "es": "Porque la llave solo funciona con una persona."
+            },
+            {
+              "es": "Para que quede un testigo de la ruta."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La orden evita que ambos desaparezcan en el mismo sitio."
+          },
+          "grammarIds": [
+            "imperative"
+          ]
+        },
+        {
+          "id": "c13-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Espera aquí."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: ここで待て。"
+          },
+          "grammarIds": [
+            "imperative"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待て",
+                "reading": "まて",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Espera aquí."
+            },
+            "grammarIds": [
+              "imperative",
+              "place-de"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c13-l4",
+      "unit": "n4-11",
+      "title": {
+        "es": "Lo que se guarda"
+      },
+      "prep": {
+        "grammar": [
+          "te-oku"
+        ],
+        "vocab": [
+          "oku"
+        ],
+        "cards": [
+          "oku"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch13-objects-table.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c13-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Mientras esperan, Sui distribuye los recuerdos sobre el plano. El cuaderno de la estación y el reloj de Nao no deberían terminar juntos. Si una casa falla, las demás tienen que seguir recordando."
+            }
+          },
+          {
+            "id": "c13-l4-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "置いて",
+                "reading": "おいて",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "おく",
+                "reading": "おく",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Lo dejamos en casa de Fumi para después."
+            },
+            "grammarIds": [
+              "te-oku"
+            ]
+          },
+          {
+            "id": "c13-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持って",
+                "reading": "もって",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "おく",
+                "reading": "おく",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dejo el farol a mano."
+            },
+            "grammarIds": [
+              "te-oku"
+            ]
+          },
+          {
+            "id": "c13-l4-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren tarda en soltar el reloj. Sui lo separa del cuaderno sin quitárselo de las manos. Al amanecer Kai vuelve cubierto de barro y deja una etiqueta sobre el plano: el sello corresponde a un depósito municipal de objetos perdidos."
+            }
+          },
+          {
+            "id": "c13-l4-d4",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行こう",
+                "reading": "いこう",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vamos aquí."
+            },
+            "grammarIds": [
+              "volitional",
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c13-l4-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La ruta de los nombres ya tiene un edificio. Antes de entrar, tenemos que proteger lo que todavía los recuerda fuera de él."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c13-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué separan los objetos?"
+          },
+          "options": [
+            {
+              "es": "Para que una sola pérdida no elimine todos los recuerdos."
+            },
+            {
+              "es": "Para que Hiruko los encuentre con más facilidad."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Prepararlos por separado reduce la vulnerabilidad que explota el depósito."
+          },
+          "grammarIds": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "c13-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Lo dejamos en casa de Fumi para después."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: フミの家に置いておく。"
+          },
+          "grammarIds": [
+            "te-oku"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "フミ",
+                "reading": "フミ",
+                "lemmaId": "fumi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "置いて",
+                "reading": "おいて",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "おく",
+                "reading": "おく",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Lo dejamos en casa de Fumi para después."
+            },
+            "grammarIds": [
+              "te-oku"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko llegó."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "考えよう",
+              "reading": "かんがえよう",
+              "lemmaId": "kangaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pensémoslo entre todos."
+          },
+          "grammarIds": [
+            "volitional"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué piensa hacer aquel hombre?"
+          },
+          "grammarIds": [
+            "tsumori",
+            "question",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai piensa vigilar a Hiruko."
+          },
+          "grammarIds": [
+            "tsumori",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren también piensa ir."
+          },
+          "grammarIds": [
+            "tsumori",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待て",
+              "reading": "まて",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Espera aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来るな",
+              "reading": "くるな",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No vengas aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "待った",
+              "reading": "まった",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren esperó."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "入った",
+              "reading": "はいった",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai entró."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "入った",
+              "reading": "はいった",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko también entró."
+          },
+          "grammarIds": [
+            "past-verb",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui mira los objetos."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto lo dejamos en casa de Fumi para después."
+          },
+          "grammarIds": [
+            "te-oku"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto lo dejamos en casa de Yū para después."
+          },
+          "grammarIds": [
+            "te-oku"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持って",
+              "reading": "もって",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dejo el farol a mano."
+          },
+          "grammarIds": [
+            "te-oku"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "やる",
+              "reading": "やる",
+              "lemmaId": "yaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo hago por mi hermano."
+          },
+          "grammarIds": [
+            "for-tame"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守りたい",
+              "reading": "まもりたい",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero proteger los nombres de todos."
+          },
+          "grammarIds": [
+            "want-tai"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "帰った",
+              "reading": "かえった",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai volvió."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "同じ",
+              "reading": "おなじ",
+              "lemmaId": "onaji"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto es la misma clase de objeto."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見よう",
+              "reading": "みよう",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Veámoslo entre todos."
+          },
+          "grammarIds": [
+            "volitional"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tengo intención de devolver los nombres."
+          },
+          "grammarIds": [
+            "tsumori",
+            "object-wo"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c13-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Para qué escucha Hayato a Hiruko?"
+        },
+        "options": [
+          {
+            "es": "Para comprobar qué información trae antes de decidir."
+          },
+          {
+            "es": "Porque ya aceptó entregarle todos los faroles."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Escuchar permite verificar; no convierte la oferta en un acuerdo."
+        },
+        "grammarIds": [
+          "volitional"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "考えよう",
+              "reading": "かんがえよう",
+              "lemmaId": "kangaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pensémoslo entre todos."
+          },
+          "grammarIds": [
+            "volitional"
+          ]
+        }
+      },
+      {
+        "id": "c13-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué se propone Kai?"
+        },
+        "options": [
+          {
+            "es": "Cambiar su farol por un amuleto."
+          },
+          {
+            "es": "Vigilar la ruta de Hiruko."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Su intención es comprobar el destino de las entregas."
+        },
+        "grammarIds": [
+          "tsumori"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué piensa hacer aquel hombre?"
+          },
+          "grammarIds": [
+            "tsumori",
+            "question",
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "c13-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Kai deja a Ren fuera?"
+        },
+        "options": [
+          {
+            "es": "Para que quede un testigo de la ruta."
+          },
+          {
+            "es": "Porque la llave solo funciona con una persona."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La orden evita que ambos desaparezcan en el mismo sitio."
+        },
+        "grammarIds": [
+          "imperative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待て",
+              "reading": "まて",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Espera aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "c13-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué separan los objetos?"
+        },
+        "options": [
+          {
+            "es": "Para que Hiruko los encuentre con más facilidad."
+          },
+          {
+            "es": "Para que una sola pérdida no elimine todos los recuerdos."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Prepararlos por separado reduce la vulnerabilidad que explota el depósito."
+        },
+        "grammarIds": [
+          "te-oku"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto lo dejamos en casa de Fumi para después."
+          },
+          "grammarIds": [
+            "te-oku"
+          ]
+        }
+      }
+    ]
+  }
+}

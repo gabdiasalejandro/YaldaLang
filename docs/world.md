@@ -186,3 +186,10 @@ convierte al muchacho en quien los vivió. La llave cae al mirar el reloj y se r
 En la lavandería se corta la corriente, se detiene el tambor y cede el seguro antes de abrir la
 secadora. No se arranca una puerta de una máquina en movimiento. Las partículas como し se
 repasan en la tarjeta de gramática y en frases completas, sin tarjeta léxica aislada adicional.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 13 | n4-08–11 | Kai acepta vigilar a Hiruko y deja a Ren como testigo exterior. Una etiqueta identifica el depósito. Sui separa los recuerdos entre casas. | ¿Qué guarda el depósito y cómo proteger lo que queda fuera? |
+
+La reja torcida del capítulo 8 se abre con la llave de Hiruko: Kai no adquiere un poder de abrir
+cerraduras con el farol. La orden de quedarse fuera deja un testigo; no es un castigo a Ren.

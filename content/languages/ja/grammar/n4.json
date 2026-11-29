@@ -2315,7 +2315,7 @@
     },
     "pattern": "V う → V お + う (行く → 行こう) · V る → V よう (考える → 考えよう) · formal: V-ましょう",
     "explanation": {
-      "es": "〜よう／〜おう es la forma casual de 〜ましょう: 行こう, «vamos»; 考えよう, «pensémoslo». Propone algo al grupo o anuncia lo que uno decide hacer."
+      "es": "〜よう／〜おう es la forma casual de 〜ましょう: 行こう, «vamos»; 考えよう, «pensémoslo». Propone algo al grupo o anuncia lo que uno decide hacer. Verbos en う: la última sílaba pasa a la fila de お y se añade う: 行く → 行こう, 置く → 置こう. Verbos en る: る pasa a よう: 考える → 考えよう. Irregulares: する → しよう, 来る → 来よう. En formal se usa 〜ましょう, que ya conoces: 考えましょう, 行きましょう. Verbos en う: la última sílaba pasa a la fila de お y se añade う: 行く → 行こう, 置く → 置こう. Verbos en る: る pasa a よう: 考える → 考えよう. Irregulares: する → しよう, 来る → 来よう. En formal se usa 〜ましょう, que ya conoces: 考えましょう, 行きましょう."
     },
     "notes": [
       {
@@ -2403,6 +2403,194 @@
           "destination-ni"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "volitional-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usar 行こう en vez de 行く?"
+        },
+        "options": [
+          {
+            "es": "Para proponer ir juntos o anunciar una decisión."
+          },
+          {
+            "es": "Solo para relatar un viaje terminado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma volitiva casual corresponde a propuestas como 行きましょう; no afirma un hecho pasado."
+        },
+        "grammarIds": [
+          "volitional"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "volitional-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Pensémoslo entre todos."
+          },
+          {
+            "es": "Todos ya lo pensaron ayer."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "〜よう／〜おう es la forma casual de 〜ましょう: 行こう, «vamos»; 考えよう, «pensémoslo». Propone algo al grupo o anuncia lo que uno decide hacer. Verbos en う: la última sílaba pasa a la fila de お y se añade う: 行く → 行こう, 置く → 置こう. Verbos en る: る pasa a よう: 考える → 考えよう. Irregulares: する → しよう, 来る → 来よう. En formal se usa 〜ましょう, que ya conoces: 考えましょう, 行きましょう."
+        },
+        "grammarIds": [
+          "volitional"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "考えよう",
+              "reading": "かんがえよう",
+              "lemmaId": "kangaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pensémoslo entre todos."
+          },
+          "grammarIds": [
+            "volitional"
+          ]
+        }
+      },
+      {
+        "id": "volitional-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Vamos a la estación."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行こう",
+              "reading": "いこう",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vamos a la estación."
+          },
+          "grammarIds": [
+            "volitional",
+            "destination-ni"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V う → V お + う (行く → 行こう) · V る → V よう (考える → 考えよう) · formal: V-ましょう"
+        },
+        "grammarIds": [
+          "volitional"
+        ]
+      },
+      {
+        "id": "volitional-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行こう",
+              "reading": "いこう",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vamos a la estación."
+          },
+          "grammarIds": [
+            "volitional",
+            "destination-ni"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "行こう",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 行こう; V う → V お + う (行く → 行こう) · V る → V よう (考える → 考えよう) · formal: V-ましょう"
+        },
+        "grammarIds": [
+          "volitional"
+        ]
+      }
     ]
   },
   {
@@ -2413,7 +2601,7 @@
     },
     "pattern": "V (diccionario／〜ない) + つもりだ · つもりは ない",
     "explanation": {
-      "es": "〜つもりだ dice lo que alguien tiene pensado hacer: 見るつもりだ, «pienso mirar». つもりはない niega la intención: «no tengo intención de…»."
+      "es": "〜つもりだ dice lo que alguien tiene pensado hacer: 見るつもりだ, «pienso mirar». つもりはない niega la intención: «no tengo intención de…». El verbo va en forma de diccionario delante de つもり: 帰るつもりだ. En pasado, つもりだった: «pensaba…, pero». だ pasa a です: 行くつもりです. El verbo va en forma de diccionario delante de つもり: 帰るつもりだ. En pasado, つもりだった: «pensaba…, pero». だ pasa a です: 行くつもりです."
     },
     "notes": [
       {
@@ -2511,6 +2699,208 @@
           "tsumori"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "tsumori-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué afirma 見るつもりだ?"
+        },
+        "options": [
+          {
+            "es": "Que existe la intención de mirar."
+          },
+          {
+            "es": "Que mirar ya ocurrió."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Diccionario + つもりだ expresa intención; ないつもり y つもりはない la niegan con matices distintos."
+        },
+        "grammarIds": [
+          "tsumori"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "tsumori-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Pienso vigilar a Hiruko."
+          },
+          {
+            "es": "Ya terminé de vigilar a Hiruko."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "〜つもりだ dice lo que alguien tiene pensado hacer: 見るつもりだ, «pienso mirar». つもりはない niega la intención: «no tengo intención de…». El verbo va en forma de diccionario delante de つもり: 帰るつもりだ. En pasado, つもりだった: «pensaba…, pero». だ pasa a です: 行くつもりです."
+        },
+        "grammarIds": [
+          "tsumori"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pienso vigilar a Hiruko."
+          },
+          "grammarIds": [
+            "tsumori",
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "tsumori-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: No pienso volver a casa."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pienso volver a casa."
+          },
+          "grammarIds": [
+            "tsumori"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V (diccionario／〜ない) + つもりだ · つもりは ない"
+        },
+        "grammarIds": [
+          "tsumori"
+        ]
+      },
+      {
+        "id": "tsumori-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "つもり",
+              "reading": "つもり",
+              "lemmaId": "tsumori"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pienso volver a casa."
+          },
+          "grammarIds": [
+            "tsumori"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "ない",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ない; V (diccionario／〜ない) + つもりだ · つもりは ない"
+        },
+        "grammarIds": [
+          "tsumori"
+        ]
+      }
     ]
   },
   {
@@ -2521,7 +2911,7 @@
     },
     "pattern": "V う → V え (行く → 行け, 待つ → 待て) · V る → V ろ (開ける → 開けろ) · prohibición: V (diccionario) + な (来るな)",
     "explanation": {
-      "es": "El imperativo da órdenes sin ninguna cortesía: 待て, «quieto»; 来るな, «no vengas». Solo para reconocer: entre compañeros suena tajante y, con otros, agresivo."
+      "es": "El imperativo da órdenes sin ninguna cortesía: 待て, «quieto»; 来るな, «no vengas». Solo para reconocer: entre compañeros suena tajante y, con otros, agresivo. Verbos en う: la última sílaba pasa a la fila de え: 行く → 行け, 払う → 払え. Verbos en る: る pasa a ろ: 開ける → 開けろ. Para prohibir se añade な al verbo en forma de diccionario: 来るな, 言うな. Irregulares: する → しろ, 来る → 来い. Para pedir con cortesía se usa 〜てください y 〜ないでください: 待ってください, 来ないでください. Verbos en う: la última sílaba pasa a la fila de え: 行く → 行け, 払う → 払え. Verbos en る: る pasa a ろ: 開ける → 開けろ. Para prohibir se añade な al verbo en forma de diccionario: 来るな, 言うな. Irregulares: する → しろ, 来る → 来い. Para pedir con cortesía se usa 〜てください y 〜ないでください: 待ってください, 来ないでください."
     },
     "notes": [
       {
@@ -2606,6 +2996,180 @@
           "destination-ni"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "imperative-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se estudian aquí 待て y 来るな?"
+        },
+        "options": [
+          {
+            "es": "Como saludos corteses para desconocidos."
+          },
+          {
+            "es": "Para reconocer órdenes tajantes, evitando usarlas como peticiones neutrales."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "El imperativo y diccionario + な son bruscos; てください resulta más cortés."
+        },
+        "grammarIds": [
+          "imperative"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "imperative-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Quieto aquí."
+          },
+          {
+            "es": "Ya esperé aquí."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El imperativo da órdenes sin ninguna cortesía: 待て, «quieto»; 来るな, «no vengas». Solo para reconocer: entre compañeros suena tajante y, con otros, agresivo. Verbos en う: la última sílaba pasa a la fila de え: 行く → 行け, 払う → 払え. Verbos en る: る pasa a ろ: 開ける → 開けろ. Para prohibir se añade な al verbo en forma de diccionario: 来るな, 言うな. Irregulares: する → しろ, 来る → 来い. Para pedir con cortesía se usa 〜てください y 〜ないでください: 待ってください, 来ないでください."
+        },
+        "grammarIds": [
+          "imperative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待て",
+              "reading": "まて",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quieto aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "imperative-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: No vengas aquí."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来るな",
+              "reading": "くるな",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No vengas aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "destination-ni"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V う → V え (行く → 行け, 待つ → 待て) · V る → V ろ (開ける → 開けろ) · prohibición: V (diccionario) + な (来るな)"
+        },
+        "grammarIds": [
+          "imperative"
+        ]
+      },
+      {
+        "id": "imperative-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来るな",
+              "reading": "くるな",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No vengas aquí."
+          },
+          "grammarIds": [
+            "imperative",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "来るな",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 来るな; V う → V え (行く → 行け, 待つ → 待て) · V る → V ろ (開ける → 開けろ) · prohibición: V (diccionario) + な (来るな)"
+        },
+        "grammarIds": [
+          "imperative"
+        ]
+      }
     ]
   },
   {
@@ -2616,7 +3180,7 @@
     },
     "pattern": "V-て + おく (置いておく, 持っておく) · casual 〜とく (solo para reconocer)",
     "explanation": {
-      "es": "〜ておく dice que se hace algo de antemano, pensando en lo que vendrá: 置いておく, «dejarlo puesto (para cuando haga falta)»."
+      "es": "〜ておく dice que se hace algo de antemano, pensando en lo que vendrá: 置いておく, «dejarlo puesto (para cuando haga falta)». Forma て + おく: 置いて + おく = 置いておく; 持って + おく = 持っておく. En el habla rápida, 〜ておく se oye 〜とく: 置いとく. Aquí solo se reconoce. おく pasa a ます: 置いておきます. Forma て + おく: 置いて + おく = 置いておく; 持って + おく = 持っておく. En el habla rápida, 〜ておく se oye 〜とく: 置いとく. Aquí solo se reconoce. おく pasa a ます: 置いておきます."
     },
     "notes": [
       {
@@ -2723,6 +3287,220 @@
         "grammarIds": [
           "te-oku",
           "object-wo"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "te-oku-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué añade ておく a 持つ?"
+        },
+        "options": [
+          {
+            "es": "Preparar o mantener algo pensando en una necesidad futura."
+          },
+          {
+            "es": "Que la acción fue un accidente lamentable."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ておく anticipa lo que vendrá; no es lo mismo que てしまう."
+        },
+        "grammarIds": [
+          "te-oku"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "te-oku-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Lo dejo en casa de Fumi."
+          },
+          {
+            "es": "Nunca lo dejaré en casa de Fumi."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "〜ておく dice que se hace algo de antemano, pensando en lo que vendrá: 置いておく, «dejarlo puesto (para cuando haga falta)». Forma て + おく: 置いて + おく = 置いておく; 持って + おく = 持っておく. En el habla rápida, 〜ておく se oye 〜とく: 置いとく. Aquí solo se reconoce. おく pasa a ます: 置いておきます."
+        },
+        "grammarIds": [
+          "te-oku"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo dejo en casa de Fumi."
+          },
+          "grammarIds": [
+            "te-oku",
+            "possession"
+          ]
+        }
+      },
+      {
+        "id": "te-oku-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Dejo el farol a mano."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "持って",
+              "reading": "もって",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dejo el farol a mano."
+          },
+          "grammarIds": [
+            "te-oku",
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V-て + おく (置いておく, 持っておく) · casual 〜とく (solo para reconocer)"
+        },
+        "grammarIds": [
+          "te-oku"
+        ]
+      },
+      {
+        "id": "te-oku-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "持って",
+              "reading": "もって",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dejo el farol a mano."
+          },
+          "grammarIds": [
+            "te-oku",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "おく",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es おく; V-て + おく (置いておく, 持っておく) · casual 〜とく (solo para reconocer)"
+        },
+        "grammarIds": [
+          "te-oku"
         ]
       }
     ]

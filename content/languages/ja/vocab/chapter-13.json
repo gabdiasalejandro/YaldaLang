@@ -234,13 +234,8 @@
             "lemmaId": "de"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "考えよう",
-            "reading": "かんがえよう",
+            "surface": "考える",
+            "reading": "かんがえる",
             "lemmaId": "kangaeru"
           },
           {
@@ -250,30 +245,10 @@
           }
         ],
         "translation": {
-          "es": "Pensémoslo entre todos."
+          "es": "Pensamos entre todos."
         },
         "grammarIds": [
-          "volitional"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "考えて",
-            "reading": "かんがえて",
-            "lemmaId": "kangaeru"
-          },
-          {
-            "surface": "！",
-            "reading": "！",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¡Piénsalo!"
-        },
-        "grammarIds": [
-          "te-request"
+          "place-de"
         ]
       }
     ]
@@ -447,36 +422,6 @@
       {
         "tokens": [
           {
-            "surface": "ここ",
-            "reading": "ここ",
-            "lemmaId": "koko"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "置いて",
-            "reading": "おいて",
-            "lemmaId": "oku"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Déjalo aquí."
-        },
-        "grammarIds": [
-          "te-request"
-        ]
-      },
-      {
-        "tokens": [
-          {
             "surface": "フミ",
             "reading": "フミ",
             "lemmaId": "fumi"
@@ -497,17 +442,7 @@
             "lemmaId": "ni"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "置いて",
-            "reading": "おいて",
-            "lemmaId": "oku"
-          },
-          {
-            "surface": "おく",
+            "surface": "置く",
             "reading": "おく",
             "lemmaId": "oku"
           },
@@ -521,8 +456,7 @@
           "es": "Lo dejo en casa de Fumi."
         },
         "grammarIds": [
-          "te-oku",
-          "possession"
+          "destination-ni"
         ]
       }
     ]
