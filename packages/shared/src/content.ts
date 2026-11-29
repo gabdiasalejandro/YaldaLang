@@ -81,6 +81,11 @@ export const grammarSchema = z.object({
 export const formSchema = z.object({ surface: text, reading: text })
 export const wordSchema = z.object({
   id: text, surface: text, reading: text, meaning: localized,
+  /**
+   * `name`: a proper name (character, kingdom, place). It is not vocabulary to learn: it never
+   * appears in a lesson's vocabulary or as a card, and its tokens need no introduction (§3.7).
+   */
+  kind: z.literal('name').optional(),
   forms: z.array(formSchema).optional(),
   examples: z.array(sentenceSchema).min(1).max(2),
   /** Validated by the language pack (`LanguagePack.wordExtra`). */

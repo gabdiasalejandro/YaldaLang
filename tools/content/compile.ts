@@ -107,7 +107,11 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
       if (grammarUnit.has(id)) throw new Error(`Gramática en dos unidades: ${id}`)
       grammarUnit.set(id, position)
     }
-    for (const id of unit.vocab) requireValue(words, id, 'Palabra desconocida en el temario')
+    for (const id of unit.vocab) {
+      if (requireValue(words, id, 'Palabra desconocida en el temario').kind === 'name') {
+        throw new Error(`Nombre propio en el vocabulario del temario: ${id}`)
+      }
+    }
   })
 
   const enrich = pack.enrichment?.createEnricher(source.data)
@@ -184,6 +188,9 @@ export function compileStory(
   const knownWords = new Set(catalog.units.slice(0, from).flatMap(unit => unit.vocab))
   const knownGrammar = new Set(catalog.units.slice(0, from).flatMap(unit => unit.grammar))
   const lineIds = new Set<string>()
+  // Proper names are not vocabulary: their tokens need no introduction (§3.7).
+  const isName = (id: string) => catalog.words.get(id)?.kind === 'name'
+  const isKnown = (id: string) => knownWords.has(id) || isName(id)
 
   function checkSentence(sentence: Sentence, where: string) {
     for (const token of sentence.tokens) {
@@ -194,7 +201,7 @@ export function compileStory(
         continue
       }
       const word = requireValue(catalog.words, token.lemmaId, 'Lema desconocido')
-      if (!knownWords.has(token.lemmaId)) throw new Error(`Lema no introducido: ${token.lemmaId} (${where})`)
+      if (!isKnown(token.lemmaId)) throw new Error(`Lema no introducido: ${token.lemmaId} (${where})`)
       if (![word, ...(word.forms ?? [])].some(form => form.surface === token.surface && form.reading === token.reading)) {
         throw new Error(`Forma sin registrar: ${token.surface} (${word.id})`)
       }
@@ -212,7 +219,7 @@ export function compileStory(
     }
     if (exercise.kind === 'build') {
       for (const id of exercise.distractors) {
-        if (!knownWords.has(id)) throw new Error(`Opción adelantada: ${id} (${exercise.id})`)
+        if (!isKnown(id)) throw new Error(`Opción adelantada: ${id} (${exercise.id})`)
         if (exercise.sentence.tokens.some(token => token.lemmaId === id)) throw new Error(`Distractor repetido: ${exercise.id}`)
       }
       return
@@ -272,12 +279,13 @@ export function compileStory(
         knownGrammar.add(id)
       }
       for (const id of lesson.prep.vocab) {
-        requireValue(catalog.words, id, 'Lema desconocido')
+        if (requireValue(catalog.words, id, 'Lema desconocido').kind === 'name') throw new Error(`Nombre propio en el vocabulario: ${id}`)
         if (knownWords.has(id)) throw new Error(`Lema reintroducido: ${id}`)
         knownWords.add(id)
       }
       index(lesson.prep.cards, id => id)
       for (const id of lesson.prep.cards) {
+        if (isName(id)) throw new Error(`Nombre propio como tarjeta: ${id}`)
         if (!lesson.prep.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
         const key = `${lang}/word/${id}`
         if (!audio(key) && !audio(`word-${id}`)) missingAudio(key)

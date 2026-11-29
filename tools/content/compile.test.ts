@@ -82,8 +82,52 @@ describe('story compilation (story × language)', () => {
 
   it('rejects a word the story has not introduced yet (i+1)', () => {
     const source = storySource()
-    lesson(source).prep.vocab = lesson(source).prep.vocab.filter((id: string) => id !== 'sui')
-    expect(() => compile(source)).toThrow('Lema no introducido: sui')
+    lesson(source).prep.vocab = lesson(source).prep.vocab.filter((id: string) => id !== 'wa')
+    expect(() => compile(source)).toThrow('Lema no introducido: wa')
+  })
+
+  describe('proper names (kind: name)', () => {
+    const named = (id: string) => {
+      const source = languageSource()
+      source.words.find((word: { id: string }) => word.id === id).kind = 'name'
+      return catalog(source)
+    }
+    const withoutName = (id: string) => {
+      const source = storySource()
+      for (const l of source.chapters[0]!.data.lessons) l.prep.vocab = l.prep.vocab.filter((v: string) => v !== id)
+      return source
+    }
+
+    it('lets tokens use a name the story never introduces', () => {
+      const [chapter] = compile(withoutName('sui'), {}, named('sui')).chapters
+      expect(chapter!.lessons[0]!.prep.vocab).not.toContain('ja:w:sui')
+    })
+
+    it('still checks the surface and reading of a name token', () => {
+      const source = withoutName('ren')
+      const line = lesson(source).scene.lines.find((l: { tokens?: { lemmaId: string }[] }) => l.tokens?.some(t => t.lemmaId === 'ren'))
+      line.tokens.find((t: { lemmaId: string }) => t.lemmaId === 'ren').surface = 'れん'
+      expect(() => compile(source, {}, named('ren'))).toThrow('Forma sin registrar: れん (ren)')
+    })
+
+    it('rejects a name in the lesson vocabulary', () => {
+      const source = storySource()
+      if (!lesson(source).prep.vocab.includes('ren')) lesson(source).prep.vocab.push('ren')
+      expect(() => compile(source, {}, named('ren'))).toThrow('Nombre propio en el vocabulario: ren')
+    })
+
+    it('rejects a name as a card', () => {
+      const source = withoutName('ren')
+      lesson(source).prep.cards.push('ren')
+      expect(() => compile(source, {}, named('ren'))).toThrow('Nombre propio como tarjeta: ren')
+    })
+
+    it('rejects a name in the syllabus vocabulary', () => {
+      const source = languageSource()
+      source.words.find((word: { id: string }) => word.id === 'ren').kind = 'name'
+      source.syllabus.units[0].vocab.push('ren')
+      expect(() => catalog(source)).toThrow('Nombre propio en el vocabulario del temario: ren')
+    })
   })
 
   it('rejects grammar from a later unit than the lesson', () => {

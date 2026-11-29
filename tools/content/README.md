@@ -24,6 +24,9 @@ El contrato completo está en `docs/arquitectura-remake.md` §3.
   tres drills.
 - Los ejemplos de cada palabra y de cada punto introducido, las líneas de la escena, las preguntas, la
   prosa de cierre y la evaluación solo usan lo ya introducido.
+- Los nombres propios (`kind: "name"`) no se introducen ni son tarjetas: sus tokens quedan exentos de
+  i+1, pero deben coincidir con su entrada. Ponerlos en `prep.vocab`, `prep.cards` o en el
+  vocabulario del temario es un error.
 - La narración del mentor puede ir en el idioma de la interfaz (`text: { es }`): no se tokeniza ni
   necesita audio.
 - La puntuación la define el paquete de idioma (ja: `、。！？` con `lemmaId: "punct"`).
