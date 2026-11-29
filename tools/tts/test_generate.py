@@ -43,6 +43,8 @@ def build_fixture(root):
         "closing": {"prose": [
             {"sentences": [{"id": "c1-prose-1", "tokens": [token("Ende"), token(".")]}]},
             [{"id": "c1-prose-2", "speaker": "mentor", "tokens": [token("Gut")]}],
+            # Compiled prose sentences carry no id and get no audio yet.
+            [{"tokens": [token("Still")], "grammarIds": []}],
         ], "evaluation": []},
     })
     write(root / "stories/fable/ru/chapters/01.json", {

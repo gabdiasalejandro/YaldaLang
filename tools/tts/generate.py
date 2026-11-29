@@ -76,7 +76,8 @@ def chapter_lines(chapter):
     for lesson in chapter.get("lessons", []):
         yield from (lesson.get("scene") or {}).get("lines", [])
     for paragraph in (chapter.get("closing") or {}).get("prose", []):
-        yield from prose_sentences(paragraph)
+        # Prose sentences have no ids in the chapter schema, so only ided ones get audio.
+        yield from (sentence for sentence in prose_sentences(paragraph) if "id" in sentence)
 
 
 def voice_for(cast, speaker, language, where):
