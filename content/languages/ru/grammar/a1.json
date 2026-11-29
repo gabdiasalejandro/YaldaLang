@@ -1,0 +1,2353 @@
+[
+  {
+    "id": "identity",
+    "level": "A1",
+    "title": {
+      "es": "Decir quién eres: я — рыцарь"
+    },
+    "pattern": "Я рыцарь. · Брунгильда — друг.",
+    "explanation": {
+      "es": "En presente, el ruso no usa el verbo «ser»: Я рыцарь es literalmente «yo caballero» y significa «soy caballero». Tampoco hay artículos: рыцарь vale por «caballero», «un caballero» o «el caballero». Cuando el sujeto es un sustantivo o un nombre, se escribe una raya en lugar del verbo: Брунгильда — друг, «Brunhild es amiga». Con los pronombres (я, ты, он…) normalmente no se pone."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "La raya (—) solo se escribe; al hablar, se marca con una pausa breve."
+        }
+      },
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Привет es el saludo de confianza, entre amigos y gente joven."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "Алёша",
+            "reading": "Алёша",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Aljoscha."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Брунгильда",
+            "reading": "Брунги́льда",
+            "lemmaId": "brunhild"
+          },
+          {
+            "surface": "—",
+            "reading": "—",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "друг",
+            "reading": "друг",
+            "lemmaId": "drug"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Brunhild es amiga."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Мы",
+            "reading": "Мы",
+            "lemmaId": "my"
+          },
+          {
+            "surface": "друзья",
+            "reading": "друзья́",
+            "lemmaId": "drug"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos amigos."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "identity-no-verb",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué en «Я рыцарь» no hay ningún verbo «ser»?"
+        },
+        "options": [
+          {
+            "es": "Porque en presente el ruso lo omite."
+          },
+          {
+            "es": "Porque я ya significa «soy»."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Я es solo «yo»; el «soy» se sobrentiende."
+        }
+      },
+      {
+        "id": "identity-dash",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Aljoscha escribe una raya en «Брунгильда — друг»?"
+        },
+        "options": [
+          {
+            "es": "Porque el sujeto es un nombre, no un pronombre."
+          },
+          {
+            "es": "Porque es una pregunta."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Entre dos sustantivos, la raya ocupa el lugar del verbo."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "identity-drill-ya",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase de Aljoscha."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "Алёша",
+              "reading": "Алёша",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Aljoscha."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Я",
+          "Ты"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Я: «yo»."
+        }
+      },
+      {
+        "id": "identity-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Мы",
+              "reading": "Мы",
+              "lemmaId": "my"
+            },
+            {
+              "surface": "друзья",
+              "reading": "друзья́",
+              "lemmaId": "drug"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Somos amigos."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "distractors": [
+          "vrag"
+        ],
+        "feedback": {
+          "es": "Мы + друзья, sin verbo."
+        }
+      },
+      {
+        "id": "identity-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ты",
+              "reading": "Ты",
+              "lemmaId": "ty"
+            },
+            {
+              "surface": "рыцарь",
+              "reading": "ры́царь",
+              "lemmaId": "rytsar"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Eres caballero."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "options": [
+          {
+            "es": "Eres caballero."
+          },
+          {
+            "es": "Soy caballero."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Ты: «tú»."
+        }
+      },
+      {
+        "id": "identity-drill-drug",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Брунгильда",
+              "reading": "Брунги́льда",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "—",
+              "reading": "—",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "друг",
+              "reading": "друг",
+              "lemmaId": "drug"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild es amiga."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "друг",
+          "враг"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Друг: «amigo»."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ne",
+    "level": "A1",
+    "title": {
+      "es": "Negar: не y нет"
+    },
+    "pattern": "Я не рыцарь. · Нет, не щит.",
+    "explanation": {
+      "es": "Para negar, se pone не justo delante de la palabra que se niega: Я не рыцарь, «no soy caballero». Нет es otra cosa: es la respuesta «no» y va sola, normalmente al principio. Por eso se pueden juntar: Нет, не щит, «no, no es un escudo»."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Не niega lo que tiene justo detrás: Я не рыцарь niega «caballero»."
+        }
+      },
+      {
+        "kind": "casual",
+        "text": {
+          "es": "En una respuesta corta basta con не y el sustantivo: Не щит. Магия!"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "не",
+            "reading": "не",
+            "lemmaId": "ne"
+          },
+          {
+            "surface": "рыцарь",
+            "reading": "ры́царь",
+            "lemmaId": "rytsar"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No soy caballero."
+        },
+        "grammarIds": [
+          "ne"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Нет",
+            "reading": "Нет",
+            "lemmaId": "net"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "не",
+            "reading": "не",
+            "lemmaId": "ne"
+          },
+          {
+            "surface": "щит",
+            "reading": "щит",
+            "lemmaId": "shchit"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No, no es un escudo."
+        },
+        "grammarIds": [
+          "ne"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Он",
+            "reading": "Он",
+            "lemmaId": "on"
+          },
+          {
+            "surface": "не",
+            "reading": "не",
+            "lemmaId": "ne"
+          },
+          {
+            "surface": "маг",
+            "reading": "маг",
+            "lemmaId": "mag"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Él no es mago."
+        },
+        "grammarIds": [
+          "ne"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "ne-net",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Фолькер dice «Нет, не щит» con нет y no?"
+        },
+        "options": [
+          {
+            "es": "Нет responde «no»; не niega la palabra que sigue."
+          },
+          {
+            "es": "Las dos significan lo mismo y se repiten por énfasis."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Нет es la respuesta; не va pegado a lo que niega."
+        }
+      },
+      {
+        "id": "ne-place",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde va не en «Я не рыцарь»?"
+        },
+        "options": [
+          {
+            "es": "Justo delante de la palabra negada."
+          },
+          {
+            "es": "Al final de la frase."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Не precede a lo que niega."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "ne-drill-ne",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase de Brunhild."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "рыцарь",
+              "reading": "ры́царь",
+              "lemmaId": "rytsar"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No soy caballero."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "не",
+          "нет"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dentro de la frase se niega con не."
+        }
+      },
+      {
+        "id": "ne-drill-net",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la respuesta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Нет",
+              "reading": "Нет",
+              "lemmaId": "net"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "щит",
+              "reading": "щит",
+              "lemmaId": "shchit"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No, no es un escudo."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Нет",
+          "Не"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La respuesta «no» es нет."
+        }
+      },
+      {
+        "id": "ne-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Он",
+              "reading": "Он",
+              "lemmaId": "on"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "маг",
+              "reading": "маг",
+              "lemmaId": "mag"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Él no es mago."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        "distractors": [
+          "ona"
+        ],
+        "feedback": {
+          "es": "Не va delante de маг."
+        }
+      },
+      {
+        "id": "ne-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "целительница",
+              "reading": "цели́тельница",
+              "lemmaId": "tselitelnitsa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ella no es sanadora."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        "options": [
+          {
+            "es": "Ella no es sanadora."
+          },
+          {
+            "es": "Ella es sanadora."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Не niega целительница."
+        }
+      }
+    ]
+  },
+  {
+    "id": "questions",
+    "level": "A1",
+    "title": {
+      "es": "Preguntar: кто, что y la entonación"
+    },
+    "pattern": "Кто ты? · Что это? · Вы капитан?",
+    "explanation": {
+      "es": "Para preguntar por una persona se usa кто («quién») y por una cosa что («qué»): Кто ты?, Что это? Una pregunta de sí o no se forma sin cambiar nada: la misma frase con la voz que sube en la palabra clave. Вы капитан. es «usted es la capitana»; Вы капитан? es «¿usted es la capitana?». Para hablar de usted se usa вы."
+    },
+    "notes": [
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Вы es el «usted» ruso: se usa con superiores, mayores y desconocidos. También es el plural «vosotros»."
+        }
+      },
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Ты es el tuteo: entre compañeros jóvenes."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Кто",
+            "reading": "Кто",
+            "lemmaId": "kto"
+          },
+          {
+            "surface": "ты",
+            "reading": "ты",
+            "lemmaId": "ty"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién eres?"
+        },
+        "grammarIds": [
+          "questions"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Вы",
+            "reading": "Вы",
+            "lemmaId": "vy"
+          },
+          {
+            "surface": "капитан",
+            "reading": "капита́н",
+            "lemmaId": "kapitan"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es usted la capitana?"
+        },
+        "grammarIds": [
+          "questions"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Что",
+            "reading": "Что",
+            "lemmaId": "chto"
+          },
+          {
+            "surface": "это",
+            "reading": "э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
+        "grammarIds": [
+          "questions"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "questions-intonation",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo convierte Aljoscha «Вы капитан» en pregunta?"
+        },
+        "options": [
+          {
+            "es": "Solo con la entonación (y el signo ?)."
+          },
+          {
+            "es": "Cambiando el orden de las palabras."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El ruso no cambia el orden: basta la voz."
+        }
+      },
+      {
+        "id": "questions-kto",
+        "kind": "choice",
+        "prompt": {
+          "es": "Tsuru señala una marca en la nieve. ¿Qué pregunta?"
+        },
+        "options": [
+          {
+            "es": "Что это?"
+          },
+          {
+            "es": "Кто это?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Что es para cosas; кто, para personas."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "questions-drill-kto",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Кто",
+              "reading": "Кто",
+              "lemmaId": "kto"
+            },
+            {
+              "surface": "ты",
+              "reading": "ты",
+              "lemmaId": "ty"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién eres?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Кто",
+          "Что"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Кто pregunta por personas."
+        }
+      },
+      {
+        "id": "questions-drill-chto",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Что",
+              "reading": "Что",
+              "lemmaId": "chto"
+            },
+            {
+              "surface": "это",
+              "reading": "э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué es esto?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Что",
+          "Кто"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Что pregunta por cosas."
+        }
+      },
+      {
+        "id": "questions-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta cortés."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Вы",
+              "reading": "Вы",
+              "lemmaId": "vy"
+            },
+            {
+              "surface": "капитан",
+              "reading": "капита́н",
+              "lemmaId": "kapitan"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es usted la capitana?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        },
+        "distractors": [
+          "ty"
+        ],
+        "feedback": {
+          "es": "Вы, porque es de usted."
+        }
+      },
+      {
+        "id": "questions-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Вы",
+              "reading": "Вы",
+              "lemmaId": "vy"
+            },
+            {
+              "surface": "маг",
+              "reading": "маг",
+              "lemmaId": "mag"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es usted mago?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿Es usted mago?"
+          },
+          {
+            "es": "Usted es mago."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El signo ? y la entonación la hacen pregunta."
+        }
+      }
+    ]
+  },
+  {
+    "id": "zovut",
+    "level": "A1",
+    "title": {
+      "es": "Decir cómo te llamas: меня зовут"
+    },
+    "pattern": "Меня зовут … · Как тебя зовут?",
+    "explanation": {
+      "es": "Para decir el nombre, el ruso dice literalmente «a mí me llaman»: Меня зовут Василиса, «me llamo Vasilisa». Меня es «a mí»; para preguntar se cambia por тебя («a ti») o, de usted, вас: Как тебя зовут?, Как вас зовут? Зовут no cambia: es siempre la misma forma."
+    },
+    "notes": [
+      {
+        "kind": "formal",
+        "text": {
+          "es": "Как вас зовут? es la pregunta cortés por el nombre."
+        }
+      },
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Entre amigos basta con Я Цуру, «soy Tsuru»."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Меня",
+            "reading": "Меня́",
+            "lemmaId": "menya"
+          },
+          {
+            "surface": "зовут",
+            "reading": "зову́т",
+            "lemmaId": "zvat"
+          },
+          {
+            "surface": "Василиса",
+            "reading": "Васили́са",
+            "lemmaId": "vasilisa"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me llamo Vasilisa."
+        },
+        "grammarIds": [
+          "zovut"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Как",
+            "reading": "Как",
+            "lemmaId": "kak"
+          },
+          {
+            "surface": "вас",
+            "reading": "вас",
+            "lemmaId": "vas"
+          },
+          {
+            "surface": "зовут",
+            "reading": "зову́т",
+            "lemmaId": "zvat"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cómo se llama usted?"
+        },
+        "grammarIds": [
+          "questions",
+          "zovut"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "zovut-vas",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Tsuru dice «Как вас зовут?» y no «Как тебя зовут?»?"
+        },
+        "options": [
+          {
+            "es": "Porque habla de usted a la capitana."
+          },
+          {
+            "es": "Porque pregunta por varias personas."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Вас es la forma de вы: cortesía."
+        }
+      },
+      {
+        "id": "zovut-literal",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dice literalmente «Меня зовут Василиса»?"
+        },
+        "options": [
+          {
+            "es": "«A mí me llaman Vasilisa»."
+          },
+          {
+            "es": "«Yo llamo a Vasilisa»."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Меня: «a mí»; зовут: «llaman»."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "zovut-drill-menya",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase de Vasilisa."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Меня",
+              "reading": "Меня́",
+              "lemmaId": "menya"
+            },
+            {
+              "surface": "зовут",
+              "reading": "зову́т",
+              "lemmaId": "zvat"
+            },
+            {
+              "surface": "Василиса",
+              "reading": "Васили́са",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me llamo Vasilisa."
+          },
+          "grammarIds": [
+            "zovut"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Меня",
+          "Тебя"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para uno mismo, меня."
+        }
+      },
+      {
+        "id": "zovut-drill-vas",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta cortés."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Как",
+              "reading": "Как",
+              "lemmaId": "kak"
+            },
+            {
+              "surface": "вас",
+              "reading": "вас",
+              "lemmaId": "vas"
+            },
+            {
+              "surface": "зовут",
+              "reading": "зову́т",
+              "lemmaId": "zvat"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cómo se llama usted?"
+          },
+          "grammarIds": [
+            "questions",
+            "zovut"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "вас",
+          "тебя"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "De usted: вас."
+        }
+      },
+      {
+        "id": "zovut-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Как",
+              "reading": "Как",
+              "lemmaId": "kak"
+            },
+            {
+              "surface": "тебя",
+              "reading": "тебя́",
+              "lemmaId": "tebya"
+            },
+            {
+              "surface": "зовут",
+              "reading": "зову́т",
+              "lemmaId": "zvat"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cómo te llamas?"
+          },
+          "grammarIds": [
+            "questions",
+            "zovut"
+          ]
+        },
+        "distractors": [
+          "kto"
+        ],
+        "feedback": {
+          "es": "Как + тебя + зовут."
+        }
+      }
+    ]
+  },
+  {
+    "id": "iz",
+    "level": "A1",
+    "title": {
+      "es": "Decir de dónde eres: я из …"
+    },
+    "pattern": "Я из Заряны. · Откуда ты?",
+    "explanation": {
+      "es": "Para el origen se usa из («de») y el lugar cambia de terminación (es el caso genitivo): los nombres en -а cambian la -а por -ы (Заряна → из Заряны) y los que terminan en consonante añaden -а (Ренмарк → из Ренмарка). Los nombres extranjeros en -у no cambian: из Акицу. La pregunta es Откуда ты? o, de usted, Откуда вы?"
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Tampoco aquí hay verbo «ser»: Я из Заряны es «(yo) de Zarjana»."
+        }
+      },
+      {
+        "kind": "formal",
+        "text": {
+          "es": "De usted: Откуда вы?"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "из",
+            "reading": "из",
+            "lemmaId": "iz"
+          },
+          {
+            "surface": "Заряны",
+            "reading": "Заря́ны",
+            "lemmaId": "zarjana"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Zarjana."
+        },
+        "grammarIds": [
+          "iz"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Откуда",
+            "reading": "Отку́да",
+            "lemmaId": "otkuda"
+          },
+          {
+            "surface": "ты",
+            "reading": "ты",
+            "lemmaId": "ty"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿De dónde eres?"
+        },
+        "grammarIds": [
+          "questions",
+          "iz"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "из",
+            "reading": "из",
+            "lemmaId": "iz"
+          },
+          {
+            "surface": "Ренмарка",
+            "reading": "Ре́нмарка",
+            "lemmaId": "rhenmark"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Rhenmark."
+        },
+        "grammarIds": [
+          "iz"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "iz-ending",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se dice «из Заряны» y no «из Заряна»?"
+        },
+        "options": [
+          {
+            "es": "Porque из pide otra terminación: -а pasa a -ы."
+          },
+          {
+            "es": "Porque Заряны es el plural."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Después de из, el nombre va en genitivo."
+        }
+      },
+      {
+        "id": "iz-akitsu",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Tsuru dice «из Акицу» sin cambiar nada?"
+        },
+        "options": [
+          {
+            "es": "Porque los nombres extranjeros en -у no cambian."
+          },
+          {
+            "es": "Porque Akitsu es una isla."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Акицу es invariable."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "iz-drill-ending",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase de Aljoscha."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Заряны",
+              "reading": "Заря́ны",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy de Zarjana."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "Заряны",
+          "Заряна"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Из + genitivo: -а → -ы."
+        }
+      },
+      {
+        "id": "iz-drill-otkuda",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Откуда",
+              "reading": "Отку́да",
+              "lemmaId": "otkuda"
+            },
+            {
+              "surface": "ты",
+              "reading": "ты",
+              "lemmaId": "ty"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De dónde eres?"
+          },
+          "grammarIds": [
+            "questions",
+            "iz"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Откуда",
+          "Кто"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Откуда: «de dónde»."
+        }
+      },
+      {
+        "id": "iz-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Ренмарка",
+              "reading": "Ре́нмарка",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy de Rhenmark."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        "distractors": [
+          "tozhe"
+        ],
+        "feedback": {
+          "es": "Из + Ренмарка."
+        }
+      },
+      {
+        "id": "iz-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Цуру",
+              "reading": "Цу́ру",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Акицу",
+              "reading": "Аки́цу",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        "options": [
+          {
+            "es": "Tsuru es de Akitsu."
+          },
+          {
+            "es": "Tsuru va a Akitsu."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Из indica el origen."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tozhe",
+    "level": "A1",
+    "title": {
+      "es": "Añadir con «también»: тоже"
+    },
+    "pattern": "Я тоже из … · Я тоже!",
+    "explanation": {
+      "es": "Тоже significa «también» y va detrás de la persona de la que se dice: Я тоже из Заряны, «yo también soy de Zarjana». Como respuesta corta basta con Я тоже! («¡yo también!»)."
+    },
+    "notes": [
+      {
+        "kind": "casual",
+        "text": {
+          "es": "Я тоже! es la respuesta corta más común."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "А («y, en cambio») abre una pregunta que cambia de persona: А ты, Цуру?"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "тоже",
+            "reading": "то́же",
+            "lemmaId": "tozhe"
+          },
+          {
+            "surface": "из",
+            "reading": "из",
+            "lemmaId": "iz"
+          },
+          {
+            "surface": "Заряны",
+            "reading": "Заря́ны",
+            "lemmaId": "zarjana"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo también soy de Zarjana."
+        },
+        "grammarIds": [
+          "iz",
+          "tozhe"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Я",
+            "reading": "Я",
+            "lemmaId": "ya"
+          },
+          {
+            "surface": "тоже",
+            "reading": "то́же",
+            "lemmaId": "tozhe"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Yo también!"
+        },
+        "grammarIds": [
+          "tozhe"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "tozhe-place",
+        "kind": "choice",
+        "prompt": {
+          "es": "En «Я тоже из Заряны», ¿detrás de qué va тоже?"
+        },
+        "options": [
+          {
+            "es": "De la persona: я."
+          },
+          {
+            "es": "Del lugar: Заряны."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Тоже sigue a quien comparte la información."
+        }
+      },
+      {
+        "id": "tozhe-short",
+        "kind": "choice",
+        "prompt": {
+          "es": "Brunhild dice «Я из Ренмарка». ¿Cómo dice Volker «yo también»?"
+        },
+        "options": [
+          {
+            "es": "Я тоже!"
+          },
+          {
+            "es": "А я!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Я тоже: «yo también»."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "tozhe-drill-tozhe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase de Vasilisa."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "тоже",
+              "reading": "то́же",
+              "lemmaId": "tozhe"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Заряны",
+              "reading": "Заря́ны",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también soy de Zarjana."
+          },
+          "grammarIds": [
+            "iz",
+            "tozhe"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "тоже",
+          "не"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Тоже: «también»."
+        }
+      },
+      {
+        "id": "tozhe-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Фолькер",
+              "reading": "Фо́лькер",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "тоже",
+              "reading": "то́же",
+              "lemmaId": "tozhe"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Ренмарка",
+              "reading": "Ре́нмарка",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "iz",
+            "tozhe"
+          ]
+        },
+        "distractors": [
+          "ne"
+        ],
+        "feedback": {
+          "es": "Тоже va detrás de Фолькер."
+        }
+      },
+      {
+        "id": "tozhe-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "тоже",
+              "reading": "то́же",
+              "lemmaId": "tozhe"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Yo también!"
+          },
+          "grammarIds": [
+            "tozhe"
+          ]
+        },
+        "options": [
+          {
+            "es": "¡Yo también!"
+          },
+          {
+            "es": "¡Yo no!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Я тоже: «yo también»."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eto",
+    "level": "A1",
+    "title": {
+      "es": "Presentar y señalar: это"
+    },
+    "pattern": "Это письмо. · Это не магия.",
+    "explanation": {
+      "es": "Это sirve para presentar o señalar: Это письмо, «esto es una carta»; Это мельник, «es el molinero». Aquí это no cambia con el género ni con el número, y tampoco hay verbo. Para negar se pone не delante de lo que se niega: Это не магия. Las preguntas son Что это? y Кто это?"
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Это no distingue «esto», «eso» y «aquello»: el gesto lo aclara."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Это + sustantivo es una frase completa: no hace falta nada más."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Это",
+            "reading": "Э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "письмо",
+            "reading": "письмо́",
+            "lemmaId": "pismo"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es una carta."
+        },
+        "grammarIds": [
+          "eto"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Это",
+            "reading": "Э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "ведьма",
+            "reading": "ве́дьма",
+            "lemmaId": "vedma"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una bruja."
+        },
+        "grammarIds": [
+          "eto"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Это",
+            "reading": "Э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "не",
+            "reading": "не",
+            "lemmaId": "ne"
+          },
+          {
+            "surface": "магия",
+            "reading": "ма́гия",
+            "lemmaId": "magiya"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto no es magia."
+        },
+        "grammarIds": [
+          "eto",
+          "ne"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "eto-gender",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se dice «Это ведьма» y «Это письмо» con la misma palabra это?"
+        },
+        "options": [
+          {
+            "es": "Porque al presentar, это no cambia con el género."
+          },
+          {
+            "es": "Porque ведьма y письмо son del mismo género."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Это presenta cualquier cosa o persona."
+        }
+      },
+      {
+        "id": "eto-negate",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «esto no es magia»?"
+        },
+        "options": [
+          {
+            "es": "Это не магия."
+          },
+          {
+            "es": "Не это магия."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Не va delante de lo que se niega."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "eto-drill-eto",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la respuesta de Vasilisa."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "письмо",
+              "reading": "письмо́",
+              "lemmaId": "pismo"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto es una carta."
+          },
+          "grammarIds": [
+            "eto"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Это",
+          "Что"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Это presenta; что pregunta."
+        }
+      },
+      {
+        "id": "eto-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "магия",
+              "reading": "ма́гия",
+              "lemmaId": "magiya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto no es magia."
+          },
+          "grammarIds": [
+            "eto",
+            "ne"
+          ]
+        },
+        "distractors": [
+          "kto"
+        ],
+        "feedback": {
+          "es": "Это + не + sustantivo."
+        }
+      },
+      {
+        "id": "eto-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "мельник",
+              "reading": "ме́льник",
+              "lemmaId": "melnik"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es el molinero."
+          },
+          "grammarIds": [
+            "eto"
+          ]
+        },
+        "options": [
+          {
+            "es": "Es el molinero."
+          },
+          {
+            "es": "Es el molino."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Мельник es el molinero; мельница, el molino."
+        }
+      }
+    ]
+  },
+  {
+    "id": "possessive",
+    "level": "A1",
+    "title": {
+      "es": "Decir de quién es: мой y твой"
+    },
+    "pattern": "мой / моя / моё · твой / твоя / твоё",
+    "explanation": {
+      "es": "Мой («mi») y твой («tu») concuerdan con el género de lo que se posee: мой щит (masculino), моя мельница (femenino), моё письмо (neutro). Igual твой, твоя, твоё."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "El género casi siempre se ve en la terminación: consonante → masculino, -а/-я → femenino, -о/-е → neutro."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Это",
+            "reading": "Э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "мой",
+            "reading": "мой",
+            "lemmaId": "moy"
+          },
+          {
+            "surface": "щит",
+            "reading": "щит",
+            "lemmaId": "shchit"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es mi escudo."
+        },
+        "grammarIds": [
+          "eto",
+          "possessive"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Это",
+            "reading": "Э́то",
+            "lemmaId": "eto"
+          },
+          {
+            "surface": "твоё",
+            "reading": "твоё",
+            "lemmaId": "tvoy"
+          },
+          {
+            "surface": "письмо",
+            "reading": "письмо́",
+            "lemmaId": "pismo"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es tu carta?"
+        },
+        "grammarIds": [
+          "questions",
+          "possessive"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "possessive-gender",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «моя мельница» y no «мой мельница»?"
+        },
+        "options": [
+          {
+            "es": "Porque мельница es femenino."
+          },
+          {
+            "es": "Porque мельница es plural."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Femenino: моя."
+        }
+      }
+    ]
+  },
+  {
+    "id": "u-menya-est",
+    "level": "A1",
+    "title": {
+      "es": "Decir qué tienes: у меня есть"
+    },
+    "pattern": "У меня есть … · У тебя есть …?",
+    "explanation": {
+      "es": "El ruso no suele usar un verbo «tener»: dice «junto a mí hay»: У меня есть щит, «tengo un escudo». Para preguntar, se cambia меня por тебя o вас: У тебя есть письмо?"
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Меня, тебя y вас son las mismas formas de меня зовут."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "У",
+            "reading": "У",
+            "lemmaId": "u"
+          },
+          {
+            "surface": "меня",
+            "reading": "меня́",
+            "lemmaId": "menya"
+          },
+          {
+            "surface": "есть",
+            "reading": "есть",
+            "lemmaId": "est"
+          },
+          {
+            "surface": "щит",
+            "reading": "щит",
+            "lemmaId": "shchit"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tengo un escudo."
+        },
+        "grammarIds": [
+          "u-menya-est"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "У",
+            "reading": "У",
+            "lemmaId": "u"
+          },
+          {
+            "surface": "тебя",
+            "reading": "тебя́",
+            "lemmaId": "tebya"
+          },
+          {
+            "surface": "есть",
+            "reading": "есть",
+            "lemmaId": "est"
+          },
+          {
+            "surface": "письмо",
+            "reading": "письмо́",
+            "lemmaId": "pismo"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Tienes una carta?"
+        },
+        "grammarIds": [
+          "u-menya-est"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "u-menya-est-literal",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dice literalmente «У меня есть щит»?"
+        },
+        "options": [
+          {
+            "es": "«Junto a mí hay un escudo»."
+          },
+          {
+            "es": "«Yo soy un escudo»."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "У меня есть: «tengo»."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,3259 @@
+[
+  {
+    "id": "hallo",
+    "surface": "hallo",
+    "reading": "hallo",
+    "meaning": {
+      "es": "hola"
+    },
+    "forms": [
+      {
+        "surface": "Hallo",
+        "reading": "Hallo"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Hallo",
+            "reading": "Hallo",
+            "lemmaId": "hallo"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Hola!"
+        },
+        "grammarIds": []
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Hallo",
+            "reading": "Hallo",
+            "lemmaId": "hallo"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Hola, Aljoscha!"
+        },
+        "grammarIds": []
+      }
+    ]
+  },
+  {
+    "id": "ich",
+    "surface": "ich",
+    "reading": "ich",
+    "meaning": {
+      "es": "yo"
+    },
+    "forms": [
+      {
+        "surface": "Ich",
+        "reading": "Ich"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy caballero."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "du",
+    "surface": "du",
+    "reading": "du",
+    "meaning": {
+      "es": "tú"
+    },
+    "forms": [
+      {
+        "surface": "Du",
+        "reading": "Du"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Du",
+            "reading": "Du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "bist",
+            "reading": "bist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eres caballero."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wir",
+    "surface": "wir",
+    "reading": "wir",
+    "meaning": {
+      "es": "nosotros, nosotras"
+    },
+    "forms": [
+      {
+        "surface": "Wir",
+        "reading": "Wir"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Freunde",
+            "reading": "Freunde",
+            "lemmaId": "freund"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos amigos."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sein",
+    "surface": "sein",
+    "reading": "sein",
+    "meaning": {
+      "es": "ser, estar"
+    },
+    "forms": [
+      {
+        "surface": "bin",
+        "reading": "bin"
+      },
+      {
+        "surface": "bist",
+        "reading": "bist"
+      },
+      {
+        "surface": "ist",
+        "reading": "ist"
+      },
+      {
+        "surface": "sind",
+        "reading": "sind"
+      },
+      {
+        "surface": "Sind",
+        "reading": "Sind"
+      },
+      {
+        "surface": "Ist",
+        "reading": "Ist"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Aljoscha."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Freunde",
+            "reading": "Freunde",
+            "lemmaId": "freund"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos amigos."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "freund",
+    "surface": "Freund",
+    "reading": "Freund",
+    "meaning": {
+      "es": "amigo"
+    },
+    "forms": [
+      {
+        "surface": "Freunde",
+        "reading": "Freunde"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Hallo",
+            "reading": "Hallo",
+            "lemmaId": "hallo"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Freund",
+            "reading": "Freund",
+            "lemmaId": "freund"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Hola, amigo!"
+        },
+        "grammarIds": []
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Freunde",
+            "reading": "Freunde",
+            "lemmaId": "freund"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos amigos."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Freunde"
+    }
+  },
+  {
+    "id": "feind",
+    "surface": "Feind",
+    "reading": "Feind",
+    "meaning": {
+      "es": "enemigo"
+    },
+    "forms": [
+      {
+        "surface": "Feinde",
+        "reading": "Feinde"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Feind",
+            "reading": "Feind",
+            "lemmaId": "feind"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Enemigo?"
+        },
+        "grammarIds": []
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Feinde",
+            "reading": "Feinde",
+            "lemmaId": "feind"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos enemigos."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Feinde"
+    }
+  },
+  {
+    "id": "ritter",
+    "surface": "Ritter",
+    "reading": "Ritter",
+    "meaning": {
+      "es": "caballero"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy caballero."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aljoscha es caballero."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Ritter"
+    }
+  },
+  {
+    "id": "nein",
+    "surface": "nein",
+    "reading": "nein",
+    "meaning": {
+      "es": "no (respuesta)"
+    },
+    "forms": [
+      {
+        "surface": "Nein",
+        "reading": "Nein"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Nein",
+            "reading": "Nein",
+            "lemmaId": "nein"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡No! Soy caballero."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aljoscha",
+    "surface": "Aljoscha",
+    "reading": "Aljoscha",
+    "meaning": {
+      "es": "Aljoscha (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Aljoscha."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brunhild",
+    "surface": "Brunhild",
+    "reading": "Brunhild",
+    "meaning": {
+      "es": "Brunhild (nombre de mujer)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Brunhild",
+            "reading": "Brunhild",
+            "lemmaId": "brunhild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Brunhild."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ein",
+    "surface": "ein",
+    "reading": "ein",
+    "meaning": {
+      "es": "un, una (artículo)"
+    },
+    "forms": [
+      {
+        "surface": "eine",
+        "reading": "eine"
+      },
+      {
+        "surface": "Ein",
+        "reading": "Ein"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ein",
+            "reading": "Ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Un escudo!"
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy un escudo."
+        },
+        "grammarIds": [
+          "sein",
+          "ein-kein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kein",
+    "surface": "kein",
+    "reading": "kein",
+    "meaning": {
+      "es": "ningún, ninguna; no (ante sustantivo)"
+    },
+    "forms": [
+      {
+        "surface": "keine",
+        "reading": "keine"
+      },
+      {
+        "surface": "Kein",
+        "reading": "Kein"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "keine",
+            "reading": "keine",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Ritterin",
+            "reading": "Ritterin",
+            "lemmaId": "ritterin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No soy caballera."
+        },
+        "grammarIds": [
+          "sein",
+          "ein-kein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Nein",
+            "reading": "Nein",
+            "lemmaId": "nein"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Kein",
+            "reading": "Kein",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No. No es un escudo."
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schild",
+    "surface": "Schild",
+    "reading": "Schild",
+    "meaning": {
+      "es": "escudo"
+    },
+    "forms": [
+      {
+        "surface": "Schilde",
+        "reading": "Schilde"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ein",
+            "reading": "Ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Un escudo!"
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy un escudo."
+        },
+        "grammarIds": [
+          "sein",
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Schilde"
+    }
+  },
+  {
+    "id": "ritterin",
+    "surface": "Ritterin",
+    "reading": "Ritterin",
+    "meaning": {
+      "es": "caballera"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Brunhild",
+            "reading": "Brunhild",
+            "lemmaId": "brunhild"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "keine",
+            "reading": "keine",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Ritterin",
+            "reading": "Ritterin",
+            "lemmaId": "ritterin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Brunhild no es caballera."
+        },
+        "grammarIds": [
+          "sein",
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Ritterinnen"
+    }
+  },
+  {
+    "id": "heilerin",
+    "surface": "Heilerin",
+    "reading": "Heilerin",
+    "meaning": {
+      "es": "sanadora"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Heilerin",
+            "reading": "Heilerin",
+            "lemmaId": "heilerin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy sanadora."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Heilerin",
+            "reading": "Heilerin",
+            "lemmaId": "heilerin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru es sanadora."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Heilerinnen"
+    }
+  },
+  {
+    "id": "magier",
+    "surface": "Magier",
+    "reading": "Magier",
+    "meaning": {
+      "es": "mago"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Magier",
+            "reading": "Magier",
+            "lemmaId": "magier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy mago."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Magier",
+            "reading": "Magier",
+            "lemmaId": "magier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker es mago."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Magier"
+    }
+  },
+  {
+    "id": "magie",
+    "surface": "Magie",
+    "reading": "Magie",
+    "meaning": {
+      "es": "magia"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Kein",
+            "reading": "Kein",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Magie",
+            "reading": "Magie",
+            "lemmaId": "magie"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es un escudo. ¡Es magia!"
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f"
+    }
+  },
+  {
+    "id": "er",
+    "surface": "er",
+    "reading": "er",
+    "meaning": {
+      "es": "él"
+    },
+    "forms": [
+      {
+        "surface": "Er",
+        "reading": "Er"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Er",
+            "reading": "Er",
+            "lemmaId": "er"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Magier",
+            "reading": "Magier",
+            "lemmaId": "magier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Él es mago."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sie",
+    "surface": "sie",
+    "reading": "sie",
+    "meaning": {
+      "es": "ella"
+    },
+    "forms": [
+      {
+        "surface": "Sie",
+        "reading": "Sie"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Heilerin",
+            "reading": "Heilerin",
+            "lemmaId": "heilerin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ella es sanadora."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tsuru",
+    "surface": "Tsuru",
+    "reading": "Tsuru",
+    "meaning": {
+      "es": "Tsuru (nombre de mujer)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Tsuru."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "volker",
+    "surface": "Volker",
+    "reading": "Volker",
+    "meaning": {
+      "es": "Volker (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy Volker."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wer",
+    "surface": "wer",
+    "reading": "wer",
+    "meaning": {
+      "es": "quién"
+    },
+    "forms": [
+      {
+        "surface": "Wer",
+        "reading": "Wer"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wer",
+            "reading": "Wer",
+            "lemmaId": "wer"
+          },
+          {
+            "surface": "bist",
+            "reading": "bist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién eres?"
+        },
+        "grammarIds": [
+          "sein",
+          "fragen"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wer",
+            "reading": "Wer",
+            "lemmaId": "wer"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién es usted?"
+        },
+        "grammarIds": [
+          "sein",
+          "fragen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "was",
+    "surface": "was",
+    "reading": "was",
+    "meaning": {
+      "es": "qué"
+    },
+    "forms": [
+      {
+        "surface": "Was",
+        "reading": "Was"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Was",
+            "reading": "Was",
+            "lemmaId": "was"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
+        "grammarIds": [
+          "fragen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wie",
+    "surface": "wie",
+    "reading": "wie",
+    "meaning": {
+      "es": "cómo"
+    },
+    "forms": [
+      {
+        "surface": "Wie",
+        "reading": "Wie"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wie",
+            "reading": "Wie",
+            "lemmaId": "wie"
+          },
+          {
+            "surface": "heißen",
+            "reading": "heißen",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cómo se llama usted?"
+        },
+        "grammarIds": [
+          "fragen",
+          "heissen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "das",
+    "surface": "das",
+    "reading": "das",
+    "meaning": {
+      "es": "esto, eso (pronombre)"
+    },
+    "forms": [
+      {
+        "surface": "Das",
+        "reading": "Das"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Was",
+            "reading": "Was",
+            "lemmaId": "was"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
+        "grammarIds": [
+          "fragen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sie-formal",
+    "surface": "Sie",
+    "reading": "Sie",
+    "meaning": {
+      "es": "usted, ustedes"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wie",
+            "reading": "Wie",
+            "lemmaId": "wie"
+          },
+          {
+            "surface": "heißen",
+            "reading": "heißen",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cómo se llama usted?"
+        },
+        "grammarIds": [
+          "fragen",
+          "heissen"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Sind",
+            "reading": "Sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "Kapitänin",
+            "reading": "Kapitänin",
+            "lemmaId": "kapitaenin"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es usted capitana?"
+        },
+        "grammarIds": [
+          "fragen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heissen",
+    "surface": "heißen",
+    "reading": "heißen",
+    "meaning": {
+      "es": "llamarse"
+    },
+    "forms": [
+      {
+        "surface": "heiße",
+        "reading": "heiße"
+      },
+      {
+        "surface": "heißt",
+        "reading": "heißt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "heiße",
+            "reading": "heiße",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "Wassilissa",
+            "reading": "Wassilissa",
+            "lemmaId": "vasilisa"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me llamo Vasilisa."
+        },
+        "grammarIds": [
+          "heissen"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wie",
+            "reading": "Wie",
+            "lemmaId": "wie"
+          },
+          {
+            "surface": "heißt",
+            "reading": "heißt",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cómo te llamas?"
+        },
+        "grammarIds": [
+          "fragen",
+          "heissen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ja",
+    "surface": "ja",
+    "reading": "ja",
+    "meaning": {
+      "es": "sí"
+    },
+    "forms": [
+      {
+        "surface": "Ja",
+        "reading": "Ja"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ja",
+            "reading": "Ja",
+            "lemmaId": "ja"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ich",
+            "reading": "ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Kapitänin",
+            "reading": "Kapitänin",
+            "lemmaId": "kapitaenin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sí, soy capitana."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kapitaenin",
+    "surface": "Kapitänin",
+    "reading": "Kapitänin",
+    "meaning": {
+      "es": "capitana"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Kapitänin",
+            "reading": "Kapitänin",
+            "lemmaId": "kapitaenin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy capitana."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Sind",
+            "reading": "Sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "Kapitänin",
+            "reading": "Kapitänin",
+            "lemmaId": "kapitaenin"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es usted capitana?"
+        },
+        "grammarIds": [
+          "fragen"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Kapitäninnen"
+    }
+  },
+  {
+    "id": "magierin",
+    "surface": "Magierin",
+    "reading": "Magierin",
+    "meaning": {
+      "es": "maga"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "keine",
+            "reading": "keine",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Magierin",
+            "reading": "Magierin",
+            "lemmaId": "magierin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No soy maga."
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Magierinnen"
+    }
+  },
+  {
+    "id": "vasilisa",
+    "surface": "Wassilissa",
+    "reading": "Wassilissa",
+    "meaning": {
+      "es": "Wassilissa (nombre de mujer; Vasilisa)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "heiße",
+            "reading": "heiße",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "Wassilissa",
+            "reading": "Wassilissa",
+            "lemmaId": "vasilisa"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me llamo Vasilisa."
+        },
+        "grammarIds": [
+          "heissen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kommen",
+    "surface": "kommen",
+    "reading": "kommen",
+    "meaning": {
+      "es": "venir"
+    },
+    "forms": [
+      {
+        "surface": "komme",
+        "reading": "komme"
+      },
+      {
+        "surface": "kommst",
+        "reading": "kommst"
+      },
+      {
+        "surface": "kommt",
+        "reading": "kommt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Zarjana",
+            "reading": "Zarjana",
+            "lemmaId": "zarjana"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Zarjana."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Woher",
+            "reading": "Woher",
+            "lemmaId": "woher"
+          },
+          {
+            "surface": "kommst",
+            "reading": "kommst",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿De dónde eres?"
+        },
+        "grammarIds": [
+          "fragen",
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aus",
+    "surface": "aus",
+    "reading": "aus",
+    "meaning": {
+      "es": "de (procedencia o material)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Akitsu",
+            "reading": "Akitsu",
+            "lemmaId": "akitsu"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Akitsu."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woher",
+    "surface": "woher",
+    "reading": "woher",
+    "meaning": {
+      "es": "de dónde"
+    },
+    "forms": [
+      {
+        "surface": "Woher",
+        "reading": "Woher"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Woher",
+            "reading": "Woher",
+            "lemmaId": "woher"
+          },
+          {
+            "surface": "kommen",
+            "reading": "kommen",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie-formal"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿De dónde es usted?"
+        },
+        "grammarIds": [
+          "fragen",
+          "kommen-aus"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Woher",
+            "reading": "Woher",
+            "lemmaId": "woher"
+          },
+          {
+            "surface": "kommst",
+            "reading": "kommst",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿De dónde eres?"
+        },
+        "grammarIds": [
+          "fragen",
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "auch",
+    "surface": "auch",
+    "reading": "auch",
+    "meaning": {
+      "es": "también"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "auch",
+            "reading": "auch",
+            "lemmaId": "auch"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Rhenmark",
+            "reading": "Rhenmark",
+            "lemmaId": "rhenmark"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo también soy de Rhenmark."
+        },
+        "grammarIds": [
+          "kommen-aus",
+          "auch"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "auch",
+            "reading": "auch",
+            "lemmaId": "auch"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Yo también!"
+        },
+        "grammarIds": [
+          "auch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "und",
+    "surface": "und",
+    "reading": "und",
+    "meaning": {
+      "es": "y"
+    },
+    "forms": [
+      {
+        "surface": "Und",
+        "reading": "Und"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Und",
+            "reading": "Und",
+            "lemmaId": "und"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Y tú, Tsuru?"
+        },
+        "grammarIds": []
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "und",
+            "reading": "und",
+            "lemmaId": "und"
+          },
+          {
+            "surface": "ich",
+            "reading": "ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "kommen",
+            "reading": "kommen",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Rhenmark",
+            "reading": "Rhenmark",
+            "lemmaId": "rhenmark"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker y yo somos de Rhenmark."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zarjana",
+    "surface": "Zarjana",
+    "reading": "Zarjana",
+    "meaning": {
+      "es": "Zarjana (reino)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Zarjana",
+            "reading": "Zarjana",
+            "lemmaId": "zarjana"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Zarjana."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rhenmark",
+    "surface": "Rhenmark",
+    "reading": "Rhenmark",
+    "meaning": {
+      "es": "Rhenmark (reino)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Rhenmark",
+            "reading": "Rhenmark",
+            "lemmaId": "rhenmark"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Rhenmark."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akitsu",
+    "surface": "Akitsu",
+    "reading": "Akitsu",
+    "meaning": {
+      "es": "Akitsu (reino)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "komme",
+            "reading": "komme",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Akitsu",
+            "reading": "Akitsu",
+            "lemmaId": "akitsu"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Soy de Akitsu."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "der",
+    "surface": "der",
+    "reading": "der",
+    "meaning": {
+      "es": "el, la (artículo definido)"
+    },
+    "forms": [
+      {
+        "surface": "die",
+        "reading": "die"
+      },
+      {
+        "surface": "das",
+        "reading": "das"
+      },
+      {
+        "surface": "Das",
+        "reading": "Das"
+      },
+      {
+        "surface": "Die",
+        "reading": "Die"
+      },
+      {
+        "surface": "Der",
+        "reading": "Der"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Müller",
+            "reading": "Müller",
+            "lemmaId": "mueller"
+          },
+          {
+            "surface": "schreibt",
+            "reading": "schreibt",
+            "lemmaId": "schreiben"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molinero escribe."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Die",
+            "reading": "Die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Mühle",
+            "reading": "Mühle",
+            "lemmaId": "muehle"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molino es de hielo."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brief",
+    "surface": "Brief",
+    "reading": "Brief",
+    "meaning": {
+      "es": "carta"
+    },
+    "forms": [
+      {
+        "surface": "Briefe",
+        "reading": "Briefe"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Brief",
+            "reading": "Brief",
+            "lemmaId": "brief"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es una carta."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Brief",
+            "reading": "Brief",
+            "lemmaId": "brief"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Zarjana",
+            "reading": "Zarjana",
+            "lemmaId": "zarjana"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La carta es de Zarjana."
+        },
+        "grammarIds": [
+          "artikel",
+          "kommen-aus"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Briefe"
+    }
+  },
+  {
+    "id": "schreiben",
+    "surface": "schreiben",
+    "reading": "schreiben",
+    "meaning": {
+      "es": "escribir"
+    },
+    "forms": [
+      {
+        "surface": "schreibt",
+        "reading": "schreibt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Müller",
+            "reading": "Müller",
+            "lemmaId": "mueller"
+          },
+          {
+            "surface": "schreibt",
+            "reading": "schreibt",
+            "lemmaId": "schreiben"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molinero escribe."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mueller",
+    "surface": "Müller",
+    "reading": "Müller",
+    "meaning": {
+      "es": "molinero"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Müller",
+            "reading": "Müller",
+            "lemmaId": "mueller"
+          },
+          {
+            "surface": "schreibt",
+            "reading": "schreibt",
+            "lemmaId": "schreiben"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molinero escribe."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Müller",
+            "reading": "Müller",
+            "lemmaId": "mueller"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es el molinero."
+        },
+        "grammarIds": [
+          "das-ist",
+          "artikel"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Müller"
+    }
+  },
+  {
+    "id": "muehle",
+    "surface": "Mühle",
+    "reading": "Mühle",
+    "meaning": {
+      "es": "molino"
+    },
+    "forms": [
+      {
+        "surface": "Mühlen",
+        "reading": "Mühlen"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Die",
+            "reading": "Die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Mühle",
+            "reading": "Mühle",
+            "lemmaId": "muehle"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "aus",
+            "reading": "aus",
+            "lemmaId": "aus"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molino es de hielo."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "eine",
+            "reading": "eine",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Mühle",
+            "reading": "Mühle",
+            "lemmaId": "muehle"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es un molino."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Mühlen"
+    }
+  },
+  {
+    "id": "eis",
+    "surface": "Eis",
+    "reading": "Eis",
+    "meaning": {
+      "es": "hielo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es hielo."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "n"
+    }
+  },
+  {
+    "id": "hexe",
+    "surface": "Hexe",
+    "reading": "Hexe",
+    "meaning": {
+      "es": "bruja"
+    },
+    "forms": [
+      {
+        "surface": "Hexen",
+        "reading": "Hexen"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "eine",
+            "reading": "eine",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una bruja."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wer",
+            "reading": "Wer",
+            "lemmaId": "wer"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién es la bruja?"
+        },
+        "grammarIds": [
+          "fragen",
+          "artikel"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Hexen"
+    }
+  },
+  {
+    "id": "tanya",
+    "surface": "Tanja",
+    "reading": "Tanja",
+    "meaning": {
+      "es": "Tanja (nombre de mujer; Tanya)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Die",
+            "reading": "Die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "heißt",
+            "reading": "heißt",
+            "lemmaId": "heissen"
+          },
+          {
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja se llama Tanya."
+        },
+        "grammarIds": [
+          "artikel",
+          "heissen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mein",
+    "surface": "mein",
+    "reading": "mein",
+    "meaning": {
+      "es": "mi (mío)"
+    },
+    "forms": [
+      {
+        "surface": "meine",
+        "reading": "meine"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "mein",
+            "reading": "mein",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Schild",
+            "reading": "Schild",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es mi escudo."
+        },
+        "grammarIds": [
+          "das-ist",
+          "possessiv"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "meine",
+            "reading": "meine",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Mühle",
+            "reading": "Mühle",
+            "lemmaId": "muehle"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es mi molino."
+        },
+        "grammarIds": [
+          "das-ist",
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dein",
+    "surface": "dein",
+    "reading": "dein",
+    "meaning": {
+      "es": "tu (tuyo)"
+    },
+    "forms": [
+      {
+        "surface": "deine",
+        "reading": "deine"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ist",
+            "reading": "Ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "dein",
+            "reading": "dein",
+            "lemmaId": "dein"
+          },
+          {
+            "surface": "Brief",
+            "reading": "Brief",
+            "lemmaId": "brief"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es esta tu carta?"
+        },
+        "grammarIds": [
+          "fragen",
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haben",
+    "surface": "haben",
+    "reading": "haben",
+    "meaning": {
+      "es": "tener"
+    },
+    "forms": [
+      {
+        "surface": "habe",
+        "reading": "habe"
+      },
+      {
+        "surface": "hast",
+        "reading": "hast"
+      },
+      {
+        "surface": "hat",
+        "reading": "hat"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "Magie",
+            "reading": "Magie",
+            "lemmaId": "magie"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker tiene magia."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "haben",
+            "reading": "haben",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "eine",
+            "reading": "eine",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Mühle",
+            "reading": "Mühle",
+            "lemmaId": "muehle"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tenemos un molino."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      }
+    ]
+  }
+]

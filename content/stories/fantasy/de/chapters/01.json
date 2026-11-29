@@ -1,0 +1,3741 @@
+{
+  "id": "fantasy-de-c01",
+  "title": {
+    "es": "El molino helado"
+  },
+  "cover": "/stories/fantasy/covers/ch01.webp",
+  "recap": [
+    {
+      "id": "c01-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Esa noche, en una aldea del norte de Zarjana, el agua dejó de moverse."
+      }
+    },
+    {
+      "id": "c01-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Sobre el tejado del molino, una mujer miraba el hielo. Le brillaban los aretes."
+      }
+    },
+    {
+      "id": "c01-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Me llamo Vasilisa. Soy capitana de la guardia del rey Berendéi. A la mañana siguiente, en la capital, llegaban los nuevos."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c01-l1",
+      "unit": "a1-01",
+      "title": {
+        "es": "La puerta del cuartel"
+      },
+      "prep": {
+        "grammar": [
+          "sein"
+        ],
+        "vocab": [
+          "hallo",
+          "ich",
+          "du",
+          "wir",
+          "sein",
+          "freund",
+          "feind",
+          "ritter",
+          "nein",
+          "aljoscha",
+          "brunhild"
+        ],
+        "cards": [
+          "freund",
+          "feind",
+          "ritter"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l1-gate.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-gate.webp",
+        "lines": [
+          {
+            "id": "c01-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "A la mañana siguiente, frente al cuartel de la guardia real. Un muchacho de pelo rizado llega con una espada recta y una sonrisa enorme."
+            }
+          },
+          {
+            "id": "c01-l1-hello",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Hallo",
+                "reading": "Hallo",
+                "lemmaId": "hallo"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hola!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-gate",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la puerta lo espera una joven altísima, detrás de un escudo con un roble grabado. Ve la espada. No ve la sonrisa."
+            }
+          },
+          {
+            "id": "c01-l1-enemy",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Feind",
+                "reading": "Feind",
+                "lemmaId": "feind"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un enemigo?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-friend",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Freund",
+                "reading": "Freund",
+                "lemmaId": "freund"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡No! ¡Amigo!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-name",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Ritter",
+                "reading": "Ritter",
+                "lemmaId": "ritter"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Aljoscha. ¡Soy caballero!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l1-brunhild",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Brunhild",
+                "reading": "Brunhild",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Brunhild."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l1-team",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Hallo",
+                "reading": "Hallo",
+                "lemmaId": "hallo"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Brunhild",
+                "reading": "Brunhild",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "sind",
+                "reading": "sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Freunde",
+                "reading": "Freunde",
+                "lemmaId": "freund"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hola, Brunhild! ¡Somos amigos!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l1-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Así conocí a los dos primeros: uno que llama «amigo» a cualquiera y otra que no se lo dice a nadie. Los dos tenían razón a medias. Quien cruza esa puerta es del grupo; pero un enemigo también sabe sonreír."
+            }
+          },
+          {
+            "id": "c01-l1-lower",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild bajó el escudo un palmo. Para ella, eso ya era un saludo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l1-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo se llama el caballero?"
+          },
+          "lineId": "c01-l1-name",
+          "options": [
+            {
+              "es": "Aljoscha"
+            },
+            {
+              "es": "Brunhild"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Él dice: Ich bin Aljoscha."
+          }
+        },
+        {
+          "id": "c01-l1-q-enemy",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pregunta Brunhild al ver la espada?"
+          },
+          "lineId": "c01-l1-enemy",
+          "options": [
+            {
+              "es": "Si es un enemigo."
+            },
+            {
+              "es": "Si es caballero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Feind: «enemigo»."
+          }
+        },
+        {
+          "id": "c01-l1-q-bin",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Aljoscha."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "bin",
+            "bist"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich va bin."
+          }
+        },
+        {
+          "id": "c01-l1-q-sind",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "sind",
+                "reading": "sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Freunde",
+                "reading": "Freunde",
+                "lemmaId": "freund"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Somos amigos!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "sind",
+            "bist"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con wir va sind."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c01-l2",
+      "unit": "a1-02",
+      "title": {
+        "es": "El patio"
+      },
+      "prep": {
+        "grammar": [
+          "ein-kein"
+        ],
+        "vocab": [
+          "ein",
+          "kein",
+          "schild",
+          "ritterin",
+          "heilerin",
+          "magier",
+          "magie",
+          "er",
+          "sie",
+          "tsuru",
+          "volker"
+        ],
+        "cards": [
+          "schild",
+          "heilerin",
+          "magier"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l2-courtyard.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l2-courtyard",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el patio de entrenamiento, Aljoscha tropezó con su propia espada. Una joven de pelo negro, con mangas de plumas de grulla, le vendó la mano sin decir nada."
+            }
+          },
+          {
+            "id": "c01-l2-knight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Brunhild",
+                "reading": "Brunhild",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Ritterin",
+                "reading": "Ritterin",
+                "lemmaId": "ritterin"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Brunhild, eres caballera!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l2-notknight",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Ritterin",
+                "reading": "Ritterin",
+                "lemmaId": "ritterin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Schild",
+                "reading": "Schild",
+                "lemmaId": "schild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No soy caballera. Soy un escudo."
+            },
+            "grammarIds": [
+              "sein",
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c01-l2-tsuru",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Heilerin",
+                "reading": "Heilerin",
+                "lemmaId": "heilerin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Tsuru. Soy sanadora."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l2-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Volker",
+                "reading": "Volker",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Magier",
+                "reading": "Magier",
+                "lemmaId": "magier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Volker. Soy mago."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l2-recap",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Magier",
+                "reading": "Magier",
+                "lemmaId": "magier"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Heilerin",
+                "reading": "Heilerin",
+                "lemmaId": "heilerin"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Él es mago! ¡Ella es sanadora!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l2-light",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker levantó la mano. Sobre la palma flotó un hexágono de luz azul, del tamaño de un plato."
+            }
+          },
+          {
+            "id": "c01-l2-shield",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Schild",
+                "reading": "Schild",
+                "lemmaId": "schild"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un escudo!"
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c01-l2-magic",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Kein",
+                "reading": "Kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Schild",
+                "reading": "Schild",
+                "lemmaId": "schild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No es un escudo. ¡Es magia!"
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c01-l2-seal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Llegué por detrás, sin hacer ruido. Con dos dedos tracé en el aire un sello pequeño, más limpio que el de Volker, y lo rompí con el canto del sable. La luz de Volker se apagó con él."
+            }
+          },
+          {
+            "id": "c01-l2-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa es la primera regla: la magia es un sello, una forma que se traza con la mano, la voz o un objeto y que guarda un efecto dentro. Sin sello no hay hechizo. Y un sello roto ya no guarda nada."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l2-q-healer",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién es sanadora?"
+          },
+          "lineId": "c01-l2-tsuru",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Brunhild"
+            },
+            {
+              "es": "Volker"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tsuru dice: Ich bin Heilerin."
+          }
+        },
+        {
+          "id": "c01-l2-q-notknight",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Brunhild de sí misma?"
+          },
+          "lineId": "c01-l2-notknight",
+          "options": [
+            {
+              "es": "Que no es caballera: es un escudo."
+            },
+            {
+              "es": "Que es caballera."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Keine Ritterin: «no soy caballera»."
+          }
+        },
+        {
+          "id": "c01-l2-q-keine",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Ritterin",
+                "reading": "Ritterin",
+                "lemmaId": "ritterin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy caballera."
+            },
+            "grammarIds": [
+              "sein",
+              "ein-kein"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "keine",
+            "kein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ritterin es femenino: keine."
+          }
+        },
+        {
+          "id": "c01-l2-q-kein",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Kein",
+                "reading": "Kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Schild",
+                "reading": "Schild",
+                "lemmaId": "schild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No es un escudo."
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "Kein",
+            "Nein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Kein niega el sustantivo; nein es la respuesta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c01-l3",
+      "unit": "a1-03",
+      "title": {
+        "es": "La capitana"
+      },
+      "prep": {
+        "grammar": [
+          "fragen",
+          "heissen"
+        ],
+        "vocab": [
+          "wer",
+          "was",
+          "wie",
+          "das",
+          "sie-formal",
+          "heissen",
+          "ja",
+          "kapitaenin",
+          "magierin",
+          "vasilisa"
+        ],
+        "cards": [
+          "wer",
+          "was",
+          "kapitaenin"
+        ]
+      },
+      "scene": {
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l3-turn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los cuatro se volvieron. Ninguno sabía quién era yo. Aljoscha lo preguntó en voz alta, como lo dice todo."
+            }
+          },
+          {
+            "id": "c01-l3-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién eres?"
+            },
+            "grammarIds": [
+              "sein",
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l3-polite",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "heißen",
+                "reading": "heißen",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo se llama usted?"
+            },
+            "grammarIds": [
+              "fragen",
+              "heissen"
+            ]
+          },
+          {
+            "id": "c01-l3-me",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "heiße",
+                "reading": "heiße",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "Wassilissa",
+                "reading": "Wassilissa",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me llamo Vasilisa. Soy la capitana."
+            },
+            "grammarIds": [
+              "heissen",
+              "sein"
+            ]
+          },
+          {
+            "id": "c01-l3-captain",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Sind",
+                "reading": "Sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Usted es la capitana?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l3-yes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l3-mage",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Sind",
+                "reading": "Sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "Magierin",
+                "reading": "Magierin",
+                "lemmaId": "magierin"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es usted maga?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l3-no",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Magierin",
+                "reading": "Magierin",
+                "lemmaId": "magierin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No soy maga."
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c01-l3-honest",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Es verdad: no soy maga. Sé lo justo para romper sellos ajenos. Volker sabe más teoría que yo; yo he roto más sellos que él. Se lo dije delante de todos, para que nadie tuviera que fingir."
+            }
+          },
+          {
+            "id": "c01-l3-mark",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Donde cayó mi sello, la nieve quedó marcada con una línea quemada. Tsuru se agachó a mirarla."
+            }
+          },
+          {
+            "id": "c01-l3-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es esto?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l3-magic",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Magia."
+            },
+            "grammarIds": []
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l3-q-polite",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién le habla de usted a la capitana?"
+          },
+          "lineId": "c01-l3-polite",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Aljoscha"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tsuru pregunta Wie heißen Sie?; Aljoscha empieza con du."
+          }
+        },
+        {
+          "id": "c01-l3-q-mage",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Es maga Vasilisa?"
+          },
+          "lineId": "c01-l3-no",
+          "options": [
+            {
+              "es": "No."
+            },
+            {
+              "es": "Sí, es maga."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Keine Magierin: «no soy maga»."
+          }
+        },
+        {
+          "id": "c01-l3-q-sind",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Sind",
+                "reading": "Sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Usted es la capitana?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Sind",
+            "Bist"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con Sie va sind, y el verbo abre la pregunta."
+          }
+        },
+        {
+          "id": "c01-l3-q-heisse",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "heiße",
+                "reading": "heiße",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "Wassilissa",
+                "reading": "Wassilissa",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me llamo Vasilisa."
+            },
+            "grammarIds": [
+              "heissen"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "heiße",
+            "heißt"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich va heiße."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c01-l4",
+      "unit": "a1-04",
+      "title": {
+        "es": "El mapa"
+      },
+      "prep": {
+        "grammar": [
+          "kommen-aus",
+          "auch"
+        ],
+        "vocab": [
+          "kommen",
+          "aus",
+          "woher",
+          "auch",
+          "und",
+          "zarjana",
+          "rhenmark",
+          "akitsu"
+        ],
+        "cards": [
+          "kommen",
+          "woher",
+          "auch"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l3-map.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l4-hall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los llevé a la sala del mapa. Junto a la estufa extendí un mapa del continente sin una sola letra: bosques al oeste, llanuras en el centro, montañas al este."
+            }
+          },
+          {
+            "id": "c01-l4-why",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El rey Berendéi quiere un grupo pequeño, con jóvenes de los tres reinos. En todo el continente aparecen signos extraños, y los signos no respetan fronteras."
+            }
+          },
+          {
+            "id": "c01-l4-name",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wie",
+                "reading": "wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "heißt",
+                "reading": "heißt",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y cómo se llama esto?"
+            },
+            "grammarIds": [
+              "fragen",
+              "heissen"
+            ]
+          },
+          {
+            "id": "c01-l4-zarjana",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Zarjana."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l4-where",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "woher",
+                "reading": "woher",
+                "lemmaId": "woher"
+              },
+              {
+                "surface": "kommst",
+                "reading": "kommst",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ¿de dónde eres?"
+            },
+            "grammarIds": [
+              "fragen",
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c01-l4-from",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy de Zarjana!"
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c01-l4-me-too",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "kommen-aus",
+              "auch"
+            ]
+          },
+          {
+            "id": "c01-l4-tsuru-q",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y tú, Tsuru?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l4-akitsu",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Akitsu",
+                "reading": "Akitsu",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy de Akitsu."
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c01-l4-rhenmark",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Rhenmark",
+                "reading": "Rhenmark",
+                "lemmaId": "rhenmark"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo soy de Rhenmark."
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c01-l4-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo también!"
+            },
+            "grammarIds": [
+              "auch"
+            ]
+          },
+          {
+            "id": "c01-l4-chosen",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Dos del oeste que ya se conocían, una del este y uno del centro, como yo. Ninguno le debía nada a los otros. Por eso los elegí: a un grupo así no se le compra entero."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l4-q-tsuru",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De dónde es Tsuru?"
+          },
+          "lineId": "c01-l4-akitsu",
+          "options": [
+            {
+              "es": "De Akitsu."
+            },
+            {
+              "es": "De Zarjana."
+            },
+            {
+              "es": "De Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich komme aus Akitsu."
+          }
+        },
+        {
+          "id": "c01-l4-q-also",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Volker?"
+          },
+          "lineId": "c01-l4-volker",
+          "options": [
+            {
+              "es": "Que él también es de Rhenmark."
+            },
+            {
+              "es": "Que él no es de Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich auch: «yo también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-auch",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "kommen-aus",
+              "auch"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "auch",
+            "und"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Auch: «también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-komme",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "komme",
+                "reading": "komme",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy de Zarjana!"
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "komme",
+            "kommst"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich va komme."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c01-l5",
+      "unit": "a1-05",
+      "title": {
+        "es": "La carta"
+      },
+      "prep": {
+        "grammar": [
+          "das-ist",
+          "artikel"
+        ],
+        "vocab": [
+          "der",
+          "brief",
+          "schreiben",
+          "mueller",
+          "muehle",
+          "eis",
+          "hexe",
+          "tanya"
+        ],
+        "cards": [
+          "brief",
+          "muehle",
+          "hexe"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l4-letter.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l5-messenger",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al mediodía llegó un mensajero con nieve hasta las rodillas. Traía una carta con un sello de cera: un molino de agua."
+            }
+          },
+          {
+            "id": "c01-l5-what",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l5-letter",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Brief",
+                "reading": "Brief",
+                "lemmaId": "brief"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es una carta."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
+            "id": "c01-l5-whose",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "schreibt",
+                "reading": "schreibt",
+                "lemmaId": "schreiben"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién la escribe?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l5-villager",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Müller",
+                "reading": "Müller",
+                "lemmaId": "mueller"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molinero."
+            },
+            "grammarIds": [
+              "artikel"
+            ]
+          },
+          {
+            "id": "c01-l5-read",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La carta era breve. En la aldea, la rueda del molino estaba cubierta de hielo, el río se había quedado quieto y nadie podía moler el grano. Y ese hielo no se derretía con fuego."
+            }
+          },
+          {
+            "id": "c01-l5-ice",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Eis",
+                "reading": "Eis",
+                "lemmaId": "eis"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molino es puro hielo."
+            },
+            "grammarIds": [
+              "artikel",
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c01-l5-magic",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es magia?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c01-l5-witch",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "eine",
+                "reading": "eine",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Es cosa de una bruja."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
+            "id": "c01-l5-who",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es la bruja?"
+            },
+            "grammarIds": [
+              "fragen",
+              "artikel"
+            ]
+          },
+          {
+            "id": "c01-l5-tanya",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l5-legend",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya: una bruja de Zarjana que congela molinos, frena cosechas y amarga la cerveza, y luego cobra por deshacerlo. No es peligrosa. Es cara. Ese día todavía no sabía cuánto iba a costarnos."
+            }
+          },
+          {
+            "id": "c01-l5-mission",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Feind",
+                "reading": "Feind",
+                "lemmaId": "feind"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La bruja es el enemigo!"
+            },
+            "grammarIds": [
+              "artikel"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l5-q-letter",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién escribe la carta?"
+          },
+          "lineId": "c01-l5-villager",
+          "options": [
+            {
+              "es": "El molinero."
+            },
+            {
+              "es": "El rey."
+            },
+            {
+              "es": "Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Der Müller: «el molinero»."
+          }
+        },
+        {
+          "id": "c01-l5-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al molino?"
+          },
+          "lineId": "c01-l5-ice",
+          "options": [
+            {
+              "es": "Está cubierto de hielo."
+            },
+            {
+              "es": "Está en llamas."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Aus Eis: «de hielo»."
+          }
+        },
+        {
+          "id": "c01-l5-q-ein",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Volker señala la carta. Completa la respuesta de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Brief",
+                "reading": "Brief",
+                "lemmaId": "brief"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es una carta."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "ein",
+            "eine"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Brief es masculino: ein."
+          }
+        },
+        {
+          "id": "c01-l5-q-die",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es la bruja?"
+            },
+            "grammarIds": [
+              "fragen",
+              "artikel"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "die",
+            "der"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Hexe es femenino: die."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "heiße",
+              "reading": "heiße",
+              "lemmaId": "heissen"
+            },
+            {
+              "surface": "Wassilissa",
+              "reading": "Wassilissa",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me llamo Vasilisa."
+          },
+          "grammarIds": [
+            "heissen"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "bin",
+              "reading": "bin",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Kapitänin",
+              "reading": "Kapitänin",
+              "lemmaId": "kapitaenin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy la capitana."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es Aljoscha."
+          },
+          "grammarIds": [
+            "das-ist"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Ritter",
+              "reading": "Ritter",
+              "lemmaId": "ritter"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es caballero."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Zarjana",
+              "reading": "Zarjana",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Zarjana."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es Brunhild."
+          },
+          "grammarIds": [
+            "das-ist"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "keine",
+              "reading": "keine",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Ritterin",
+              "reading": "Ritterin",
+              "lemmaId": "ritterin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es caballera."
+          },
+          "grammarIds": [
+            "ein-kein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Schild",
+              "reading": "Schild",
+              "lemmaId": "schild"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un escudo."
+          },
+          "grammarIds": [
+            "ein-kein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Rhenmark",
+              "reading": "Rhenmark",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Rhenmark."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "auch",
+              "reading": "auch",
+              "lemmaId": "auch"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Rhenmark",
+              "reading": "Rhenmark",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "kommen-aus",
+            "auch"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Magier",
+              "reading": "Magier",
+              "lemmaId": "magier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es mago."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "bin",
+              "reading": "bin",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "keine",
+              "reading": "keine",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Magierin",
+              "reading": "Magierin",
+              "lemmaId": "magierin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no soy maga."
+          },
+          "grammarIds": [
+            "ein-kein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Heilerin",
+              "reading": "Heilerin",
+              "lemmaId": "heilerin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es sanadora."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "sind",
+              "reading": "sind",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Freunde",
+              "reading": "Freunde",
+              "lemmaId": "freund"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Somos amigos."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Brief",
+              "reading": "Brief",
+              "lemmaId": "brief"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es una carta."
+          },
+          "grammarIds": [
+            "das-ist"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Müller",
+              "reading": "Müller",
+              "lemmaId": "mueller"
+            },
+            {
+              "surface": "schreibt",
+              "reading": "schreibt",
+              "lemmaId": "schreiben"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La escribe el molinero."
+          },
+          "grammarIds": [
+            "artikel"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino es de hielo."
+          },
+          "grammarIds": [
+            "artikel",
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Magie",
+              "reading": "Magie",
+              "lemmaId": "magie"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es magia."
+          },
+          "grammarIds": [
+            "das-ist"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "heißt",
+              "reading": "heißt",
+              "lemmaId": "heissen"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja se llama Tanya."
+          },
+          "grammarIds": [
+            "artikel",
+            "heissen"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Wer",
+              "reading": "Wer",
+              "lemmaId": "wer"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es ella?"
+          },
+          "grammarIds": [
+            "fragen"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Ist",
+              "reading": "Ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es ella la bruja?"
+          },
+          "grammarIds": [
+            "fragen",
+            "artikel"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c01-eval-tsuru",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿De dónde es Tsuru?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        },
+        "options": [
+          {
+            "es": "De Akitsu."
+          },
+          {
+            "es": "De Zarjana."
+          },
+          {
+            "es": "De Rhenmark."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Kommt aus Akitsu: «es de Akitsu»."
+        },
+        "grammarIds": [
+          "kommen-aus"
+        ]
+      },
+      {
+        "id": "c01-eval-brunhild",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "keine",
+              "reading": "keine",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Ritterin",
+              "reading": "Ritterin",
+              "lemmaId": "ritterin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild no es caballera."
+          },
+          "grammarIds": [
+            "ein-kein"
+          ]
+        },
+        "options": [
+          {
+            "es": "Brunhild no es caballera."
+          },
+          {
+            "es": "Brunhild es caballera."
+          },
+          {
+            "es": "Brunhild es una bruja."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Keine Ritterin: «no es caballera»."
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      },
+      {
+        "id": "c01-eval-auch",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "auch",
+              "reading": "auch",
+              "lemmaId": "auch"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Rhenmark",
+              "reading": "Rhenmark",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "kommen-aus",
+            "auch"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "auch",
+          "und"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Auch: «también»."
+        },
+        "grammarIds": [
+          "auch"
+        ]
+      },
+      {
+        "id": "c01-eval-where",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Woher",
+              "reading": "Woher",
+              "lemmaId": "woher"
+            },
+            {
+              "surface": "kommen",
+              "reading": "kommen",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie-formal"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De dónde es usted?"
+          },
+          "grammarIds": [
+            "fragen",
+            "kommen-aus"
+          ]
+        },
+        "options": [
+          {
+            "es": "De dónde es la capitana."
+          },
+          {
+            "es": "Cómo se llama la capitana."
+          },
+          {
+            "es": "Si la capitana es maga."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Woher: «de dónde»."
+        },
+        "grammarIds": [
+          "fragen",
+          "kommen-aus"
+        ]
+      },
+      {
+        "id": "c01-eval-heisst",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "heißt",
+              "reading": "heißt",
+              "lemmaId": "heissen"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja se llama Tanya."
+          },
+          "grammarIds": [
+            "artikel",
+            "heissen"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "heißt",
+          "heiße"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con la bruja (sie) va heißt."
+        },
+        "grammarIds": [
+          "heissen"
+        ]
+      },
+      {
+        "id": "c01-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Brief",
+              "reading": "Brief",
+              "lemmaId": "brief"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es una carta."
+          },
+          "grammarIds": [
+            "das-ist"
+          ]
+        },
+        "distractors": [
+          "kein"
+        ],
+        "feedback": {
+          "es": "Das ist + ein + sustantivo masculino."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      },
+      {
+        "id": "c01-eval-mill",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué le pasa al molino de la aldea?"
+        },
+        "lineId": "c01-l5-ice",
+        "options": [
+          {
+            "es": "Es hielo: lo congeló una bruja."
+          },
+          {
+            "es": "Se lo llevó el río."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Die Mühle ist aus Eis: «el molino es de hielo»."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      }
+    ]
+  }
+}

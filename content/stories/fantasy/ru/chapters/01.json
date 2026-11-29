@@ -1,0 +1,3348 @@
+{
+  "id": "fantasy-ru-c01",
+  "title": {
+    "es": "El molino helado"
+  },
+  "cover": "/stories/fantasy/covers/ch01.webp",
+  "recap": [
+    {
+      "id": "c01-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Esa noche, en una aldea del norte de Zarjana, el agua dejó de moverse."
+      }
+    },
+    {
+      "id": "c01-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Sobre el tejado del molino, una mujer miraba el hielo. Le brillaban los aretes."
+      }
+    },
+    {
+      "id": "c01-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Me llamo Vasilisa. Soy capitana de la guardia del rey Berendéi. A la mañana siguiente, en la capital, llegaban los nuevos."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ru-c01-l1",
+      "unit": "a1-01",
+      "title": {
+        "es": "La puerta del cuartel"
+      },
+      "prep": {
+        "grammar": [
+          "identity"
+        ],
+        "vocab": [
+          "privet",
+          "ya",
+          "ty",
+          "my",
+          "drug",
+          "vrag",
+          "rytsar",
+          "net",
+          "aljoscha",
+          "brunhild"
+        ],
+        "cards": [
+          "drug",
+          "vrag",
+          "rytsar"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l1-gate.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-gate.webp",
+        "lines": [
+          {
+            "id": "c01-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "A la mañana siguiente, frente al cuartel de la guardia real. Un muchacho de pelo rizado llega con una espada recta y una sonrisa enorme."
+            }
+          },
+          {
+            "id": "c01-l1-hello",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Привет",
+                "reading": "Приве́т",
+                "lemmaId": "privet"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hola!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-gate",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la puerta lo espera una joven altísima, detrás de un escudo con un roble grabado. Ve la espada. No ve la sonrisa."
+            }
+          },
+          {
+            "id": "c01-l1-enemy",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Враг",
+                "reading": "Враг",
+                "lemmaId": "vrag"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un enemigo."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-friend",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Нет",
+                "reading": "Нет",
+                "lemmaId": "net"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "друг",
+                "reading": "друг",
+                "lemmaId": "drug"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡No! ¡Soy amigo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-name",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "Алёша",
+                "reading": "Алёша",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "рыцарь",
+                "reading": "ры́царь",
+                "lemmaId": "rytsar"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Aljoscha. ¡Soy caballero!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-brunhild",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Брунгильда",
+                "reading": "Брунги́льда",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-team",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Брунгильда",
+                "reading": "Брунги́льда",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "—",
+                "reading": "—",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "друг",
+                "reading": "друг",
+                "lemmaId": "drug"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Мы",
+                "reading": "Мы",
+                "lemmaId": "my"
+              },
+              {
+                "surface": "друзья",
+                "reading": "друзья́",
+                "lemmaId": "drug"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Brunhild es amiga! ¡Somos amigos!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Así conocí a los dos primeros: uno que llama «amigo» a cualquiera y otra que no se lo dice a nadie. Los dos tenían razón a medias. Quien cruza esa puerta es del grupo; pero un enemigo también sabe sonreír."
+            }
+          },
+          {
+            "id": "c01-l1-lower",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild bajó el escudo un palmo. Para ella, eso ya era un saludo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l1-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo se llama el caballero?"
+          },
+          "lineId": "c01-l1-name",
+          "options": [
+            {
+              "es": "Aljoscha"
+            },
+            {
+              "es": "Brunhild"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Él dice: Я Алёша."
+          }
+        },
+        {
+          "id": "c01-l1-q-enemy",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué cree Brunhild al ver la espada?"
+          },
+          "lineId": "c01-l1-enemy",
+          "options": [
+            {
+              "es": "Que es un enemigo."
+            },
+            {
+              "es": "Que es un amigo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Враг: «enemigo»."
+          }
+        },
+        {
+          "id": "c01-l1-q-ya",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "рыцарь",
+                "reading": "ры́царь",
+                "lemmaId": "rytsar"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy caballero!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Я",
+            "Ты"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Я: «yo». No hace falta verbo."
+          }
+        },
+        {
+          "id": "c01-l1-q-drug",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Брунгильда",
+                "reading": "Брунги́льда",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "—",
+                "reading": "—",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "друг",
+                "reading": "друг",
+                "lemmaId": "drug"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Brunhild es amiga!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "друг",
+            "враг"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Друг: «amigo»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ru-c01-l2",
+      "unit": "a1-02",
+      "title": {
+        "es": "El patio"
+      },
+      "prep": {
+        "grammar": [
+          "ne"
+        ],
+        "vocab": [
+          "ne",
+          "shchit",
+          "tselitelnitsa",
+          "mag",
+          "magiya",
+          "on",
+          "ona",
+          "tsuru",
+          "volker"
+        ],
+        "cards": [
+          "shchit",
+          "tselitelnitsa",
+          "mag"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l2-courtyard.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l2-courtyard",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el patio de entrenamiento, Aljoscha tropezó con su propia espada. Una joven de pelo negro, con mangas de plumas de grulla, le vendó la mano sin decir nada."
+            }
+          },
+          {
+            "id": "c01-l2-knight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Брунгильда",
+                "reading": "Брунги́льда",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "—",
+                "reading": "—",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "рыцарь",
+                "reading": "ры́царь",
+                "lemmaId": "rytsar"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild es caballero."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-notknight",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "не",
+                "reading": "не",
+                "lemmaId": "ne"
+              },
+              {
+                "surface": "рыцарь",
+                "reading": "ры́царь",
+                "lemmaId": "rytsar"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "щит",
+                "reading": "щит",
+                "lemmaId": "shchit"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy caballero. Soy un escudo."
+            },
+            "grammarIds": [
+              "ne",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-tsuru",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "Цуру",
+                "reading": "Цу́ру",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "целительница",
+                "reading": "цели́тельница",
+                "lemmaId": "tselitelnitsa"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Tsuru. Soy sanadora."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "Фолькер",
+                "reading": "Фо́лькер",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "маг",
+                "reading": "маг",
+                "lemmaId": "mag"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Volker. Soy mago."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-recap",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Он",
+                "reading": "Он",
+                "lemmaId": "on"
+              },
+              {
+                "surface": "маг",
+                "reading": "маг",
+                "lemmaId": "mag"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Она",
+                "reading": "Она́",
+                "lemmaId": "ona"
+              },
+              {
+                "surface": "целительница",
+                "reading": "цели́тельница",
+                "lemmaId": "tselitelnitsa"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Él es mago! ¡Ella es sanadora!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-light",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker levantó la mano. Sobre la palma flotó un hexágono de luz azul, del tamaño de un plato."
+            }
+          },
+          {
+            "id": "c01-l2-shield",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Щит",
+                "reading": "Щит",
+                "lemmaId": "shchit"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un escudo!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l2-magic",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Нет",
+                "reading": "Нет",
+                "lemmaId": "net"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "не",
+                "reading": "не",
+                "lemmaId": "ne"
+              },
+              {
+                "surface": "щит",
+                "reading": "щит",
+                "lemmaId": "shchit"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Магия",
+                "reading": "Ма́гия",
+                "lemmaId": "magiya"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No, no es un escudo. ¡Es magia!"
+            },
+            "grammarIds": [
+              "ne"
+            ]
+          },
+          {
+            "id": "c01-l2-seal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Llegué por detrás, sin hacer ruido. Con dos dedos tracé en el aire un sello pequeño, más limpio que el de Volker, y lo rompí con el canto del sable. La luz de Volker se apagó con él."
+            }
+          },
+          {
+            "id": "c01-l2-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa es la primera regla: la magia es un sello, una forma que se traza con la mano, la voz o un objeto y que guarda un efecto dentro. Sin sello no hay hechizo. Y un sello roto ya no guarda nada."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l2-q-healer",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién es sanadora?"
+          },
+          "lineId": "c01-l2-tsuru",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Brunhild"
+            },
+            {
+              "es": "Volker"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tsuru dice: Я целительница."
+          }
+        },
+        {
+          "id": "c01-l2-q-notknight",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Brunhild de sí misma?"
+          },
+          "lineId": "c01-l2-notknight",
+          "options": [
+            {
+              "es": "Que no es caballero: es un escudo."
+            },
+            {
+              "es": "Que es caballero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Я не рыцарь: «no soy caballero»."
+          }
+        },
+        {
+          "id": "c01-l2-q-ne",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "не",
+                "reading": "не",
+                "lemmaId": "ne"
+              },
+              {
+                "surface": "рыцарь",
+                "reading": "ры́царь",
+                "lemmaId": "rytsar"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy caballero."
+            },
+            "grammarIds": [
+              "ne"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "не",
+            "нет"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Dentro de la frase se niega con не."
+          }
+        },
+        {
+          "id": "c01-l2-q-net",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Нет",
+                "reading": "Нет",
+                "lemmaId": "net"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "не",
+                "reading": "не",
+                "lemmaId": "ne"
+              },
+              {
+                "surface": "щит",
+                "reading": "щит",
+                "lemmaId": "shchit"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No, no es un escudo."
+            },
+            "grammarIds": [
+              "ne"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Нет",
+            "Не"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La respuesta «no» es нет."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ru-c01-l3",
+      "unit": "a1-03",
+      "title": {
+        "es": "La capitana"
+      },
+      "prep": {
+        "grammar": [
+          "questions",
+          "zovut"
+        ],
+        "vocab": [
+          "kto",
+          "chto",
+          "eto",
+          "da",
+          "vy",
+          "kak",
+          "menya",
+          "tebya",
+          "vas",
+          "zvat",
+          "kapitan",
+          "vasilisa"
+        ],
+        "cards": [
+          "kto",
+          "chto",
+          "kapitan"
+        ]
+      },
+      "scene": {
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l3-turn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los cuatro se volvieron. Ninguno sabía quién era yo. Aljoscha lo preguntó en voz alta, como lo dice todo."
+            }
+          },
+          {
+            "id": "c01-l3-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Кто",
+                "reading": "Кто",
+                "lemmaId": "kto"
+              },
+              {
+                "surface": "ты",
+                "reading": "ты",
+                "lemmaId": "ty"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién eres?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l3-polite",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Как",
+                "reading": "Как",
+                "lemmaId": "kak"
+              },
+              {
+                "surface": "вас",
+                "reading": "вас",
+                "lemmaId": "vas"
+              },
+              {
+                "surface": "зовут",
+                "reading": "зову́т",
+                "lemmaId": "zvat"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo se llama usted?"
+            },
+            "grammarIds": [
+              "questions",
+              "zovut"
+            ]
+          },
+          {
+            "id": "c01-l3-me",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Меня",
+                "reading": "Меня́",
+                "lemmaId": "menya"
+              },
+              {
+                "surface": "зовут",
+                "reading": "зову́т",
+                "lemmaId": "zvat"
+              },
+              {
+                "surface": "Василиса",
+                "reading": "Васили́са",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "капитан",
+                "reading": "капита́н",
+                "lemmaId": "kapitan"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me llamo Vasilisa. Soy la capitana."
+            },
+            "grammarIds": [
+              "zovut",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l3-captain",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Вы",
+                "reading": "Вы",
+                "lemmaId": "vy"
+              },
+              {
+                "surface": "капитан",
+                "reading": "капита́н",
+                "lemmaId": "kapitan"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Usted es la capitana?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l3-yes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Да",
+                "reading": "Да",
+                "lemmaId": "da"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l3-mage",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Вы",
+                "reading": "Вы",
+                "lemmaId": "vy"
+              },
+              {
+                "surface": "маг",
+                "reading": "маг",
+                "lemmaId": "mag"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Usted es maga?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l3-no",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Нет",
+                "reading": "Нет",
+                "lemmaId": "net"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "не",
+                "reading": "не",
+                "lemmaId": "ne"
+              },
+              {
+                "surface": "маг",
+                "reading": "маг",
+                "lemmaId": "mag"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No soy maga."
+            },
+            "grammarIds": [
+              "ne"
+            ]
+          },
+          {
+            "id": "c01-l3-honest",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Es verdad: no soy maga. Sé lo justo para romper sellos ajenos. Volker sabe más teoría que yo; yo he roto más sellos que él. Se lo dije delante de todos, para que nadie tuviera que fingir."
+            }
+          },
+          {
+            "id": "c01-l3-mark",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Donde cayó mi sello, la nieve quedó marcada con una línea quemada. Tsuru se agachó a mirarla."
+            }
+          },
+          {
+            "id": "c01-l3-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Что",
+                "reading": "Что",
+                "lemmaId": "chto"
+              },
+              {
+                "surface": "это",
+                "reading": "э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es esto?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l3-magic",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Магия",
+                "reading": "Ма́гия",
+                "lemmaId": "magiya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Magia."
+            },
+            "grammarIds": []
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l3-q-polite",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién le habla de usted a la capitana?"
+          },
+          "lineId": "c01-l3-polite",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Aljoscha"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tsuru dice Как вас зовут?; Aljoscha empieza con ты."
+          }
+        },
+        {
+          "id": "c01-l3-q-mage",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Es maga Vasilisa?"
+          },
+          "lineId": "c01-l3-no",
+          "options": [
+            {
+              "es": "No."
+            },
+            {
+              "es": "Sí, es maga."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Я не маг: «no soy maga»."
+          }
+        },
+        {
+          "id": "c01-l3-q-vas",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Как",
+                "reading": "Как",
+                "lemmaId": "kak"
+              },
+              {
+                "surface": "вас",
+                "reading": "вас",
+                "lemmaId": "vas"
+              },
+              {
+                "surface": "зовут",
+                "reading": "зову́т",
+                "lemmaId": "zvat"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo se llama usted?"
+            },
+            "grammarIds": [
+              "questions",
+              "zovut"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "вас",
+            "тебя"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "De usted: вас."
+          }
+        },
+        {
+          "id": "c01-l3-q-kto",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Кто",
+                "reading": "Кто",
+                "lemmaId": "kto"
+              },
+              {
+                "surface": "ты",
+                "reading": "ты",
+                "lemmaId": "ty"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién eres?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Кто",
+            "Что"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Кто pregunta por personas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ru-c01-l4",
+      "unit": "a1-04",
+      "title": {
+        "es": "El mapa"
+      },
+      "prep": {
+        "grammar": [
+          "iz",
+          "tozhe"
+        ],
+        "vocab": [
+          "otkuda",
+          "iz",
+          "tozhe",
+          "a",
+          "zarjana",
+          "rhenmark",
+          "akitsu"
+        ],
+        "cards": [
+          "otkuda",
+          "iz",
+          "tozhe"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l3-map.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l4-hall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los llevé a la sala del mapa. Junto a la estufa extendí un mapa del continente sin una sola letra: bosques al oeste, llanuras en el centro, montañas al este."
+            }
+          },
+          {
+            "id": "c01-l4-why",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El rey Berendéi quiere un grupo pequeño, con jóvenes de los tres reinos. En todo el continente aparecen signos extraños, y los signos no respetan fronteras."
+            }
+          },
+          {
+            "id": "c01-l4-name",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "А",
+                "reading": "А",
+                "lemmaId": "a"
+              },
+              {
+                "surface": "это",
+                "reading": "э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "что",
+                "reading": "что",
+                "lemmaId": "chto"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y esto qué es?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l4-zarjana",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Заряна",
+                "reading": "Заря́на",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Zarjana."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l4-where",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Алёша",
+                "reading": "Алёша",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "откуда",
+                "reading": "отку́да",
+                "lemmaId": "otkuda"
+              },
+              {
+                "surface": "ты",
+                "reading": "ты",
+                "lemmaId": "ty"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ¿de dónde eres?"
+            },
+            "grammarIds": [
+              "questions",
+              "iz"
+            ]
+          },
+          {
+            "id": "c01-l4-from",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Заряны",
+                "reading": "Заря́ны",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy de Zarjana!"
+            },
+            "grammarIds": [
+              "iz"
+            ]
+          },
+          {
+            "id": "c01-l4-me-too",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "тоже",
+                "reading": "то́же",
+                "lemmaId": "tozhe"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Заряны",
+                "reading": "Заря́ны",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "iz",
+              "tozhe"
+            ]
+          },
+          {
+            "id": "c01-l4-tsuru-q",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "А",
+                "reading": "А",
+                "lemmaId": "a"
+              },
+              {
+                "surface": "ты",
+                "reading": "ты",
+                "lemmaId": "ty"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Цуру",
+                "reading": "Цу́ру",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y tú, Tsuru?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l4-akitsu",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Акицу",
+                "reading": "Аки́цу",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy de Akitsu."
+            },
+            "grammarIds": [
+              "iz"
+            ]
+          },
+          {
+            "id": "c01-l4-rhenmark",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Ренмарка",
+                "reading": "Ре́нмарка",
+                "lemmaId": "rhenmark"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo soy de Rhenmark."
+            },
+            "grammarIds": [
+              "iz"
+            ]
+          },
+          {
+            "id": "c01-l4-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "тоже",
+                "reading": "то́же",
+                "lemmaId": "tozhe"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo también!"
+            },
+            "grammarIds": [
+              "tozhe"
+            ]
+          },
+          {
+            "id": "c01-l4-chosen",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Dos del oeste que ya se conocían, una del este y uno del centro, como yo. Ninguno le debía nada a los otros. Por eso los elegí: a un grupo así no se le compra entero."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l4-q-tsuru",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De dónde es Tsuru?"
+          },
+          "lineId": "c01-l4-akitsu",
+          "options": [
+            {
+              "es": "De Akitsu."
+            },
+            {
+              "es": "De Zarjana."
+            },
+            {
+              "es": "De Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Я из Акицу."
+          }
+        },
+        {
+          "id": "c01-l4-q-also",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Volker?"
+          },
+          "lineId": "c01-l4-volker",
+          "options": [
+            {
+              "es": "Que él también es de Rhenmark."
+            },
+            {
+              "es": "Que él no es de Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Я тоже: «yo también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-tozhe",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "тоже",
+                "reading": "то́же",
+                "lemmaId": "tozhe"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Заряны",
+                "reading": "Заря́ны",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "iz",
+              "tozhe"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "тоже",
+            "не"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Тоже: «también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-ending",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Я",
+                "reading": "Я",
+                "lemmaId": "ya"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "Заряны",
+                "reading": "Заря́ны",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy de Zarjana!"
+            },
+            "grammarIds": [
+              "iz"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "Заряны",
+            "Заряна"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Из + genitivo: -а → -ы."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ru-c01-l5",
+      "unit": "a1-05",
+      "title": {
+        "es": "La carta"
+      },
+      "prep": {
+        "grammar": [
+          "eto"
+        ],
+        "vocab": [
+          "pismo",
+          "derevnya",
+          "pisat",
+          "melnik",
+          "melnitsa",
+          "lyod",
+          "vedma",
+          "tanya"
+        ],
+        "cards": [
+          "pismo",
+          "melnitsa",
+          "vedma"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l4-letter.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l5-messenger",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al mediodía llegó un mensajero con nieve hasta las rodillas. Traía una carta con un sello de cera: un molino de agua."
+            }
+          },
+          {
+            "id": "c01-l5-what",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Что",
+                "reading": "Что",
+                "lemmaId": "chto"
+              },
+              {
+                "surface": "это",
+                "reading": "э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l5-letter",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Это",
+                "reading": "Э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "письмо",
+                "reading": "письмо́",
+                "lemmaId": "pismo"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Письмо",
+                "reading": "Письмо́",
+                "lemmaId": "pismo"
+              },
+              {
+                "surface": "из",
+                "reading": "из",
+                "lemmaId": "iz"
+              },
+              {
+                "surface": "деревни",
+                "reading": "дере́вни",
+                "lemmaId": "derevnya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es una carta. Una carta de una aldea."
+            },
+            "grammarIds": [
+              "eto",
+              "iz"
+            ]
+          },
+          {
+            "id": "c01-l5-whose",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Кто",
+                "reading": "Кто",
+                "lemmaId": "kto"
+              },
+              {
+                "surface": "пишет",
+                "reading": "пи́шет",
+                "lemmaId": "pisat"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién la escribe?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l5-villager",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Мельник",
+                "reading": "Ме́льник",
+                "lemmaId": "melnik"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molinero."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l5-read",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La carta era breve. En la aldea, la rueda del molino estaba cubierta de hielo, el río se había quedado quieto y nadie podía moler el grano. Y ese hielo no se derretía con fuego."
+            }
+          },
+          {
+            "id": "c01-l5-ice",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Мельница",
+                "reading": "Ме́льница",
+                "lemmaId": "melnitsa"
+              },
+              {
+                "surface": "—",
+                "reading": "—",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "лёд",
+                "reading": "лёд",
+                "lemmaId": "lyod"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molino es puro hielo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-magic",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Это",
+                "reading": "Э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "магия",
+                "reading": "ма́гия",
+                "lemmaId": "magiya"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es magia?"
+            },
+            "grammarIds": [
+              "eto",
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l5-witch",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Да",
+                "reading": "Да",
+                "lemmaId": "da"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Это",
+                "reading": "Э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "ведьма",
+                "reading": "ве́дьма",
+                "lemmaId": "vedma"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Es cosa de una bruja."
+            },
+            "grammarIds": [
+              "eto"
+            ]
+          },
+          {
+            "id": "c01-l5-who",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Кто",
+                "reading": "Кто",
+                "lemmaId": "kto"
+              },
+              {
+                "surface": "она",
+                "reading": "она́",
+                "lemmaId": "ona"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es ella?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          {
+            "id": "c01-l5-tanya",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Таня",
+                "reading": "Та́ня",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l5-legend",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya: una bruja de Zarjana que congela molinos, frena cosechas y amarga la cerveza, y luego cobra por deshacerlo. No es peligrosa. Es cara. Ese día todavía no sabía cuánto iba a costarnos."
+            }
+          },
+          {
+            "id": "c01-l5-mission",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ведьма",
+                "reading": "Ве́дьма",
+                "lemmaId": "vedma"
+              },
+              {
+                "surface": "—",
+                "reading": "—",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "враг",
+                "reading": "враг",
+                "lemmaId": "vrag"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La bruja es el enemigo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l5-q-letter",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién escribe la carta?"
+          },
+          "lineId": "c01-l5-villager",
+          "options": [
+            {
+              "es": "El molinero."
+            },
+            {
+              "es": "El rey."
+            },
+            {
+              "es": "Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Мельник: «el molinero»."
+          }
+        },
+        {
+          "id": "c01-l5-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al molino?"
+          },
+          "lineId": "c01-l5-ice",
+          "options": [
+            {
+              "es": "Está cubierto de hielo."
+            },
+            {
+              "es": "Está en llamas."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Лёд: «hielo»."
+          }
+        },
+        {
+          "id": "c01-l5-q-eto",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Volker señala la carta. Completa la respuesta de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Это",
+                "reading": "Э́то",
+                "lemmaId": "eto"
+              },
+              {
+                "surface": "письмо",
+                "reading": "письмо́",
+                "lemmaId": "pismo"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es una carta."
+            },
+            "grammarIds": [
+              "eto"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Это",
+            "Что"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Это presenta; что pregunta."
+          }
+        },
+        {
+          "id": "c01-l5-q-kto",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Кто",
+                "reading": "Кто",
+                "lemmaId": "kto"
+              },
+              {
+                "surface": "она",
+                "reading": "она́",
+                "lemmaId": "ona"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es ella?"
+            },
+            "grammarIds": [
+              "questions"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Кто",
+            "Что"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Кто pregunta por personas."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Меня",
+              "reading": "Меня́",
+              "lemmaId": "menya"
+            },
+            {
+              "surface": "зовут",
+              "reading": "зову́т",
+              "lemmaId": "zvat"
+            },
+            {
+              "surface": "Василиса",
+              "reading": "Васили́са",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me llamo Vasilisa."
+          },
+          "grammarIds": [
+            "zovut"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "капитан",
+              "reading": "капита́н",
+              "lemmaId": "kapitan"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy la capitana."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "Алёша",
+              "reading": "Алёша",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es Aljoscha."
+          },
+          "grammarIds": [
+            "eto"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Он",
+              "reading": "Он",
+              "lemmaId": "on"
+            },
+            {
+              "surface": "рыцарь",
+              "reading": "ры́царь",
+              "lemmaId": "rytsar"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es caballero."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Он",
+              "reading": "Он",
+              "lemmaId": "on"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Заряны",
+              "reading": "Заря́ны",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Zarjana."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "Брунгильда",
+              "reading": "Брунги́льда",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es Brunhild."
+          },
+          "grammarIds": [
+            "eto"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "рыцарь",
+              "reading": "ры́царь",
+              "lemmaId": "rytsar"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es caballero."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "щит",
+              "reading": "щит",
+              "lemmaId": "shchit"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un escudo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Ренмарка",
+              "reading": "Ре́нмарка",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Rhenmark."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Фолькер",
+              "reading": "Фо́лькер",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "тоже",
+              "reading": "то́же",
+              "lemmaId": "tozhe"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Ренмарка",
+              "reading": "Ре́нмарка",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "iz",
+            "tozhe"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Он",
+              "reading": "Он",
+              "lemmaId": "on"
+            },
+            {
+              "surface": "маг",
+              "reading": "маг",
+              "lemmaId": "mag"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es mago."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Я",
+              "reading": "Я",
+              "lemmaId": "ya"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "маг",
+              "reading": "маг",
+              "lemmaId": "mag"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no soy maga."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Цуру",
+              "reading": "Цу́ру",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Акицу",
+              "reading": "Аки́цу",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "целительница",
+              "reading": "цели́тельница",
+              "lemmaId": "tselitelnitsa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es sanadora."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Мы",
+              "reading": "Мы",
+              "lemmaId": "my"
+            },
+            {
+              "surface": "друзья",
+              "reading": "друзья́",
+              "lemmaId": "drug"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Somos amigos."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "письмо",
+              "reading": "письмо́",
+              "lemmaId": "pismo"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "деревни",
+              "reading": "дере́вни",
+              "lemmaId": "derevnya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la carta de la aldea."
+          },
+          "grammarIds": [
+            "eto",
+            "iz"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Пишет",
+              "reading": "Пи́шет",
+              "lemmaId": "pisat"
+            },
+            {
+              "surface": "мельник",
+              "reading": "ме́льник",
+              "lemmaId": "melnik"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La escribe el molinero."
+          },
+          "grammarIds": []
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Мельница",
+              "reading": "Ме́льница",
+              "lemmaId": "melnitsa"
+            },
+            {
+              "surface": "—",
+              "reading": "—",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "лёд",
+              "reading": "лёд",
+              "lemmaId": "lyod"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino es puro hielo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "магия",
+              "reading": "ма́гия",
+              "lemmaId": "magiya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es magia."
+          },
+          "grammarIds": [
+            "eto"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Ведьма",
+              "reading": "Ве́дьма",
+              "lemmaId": "vedma"
+            },
+            {
+              "surface": "—",
+              "reading": "—",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "Таня",
+              "reading": "Та́ня",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja es Tanya."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Кто",
+              "reading": "Кто",
+              "lemmaId": "kto"
+            },
+            {
+              "surface": "она",
+              "reading": "она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es ella?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Она",
+              "reading": "Она́",
+              "lemmaId": "ona"
+            },
+            {
+              "surface": "ведьма",
+              "reading": "ве́дьма",
+              "lemmaId": "vedma"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es ella la bruja?"
+          },
+          "grammarIds": [
+            "questions"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c01-eval-tsuru",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿De dónde es Tsuru?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Цуру",
+              "reading": "Цу́ру",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Акицу",
+              "reading": "Аки́цу",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "iz"
+          ]
+        },
+        "options": [
+          {
+            "es": "De Akitsu."
+          },
+          {
+            "es": "De Zarjana."
+          },
+          {
+            "es": "De Rhenmark."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Из Акицу: «de Akitsu»."
+        },
+        "grammarIds": [
+          "iz"
+        ]
+      },
+      {
+        "id": "c01-eval-brunhild",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Брунгильда",
+              "reading": "Брунги́льда",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "не",
+              "reading": "не",
+              "lemmaId": "ne"
+            },
+            {
+              "surface": "рыцарь",
+              "reading": "ры́царь",
+              "lemmaId": "rytsar"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild no es caballero."
+          },
+          "grammarIds": [
+            "ne"
+          ]
+        },
+        "options": [
+          {
+            "es": "Brunhild no es caballero."
+          },
+          {
+            "es": "Brunhild es caballero."
+          },
+          {
+            "es": "Brunhild es una bruja."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Не рыцарь: «no es caballero»."
+        },
+        "grammarIds": [
+          "ne"
+        ]
+      },
+      {
+        "id": "c01-eval-tozhe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Фолькер",
+              "reading": "Фо́лькер",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "тоже",
+              "reading": "то́же",
+              "lemmaId": "tozhe"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "Ренмарка",
+              "reading": "Ре́нмарка",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "iz",
+            "tozhe"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "тоже",
+          "не"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Тоже: «también»."
+        },
+        "grammarIds": [
+          "tozhe"
+        ]
+      },
+      {
+        "id": "c01-eval-where",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Откуда",
+              "reading": "Отку́да",
+              "lemmaId": "otkuda"
+            },
+            {
+              "surface": "вы",
+              "reading": "вы",
+              "lemmaId": "vy"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De dónde es usted?"
+          },
+          "grammarIds": [
+            "questions",
+            "iz"
+          ]
+        },
+        "options": [
+          {
+            "es": "De dónde es la capitana."
+          },
+          {
+            "es": "Cómo se llama la capitana."
+          },
+          {
+            "es": "Si la capitana es maga."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Откуда: «de dónde»."
+        },
+        "grammarIds": [
+          "questions",
+          "iz"
+        ]
+      },
+      {
+        "id": "c01-eval-zovut",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Меня",
+              "reading": "Меня́",
+              "lemmaId": "menya"
+            },
+            {
+              "surface": "зовут",
+              "reading": "зову́т",
+              "lemmaId": "zvat"
+            },
+            {
+              "surface": "Василиса",
+              "reading": "Васили́са",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me llamo Vasilisa."
+          },
+          "grammarIds": [
+            "zovut"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Меня",
+          "Тебя"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para uno mismo: меня."
+        },
+        "grammarIds": [
+          "zovut"
+        ]
+      },
+      {
+        "id": "c01-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Это",
+              "reading": "Э́то",
+              "lemmaId": "eto"
+            },
+            {
+              "surface": "письмо",
+              "reading": "письмо́",
+              "lemmaId": "pismo"
+            },
+            {
+              "surface": "из",
+              "reading": "из",
+              "lemmaId": "iz"
+            },
+            {
+              "surface": "деревни",
+              "reading": "дере́вни",
+              "lemmaId": "derevnya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la carta de la aldea."
+          },
+          "grammarIds": [
+            "eto",
+            "iz"
+          ]
+        },
+        "distractors": [
+          "chto"
+        ],
+        "feedback": {
+          "es": "Это presenta la carta; из деревни dice de dónde viene."
+        },
+        "grammarIds": [
+          "eto",
+          "iz"
+        ]
+      },
+      {
+        "id": "c01-eval-mill",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué le pasa al molino de la aldea?"
+        },
+        "lineId": "c01-l5-ice",
+        "options": [
+          {
+            "es": "Es hielo: lo congeló una bruja."
+          },
+          {
+            "es": "Se lo llevó el río."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Мельница — лёд: «el molino es hielo»."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  }
+}
