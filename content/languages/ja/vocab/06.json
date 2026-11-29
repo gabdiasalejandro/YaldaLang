@@ -293,9 +293,19 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "大丈夫",
-            "reading": "だいじょうぶ",
-            "lemmaId": "daijoubu"
+            "surface": "仕事",
+            "reading": "しごと",
+            "lemmaId": "shigoto"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "時間",
+            "reading": "じかん",
+            "lemmaId": "jikan"
           },
           {
             "surface": "だ",
@@ -309,10 +319,11 @@
           }
         ],
         "translation": {
-          "es": "Ahora estoy bien."
+          "es": "Ahora es la hora de trabajar."
         },
         "grammarIds": [
-          "identity"
+          "identity",
+          "possession"
         ]
       }
     ]

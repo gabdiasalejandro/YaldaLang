@@ -141,3 +141,7 @@ En el capítulo 2, Hayato lleva el farol hasta la salida del sentō y se lo entr
 entrar en la estación. La cena y el plano conectan la retirada con la búsqueda del capítulo 3.
 El diálogo y la prosa usan las unidades `n5-07`–`n5-10`; el horario del empleado y las reglas del
 farol se cuentan todavía en la narración española del mentor.
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 3 | El muro del plano da a la plaza; Fumi conserva su cara. Dos criaturas obligan a Ren y Kai a cooperar: R3. Fumi entrega el croquis del río. | ¿Quién escucha desde el portal con un abrigo marrón? |

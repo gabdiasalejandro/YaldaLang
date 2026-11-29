@@ -2772,7 +2772,7 @@
     },
     "pattern": "Destino に／へ 行く",
     "explanation": {
-      "es": "Pon に o へ después del lugar al que vas."
+      "es": "に y へ van después del lugar de destino. に señala la llegada y へ destaca la dirección; con 行く ambos pueden indicar adónde vas. No indican dónde ocurre una acción. El verbo va al final: 駅に行く. Con cortesía, 駅へ行きます."
     },
     "notes": [
       {
@@ -2849,6 +2849,180 @@
           "destination-ni"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "destination-ni-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 駅 lleva に en 駅に行く？"
+        },
+        "options": [
+          {
+            "es": "Porque es el destino del desplazamiento."
+          },
+          {
+            "es": "Porque allí se realiza una acción sin desplazamiento."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "に marca el destino de 行く."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "destination-ni-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué expresa la frase?"
+        },
+        "options": [
+          {
+            "es": "Voy a la estación."
+          },
+          {
+            "es": "La acción ya terminó ayer."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Lee el patrón Destino に／へ 行く"
+        },
+        "grammarIds": [
+          "destination-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a la estación."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        }
+      },
+      {
+        "id": "destination-ni-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Voy a la estación."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a la estación."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "に marca el destino de 行く."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "id": "destination-ni-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 駅 lleva に en 駅に行く？"
+        },
+        "options": [
+          {
+            "es": "Porque es el destino del desplazamiento."
+          },
+          {
+            "es": "Porque allí se realiza una acción sin desplazamiento."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "に marca el destino de 行く."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a la estación."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        }
+      }
     ]
   },
   {
@@ -2859,7 +3033,7 @@
     },
     "pattern": "Lugar／medio で Verbo",
     "explanation": {
-      "es": "Pon で después del lugar donde actúas o del objeto que usas."
+      "es": "で señala el lugar donde ocurre una acción, o el medio que usas para realizarla. En ここで食べる señala dónde comes; en 灯でスイを守る, con qué proteges a Sui. Se distingue de に con movimiento: 駅に行く indica adónde vas, no dónde actúas. La partícula se conserva al pasar el verbo a ます."
     },
     "notes": [
       {
@@ -2889,9 +3063,9 @@
             "lemmaId": "de"
           },
           {
-            "surface": "食べる",
-            "reading": "たべる",
-            "lemmaId": "taberu"
+            "surface": "見る",
+            "reading": "みる",
+            "lemmaId": "miru"
           },
           {
             "surface": "。",
@@ -2900,7 +3074,7 @@
           }
         ],
         "translation": {
-          "es": "Comemos aquí."
+          "es": "Miro aquí."
         },
         "grammarIds": [
           "place-de"
@@ -2947,6 +3121,199 @@
           "object-wo"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "place-de-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usarías で en vez de に con un lugar?"
+        },
+        "options": [
+          {
+            "es": "Para indicar dónde realizas una acción."
+          },
+          {
+            "es": "Para indicar el destino de 行く."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "で sitúa la acción; に con 行く señala la llegada."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "place-de-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Miro aquí."
+          },
+          {
+            "es": "Lo contrario: Miro aquí."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "で señala el lugar donde ocurre una acción, o el medio que usas para realizarla. En ここで食べる señala dónde comes; en 灯でスイを守る, con qué proteges a Sui. Se distingue de に con movimiento: 駅に行く indica adónde vas, no dónde actúas. La partícula se conserva al pasar el verbo a ます."
+        },
+        "grammarIds": [
+          "place-de"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Miro aquí."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "place-de-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Protegeré a Sui con el farol."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守ります",
+              "reading": "まもります",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Protegeré a Sui con el farol."
+          },
+          "grammarIds": [
+            "place-de",
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Lugar／medio で Verbo"
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      },
+      {
+        "id": "place-de-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守ります",
+              "reading": "まもります",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Protegeré a Sui con el farol."
+          },
+          "grammarIds": [
+            "place-de",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "守ります",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 守ります; Lugar／medio で Verbo"
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      }
     ]
   },
   {
@@ -2957,7 +3324,7 @@
     },
     "pattern": "Hora に Verbo ／ いつ Verbo？",
     "explanation": {
-      "es": "Pon に después de la hora a la que ocurre una acción."
+      "es": "Una hora concreta lleva に antes del verbo: 十二時に来る. Para preguntar cuándo ocurre algo, いつ va sin に: いつ来る？. Palabras relativas como 今日 y 今 normalmente no llevan に. La forma cortés cambia el verbo, no la partícula: 十二時に来ます."
     },
     "notes": [
       {
@@ -3034,6 +3401,182 @@
           "time-ni",
           "question"
         ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "time-ni-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué いつ来る no lleva に?"
+        },
+        "options": [
+          {
+            "es": "Porque いつ pregunta cuándo y normalmente se usa sin に."
+          },
+          {
+            "es": "Porque todas las expresiones de tiempo rechazan に."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La hora concreta sí lleva に; いつ normalmente no."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "time-ni-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué expresa la frase?"
+        },
+        "options": [
+          {
+            "es": "Vengo a las doce."
+          },
+          {
+            "es": "La acción ya terminó ayer."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Lee el patrón Hora に Verbo ／ いつ Verbo？"
+        },
+        "grammarIds": [
+          "time-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vengo a las doce."
+          },
+          "grammarIds": [
+            "time-ni"
+          ]
+        }
+      },
+      {
+        "id": "time-ni-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: ¿Cuándo viene?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "いつ",
+              "reading": "いつ",
+              "lemmaId": "itsu"
+            },
+            {
+              "surface": "来ます",
+              "reading": "きます",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuándo viene?"
+          },
+          "grammarIds": [
+            "time-ni",
+            "question"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "La hora concreta sí lleva に; いつ normalmente no."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      },
+      {
+        "id": "time-ni-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué いつ来る no lleva に?"
+        },
+        "options": [
+          {
+            "es": "Porque いつ pregunta cuándo y normalmente se usa sin に."
+          },
+          {
+            "es": "Porque todas las expresiones de tiempo rechazan に."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La hora concreta sí lleva に; いつ normalmente no."
+        },
+        "grammarIds": [
+          "time-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "いつ",
+              "reading": "いつ",
+              "lemmaId": "itsu"
+            },
+            {
+              "surface": "来ます",
+              "reading": "きます",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuándo viene?"
+          },
+          "grammarIds": [
+            "time-ni",
+            "question"
+          ]
+        }
       }
     ]
   },
@@ -3339,7 +3882,7 @@
     },
     "pattern": "Inicio から Límite まで",
     "explanation": {
-      "es": "から marca el inicio. まで marca el final."
+      "es": "から indica el inicio de un intervalo y まで su límite. Coloca cada uno después de su hora: 八時から十二時まで, «de ocho a doce». El orden de las horas importa. En una frase nominal se cierra con だ entre amigos y con です al hablar con cortesía. No confundas el intervalo con una hora puntual marcada por に."
     },
     "notes": [
       {
@@ -3437,6 +3980,213 @@
           "hours-range",
           "identity"
         ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "hours-range-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué el horario usa から y まで en vez de una sola に?"
+        },
+        "options": [
+          {
+            "es": "Porque da un comienzo y un final."
+          },
+          {
+            "es": "Porque に significa que algo no ocurre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "から abre el intervalo; まで fija su límite."
+        },
+        "grammarIds": [
+          "hours-range"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "hours-range-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué expresa la frase?"
+        },
+        "options": [
+          {
+            "es": "Es de las ocho a las doce."
+          },
+          {
+            "es": "La acción ya terminó ayer."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Lee el patrón Inicio から Límite まで"
+        },
+        "grammarIds": [
+          "hours-range"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de las ocho a las doce."
+          },
+          "grammarIds": [
+            "hours-range",
+            "identity"
+          ]
+        }
+      },
+      {
+        "id": "hours-range-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Es de las ocho a las doce."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de las ocho a las doce."
+          },
+          "grammarIds": [
+            "hours-range",
+            "identity"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "から abre el intervalo; まで fija su límite."
+        },
+        "grammarIds": [
+          "hours-range"
+        ]
+      },
+      {
+        "id": "hours-range-use",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué el horario usa から y まで en vez de una sola に?"
+        },
+        "options": [
+          {
+            "es": "Porque da un comienzo y un final."
+          },
+          {
+            "es": "Porque に significa que algo no ocurre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "から abre el intervalo; まで fija su límite."
+        },
+        "grammarIds": [
+          "hours-range"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de las ocho a las doce."
+          },
+          "grammarIds": [
+            "hours-range",
+            "identity"
+          ]
+        }
       }
     ]
   },

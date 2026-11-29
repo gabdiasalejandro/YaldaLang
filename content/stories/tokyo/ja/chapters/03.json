@@ -1,0 +1,1874 @@
+{
+  "id": "tokyo-ja-c03",
+  "title": {
+    "es": "La plaza de las caras iguales"
+  },
+  "cover": "/arcs/arc-3.webp",
+  "recap": [
+    {
+      "id": "c03-recap-0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Del otro lado del muro de azulejos, una multitud se vuelve al mismo tiempo. Todas las caras son iguales."
+      }
+    },
+    {
+      "id": "c03-recap-1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Ren eligió quedarse con Sui. Le entregué un farol y su primera luz mostró la forma del empleado de la estación."
+      }
+    },
+    {
+      "id": "c03-recap-2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El nanashi escapó por detrás de los torniquetes. En la cena, la foto de Mika y el plano nos señalaron un edificio al que no llegaba ninguna calle."
+      }
+    },
+    {
+      "id": "c03-recap-3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Ahora volvemos a buscar ese acceso. Yo los sigo por radio; Kai ya ha llegado antes que ellos."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c03-l1",
+      "unit": "n5-11",
+      "title": {
+        "es": "El muro"
+      },
+      "prep": {
+        "grammar": [
+          "destination-ni"
+        ],
+        "vocab": [
+          "ni",
+          "he",
+          "eki",
+          "gakkou",
+          "ie"
+        ],
+        "cards": [
+          "eki",
+          "gakkou",
+          "ie"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch03-sealed-exit.webp",
+        "background": "/scenes/station-gates.webp",
+        "lines": [
+          {
+            "id": "c03-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren alisa el plano contra los azulejos. La vía dibujada termina justo donde Sui apoya la oreja. Del otro lado oye pasos; Ren solo oye la ventilación."
+            }
+          },
+          {
+            "id": "c03-l1-d0",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy a la estación."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c03-l1-n1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai aparece detrás de ellos y presiona una baldosa suelta. La pared cede hacia dentro y deja pasar una raya amarilla. Sui guarda el plano antes de cruzar."
+            }
+          },
+          {
+            "id": "c03-l1-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "へ",
+                "reading": "え",
+                "lemmaId": "he"
+              },
+              {
+                "surface": "行きます",
+                "reading": "いきます",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy a la estación."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c03-l1-n2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El pasaje desemboca en una plaza que no aparece en el mapa. Los vecinos están de espaldas. Cuando Sui levanta el farol, se giran juntos: todos tienen la misma cara."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l1-q",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué 駅 lleva に en 駅に行く？"
+          },
+          "options": [
+            {
+              "es": "Porque es el destino del desplazamiento."
+            },
+            {
+              "es": "Porque allí se realiza una acción sin desplazamiento."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "に marca el destino de 行く."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy a la estación."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          }
+        },
+        {
+          "id": "c03-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo consiguen atravesar el muro?"
+          },
+          "options": [
+            {
+              "es": "Kai presiona una baldosa suelta."
+            },
+            {
+              "es": "Hayato rompe el muro con su farol."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La rendija permite cruzar al barrio que falta en el plano."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c03-l2",
+      "unit": "n5-12",
+      "title": {
+        "es": "La persiana"
+      },
+      "prep": {
+        "grammar": [
+          "place-de"
+        ],
+        "vocab": [
+          "de",
+          "shigoto",
+          "denki"
+        ],
+        "cards": [
+          "shigoto",
+          "denki"
+        ]
+      },
+      "scene": {
+        "panel": "/monsters/crowd-disguise.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c03-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren se presenta ante la multitud. Todas las bocas repiten su nombre con la misma voz. Kai lo toma del hombro y lo aparta antes de que vuelva a hablar."
+            }
+          },
+          {
+            "id": "c03-l2-d0",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Miro aquí."
+            },
+            "grammarIds": [
+              "place-de"
+            ]
+          },
+          {
+            "id": "c03-l2-n1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Desde una persiana entreabierta, una mujer mayor levanta una lámpara de aceite. Su cara es distinta. Les hace una seña y Sui lleva a Ren hacia allí."
+            }
+          },
+          {
+            "id": "c03-l2-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守ります",
+                "reading": "まもります",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Protegeré a Sui con el farol."
+            },
+            "grammarIds": [
+              "place-de",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l2-n2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La mujer compara el farol rojo con su lámpara y sube la persiana. Se llama Fumi. Kai se queda mirando la plaza mientras los otros entran: ninguno quiere dar la espalda a esas caras."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l2-q",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuándo usarías で en vez de に con un lugar?"
+          },
+          "options": [
+            {
+              "es": "Para indicar dónde realizas una acción."
+            },
+            {
+              "es": "Para indicar el destino de 行く."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "で sitúa la acción; に con 行く señala la llegada."
+          },
+          "grammarIds": [
+            "place-de"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Miro aquí."
+            },
+            "grammarIds": [
+              "place-de"
+            ]
+          }
+        },
+        {
+          "id": "c03-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué se acercan a la mujer de la persiana?"
+          },
+          "options": [
+            {
+              "es": "Su cara es distinta de las de la multitud."
+            },
+            {
+              "es": "Lleva el uniforme del empleado."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Fumi conserva su propia cara y les ofrece refugio."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c03-l3",
+      "unit": "n5-13",
+      "title": {
+        "es": "Dos faroles"
+      },
+      "prep": {
+        "grammar": [
+          "time-ni"
+        ],
+        "vocab": [
+          "ima",
+          "kyou",
+          "yoru",
+          "itsu",
+          "jikan",
+          "hachiji",
+          "juuniji"
+        ],
+        "cards": [
+          "ima",
+          "kyou",
+          "yoru",
+          "itsu",
+          "jikan",
+          "hachiji",
+          "juuniji"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch03-two-lanterns.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c03-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Fumi deja una tarjeta de turnos junto a la lámpara. El emblema es el mismo de la foto. Los movimientos del empleado no eran una guardia: repetía un turno que ya había terminado."
+            }
+          },
+          {
+            "id": "c03-l3-d0",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "十二時",
+                "reading": "じゅうにじ",
+                "lemmaId": "juuniji"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vengo a las doce."
+            },
+            "grammarIds": [
+              "time-ni"
+            ]
+          },
+          {
+            "id": "c03-l3-n1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "En la plaza, dos siluetas alargadas salen de la multitud. Ren alza su farol; los hilos solo envuelven a una. La otra sigue avanzando hacia la persiana."
+            }
+          },
+          {
+            "id": "c03-l3-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "いつ",
+                "reading": "いつ",
+                "lemmaId": "itsu"
+              },
+              {
+                "surface": "来ます",
+                "reading": "きます",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo viene?"
+            },
+            "grammarIds": [
+              "time-ni",
+              "question"
+            ]
+          },
+          {
+            "id": "c03-l3-n2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un farol solo ata a un nanashi a la vez, les digo por radio. Kai desata el suyo y se coloca junto a Fumi. Ren retrocede hacia el pasaje. Por primera vez se reparten el peligro sin discutir."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l3-q",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué いつ来る no lleva に?"
+          },
+          "options": [
+            {
+              "es": "Porque いつ pregunta cuándo y normalmente se usa sin に."
+            },
+            {
+              "es": "Porque todas las expresiones de tiempo rechazan に."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La hora concreta sí lleva に; いつ normalmente no."
+          },
+          "grammarIds": [
+            "time-ni"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "十二時",
+                "reading": "じゅうにじ",
+                "lemmaId": "juuniji"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vengo a las doce."
+            },
+            "grammarIds": [
+              "time-ni"
+            ]
+          }
+        },
+        {
+          "id": "c03-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Kai enciende también su farol?"
+          },
+          "options": [
+            {
+              "es": "El de Ren solo puede sujetar a una criatura."
+            },
+            {
+              "es": "El de Ren se ha roto."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Cada farol ata a un solo nanashi: necesitan cooperar."
+          },
+          "grammarIds": [
+            "time-ni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c03-l4",
+      "unit": "n5-14",
+      "title": {
+        "es": "El camino del río"
+      },
+      "prep": {
+        "grammar": [
+          "hours-range"
+        ],
+        "vocab": [
+          "kara",
+          "made"
+        ],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch03-fumi-map.webp",
+        "background": "/scenes/urami-plaza.webp",
+        "lines": [
+          {
+            "id": "c03-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Fumi toca las dos horas del turno en la tarjeta y después señala el reloj parado de la plaza. Nadie ha vuelto a darle cuerda desde que se cerró el acceso."
+            }
+          },
+          {
+            "id": "c03-l4-d0",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "八時",
+                "reading": "はちじ",
+                "lemmaId": "hachiji"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "十二時",
+                "reading": "じゅうにじ",
+                "lemmaId": "juuniji"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de las ocho a las doce."
+            },
+            "grammarIds": [
+              "hours-range",
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l4-n1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Las dos figuras tapan las salidas. Fumi abre un paso entre las persianas. Ren mantiene su farol frente al pasaje; Kai se queda junto a la tienda. Entre ambos dan tiempo a que los vecinos salgan."
+            }
+          },
+          {
+            "id": "c03-l4-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "八時",
+                "reading": "はちじ",
+                "lemmaId": "hachiji"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "十二時",
+                "reading": "じゅうにじ",
+                "lemmaId": "juuniji"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de las ocho a las doce."
+            },
+            "grammarIds": [
+              "hours-range",
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l4-n2",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Cuando las figuras se deshacen, algunas caras empiezan a ser distintas. Fumi vuelve con un croquis del camino al río. No promete que sea seguro; solo que ese camino todavía existe."
+            }
+          },
+          {
+            "id": "c03-l4-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren recibe el papel. En el portal de enfrente alguien se inclina para escuchar. Ren levanta el farol, pero solo alcanza a ver el borde de un abrigo marrón que desaparece bajo el puente."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l4-q",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué el horario usa から y まで en vez de una sola に?"
+          },
+          "options": [
+            {
+              "es": "Porque da un comienzo y un final."
+            },
+            {
+              "es": "Porque に significa que algo no ocurre."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "から abre el intervalo; まで fija su límite."
+          },
+          "grammarIds": [
+            "hours-range"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "八時",
+                "reading": "はちじ",
+                "lemmaId": "hachiji"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "十二時",
+                "reading": "じゅうにじ",
+                "lemmaId": "juuniji"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de las ocho a las doce."
+            },
+            "grammarIds": [
+              "hours-range",
+              "identity"
+            ]
+          }
+        },
+        {
+          "id": "c03-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Ren al recibir el croquis?"
+          },
+          "options": [
+            {
+              "es": "Un abrigo marrón que desaparece."
+            },
+            {
+              "es": "A Mika esperando en la estación."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Alguien estaba escuchando desde el portal."
+          },
+          "grammarIds": [
+            "hours-range"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren va a la estación."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui también va a la estación."
+          },
+          "grammarIds": [
+            "destination-ni",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "学校",
+              "reading": "がっこう",
+              "lemmaId": "gakkou"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquí no es la escuela."
+          },
+          "grammarIds": [
+            "location",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren mira la foto."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "それ",
+              "reading": "それ",
+              "lemmaId": "sore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esa es la foto de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai está allí."
+          },
+          "grammarIds": [
+            "location",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui mira aquí."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "lemmaId": "soko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren también mira ahí."
+          },
+          "grammarIds": [
+            "place-de",
+            "additive-mo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es aquella persona?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es un monstruo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la casa de Fumi."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Fumi mira el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren lleva el farol."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai también lleva un farol."
+          },
+          "grammarIds": [
+            "object-wo",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Protejo a Sui."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Veo con luz eléctrica."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "いつ",
+              "reading": "いつ",
+              "lemmaId": "itsu"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuándo vienes?"
+          },
+          "grammarIds": [
+            "time-ni",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vengo a las doce."
+          },
+          "grammarIds": [
+            "time-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de ocho a doce."
+          },
+          "grammarIds": [
+            "hours-range",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren vuelve a casa."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c03-eval-0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué indica la frase?"
+        },
+        "options": [
+          {
+            "es": "Ren va a la estación."
+          },
+          {
+            "es": "Que nadie vendrá."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La frase dice: Ren va a la estación."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren va a la estación."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        }
+      },
+      {
+        "id": "c03-eval-1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué indica la frase?"
+        },
+        "options": [
+          {
+            "es": "Sui mira aquí."
+          },
+          {
+            "es": "Que nadie vendrá."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La frase dice: Sui mira aquí."
+        },
+        "grammarIds": [
+          "place-de"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui mira aquí."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "c03-eval-2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué indica la frase?"
+        },
+        "options": [
+          {
+            "es": "¿Cuándo vienes?"
+          },
+          {
+            "es": "Que nadie vendrá."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La frase dice: ¿Cuándo vienes?"
+        },
+        "grammarIds": [
+          "time-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "いつ",
+              "reading": "いつ",
+              "lemmaId": "itsu"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuándo vienes?"
+          },
+          "grammarIds": [
+            "time-ni",
+            "question"
+          ]
+        }
+      },
+      {
+        "id": "c03-eval-3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué indica la frase?"
+        },
+        "options": [
+          {
+            "es": "Es de ocho a doce."
+          },
+          {
+            "es": "Que nadie vendrá."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La frase dice: Es de ocho a doce."
+        },
+        "grammarIds": [
+          "hours-range"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de ocho a doce."
+          },
+          "grammarIds": [
+            "hours-range",
+            "identity"
+          ]
+        }
+      }
+    ]
+  }
+}
