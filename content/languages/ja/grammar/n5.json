@@ -7293,7 +7293,7 @@
     },
     "pattern": "おい、N！ · そんな N · 悪い奴",
     "explanation": {
-      "es": "おい llama con brusquedad, 奴 dice «tipo» en lugar de 人 y そんな señala algo «así»."
+      "es": "おい llama con brusquedad, 奴 dice «tipo» en lugar de 人 y そんな señala algo «así». そんな va delante de un nombre como この o その: そんな奴, «un tipo así». Sola, そんな！ expresa incredulidad: «¡no puede ser!». En formal se evitan おい y 奴: se usa el nombre de la persona y あの人. そんな sí aparece en formal: そんな人じゃありません."
     },
     "notes": [
       {
@@ -7434,6 +7434,205 @@
           "adjectives"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "rough-speech-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo conviene producir お前 o 奴?"
+        },
+        "options": [
+          {
+            "es": "Aquí se aprenden para reconocer habla brusca; se evita usarlos con desconocidos."
+          },
+          {
+            "es": "Son las formas más corteses para hablar con cualquiera."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Estas palabras expresan cercanía brusca o desprecio según el contexto; no son neutrales."
+        },
+        "grammarIds": [
+          "rough-speech"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "rough-speech-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¡Eh, Ren! ¡Ahora!"
+          },
+          {
+            "es": "Lo contrario: ¡Eh, Ren! ¡Ahora!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "おい llama con brusquedad, 奴 dice «tipo» en lugar de 人 y そんな señala algo «así»."
+        },
+        "grammarIds": [
+          "rough-speech"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "おい",
+              "reading": "おい",
+              "lemmaId": "oi"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Eh, Ren! ¡Ahora!"
+          },
+          "grammarIds": [
+            "rough-speech",
+            "identity"
+          ]
+        }
+      },
+      {
+        "id": "rough-speech-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: No me gustan los tipos así."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "そんな",
+              "reading": "そんな",
+              "lemmaId": "sonna"
+            },
+            {
+              "surface": "奴",
+              "reading": "やつ",
+              "lemmaId": "yatsu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No me gustan los tipos así."
+          },
+          "grammarIds": [
+            "rough-speech",
+            "like-dislike"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón おい、N！ · そんな N · 悪い奴"
+        },
+        "grammarIds": [
+          "rough-speech"
+        ]
+      },
+      {
+        "id": "rough-speech-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "悪い",
+              "reading": "わるい",
+              "lemmaId": "warui"
+            },
+            {
+              "surface": "奴",
+              "reading": "やつ",
+              "lemmaId": "yatsu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un mal tipo."
+          },
+          "grammarIds": [
+            "rough-speech",
+            "adjectives"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "だ",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es だ; おい、N！ · そんな N · 悪い奴"
+        },
+        "grammarIds": [
+          "rough-speech"
+        ]
+      }
     ]
   },
   {
@@ -7444,7 +7643,7 @@
     },
     "pattern": "V-た／V-なかった · V-ました／V-ませんでした",
     "explanation": {
-      "es": "El pasado cambia el final del verbo: 行く → 行った, 行かない → 行かなかった."
+      "es": "El pasado cambia el final del verbo: 行く → 行った, 行かない → 行かなかった. Los verbos que acaban en える／いる como 見る cambian る por た: 見た. する da した y 来る da 来た. Los demás cambian la última sílaba: 行く → 行った, 分かる → 分かった, 帰る → 帰った. En negativo, ない pasa a なかった: いない → いなかった. En formal, ます pasa a ました y ません a ませんでした: 行きました, いませんでした. Ren lo usa para dar un informe a Hayato."
     },
     "notes": [
       {
@@ -7461,48 +7660,6 @@
       }
     ],
     "examples": [
-      {
-        "tokens": [
-          {
-            "surface": "昨日",
-            "reading": "きのう",
-            "lemmaId": "kinou"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "した",
-            "reading": "した",
-            "lemmaId": "suru"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Qué hiciste ayer?"
-        },
-        "grammarIds": [
-          "past-verb",
-          "object-wo",
-          "question"
-        ]
-      },
       {
         "tokens": [
           {
@@ -7547,6 +7704,16 @@
       {
         "tokens": [
           {
+            "surface": "昨日",
+            "reading": "きのう",
+            "lemmaId": "kinou"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
             "surface": "フミ",
             "reading": "フミ",
             "lemmaId": "fumi"
@@ -7568,11 +7735,215 @@
           }
         ],
         "translation": {
-          "es": "Fumi no estaba."
+          "es": "Ayer Fumi no estaba."
         },
         "grammarIds": [
           "past-verb",
           "existence"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "past-verb-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se usa 行った al contar la visita de ayer?"
+        },
+        "options": [
+          {
+            "es": "Porque presenta un hecho pasado."
+          },
+          {
+            "es": "Porque expresa una invitación para mañana."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El pasado casual cambia la forma del verbo; el tiempo no depende solo de decir 昨日."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "past-verb-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Ayer fui a la estación."
+          },
+          {
+            "es": "Lo contrario: Ayer fui a la estación."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El pasado cambia el final del verbo: 行く → 行った, 行かない → 行かなかった."
+        },
+        "grammarIds": [
+          "past-verb"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行った",
+              "reading": "いった",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer fui a la estación."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        }
+      },
+      {
+        "id": "past-verb-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Ayer Fumi no estaba."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "いなかった",
+              "reading": "いなかった",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Fumi no estaba."
+          },
+          "grammarIds": [
+            "past-verb",
+            "existence"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V-た／V-なかった · V-ました／V-ませんでした"
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      },
+      {
+        "id": "past-verb-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "いなかった",
+              "reading": "いなかった",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Fumi no estaba."
+          },
+          "grammarIds": [
+            "past-verb",
+            "existence"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "いなかった",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es いなかった; V-た／V-なかった · V-ました／V-ませんでした"
+        },
+        "grammarIds": [
+          "past-verb"
         ]
       }
     ]
@@ -7585,7 +7956,7 @@
     },
     "pattern": "Adj-い → 〜かった／〜くなかった · N／Adj-な → 〜だった",
     "explanation": {
-      "es": "Para decir cómo fue algo, el adjetivo en い cambia い por かった; いい da よかった."
+      "es": "Para decir cómo fue algo, el adjetivo en い cambia い por かった; いい da よかった. すごい → すごかった, «fue increíble». En negativo, くない pasa a くなかった: よくない → よくなかった. Con だ, el pasado es だった: どうだった？, «¿qué tal fue?». En formal se añade です al adjetivo en pasado: すごかったです. だった pasa a でした."
     },
     "notes": [
       {
@@ -7668,6 +8039,153 @@
           "past-adjective"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "past-adjective-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué いい pasa a よかった?"
+        },
+        "options": [
+          {
+            "es": "Es irregular: el pasado se construye sobre よい."
+          },
+          {
+            "es": "Porque todos los adjetivos cambian い por よかった."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "いい conserva la raíz よ en よかった y よくなかった."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "past-adjective-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Fue increíble."
+          },
+          {
+            "es": "Lo contrario: Fue increíble."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para decir cómo fue algo, el adjetivo en い cambia い por かった; いい da よかった."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "すごかった",
+              "reading": "すごかった",
+              "lemmaId": "sugoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Fue increíble."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        }
+      },
+      {
+        "id": "past-adjective-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: ¿Qué tal fue?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué tal fue?"
+          },
+          "grammarIds": [
+            "past-adjective",
+            "dou-question"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Adj-い → 〜かった／〜くなかった · N／Adj-な → 〜だった"
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      },
+      {
+        "id": "past-adjective-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "よくなかった",
+              "reading": "よくなかった",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No fue bien."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "よくなかった",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es よくなかった; Adj-い → 〜かった／〜くなかった · N／Adj-な → 〜だった"
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      }
     ]
   },
   {
@@ -7678,7 +8196,7 @@
     },
     "pattern": "Adj-い → 〜くなる · N／Adj-な + に + なる",
     "explanation": {
-      "es": "なる indica un cambio: 強い → 強くなる, «hacerse fuerte»."
+      "es": "なる indica un cambio: 強い → 強くなる, «hacerse fuerte». El adjetivo en い cambia い por く delante de なる: 強くなる. Un nombre o un adjetivo en な lleva に: 大丈夫になる, «ponerse bien». En pasado, なった: 強くなった. En formal: 強くなります, 強くなりました."
     },
     "notes": [
       {
@@ -7784,6 +8302,178 @@
         "grammarIds": [
           "become",
           "past-verb"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "become-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué diferencia hay entre 強い y 強く なる?"
+        },
+        "options": [
+          {
+            "es": "強い describe; 強く なる expresa un cambio."
+          },
+          {
+            "es": "Ambas significan siempre que ya terminó el cambio."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "なる aporta el cambio; el adjetivo en い pasa a く."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "become-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Me haré fuerte."
+          },
+          {
+            "es": "Lo contrario: Me haré fuerte."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "なる indica un cambio: 強い → 強くなる, «hacerse fuerte»."
+        },
+        "grammarIds": [
+          "become"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なる",
+              "reading": "なる",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me haré fuerte."
+          },
+          "grammarIds": [
+            "become"
+          ]
+        }
+      },
+      {
+        "id": "become-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Se pondrá bien."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "なる",
+              "reading": "なる",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se pondrá bien."
+          },
+          "grammarIds": [
+            "become"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Adj-い → 〜くなる · N／Adj-な + に + なる"
+        },
+        "grammarIds": [
+          "become"
+        ]
+      },
+      {
+        "id": "become-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なった",
+              "reading": "なった",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos se hicieron más fuertes."
+          },
+          "grammarIds": [
+            "become",
+            "past-verb"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "なった",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es なった; Adj-い → 〜くなる · N／Adj-な + に + なる"
+        },
+        "grammarIds": [
+          "become"
         ]
       }
     ]

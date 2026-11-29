@@ -149,3 +149,7 @@ farol se cuentan todavía en la narración española del mentor.
 | Capítulo | Preparación o recompensa | Pregunta abierta |
 |---|---|---|
 | 4 | La nota explica la ausencia de Fumi; Yū reconoce la copia del croquis. Los tres testimonios llevan al río, pero Hayato abre el entrenamiento antes de perseguir al hombre. | Kai reconoce al desconocido: ¿por qué calla su nombre? |
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 5 | El informe distingue observación y deducción. Ren falla al precipitarse y atrapa al último pequeño esperando; Kai le deja espacio. | La marca del río anuncia al sabueso: ¿qué lo vincula con el hombre del croquis? |
