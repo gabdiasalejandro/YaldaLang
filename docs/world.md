@@ -201,3 +201,11 @@ cerraduras con el farol. La orden de quedarse fuera deja un testigo; no es un ca
 La bufanda se queda con su testigo: si no se puede mover el recuerdo, se llevará al dueño hasta
 él. El nuevo fondo del descansillo conserva la puerta con cadena y el calzado que prepara esa
 identificación. Yū sigue al equipo por ayudar; lo llevan a casa antes de continuar.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 15 | n4-16–18 | El depósito impide R6. Nazukeoya usa el hilo que delata a un antiguo guardián. El muchacho confiesa que recibió el nombre de Nao tras Sen’na, sin etiqueta, y promete sacar al dueño. | ¿Podrá devolver el nombre por voluntad propia? |
+
+La confesión paga la canción y la cicatriz del capítulo 11. La promesa no explica todavía R8:
+solo se comprobará cuando el muchacho actúe. Se prepara la expresión `自分で` («por cuenta
+propia») como unidad de vocabulario para esa promesa.

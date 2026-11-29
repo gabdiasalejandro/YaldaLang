@@ -4980,7 +4980,7 @@
     },
     "pattern": "V (diccionario) + ために · V (diccionario) + ためだ／ためです · N の + ために",
     "explanation": {
-      "es": "ために detrás de un verbo da el propósito de quien actúa: 名前を返すために行く, «voy para devolver un nombre». Amplía のために, que iba detrás de un sustantivo."
+      "es": "ために detrás de un verbo da el propósito de quien actúa: 名前を返すために行く, «voy para devolver un nombre». Amplía のために, que iba detrás de un sustantivo. El verbo va en forma de diccionario: 守るために, 帰るために. A diferencia de ように, el propósito depende de quien actúa. Al final de una respuesta, ためだ: 帰るためだ, «es para volver». ためです al final, o el verbo principal en formal: 返すために、行きます. El verbo va en forma de diccionario: 守るために, 帰るために. A diferencia de ように, el propósito depende de quien actúa. Al final de una respuesta, ためだ: 帰るためだ, «es para volver». ためです al final, o el verbo principal en formal: 返すために、行きます."
     },
     "notes": [
       {
@@ -5108,6 +5108,259 @@
           "object-wo"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "tame-ni-purpose-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué cambia entre 人のために y 名前を返すために?"
+        },
+        "options": [
+          {
+            "es": "Ambas indican que la acción ya terminó."
+          },
+          {
+            "es": "La primera señala un beneficiario; la segunda, el propósito de una acción voluntaria."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Verbo de diccionario + ために expresa un objetivo que guía la acción de quien actúa."
+        },
+        "grammarIds": [
+          "tame-ni-purpose"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "tame-ni-purpose-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Voy para devolver un nombre."
+          },
+          {
+            "es": "Voy para robar el nombre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ために detrás de un verbo da el propósito de quien actúa: 名前を返すために行く, «voy para devolver un nombre». Amplía のために, que iba detrás de un sustantivo. El verbo va en forma de diccionario: 守るために, 帰るために. A diferencia de ように, el propósito depende de quien actúa. Al final de una respuesta, ためだ: 帰るためだ, «es para volver». ためです al final, o el verbo principal en formal: 返すために、行きます."
+        },
+        "grammarIds": [
+          "tame-ni-purpose"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy para devolver un nombre."
+          },
+          "grammarIds": [
+            "tame-ni-purpose"
+          ]
+        }
+      },
+      {
+        "id": "tame-ni-purpose-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Llevo el farol para proteger a todos."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Llevo el farol para proteger a todos."
+          },
+          "grammarIds": [
+            "tame-ni-purpose",
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V (diccionario) + ために · V (diccionario) + ためだ／ためです · N の + ために"
+        },
+        "grammarIds": [
+          "tame-ni-purpose"
+        ]
+      },
+      {
+        "id": "tame-ni-purpose-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Llevo el farol para proteger a todos."
+          },
+          "grammarIds": [
+            "tame-ni-purpose",
+            "object-wo"
+          ]
+        },
+        "blank": 8,
+        "options": [
+          "持つ",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 持つ; V (diccionario) + ために · V (diccionario) + ためだ／ためです · N の + ために"
+        },
+        "grammarIds": [
+          "tame-ni-purpose"
+        ]
+      }
     ]
   },
   {
@@ -5118,7 +5371,7 @@
     },
     "pattern": "V う → V あ + れる (取る → 取られる) · V る → V られる (見る → 見られる) · する → される · quien actúa: N に",
     "explanation": {
-      "es": "La pasiva pone delante a quien recibe la acción, y に marca a quien la hace: ナオは化け物に名前を取られた, «a Nao un nanashi le quitó el nombre»."
+      "es": "La pasiva pone delante a quien recibe la acción, y に marca a quien la hace: ナオは化け物に名前を取られた, «a Nao un nanashi le quitó el nombre». Verbos en う: la última sílaba pasa a la fila de あ y se añade れる: 取る → 取られる, 置く → 置かれる. Verbos en る: る → られる: 見る → 見られる. En pasado, 〜れた／〜られた. Muchas veces cuenta algo que alguien sufre: 見られた！, «¡nos han visto!». Termina como cualquier verbo en る: 取られました, 見られました. Verbos en う: la última sílaba pasa a la fila de あ y se añade れる: 取る → 取られる, 置く → 置かれる. Verbos en る: る → られる: 見る → 見られる. En pasado, 〜れた／〜られた. Muchas veces cuenta algo que alguien sufre: 見られた！, «¡nos han visto!». Termina como cualquier verbo en る: 取られました, 見られました."
     },
     "notes": [
       {
@@ -5235,6 +5488,232 @@
           "passive"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "passive-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Quién sufrió la acción en ナオは化け物に名前を取られた?"
+        },
+        "options": [
+          {
+            "es": "Nao; el nanashi fue quien robó el nombre."
+          },
+          {
+            "es": "El nanashi; Nao le robó el nombre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "En la pasiva, quien recibe el efecto ocupa el tema y に puede marcar al agente."
+        },
+        "grammarIds": [
+          "passive"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "passive-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: A Nao un nanashi le quitó el nombre."
+          },
+          {
+            "es": "Nao le robó el nombre al nanashi."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "La pasiva pone delante a quien recibe la acción, y に marca a quien la hace: ナオは化け物に名前を取られた, «a Nao un nanashi le quitó el nombre». Verbos en う: la última sílaba pasa a la fila de あ y se añade れる: 取る → 取られる, 置く → 置かれる. Verbos en る: る → られる: 見る → 見られる. En pasado, 〜れた／〜られた. Muchas veces cuenta algo que alguien sufre: 見られた！, «¡nos han visto!». Termina como cualquier verbo en る: 取られました, 見られました."
+        },
+        "grammarIds": [
+          "passive"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "取られた",
+              "reading": "とられた",
+              "lemmaId": "toru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Nao un nanashi le quitó el nombre."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        }
+      },
+      {
+        "id": "passive-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Me vio un nanashi."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "見られた",
+              "reading": "みられた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me vio un nanashi."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V う → V あ + れる (取る → 取られる) · V る → V られる (見る → 見られる) · する → される · quien actúa: N に"
+        },
+        "grammarIds": [
+          "passive"
+        ]
+      },
+      {
+        "id": "passive-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "見られた",
+              "reading": "みられた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me vio un nanashi."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "見られた",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 見られた; V う → V あ + れる (取る → 取られる) · V る → V られる (見る → 見られる) · する → される · quien actúa: N に"
+        },
+        "grammarIds": [
+          "passive"
+        ]
+      }
     ]
   },
   {
@@ -5245,7 +5724,7 @@
     },
     "pattern": "Forma simple + かどうか (兄かどうか · 返せるかどうか) + 分からない／見る…",
     "explanation": {
-      "es": "〜かどうか mete una pregunta de sí o no dentro de otra frase: 兄かどうか、分からない, «no sé si es mi hermano (o no)»."
+      "es": "〜かどうか mete una pregunta de sí o no dentro de otra frase: 兄かどうか、分からない, «no sé si es mi hermano (o no)». Detrás de un verbo o un adjetivo en forma simple, o directamente detrás de un nombre (sin だ), se añade かどうか. Lo que sigue suele ser 分からない, 見る o 聞く: 返せるかどうか、分からない. Solo cambia el final de la frase: 兄かどうか、分かりません. Detrás de un verbo o un adjetivo en forma simple, o directamente detrás de un nombre (sin だ), se añade かどうか. Lo que sigue suele ser 分からない, 見る o 聞く: 返せるかどうか、分からない. Solo cambia el final de la frase: 兄かどうか、分かりません."
     },
     "notes": [
       {
@@ -5362,6 +5841,245 @@
         "grammarIds": [
           "kadouka",
           "place-de"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "kadouka-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace か どう か dentro de 分からない?"
+        },
+        "options": [
+          {
+            "es": "Convierte una duda en una orden."
+          },
+          {
+            "es": "Introduce la duda entre sí y no."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Una pregunta cerrada se integra sin resolver: 兄かどうか、分からない."
+        },
+        "grammarIds": [
+          "kadouka"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "kadouka-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "No sé si es mi hermano."
+          },
+          {
+            "es": "Sé con certeza que es mi hermano."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜かどうか mete una pregunta de sí o no dentro de otra frase: 兄かどうか、分からない, «no sé si es mi hermano (o no)». Detrás de un verbo o un adjetivo en forma simple, o directamente detrás de un nombre (sin だ), se añade かどうか. Lo que sigue suele ser 分からない, 見る o 聞く: 返せるかどうか、分からない. Solo cambia el final de la frase: 兄かどうか、分かりません."
+        },
+        "grammarIds": [
+          "kadouka"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No sé si es mi hermano."
+          },
+          "grammarIds": [
+            "kadouka",
+            "verb-negative"
+          ]
+        }
+      },
+      {
+        "id": "kadouka-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Con el farol vemos si es un nanashi o no."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Con el farol vemos si es un nanashi o no."
+          },
+          "grammarIds": [
+            "kadouka",
+            "place-de"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Forma simple + かどうか (兄かどうか · 返せるかどうか) + 分からない／見る…"
+        },
+        "grammarIds": [
+          "kadouka"
+        ]
+      },
+      {
+        "id": "kadouka-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "どう",
+              "reading": "どう",
+              "lemmaId": "dou"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Con el farol vemos si es un nanashi o no."
+          },
+          "grammarIds": [
+            "kadouka",
+            "place-de"
+          ]
+        },
+        "blank": 7,
+        "options": [
+          "見る",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 見る; Forma simple + かどうか (兄かどうか · 返せるかどうか) + 分からない／見る…"
+        },
+        "grammarIds": [
+          "kadouka"
         ]
       }
     ]

@@ -90,9 +90,9 @@
       {
         "tokens": [
           {
-            "surface": "名",
-            "reading": "な",
-            "lemmaId": "na"
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
           },
           {
             "surface": "は",
@@ -100,74 +100,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "何",
-            "reading": "なん",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
-          },
-          {
-            "surface": "か",
-            "reading": "か",
-            "lemmaId": "ka"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Cuál es su nombre?"
-        },
-        "grammarIds": [
-          "question"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "この",
-            "reading": "この",
-            "lemmaId": "kono"
-          },
-          {
             "surface": "名",
             "reading": "な",
             "lemmaId": "na"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
-          },
-          {
-            "surface": "の",
-            "reading": "の",
-            "lemmaId": "no"
-          },
-          {
-            "surface": "物",
-            "reading": "もの",
-            "lemmaId": "mono"
           },
           {
             "surface": "です",
@@ -181,10 +116,10 @@
           }
         ],
         "translation": {
-          "es": "Este nombre es mío."
+          "es": "Esto es un nombre."
         },
         "grammarIds": [
-          "possession",
+          "identity",
           "demonstratives"
         ]
       }
@@ -211,72 +146,6 @@
       {
         "tokens": [
           {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "呪う",
-            "reading": "のろう",
-            "lemmaId": "norou"
-          },
-          {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Es un nanashi que maldice a la gente."
-        },
-        "grammarIds": [
-          "relative-clause",
-          "object-wo"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "で",
-            "reading": "で",
-            "lemmaId": "de"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
             "surface": "呪っている",
             "reading": "のろっている",
             "lemmaId": "norou"
@@ -288,10 +157,9 @@
           }
         ],
         "translation": {
-          "es": "Maldice a la gente con su nombre."
+          "es": "Está maldiciendo."
         },
         "grammarIds": [
-          "place-de",
           "te-iru"
         ]
       }
@@ -419,21 +287,6 @@
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "名前",
             "reading": "なまえ",
             "lemmaId": "namae"
@@ -455,46 +308,9 @@
           }
         ],
         "translation": {
-          "es": "Los nanashi quitan nombres."
+          "es": "Robo el nombre."
         },
         "grammarIds": [
-          "object-wo",
-          "verb-dictionary"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "それ",
-            "reading": "それ",
-            "lemmaId": "sore"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "取って",
-            "reading": "とって",
-            "lemmaId": "toru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Pásame eso."
-        },
-        "grammarIds": [
-          "te-request",
           "object-wo"
         ]
       }
