@@ -282,9 +282,18 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 ### 5.5 Diagnóstico y modo lectura
 
 - `diagnostic-completed` siembra cada gramática conocida como repasada con *Easy*.
-- Un capítulo está en **modo lectura** si conoce toda su gramática. En ese modo la preparación se
-  muestra plegada y las tarjetas de gramática ya están ganadas. El vocabulario entra al mazo de forma
-  normal.
+- Un capítulo está en **modo lectura** cuando introduce gramática y cada punto que presentan sus
+  lecciones (`prep.grammar`) se conoce por el diagnóstico o ya está dominado (puntaje de dominio ≥
+  `masteryThreshold`, hoy 60). Un capítulo sin gramática nueva queda en modo estudio. En modo lectura
+  la preparación se muestra plegada; el vocabulario entra al mazo de forma normal.
+- En el diagnóstico, cada punto del temario aporta su primera pregunta de concepto y su primer drill.
+  Un punto se da por sabido solo si se aciertan todos sus ítems; una pregunta sin responder cuenta
+  como fallo. Los puntos sin ítems nunca se marcan como sabidos.
+- API del motor: `answerEvaluation`, `completeDiagnostic`, `lessonCardIds(prep)` (las tarjetas de una
+  lección = palabras + gramática; la web lo usa al completar), `pickDrill`, `drillRating`,
+  `diagnosticItems`, `scoreDiagnostic`, `chapterMode`. `deriveProgress` agrega `grammar`,
+  `knownGrammar` y `evaluationMisses` (puntos fallados en la última evaluación de cada capítulo).
+- Una respuesta correcta en la evaluación no modifica la tarjeta: solo los fallos cuentan (§5.4).
 
 ## 6. Legacy
 

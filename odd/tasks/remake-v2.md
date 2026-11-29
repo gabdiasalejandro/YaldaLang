@@ -21,14 +21,15 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | S2, S4 | delegated (parallel docs unit) | in progress | — |
+| T1 | S2, S4 | delegated (parallel docs unit) | done | 63e394c |
 | T2 | S5 | delegated explorer (mapping trigger) | done | — |
 | T3 | S3, S5 | inline: technical design + roadmap (docs/arquitectura-remake.md) | done | see log |
-| T4 | S5, S6, S7, S8 | delegated (parallel: foundation phases 1–2; context backstop) | in progress | — |
-| T5 | S12 | delegated (parallel: tools/tts de/ru adapters) | in progress | — |
-| T6 | S9, S10 | delegated after T4: engine grammar cards, diagnostic, reading mode | pending | — |
-| T7 | S11, S12 | delegated after T4: content (ja syllabus, Tokyo c01, fantasy c01 ja/de/ru, A1 syllabi) | pending | — |
-| T8 | S12 | delegated after T4: lang-de, lang-ru packs | pending | — |
+| T4 | S5, S6, S7, S8 | delegated (parallel: foundation phases 1–2; context backstop) | done; verifier: deck preserved (7 scenarios identical); open: test through real app wiring (assigned to T9) | 30a31d0 |
+| T5 | S12 | delegated (parallel: tools/tts de/ru adapters) | done | see git log (feat(tts)) |
+| T6 | S9, S10 | delegated (parallel): engine grammar cards, diagnostic, reading mode | in progress | — |
+| T7a | S11, S12 | delegated (parallel): ja content (N5 syllabus, Tokyo c01, fantasy ja c01) | in progress | — |
+| T7b | S12 | delegated after T8: de/ru content (A1 syllabi, fantasy de/ru c01) | pending | — |
+| T8 | S12 | delegated (parallel): lang-de, lang-ru packs | in progress | — |
 | T9 | S8, S10 | delegated after T6–T8: web player, selection, diagnostic, grammar review | pending | — |
 
 ## Log
@@ -36,3 +37,4 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 - L1 (2026-11-29, user, verbatim): "Lo veo bien. De hecho, también me gustaría que anotaras la trama de la historia de fantasía para el futuro. Checamos la parte técnica, establecemos roadmap, cosas que se necesiten de arte, un poquito de dirección artística para cuando tengamos que dejárselo a Codex para las imágenes. Y pues ya te pones a trabajar."
 - L2: Earlier the user authorized installing tools and asked that parts be delegated to subagents to keep the parent context small.
 - L3: T1 and T2 launched in parallel (disjoint surfaces: docs/stories/** + docs/guia-historias.md vs read-only).
+- L4 (2026-11-29): Independent verifier on 30a31d0: v1 vs v2 decks identical across 7 event-log scenarios with real app wiring. Gap: preservation tests call deriveProgress without course/knownCards; T9 must add a test through `studyContent` wiring. Advisory: remove `--allow-missing-audio` once audio is generated.

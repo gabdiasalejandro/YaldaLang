@@ -76,6 +76,9 @@ describe('progress derivation', () => {
       mastery: {},
       mastered: [],
       cards: {},
+      grammar: [],
+      knownGrammar: [],
+      evaluationMisses: {},
       streak: 0,
     })
 
@@ -88,6 +91,9 @@ describe('progress derivation', () => {
       mastery: { 'ja:w:first': 0, 'ja:w:second': 0 },
       mastered: [],
       cards: {},
+      grammar: [],
+      knownGrammar: [],
+      evaluationMisses: {},
       streak: 1,
     })
   })

@@ -1,10 +1,15 @@
 import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
+import { isGrammarCard } from './grammar'
 
 export type Rating = 1 | 2 | 3 | 4
 
 type EventData =
   | { type: 'lesson-completed'; payload: { lessonId: string; cards?: readonly string[] } }
   | { type: 'card-reviewed'; payload: { cardId: string; rating: Rating } }
+  /** One answer of a chapter's closing evaluation (§5.4). */
+  | { type: 'evaluation-answered'; payload: { chapterId: string; grammarIds: readonly string[]; correct: boolean } }
+  /** Grammar card ids the diagnostic found known (§5.5). */
+  | { type: 'diagnostic-completed'; payload: { language: string; knownGrammar: readonly string[] } }
 
 export type Event = EventData & {
   id: string
@@ -168,6 +173,16 @@ export function reviewCard(cardId: string, rating: Rating): Promise<Event[]> {
   return appendEvent({ type: 'card-reviewed', payload: { cardId, rating } })
 }
 
+/** Records one answer of a chapter's closing evaluation; a wrong one reviews its grammar as Again. */
+export function answerEvaluation(chapterId: string, grammarIds: readonly string[], correct: boolean): Promise<Event[]> {
+  return appendEvent({ type: 'evaluation-answered', payload: { chapterId, grammarIds, correct } })
+}
+
+/** Records the diagnostic result; each known grammar card is earned and reviewed as Easy. */
+export function completeDiagnostic(language: string, knownGrammar: readonly string[]): Promise<Event[]> {
+  return appendEvent({ type: 'diagnostic-completed', payload: { language, knownGrammar } })
+}
+
 function deriveStreak(activeDays: Set<string>, now: Date): number {
   const day = new Date(now)
   if (!activeDays.has(day.toDateString())) {
@@ -209,6 +224,15 @@ export function deriveProgress(
   mastered: string[]
   /** FSRS state of every unlocked card that has been reviewed at least once. */
   cards: Record<string, Card>
+  /** Unlocked grammar cards (`<lang>:g:<slug>`), in deck order; also listed in `unlocked`. */
+  grammar: string[]
+  /** Grammar cards the diagnostic found known, in deck order. */
+  knownGrammar: string[]
+  /**
+   * Grammar cards whose latest closing-evaluation answer was wrong, by chapter id: the chapter
+   * recommends reviewing them. Nothing is ever locked.
+   */
+  evaluationMisses: Record<string, string[]>
   streak: number
 } {
   const completedLessons = new Set<string>()
@@ -225,6 +249,14 @@ export function deriveProgress(
   ].flat())
   const unlockedCards = new Set<string>()
   const lastReviewed = new Map<string, Date>()
+  const diagnosed = new Set<string>()
+  const misses = new Map<string, Map<string, boolean>>()
+  const review = (cardId: string, rating: Rating, at: Date) => {
+    if (!knownIds.has(cardId)) return
+    const card = cards.get(cardId) ?? createEmptyCard<Card>(at)
+    cards.set(cardId, scheduler.next(card, at, rating).card)
+    lastReviewed.set(cardId, at)
+  }
 
   for (const event of [...events].sort(compareEvents)) {
     const occurredAt = new Date(event.occurredAt)
@@ -243,13 +275,30 @@ export function deriveProgress(
       continue
     }
 
-    const { rating } = event.payload
-    const cardId = normalizeCardId(event.payload.cardId)
-    if (knownIds.has(cardId)) {
-      const card = cards.get(cardId) ?? createEmptyCard<Card>(occurredAt)
-      cards.set(cardId, scheduler.next(card, occurredAt, rating).card)
-      lastReviewed.set(cardId, occurredAt)
+    if (event.type === 'evaluation-answered') {
+      const { chapterId, grammarIds, correct } = event.payload
+      const chapter = misses.get(chapterId) ?? new Map<string, boolean>()
+      misses.set(chapterId, chapter)
+      for (const id of grammarIds) {
+        chapter.set(id, !correct)
+        // §5.4 only makes failures count: a wrong answer is an Again review. A correct answer is
+        // not a review, since closing questions are not scheduled and would inflate stability.
+        if (!correct) review(id, 1, occurredAt)
+      }
+      continue
     }
+
+    if (event.type === 'diagnostic-completed') {
+      for (const id of event.payload.knownGrammar) {
+        if (!knownIds.has(id)) continue
+        diagnosed.add(id)
+        unlockedCards.add(id)
+        review(id, 4, occurredAt)
+      }
+      continue
+    }
+
+    review(normalizeCardId(event.payload.cardId), event.payload.rating, occurredAt)
   }
 
   const completed = lessons.filter((lesson) => completedLessons.has(lesson.id)).map((lesson) => lesson.id)
@@ -286,7 +335,19 @@ export function deriveProgress(
     const card = cards.get(id)
     if (card) states[id] = card
   }
-  return { completed, unlocked, due, practice, mastery, mastered, cards: states, streak: deriveStreak(activeDays, now) }
+  const evaluationMisses: Record<string, string[]> = {}
+  for (const [chapterId, points] of misses) {
+    const missed = [...points].filter(([, wrong]) => wrong).map(([id]) => id)
+    if (missed.length) evaluationMisses[chapterId] = missed
+  }
+  return {
+    completed, unlocked, due, practice, mastery, mastered, cards: states,
+    grammar: unlocked.filter(isGrammarCard),
+    knownGrammar: unlocked.filter(id => diagnosed.has(id)),
+    evaluationMisses,
+    streak: deriveStreak(activeDays, now),
+  }
 }
 
 export * from './readingAid'
+export * from './grammar'
