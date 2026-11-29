@@ -105,6 +105,8 @@ def story_clips(content_root, languages):
                     where = f"{story_dir.name}/{language}/{path.name}"
                     if "id" not in line:
                         raise ValueError(f"{where}: línea sin id")
+                    if "tokens" not in line:
+                        continue  # Narration in the interface language: no studied-language audio.
                     voice = voice_for(cast, line.get("speaker"), language, where)
                     yield Clip(f"{story_dir.name}/{language}/{line['id']}", language, voice,
                                line["tokens"], "surface")

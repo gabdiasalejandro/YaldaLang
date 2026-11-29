@@ -27,7 +27,11 @@ def build_fixture(root):
     ])
     write(root / "stories/fable/de/chapters/01.json", {
         "id": "c1",
-        "recap": [{"id": "c1-recap-1", "kind": "narration", "speaker": "mentor", "tokens": [token("Früher")]}],
+        "recap": [
+            {"id": "c1-recap-1", "kind": "narration", "speaker": "mentor", "tokens": [token("Früher")]},
+            # Narration in the interface language has no tokens and gets no studied-language audio.
+            {"id": "c1-recap-es", "kind": "narration", "speaker": "mentor", "text": {"es": "Antes"}},
+        ],
         "lessons": [{
             "id": "c1-l1",
             "prep": {"grammar": [], "vocab": ["haus"], "cards": ["haus"]},
