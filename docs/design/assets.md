@@ -306,3 +306,5 @@ Generados con ImageGen integrado; WebP 1080×1350, calidad 82. Sin texto ni pers
 - [x] `scenes/fumi-home-interior.webp`: Casa de Fumi vista desde la puerta, mesa baja, nota y lámpara de aceite. Sin personajes.
 
 - [x] `scenes/apartment-hallway.webp`: descansillo del bloque de Yuki, puerta con cadena y calzado visible al fondo, sin personajes. ImageGen integrado, WebP 1080×1350, calidad 82.
+
+- [x] `scenes/old-cell-classroom.webp`: aula de la antigua célula de Kai: pizarra sin texto, pupitres apilados, mapa y tres faroles distintos, sin personajes. ImageGen integrado, WebP 1080×1350, calidad 82.

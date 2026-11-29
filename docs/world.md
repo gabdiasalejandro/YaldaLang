@@ -217,3 +217,11 @@ propia») como unidad de vocabulario para esa promesa.
 La vuelta de Yuki aplica R6 sin mover la bufanda. Hayato conserva la vista del protegido hasta
 la esquina; el robo a su espalda paga la exposición del lazo. El farol queda con Ren y la radio
 con Sui: cada uno conserva una tarea, no una solución mágica nueva.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 17 | n4-22–25 | Mio revela que perdió el nombre al proteger a Kai y su célula la recuperó. Kai pide ayuda. El horario del expreso fija el límite y reparte faroles, recuerdos y testigos. | ¿Podrán distinguir una orden real de otra voz prestada? |
+
+Los seis puestos usan rincones olvidados antes de la estación: esperar en el andén iluminado
+anularía R1. La célula aporta faroles, pero cada devolución sigue necesitando el recuerdo cercano.
+Ren acepta comida antes de salir: su cambio no se limita a una declaración de fuerza.
