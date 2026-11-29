@@ -20,9 +20,60 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "何",
+            "reading": "なん",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
           },
           {
             "surface": "だ",
@@ -35,13 +86,13 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Esto es mi nombre."
+        },
         "grammarIds": [
           "demonstratives",
-          "identity"
-        ],
-        "translation": {
-          "es": "Esto es una foto."
-        }
+          "possession"
+        ]
       }
     ]
   },
@@ -174,9 +225,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "だ",
@@ -190,10 +241,11 @@
           }
         ],
         "translation": {
-          "es": "¡Aquello es un monstruo!"
+          "es": "¡Aquello es un enemigo!"
         },
         "grammarIds": [
-          "demonstratives"
+          "demonstratives",
+          "identity"
         ]
       }
     ]
@@ -214,9 +266,9 @@
             "lemmaId": "kono"
           },
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "は",
@@ -224,23 +276,28 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
-            "surface": "？",
-            "reading": "？",
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Esta persona es del equipo."
+        },
         "grammarIds": [
           "demonstratives",
-          "question"
-        ],
-        "translation": {
-          "es": "¿Qué es esta foto?"
-        }
+          "identity"
+        ]
       }
     ]
   },
@@ -260,9 +317,9 @@
             "lemmaId": "sono"
           },
           {
-            "surface": "学生",
-            "reading": "がくせい",
-            "lemmaId": "gakusei"
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "は",
@@ -280,13 +337,13 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "¿Quién es esa persona?"
+        },
         "grammarIds": [
           "demonstratives",
           "question"
-        ],
-        "translation": {
-          "es": "¿Quién es esa estudiante?"
-        }
+        ]
       }
     ]
   },

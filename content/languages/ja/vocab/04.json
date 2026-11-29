@@ -45,21 +45,6 @@
       {
         "tokens": [
           {
-            "surface": "あの",
-            "reading": "あの",
-            "lemmaId": "ano"
-          },
-          {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "俺",
             "reading": "おれ",
             "lemmaId": "ore"
@@ -70,9 +55,19 @@
             "lemmaId": "no"
           },
           {
-            "surface": "敵",
-            "reading": "てき",
-            "lemmaId": "teki"
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "カイ",
+            "reading": "カイ",
+            "lemmaId": "kai"
           },
           {
             "surface": "だ",
@@ -86,7 +81,7 @@
           }
         ],
         "translation": {
-          "es": "Aquel monstruo es mi enemigo."
+          "es": "Mi nombre es Kai."
         },
         "grammarIds": [
           "possession"
@@ -140,16 +135,6 @@
       {
         "tokens": [
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "僕",
             "reading": "ぼく",
             "lemmaId": "boku"
@@ -160,14 +145,14 @@
             "lemmaId": "no"
           },
           {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "写真",
+            "reading": "しゃしん",
+            "lemmaId": "shashin"
           },
           {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
           },
           {
             "surface": "。",
@@ -176,10 +161,11 @@
           }
         ],
         "translation": {
-          "es": "Sui es mi compañera."
+          "es": "No es mi foto."
         },
         "grammarIds": [
-          "possession"
+          "possession",
+          "negation"
         ]
       }
     ]
@@ -407,9 +393,9 @@
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "の",
@@ -417,23 +403,27 @@
             "lemmaId": "no"
           },
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
           },
           {
-            "surface": "？",
-            "reading": "？",
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "possession",
-          "question"
-        ],
         "translation": {
-          "es": "¿La foto de Ren?"
-        }
+          "es": "Es mi nombre."
+        },
+        "grammarIds": [
+          "possession"
+        ]
       }
     ]
   },
@@ -463,12 +453,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "Es Kai."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ]
   }

@@ -26,12 +26,42 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "¿Qué es?"
+        },
         "grammarIds": [
           "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "何",
+            "reading": "なん",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
         ],
         "translation": {
           "es": "¿Qué es?"
-        }
+        },
+        "grammarIds": [
+          "question"
+        ]
       }
     ]
   },
@@ -56,12 +86,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "question"
-        ],
         "translation": {
           "es": "¿Quién es?"
-        }
+        },
+        "grammarIds": [
+          "question"
+        ]
       },
       {
         "tokens": [
@@ -86,12 +116,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "question"
-        ],
         "translation": {
           "es": "¿Quién es?"
-        }
+        },
+        "grammarIds": [
+          "question"
+        ]
       }
     ]
   },
@@ -261,9 +291,9 @@
       {
         "tokens": [
           {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "です",
@@ -281,12 +311,12 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "¿Es un enemigo?"
+        },
         "grammarIds": [
           "question"
-        ],
-        "translation": {
-          "es": "¿Es usted del equipo?"
-        }
+        ]
       }
     ]
   }

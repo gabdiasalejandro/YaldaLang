@@ -7,19 +7,25 @@
     },
     "pattern": "A は B だ ／ A は B です",
     "explanation": {
-      "es": "Usa は para decir de quién hablas y だ para identificarlo."
+      "es": "Para decir quién o qué es alguien, el japonés usa el molde A は B だ. A es de quién hablas (el tema) y B es lo que es. は se escribe con el signo «ha», pero como partícula se pronuncia «wa». だ cierra la frase y equivale a «es» o «soy»; no cambia con la persona, así que 私は仲間だ es «soy del equipo» y 敵だ es «es un enemigo». Si ya está claro de quién hablas, A は se omite. Con alguien a quien debes respeto, cambia だ por です: la frase dice lo mismo, pero con cortesía."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "は señala de quién se habla y se pronuncia わ. Con だ, レンは仲間だ identifica a Ren como compañero de equipo."
+          "es": "A は B だ es la forma de hablar con amigos y compañeros. だ no lleva sujeto propio: sirve para «soy», «eres» y «es»."
         }
       },
       {
         "kind": "formal",
         "text": {
-          "es": "Cambia だ por です para decir lo mismo con cortesía. Si ya está claro de quién hablas, puedes omitir A は."
+          "es": "Cambia だ por です para decir lo mismo con cortesía, por ejemplo a un maestro o a un desconocido."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "En el anime oirás frases sin tema ni だ, como 敵！ («¡enemigo!»). Se entienden por el contexto."
         }
       }
     ],
@@ -27,9 +33,9 @@
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "は",
@@ -52,29 +58,19 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Soy del equipo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
+        ]
       },
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "です",
@@ -87,32 +83,51 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Es un enemigo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
+        ]
       }
     ],
     "conceptChecks": [
       {
-        "id": "identity-why-wa",
+        "id": "identity-why-desu",
         "kind": "choice",
         "prompt": {
-          "es": "En «私 は 仲間 だ», ¿qué hace は?"
+          "es": "Un chico dice 仲間だ a su amiga. Su maestro dice 仲間です. ¿Qué cambia?"
         },
         "options": [
           {
-            "es": "Señala de quién se habla."
+            "es": "Solo la cortesía: las dos frases dicen «es del equipo»."
           },
           {
-            "es": "Cierra la frase con cortesía."
+            "es": "です niega la frase: «no es del equipo»."
           }
         ],
         "answer": 0,
         "feedback": {
-          "es": "は marca el tema: de quién se habla. Se pronuncia わ."
+          "es": "です es la forma cortés de だ. El significado no cambia."
+        }
+      },
+      {
+        "id": "identity-why-wa",
+        "kind": "choice",
+        "prompt": {
+          "es": "En 私は敵だ, ¿qué parte dice de quién se habla?"
+        },
+        "options": [
+          {
+            "es": "私は"
+          },
+          {
+            "es": "敵だ"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Lo que va antes de は es el tema: de quién se habla. Lo que va antes de だ es lo que es."
         }
       }
     ],
@@ -120,6 +135,9 @@
       {
         "id": "identity-drill-wa",
         "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
         "sentence": {
           "tokens": [
             {
@@ -156,21 +174,21 @@
           ]
         },
         "blank": 1,
-        "prompt": {
-          "es": "Completa la frase."
-        },
         "options": [
           "は",
           "だ"
         ],
         "answer": 0,
         "feedback": {
-          "es": "A は B だ."
+          "es": "は marca el tema: 私は, «yo»."
         }
       },
       {
         "id": "identity-drill-meaning",
         "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
         "sentence": {
           "tokens": [
             {
@@ -206,9 +224,6 @@
             "identity"
           ]
         },
-        "prompt": {
-          "es": "¿Qué significa la frase?"
-        },
         "options": [
           {
             "es": "Soy un enemigo."
@@ -219,12 +234,15 @@
         ],
         "answer": 0,
         "feedback": {
-          "es": "敵 es «enemigo»."
+          "es": "敵 es «enemigo» y です cierra la frase con cortesía."
         }
       },
       {
         "id": "identity-drill-build",
         "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
         "sentence": {
           "tokens": [
             {
@@ -263,11 +281,49 @@
         "distractors": [
           "teki"
         ],
-        "prompt": {
-          "es": "Ordena la frase."
-        },
         "feedback": {
-          "es": "A は B です."
+          "es": "A は B です: primero el tema y al final です."
+        }
+      },
+      {
+        "id": "identity-drill-da",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa con la forma casual."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Es un enemigo!"
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "だ",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "だ cierra la frase en habla casual."
         }
       }
     ]
@@ -280,13 +336,13 @@
     },
     "pattern": "B じゃない ／ B じゃありません",
     "explanation": {
-      "es": "Cambia だ por じゃない para decir que alguien o algo no es lo que parece."
+      "es": "Para decir que alguien no es algo, cambia だ por じゃない: 敵だ «es un enemigo» → 敵じゃない «no es un enemigo». El tema con は se queda igual: 私は敵じゃない, «no soy un enemigo». じゃない ya cierra la frase, así que no lleva だ detrás. En habla cortés, じゃない pasa a じゃありません, igual que だ pasa a です."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "Cambia だ por じゃない para decir que alguien no es lo que parece. Si ya se sabe de quién hablas, basta con 学生じゃない."
+          "es": "B じゃない es la negación casual de B だ. Si ya se sabe de quién hablas, basta con 敵じゃない."
         }
       },
       {
@@ -294,15 +350,31 @@
         "text": {
           "es": "Ante alguien a quien tratas con cortesía, cambia じゃない por じゃありません."
         }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "Los personajes bruscos dicen じゃねえ en lugar de じゃない. Significa lo mismo."
+        }
       }
     ],
     "examples": [
       {
         "tokens": [
           {
-            "surface": "学生",
-            "reading": "がくせい",
-            "lemmaId": "gakusei"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "じゃない",
@@ -315,19 +387,19 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "No soy un enemigo."
+        },
         "grammarIds": [
           "negation"
-        ],
-        "translation": {
-          "es": "No es estudiante."
-        }
+        ]
       },
       {
         "tokens": [
           {
-            "surface": "学生",
-            "reading": "がくせい",
-            "lemmaId": "gakusei"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "じゃありません",
@@ -340,11 +412,247 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "No es del equipo."
+        },
         "grammarIds": [
           "negation"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "negation-what",
+        "kind": "choice",
+        "prompt": {
+          "es": "Alguien dice 私は敵じゃない. ¿Qué afirma?"
+        },
+        "options": [
+          {
+            "es": "Que no es un enemigo."
+          },
+          {
+            "es": "Que es un enemigo."
+          }
         ],
-        "translation": {
-          "es": "No es estudiante."
+        "answer": 0,
+        "feedback": {
+          "es": "じゃない ocupa el lugar de だ y niega la frase."
+        }
+      },
+      {
+        "id": "negation-no-da",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué no se dice 敵じゃないだ?"
+        },
+        "options": [
+          {
+            "es": "Porque じゃない ya cierra la frase."
+          },
+          {
+            "es": "Porque だ solo se usa con personas."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃない sustituye a だ: no se usan juntos."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "negation-drill-janai",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Niega la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No soy un enemigo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "じゃない",
+          "だ"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "B じゃない: «no es B»."
+        }
+      },
+      {
+        "id": "negation-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "じゃありません",
+              "reading": "じゃありません",
+              "lemmaId": "jaarimasen"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es del equipo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        "options": [
+          {
+            "es": "No es del equipo."
+          },
+          {
+            "es": "Es del equipo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃありません es la negación cortés."
+        }
+      },
+      {
+        "id": "negation-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase con cortesía."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃありません",
+              "reading": "じゃありません",
+              "lemmaId": "jaarimasen"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No soy un enemigo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        "distractors": [
+          "nakama"
+        ],
+        "feedback": {
+          "es": "A は B じゃありません."
+        }
+      },
+      {
+        "id": "negation-drill-formal",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa con la forma cortés."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "じゃありません",
+              "reading": "じゃありません",
+              "lemmaId": "jaarimasen"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No soy del equipo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "じゃありません",
+          "じゃない"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃありません es a じゃない lo que です es a だ."
         }
       }
     ]
@@ -357,43 +665,29 @@
     },
     "pattern": "誰？ ／ 何？ ／ B ですか",
     "explanation": {
-      "es": "誰 pregunta por una persona y 何 por una cosa."
+      "es": "Hay dos maneras de preguntar. En habla casual basta con subir la voz al final: 敵？ «¿es un enemigo?». En habla cortés se añade か al final de la frase con です: 敵ですか？. Para preguntar por una persona usa 誰 («quién») y por una cosa 何 («qué»). Van en el lugar donde iría la respuesta: 誰ですか？ «¿quién es?». Delante de です, 何 se lee なん: 何ですか？. Con A は？ preguntas «¿y A?» sin repetir el resto. Para responder, はい es «sí»."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "En conversación casual basta con subir la voz al final. 誰 pregunta por alguien y 何 por algo."
+          "es": "Sube la voz al final: 誰？, 何？, 仲間？. Poner か después de だ (敵か) suena brusco o pensativo."
         }
       },
       {
         "kind": "formal",
         "text": {
-          "es": "Añade ですか. 誰ですか es «¿quién es?», y 何ですか se pronuncia なんですか."
+          "es": "Termina con ですか: 誰ですか, 何ですか (なんですか), 敵ですか."
+        }
+      },
+      {
+        "kind": "anime",
+        "text": {
+          "es": "お前は誰だ！ es la forma brusca de exigir «¿quién eres?». Sirve para reconocerla, no para usarla."
         }
       }
     ],
     "examples": [
-      {
-        "tokens": [
-          {
-            "surface": "誰",
-            "reading": "だれ",
-            "lemmaId": "dare"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "grammarIds": [
-          "question"
-        ],
-        "translation": {
-          "es": "¿Quién es?"
-        }
-      },
       {
         "tokens": [
           {
@@ -417,11 +711,262 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "question"
-        ],
         "translation": {
           "es": "¿Quién es?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "何",
+            "reading": "なに",
+            "lemmaId": "nani"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué es?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "question-politeness",
+        "kind": "choice",
+        "prompt": {
+          "es": "Una chica pregunta 誰？ y otra pregunta 誰ですか？. ¿Qué cambia?"
+        },
+        "options": [
+          {
+            "es": "Solo la cortesía: las dos preguntan «¿quién es?»."
+          },
+          {
+            "es": "La primera pregunta por una cosa y la segunda por una persona."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "誰 siempre pregunta por una persona. ですか añade cortesía."
+        }
+      },
+      {
+        "id": "question-what-who",
+        "kind": "choice",
+        "prompt": {
+          "es": "Ves un objeto extraño y quieres saber qué es. ¿Qué preguntas?"
+        },
+        "options": [
+          {
+            "es": "何ですか？"
+          },
+          {
+            "es": "誰ですか？"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "何 pregunta por cosas; 誰, por personas."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "question-drill-ka",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Convierte la frase en pregunta cortés."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es un enemigo?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "か",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "か al final convierte la frase en pregunta."
+        }
+      },
+      {
+        "id": "question-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿Quién es?"
+          },
+          {
+            "es": "¿Qué es?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "誰 es «quién»."
+        }
+      },
+      {
+        "id": "question-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "何",
+              "reading": "なん",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué es?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        },
+        "distractors": [
+          "dare"
+        ],
+        "feedback": {
+          "es": "何ですか: delante de です, 何 se lee なん."
+        }
+      },
+      {
+        "id": "question-drill-answer",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Responde que sí."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "はい",
+              "reading": "はい",
+              "lemmaId": "hai"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sí, es del equipo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "はい",
+          "誰"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "はい es «sí»."
         }
       }
     ]
@@ -434,19 +979,19 @@
     },
     "pattern": "A の B ／ A の",
     "explanation": {
-      "es": "Pon の después del dueño. レンの写真 es «la foto de Ren»."
+      "es": "の une dos sustantivos: el primero es el dueño o el origen y el segundo, la cosa. 私の名前 es «mi nombre» (literalmente, «el nombre de mí»). El orden es el contrario del español: primero el dueño. の también dice de dónde o de qué grupo es alguien: 仲間の人, «una persona del equipo»; どこの人？, «¿de dónde es?». Para preguntar «¿de quién?», usa 誰の."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "A の B dice que B es de A. Si ya se sabe de qué objeto se habla, puedes dejar solo A の. ¿De quién? se dice 誰の？."
+          "es": "A の B dice que B es de A. Si ya se sabe de qué objeto se habla, basta con A の: 私の, «el mío»."
         }
       },
       {
         "kind": "formal",
         "text": {
-          "es": "En una afirmación cortés, だ cambia a です. の conserva su posición."
+          "es": "の no cambia. En una afirmación cortés, だ pasa a です: 私の名前です."
         }
       }
     ],
@@ -454,24 +999,19 @@
       {
         "tokens": [
           {
-            "surface": "これ",
-            "reading": "これ",
-            "lemmaId": "kore"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "の",
             "reading": "の",
             "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
           },
           {
             "surface": "だ",
@@ -484,31 +1024,19 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "demonstratives",
-          "possession",
-          "identity"
-        ],
         "translation": {
-          "es": "Esto es de Ren."
-        }
+          "es": "Es mi nombre."
+        },
+        "grammarIds": [
+          "possession"
+        ]
       },
       {
         "tokens": [
           {
-            "surface": "これ",
-            "reading": "これ",
-            "lemmaId": "kore"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
           },
           {
             "surface": "の",
@@ -516,23 +1044,249 @@
             "lemmaId": "no"
           },
           {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
             "surface": "です",
             "reading": "です",
             "lemmaId": "desu"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "demonstratives",
-          "possession",
-          "identity"
-        ],
         "translation": {
-          "es": "Esto es de Ren."
+          "es": "¿De quién es el nombre?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "possession-order",
+        "kind": "choice",
+        "prompt": {
+          "es": "En 仲間の名前, ¿de quién es el nombre?"
+        },
+        "options": [
+          {
+            "es": "Del compañero de equipo."
+          },
+          {
+            "es": "El nombre se llama «compañero»."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Primero va el dueño, luego の y al final la cosa."
+        }
+      },
+      {
+        "id": "possession-build",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo dices «el enemigo de mi compañero»?"
+        },
+        "options": [
+          {
+            "es": "仲間の敵"
+          },
+          {
+            "es": "敵の仲間"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El dueño (仲間) va primero: 仲間の敵."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "possession-drill-no",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Une los dos sustantivos."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なん",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuál es mi nombre?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "の",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "A の B: 私の名前, «mi nombre»."
+        }
+      },
+      {
+        "id": "possession-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es el nombre?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿De quién es el nombre?"
+          },
+          {
+            "es": "¿Quién es?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "誰の: «de quién»."
+        }
+      },
+      {
+        "id": "possession-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es el nombre del enemigo."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        "distractors": [
+          "watashi"
+        ],
+        "feedback": {
+          "es": "Primero el dueño, luego の y la cosa."
         }
       }
     ]
@@ -545,19 +1299,19 @@
     },
     "pattern": "これ／それ／あれ ・ この／その／あの + B",
     "explanation": {
-      "es": "これ, それ y あれ señalan objetos según la distancia."
+      "es": "El japonés señala con tres distancias. これ es «esto», cerca de quien habla; それ es «eso», cerca de quien escucha; あれ es «aquello», lejos de los dos. Funcionan solos, como sustantivos: これは何？ «¿qué es esto?». Delante de un sustantivo cambian a この, その y あの: この人 «esta persona», あの人 «aquella persona». Nunca se dice これ人: si sigue un sustantivo, va la forma terminada en の."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "これ apunta a algo cerca de quien habla, それ a algo cerca de quien escucha y あれ a algo lejos de ambos. Delante de un sustantivo se usa この, その o あの."
+          "es": "これ／それ／あれ van solos; この／その／あの van siempre delante de un sustantivo."
         }
       },
       {
         "kind": "formal",
         "text": {
-          "es": "Los demostrativos conservan su forma. Para afirmar con cortesía, termina con です."
+          "es": "Los demostrativos no cambian. Para afirmar con cortesía, termina con です: これは名前です."
         }
       }
     ],
@@ -575,45 +1329,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "grammarIds": [
-          "demonstratives",
-          "identity"
-        ],
-        "translation": {
-          "es": "Esto es una foto."
-        }
-      },
-      {
-        "tokens": [
-          {
-            "surface": "あれ",
-            "reading": "あれ",
-            "lemmaId": "are"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "何",
+            "reading": "なん",
+            "lemmaId": "nani"
           },
           {
             "surface": "です",
@@ -621,17 +1339,328 @@
             "lemmaId": "desu"
           },
           {
-            "surface": "。",
-            "reading": "。",
+            "surface": "か",
+            "reading": "か",
+            "lemmaId": "ka"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "¿Qué es esto?"
+        },
         "grammarIds": [
           "demonstratives",
-          "identity"
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
         ],
         "translation": {
-          "es": "Aquello es una foto."
+          "es": "¿Quién es aquella persona?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "question"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "demonstratives-distance",
+        "kind": "choice",
+        "prompt": {
+          "es": "Tienes algo en la mano y preguntas qué es. ¿Qué dices?"
+        },
+        "options": [
+          {
+            "es": "これは何？"
+          },
+          {
+            "es": "あれは何？"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "これ señala lo que está cerca de quien habla."
+        }
+      },
+      {
+        "id": "demonstratives-noun",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué se dice あの人 y no あれ人?"
+        },
+        "options": [
+          {
+            "es": "Porque delante de un sustantivo va あの."
+          },
+          {
+            "es": "Porque あれ solo señala cosas cercanas."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "あれ va solo; あの va delante de un sustantivo."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "demonstratives-drill-kore",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Pregunta por lo que tienes en la mano."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なん",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué es esto?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "question"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "これ",
+          "この"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "これ va solo y señala algo cercano."
+        }
+      },
+      {
+        "id": "demonstratives-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es aquella persona?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "question"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿Quién es aquella persona?"
+          },
+          {
+            "es": "¿Qué es aquello?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "あの人: «aquella persona»."
+        }
+      },
+      {
+        "id": "demonstratives-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "その",
+              "reading": "その",
+              "lemmaId": "sono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esa persona es del equipo."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "identity"
+          ]
+        },
+        "distractors": [
+          "ano"
+        ],
+        "feedback": {
+          "es": "その + sustantivo: «esa persona»."
+        }
+      },
+      {
+        "id": "demonstratives-drill-sore",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Señala lo que tiene la otra persona."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "それ",
+              "reading": "それ",
+              "lemmaId": "sore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Eso es mi nombre."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "それ",
+          "その"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "それ va solo y señala algo cerca de quien escucha."
         }
       }
     ]
@@ -1287,19 +2316,19 @@
     },
     "pattern": "A も B だ ／ A も B です",
     "explanation": {
-      "es": "Usa も para añadir a alguien o algo. Significa «también»."
+      "es": "も significa «también». Ocupa el lugar de は: 私は仲間だ «soy del equipo» → 私も仲間だ «yo también soy del equipo». Nunca se dice はも: も sustituye a は. Con una frase negativa equivale a «tampoco»: 私も敵じゃない, «yo tampoco soy un enemigo»."
     },
     "notes": [
       {
         "kind": "casual",
         "text": {
-          "es": "も ocupa el lugar de は cuando añades otro caso. Si Mika sale en una foto y señalas otra con la misma chica, も equivale a «también»."
+          "es": "A も B だ: A, igual que alguien ya mencionado, también es B."
         }
       },
       {
         "kind": "formal",
         "text": {
-          "es": "も conserva su posición. En habla cortés, だ pasa a です."
+          "es": "も conserva su posición. En habla cortés, だ pasa a です: 私も仲間です."
         }
       }
     ],
@@ -1307,14 +2336,9 @@
       {
         "tokens": [
           {
-            "surface": "その",
-            "reading": "その",
-            "lemmaId": "sono"
-          },
-          {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "も",
@@ -1322,9 +2346,9 @@
             "lemmaId": "mo"
           },
           {
-            "surface": "ミカ",
-            "reading": "ミカ",
-            "lemmaId": "mika"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "だ",
@@ -1337,26 +2361,19 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "demonstratives",
-          "additive-mo",
-          "identity"
-        ],
         "translation": {
-          "es": "Mika también aparece en esa foto."
-        }
+          "es": "Yo también soy del equipo."
+        },
+        "grammarIds": [
+          "additive-mo"
+        ]
       },
       {
         "tokens": [
           {
-            "surface": "その",
-            "reading": "その",
-            "lemmaId": "sono"
-          },
-          {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "も",
@@ -1364,14 +2381,14 @@
             "lemmaId": "mo"
           },
           {
-            "surface": "ミカ",
-            "reading": "ミカ",
-            "lemmaId": "mika"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
           },
           {
             "surface": "。",
@@ -1379,13 +2396,208 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "demonstratives",
-          "additive-mo",
-          "identity"
-        ],
         "translation": {
-          "es": "Mika también aparece en esa foto."
+          "es": "Yo tampoco soy un enemigo."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "negation"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "mo-replaces-wa",
+        "kind": "choice",
+        "prompt": {
+          "es": "Alguien dice 私は仲間だ. Tú quieres decir que tú también. ¿Qué dices?"
+        },
+        "options": [
+          {
+            "es": "私も仲間だ"
+          },
+          {
+            "es": "私はも仲間だ"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も ocupa el lugar de は; no se usan juntos."
+        }
+      },
+      {
+        "id": "mo-negative",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa 私も敵じゃない?"
+        },
+        "options": [
+          {
+            "es": "Yo tampoco soy un enemigo."
+          },
+          {
+            "es": "Yo también soy un enemigo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con una negación, も equivale a «tampoco»."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "mo-drill-cloze",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Di que tú también eres del equipo."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también soy del equipo."
+          },
+          "grammarIds": [
+            "additive-mo"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "も",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も: «también»."
+        }
+      },
+      {
+        "id": "mo-drill-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo tampoco soy un enemigo."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "negation"
+          ]
+        },
+        "options": [
+          {
+            "es": "Yo tampoco soy un enemigo."
+          },
+          {
+            "es": "Soy un enemigo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も con じゃない: «tampoco»."
+        }
+      },
+      {
+        "id": "mo-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo también soy del equipo."
+          },
+          "grammarIds": [
+            "additive-mo"
+          ]
+        },
+        "distractors": [
+          "wa"
+        ],
+        "feedback": {
+          "es": "A も B です: も en lugar de は."
         }
       }
     ]

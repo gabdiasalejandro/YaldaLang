@@ -1,0 +1,3707 @@
+{
+  "id": "fantasy-ja-c01",
+  "title": {
+    "es": "El molino helado"
+  },
+  "cover": "/stories/fantasy/covers/ch01.webp",
+  "recap": [
+    {
+      "id": "c01-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Esa noche, en una aldea del norte de Zarjana, el agua dejó de moverse."
+      }
+    },
+    {
+      "id": "c01-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Sobre el tejado del molino, una mujer miraba el hielo. Le brillaban los aretes."
+      }
+    },
+    {
+      "id": "c01-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Me llamo Vasilisa. Soy capitana de la guardia del rey Berendéi. A la mañana siguiente, en la capital, llegaban los nuevos."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c01-l1",
+      "unit": "n5-01",
+      "title": {
+        "es": "La puerta del cuartel"
+      },
+      "prep": {
+        "grammar": [
+          "identity"
+        ],
+        "vocab": [
+          "konnichiwa",
+          "watashi",
+          "wa",
+          "da",
+          "desu",
+          "nakama",
+          "teki",
+          "aljoscha",
+          "brunhild",
+          "kishi"
+        ],
+        "cards": [
+          "watashi",
+          "nakama",
+          "kishi"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l1-gate.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-gate.webp",
+        "lines": [
+          {
+            "id": "c01-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "A la mañana siguiente, frente al cuartel de la guardia real. Un muchacho de pelo rizado llega con una espada recta y una sonrisa enorme."
+            }
+          },
+          {
+            "id": "c01-l1-hello",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "こんにちは",
+                "reading": "こんにちは",
+                "lemmaId": "konnichiwa"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hola!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l1-gate",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la puerta lo espera una joven altísima, detrás de un escudo con un roble grabado. Ve la espada. No ve la sonrisa."
+            }
+          },
+          {
+            "id": "c01-l1-enemy",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un enemigo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-friend",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy del equipo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-name",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Aljoscha. ¡Soy caballero!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-brunhild",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "ブリュンヒルト",
+                "reading": "ブリュンヒルト",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-team",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "ブリュンヒルト",
+                "reading": "ブリュンヒルト",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Brunhild es del equipo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Así conocí a los dos primeros: uno que llama «compañero» a cualquiera y otra que no se lo dice a nadie. Los dos tenían razón a medias. Quien cruza esa puerta es del grupo; pero un enemigo también sabe sonreír."
+            }
+          },
+          {
+            "id": "c01-l1-lower",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild bajó el escudo un palmo. Para ella, eso ya era un saludo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l1-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo se llama el caballero?"
+          },
+          "lineId": "c01-l1-name",
+          "options": [
+            {
+              "es": "Aljoscha"
+            },
+            {
+              "es": "Brunhild"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "アリョーシャ dice 私はアリョーシャだ."
+          }
+        },
+        {
+          "id": "c01-l1-q-enemy",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué cree Brunhild al ver la espada?"
+          },
+          "lineId": "c01-l1-enemy",
+          "options": [
+            {
+              "es": "Que es un enemigo."
+            },
+            {
+              "es": "Que es del equipo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "敵だ: «es un enemigo»."
+          }
+        },
+        {
+          "id": "c01-l1-q-wa",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Aljoscha."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "は",
+            "だ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "は marca de quién se habla."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c01-l2",
+      "unit": "n5-02",
+      "title": {
+        "es": "El patio"
+      },
+      "prep": {
+        "grammar": [
+          "negation"
+        ],
+        "vocab": [
+          "janai",
+          "jaarimasen",
+          "tsuru",
+          "volker",
+          "isha",
+          "mahoutsukai",
+          "tate",
+          "mahou"
+        ],
+        "cards": [
+          "isha",
+          "mahoutsukai",
+          "tate"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l2-courtyard.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l2-courtyard",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el patio de entrenamiento, Aljoscha tropezó con su propia espada. Una joven de pelo negro, con mangas de plumas de grulla, le vendó la mano sin decir nada."
+            }
+          },
+          {
+            "id": "c01-l2-knight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "ブリュンヒルト",
+                "reading": "ブリュンヒルト",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild es caballero."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-notknight",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy caballero. Soy el escudo."
+            },
+            "grammarIds": [
+              "negation",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-tsuru",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "医者",
+                "reading": "いしゃ",
+                "lemmaId": "isha"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Tsuru. Soy médica."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔法使い",
+                "reading": "まほうつかい",
+                "lemmaId": "mahoutsukai"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Volker. Soy mago."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-light",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker levantó la mano. Sobre la palma flotó un hexágono de luz azul, del tamaño de un plato."
+            }
+          },
+          {
+            "id": "c01-l2-shield",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un escudo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-magic",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "じゃありません",
+                "reading": "じゃありません",
+                "lemmaId": "jaarimasen"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es un escudo. Es magia."
+            },
+            "grammarIds": [
+              "negation",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-seal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Llegué por detrás, sin hacer ruido. Con dos dedos tracé en el aire un sello pequeño, más limpio que el de Volker, y lo rompí con el canto del sable. La luz de Volker se apagó con él."
+            }
+          },
+          {
+            "id": "c01-l2-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa es la primera regla: la magia es un sello, una forma que se traza con la mano, la voz o un objeto y que guarda un efecto dentro. Sin sello no hay hechizo. Y un sello roto ya no guarda nada."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l2-q-healer",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién es médica?"
+          },
+          "lineId": "c01-l2-tsuru",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Brunhild"
+            },
+            {
+              "es": "Volker"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "つる dice 医者です."
+          }
+        },
+        {
+          "id": "c01-l2-q-notknight",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Brunhild de sí misma?"
+          },
+          "lineId": "c01-l2-notknight",
+          "options": [
+            {
+              "es": "Que no es caballero: es el escudo."
+            },
+            {
+              "es": "Que es caballero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "騎士じゃない: «no soy caballero»."
+          }
+        },
+        {
+          "id": "c01-l2-q-neg",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy caballero."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "じゃない",
+            "だ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "じゃない niega: «no es»."
+          }
+        },
+        {
+          "id": "c01-l2-q-formal",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Volker habla con cortesía. Completa su frase."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "じゃありません",
+                "reading": "じゃありません",
+                "lemmaId": "jaarimasen"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es un escudo."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "じゃありません",
+            "じゃない"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "じゃありません es la negación cortés."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c01-l3",
+      "unit": "n5-03",
+      "title": {
+        "es": "La capitana"
+      },
+      "prep": {
+        "grammar": [
+          "question"
+        ],
+        "vocab": [
+          "ka",
+          "dare",
+          "nani",
+          "hai",
+          "iie",
+          "vasilisa",
+          "taichou"
+        ],
+        "cards": [
+          "dare",
+          "nani",
+          "taichou"
+        ]
+      },
+      "scene": {
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c01-l3-turn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los cuatro se volvieron. Ninguno sabía quién era yo. Aljoscha lo preguntó en voz alta, como lo dice todo."
+            }
+          },
+          {
+            "id": "c01-l3-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién eres?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-polite",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es usted?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-me",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ワシリーサ",
+                "reading": "ワシリーサ",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vasilisa. Soy la capitana."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l3-captain",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es usted la capitana?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-yes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l3-mage",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "魔法使い",
+                "reading": "まほうつかい",
+                "lemmaId": "mahoutsukai"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿usted es maga?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-no",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "いいえ",
+                "reading": "いいえ",
+                "lemmaId": "iie"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔法使い",
+                "reading": "まほうつかい",
+                "lemmaId": "mahoutsukai"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No soy maga. Soy caballero."
+            },
+            "grammarIds": [
+              "negation",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l3-honest",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Es verdad: no soy maga. Sé lo justo para romper sellos ajenos. Volker sabe más teoría que yo; yo he roto más sellos que él. Se lo dije delante de todos, para que nadie tuviera que fingir."
+            }
+          },
+          {
+            "id": "c01-l3-mark",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Donde cayó mi sello, la nieve quedó marcada con una línea quemada. Tsuru se agachó a mirarla."
+            }
+          },
+          {
+            "id": "c01-l3-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es esto?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-magic",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Magia."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l3-q-polite",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién pregunta con cortesía quién es la capitana?"
+          },
+          "lineId": "c01-l3-polite",
+          "options": [
+            {
+              "es": "Tsuru"
+            },
+            {
+              "es": "Aljoscha"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tsuru dice 誰ですか; Aljoscha, solo 誰."
+          }
+        },
+        {
+          "id": "c01-l3-q-mage",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Es maga Vasilisa?"
+          },
+          "lineId": "c01-l3-no",
+          "options": [
+            {
+              "es": "No: es caballero."
+            },
+            {
+              "es": "Sí, es maga."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "いいえ es «no»; 魔法使いじゃない: «no soy maga»."
+          }
+        },
+        {
+          "id": "c01-l3-q-ka",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es usted la capitana?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "か",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "か al final convierte la frase en pregunta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c01-l4",
+      "unit": "n5-05",
+      "title": {
+        "es": "El mapa"
+      },
+      "prep": {
+        "grammar": [
+          "additive-mo",
+          "possession"
+        ],
+        "vocab": [
+          "mo",
+          "no",
+          "namae",
+          "hito",
+          "doko",
+          "zarjana",
+          "rhenmark",
+          "akitsu"
+        ],
+        "cards": [
+          "namae",
+          "hito",
+          "doko"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l3-map.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l4-hall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los llevé a la sala del mapa. Junto a la estufa extendí un mapa del continente sin una sola letra: bosques al oeste, llanuras en el centro, montañas al este."
+            }
+          },
+          {
+            "id": "c01-l4-why",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El rey Berendéi quiere un grupo pequeño, con jóvenes de los tres reinos. En todo el continente aparecen signos extraños, y los signos no respetan fronteras."
+            }
+          },
+          {
+            "id": "c01-l4-name",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y su nombre?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l4-zarjana",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Zarjana."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l4-where",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ¿de dónde eres?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l4-from",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy de Zarjana!"
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-me-too",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-tsuru-q",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y tú, Tsuru?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l4-akitsu",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy de Akitsu."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-rhenmark",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "レンマルク",
+                "reading": "レンマルク",
+                "lemmaId": "rhenmark"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo soy de Rhenmark."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-volker",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "レンマルク",
+                "reading": "レンマルク",
+                "lemmaId": "rhenmark"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Rhenmark."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-chosen",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Dos del oeste que ya se conocían, una del este y uno del centro, como yo. Ninguno le debía nada a los otros. Por eso los elegí: a un grupo así no se le compra entero."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l4-q-tsuru",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De dónde es Tsuru?"
+          },
+          "lineId": "c01-l4-akitsu",
+          "options": [
+            {
+              "es": "De Akitsu."
+            },
+            {
+              "es": "De Zarjana."
+            },
+            {
+              "es": "De Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "あきつの人: «persona de Akitsu»."
+          }
+        },
+        {
+          "id": "c01-l4-q-also",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Volker?"
+          },
+          "lineId": "c01-l4-volker",
+          "options": [
+            {
+              "es": "Que él también es de Rhenmark."
+            },
+            {
+              "es": "Que él no es de Rhenmark."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "も: «también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-mo",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también soy de Zarjana."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "possession"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "も",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "も ocupa el lugar de は: «yo también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-no",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy de Zarjana."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "の",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "A の 人: «persona de A»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c01-l5",
+      "unit": "n5-06",
+      "title": {
+        "es": "La carta"
+      },
+      "prep": {
+        "grammar": [
+          "demonstratives"
+        ],
+        "vocab": [
+          "kore",
+          "sore",
+          "are",
+          "kono",
+          "sono",
+          "ano",
+          "tegami",
+          "mura",
+          "suisha",
+          "koori",
+          "majo",
+          "tanya"
+        ],
+        "cards": [
+          "tegami",
+          "suisha",
+          "majo"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch01-l4-letter.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c01-l5-messenger",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al mediodía llegó un mensajero con nieve hasta las rodillas. Traía una carta con un sello de cera: un molino de agua."
+            }
+          },
+          {
+            "id": "c01-l5-what",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-letter",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es una carta. Una carta de una aldea."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity",
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l5-whose",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿De quién es la carta?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-villager",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de la gente de la aldea."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l5-read",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La carta era breve. En la aldea, la rueda del molino estaba cubierta de hielo, el río se había quedado quieto y nadie podía moler el grano. Y ese hielo no se derretía con fuego."
+            }
+          },
+          {
+            "id": "c01-l5-ice",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Este molino es puro hielo."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-magic",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es magia?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-witch",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Magia de una bruja."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l5-who",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es esa bruja?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-tanya",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-legend",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya: una bruja de Zarjana que congela molinos, frena cosechas y amarga la cerveza, y luego cobra por deshacerlo. No es peligrosa. Es cara. Ese día todavía no sabía cuánto iba a costarnos."
+            }
+          },
+          {
+            "id": "c01-l5-mission",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Esa bruja es nuestro enemigo!"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l5-q-letter",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De quién es la carta?"
+          },
+          "lineId": "c01-l5-villager",
+          "options": [
+            {
+              "es": "De la gente de la aldea."
+            },
+            {
+              "es": "Del rey."
+            },
+            {
+              "es": "De Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "村の人の手紙: «la carta de la gente de la aldea»."
+          }
+        },
+        {
+          "id": "c01-l5-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al molino?"
+          },
+          "lineId": "c01-l5-ice",
+          "options": [
+            {
+              "es": "Está cubierto de hielo."
+            },
+            {
+              "es": "Está en llamas."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "氷 es «hielo»."
+          }
+        },
+        {
+          "id": "c01-l5-q-sore",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Volker señala la carta que tiene Vasilisa. Completa su pregunta."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "それ",
+            "その"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "それ va solo y señala lo que tiene quien escucha."
+          }
+        },
+        {
+          "id": "c01-l5-q-sono",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es esa bruja?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "その",
+            "それ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Delante de un sustantivo va その."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ワシリーサ",
+              "reading": "ワシリーサ",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Vasilisa."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "隊長",
+              "reading": "たいちょう",
+              "lemmaId": "taichou"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy la capitana."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es Aljoscha."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "騎士",
+              "reading": "きし",
+              "lemmaId": "kishi"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es caballero."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ザリャーナ",
+              "reading": "ザリャーナ",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Zarjana."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es Brunhild."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "騎士",
+              "reading": "きし",
+              "lemmaId": "kishi"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es caballero."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "盾",
+              "reading": "たて",
+              "lemmaId": "tate"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild es el escudo."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レンマルク",
+              "reading": "レンマルク",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Rhenmark."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "レンマルク",
+              "reading": "レンマルク",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "魔法使い",
+              "reading": "まほうつかい",
+              "lemmaId": "mahoutsukai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker es mago."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "魔法使い",
+              "reading": "まほうつかい",
+              "lemmaId": "mahoutsukai"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no soy maga."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "医者",
+              "reading": "いしゃ",
+              "lemmaId": "isha"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es médica."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ella también es de mi equipo."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "additive-mo",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "手紙",
+              "reading": "てがみ",
+              "lemmaId": "tegami"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la carta de la aldea."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino de la aldea es hielo."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es magia de una bruja."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja se llama Tanya."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es aquella mujer?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Aquella mujer es la bruja?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "question"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c01-eval-tsuru",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿De dónde es Tsuru?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru es de Akitsu."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        "options": [
+          {
+            "es": "De Akitsu."
+          },
+          {
+            "es": "De Zarjana."
+          },
+          {
+            "es": "De Rhenmark."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "あきつの人: «persona de Akitsu»."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      },
+      {
+        "id": "c01-eval-brunhild",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "騎士",
+              "reading": "きし",
+              "lemmaId": "kishi"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild no es caballero."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        "options": [
+          {
+            "es": "Brunhild no es caballero."
+          },
+          {
+            "es": "Brunhild es caballero."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃない niega la frase."
+        },
+        "grammarIds": [
+          "negation",
+          "identity"
+        ]
+      },
+      {
+        "id": "c01-eval-mo",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "レンマルク",
+              "reading": "レンマルク",
+              "lemmaId": "rhenmark"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker también es de Rhenmark."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "possession"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "も",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も: «también», como Brunhild."
+        },
+        "grammarIds": [
+          "additive-mo"
+        ]
+      },
+      {
+        "id": "c01-eval-where",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ワシリーサ",
+              "reading": "ワシリーサ",
+              "lemmaId": "vasilisa"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De dónde es Vasilisa?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿De dónde es Vasilisa?"
+          },
+          {
+            "es": "¿Quién es Vasilisa?"
+          },
+          {
+            "es": "¿Es Vasilisa la capitana?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "どこの人: «persona de dónde»."
+        },
+        "grammarIds": [
+          "question",
+          "possession"
+        ]
+      },
+      {
+        "id": "c01-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "手紙",
+              "reading": "てがみ",
+              "lemmaId": "tegami"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la carta de la aldea."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession"
+          ]
+        },
+        "distractors": [
+          "sore"
+        ],
+        "feedback": {
+          "es": "これ va solo; の une la aldea con la carta."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "id": "c01-eval-mill",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué le pasa al molino de la aldea?"
+        },
+        "lineId": "c01-l5-ice",
+        "options": [
+          {
+            "es": "Es hielo: lo congeló una bruja."
+          },
+          {
+            "es": "Se lo llevó el río."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "この水車は氷だ: «este molino es hielo»."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  }
+}

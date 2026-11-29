@@ -112,9 +112,14 @@
             "lemmaId": "punct"
           },
           {
-            "surface": "行きます",
-            "reading": "いきます",
-            "lemmaId": "iku"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
           },
           {
             "surface": "。",
@@ -123,10 +128,10 @@
           }
         ],
         "translation": {
-          "es": "Sí, voy."
+          "es": "Sí, es del equipo."
         },
         "grammarIds": [
-          "verb-dictionary"
+          "identity"
         ]
       },
       {
@@ -142,9 +147,14 @@
             "lemmaId": "punct"
           },
           {
-            "surface": "分かりました",
-            "reading": "わかりました",
-            "lemmaId": "wakaru"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
           },
           {
             "surface": "。",
@@ -153,10 +163,10 @@
           }
         ],
         "translation": {
-          "es": "Sí, entendido."
+          "es": "Sí, es un enemigo."
         },
         "grammarIds": [
-          "past-verb"
+          "identity"
         ]
       }
     ]

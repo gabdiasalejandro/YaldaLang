@@ -21,7 +21,7 @@ export const sentenceSchema = z.object({
 })
 
 /** Illustration paths are served from the web app's public folder, e.g. `/scenes/platform.webp`. */
-export const imagePath = z.string().regex(/^\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/)
+export const imagePath = z.string().regex(/^(\/[a-z0-9-]+)+\.webp$/)
 
 // ── Language and syllabus (§3.2) ────────────────────────────────────────────────────────────
 export const languageSchema = z.object({ id: slug, name: localized, levels: z.array(text).min(1) })

@@ -6,11 +6,27 @@
   "cover": "/arcs/arc-1.webp",
   "recap": [
     {
-      "id": "c01-recap",
+      "id": "c01-recap-1",
       "kind": "narration",
       "speaker": "hayato",
       "text": {
-        "es": "Tokio tiene criaturas que nadie ve. Esta noche, dos aprendices hacen su primera guardia en la estación."
+        "es": "Me llamo Hayato. Enseño a los tōmori, los guardianes del farol."
+      }
+    },
+    {
+      "id": "c01-recap-2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "En Tokio hay criaturas que nadie ve: los nanashi, los «sin nombre». Nacen en los lugares que la ciudad olvida y roban nombres."
+      }
+    },
+    {
+      "id": "c01-recap-3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Esta noche, dos aprendices hacen su primera guardia en el último andén de una estación cerrada. Todavía no se conocen."
       }
     }
   ],
@@ -19,7 +35,7 @@
       "id": "tokyo-ja-c01-l1",
       "unit": "n5-01",
       "title": {
-        "es": "El último andén"
+        "es": "Reflejo"
       },
       "prep": {
         "grammar": [
@@ -42,7 +58,7 @@
         ]
       },
       "scene": {
-        "panel": "/panels/arc1-empty-platform.webp",
+        "panel": "/panels/arc1-reflection.webp",
         "background": "/scenes/platform.webp",
         "lines": [
           {
@@ -50,7 +66,7 @@
             "kind": "narration",
             "speaker": "hayato",
             "text": {
-              "es": "Medianoche en el andén vacío. Ren y Sui se presentan antes de empezar la guardia."
+              "es": "Medianoche en el último andén. Ren espera a su nueva compañera. La ve llegar desde el otro extremo, con un farol rojo apagado a la espalda."
             }
           },
           {
@@ -112,9 +128,9 @@
                 "lemmaId": "sui"
               },
               {
-                "surface": "です",
-                "reading": "です",
-                "lemmaId": "desu"
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
               },
               {
                 "surface": "。",
@@ -132,13 +148,13 @@
           {
             "id": "c01-l1-team",
             "kind": "dialogue",
-            "speaker": "ren",
+            "speaker": "sui",
             "expression": "determined",
             "tokens": [
               {
-                "surface": "スイ",
-                "reading": "スイ",
-                "lemmaId": "sui"
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
               },
               {
                 "surface": "は",
@@ -162,11 +178,27 @@
               }
             ],
             "translation": {
-              "es": "Sui es del equipo."
+              "es": "Ren es del equipo."
             },
             "grammarIds": [
               "identity"
             ]
+          },
+          {
+            "id": "c01-l1-glass",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren mira el cristal de la vía. En el reflejo, una estudiante levanta la mano justo detrás de él. Se vuelve: en ese punto del andén no hay nadie."
+            }
+          },
+          {
+            "id": "c01-l1-knock",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "En el reflejo, la estudiante abre la boca al mismo tiempo que Sui. Luego golpea el vidrio desde dentro."
+            }
           },
           {
             "id": "c01-l1-enemy",
@@ -198,11 +230,58 @@
             ]
           },
           {
-            "id": "c01-l1-mentor",
+            "id": "c01-l1-radio",
             "kind": "narration",
             "speaker": "hayato",
             "text": {
-              "es": "Al fondo del andén, una figura los mira sin parpadear."
+              "es": "Yo los escuchaba por la radio. Lo que golpeaba el cristal era un nanashi. Un nanashi roba el nombre de una persona y se esconde detrás de su cara. Por eso, en una guardia, lo primero es saber quién es quién."
+            }
+          },
+          {
+            "id": "c01-l1-hayato",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "expression": "calm",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren es del equipo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l1-photo",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El reflejo se borró. Junto al cristal quedó una foto: una estudiante con uniforme. En el reverso, el escudo de una escuela del barrio. Sui la guardó."
             }
           }
         ]
@@ -211,16 +290,16 @@
         {
           "id": "c01-l1-q-enemy",
           "kind": "choice",
-          "lineId": "c01-l1-enemy",
           "prompt": {
-            "es": "¿Qué grita Sui?"
+            "es": "¿Qué grita Sui al ver el reflejo?"
           },
+          "lineId": "c01-l1-enemy",
           "options": [
             {
               "es": "¡Es un enemigo!"
             },
             {
-              "es": "Es del equipo."
+              "es": "¡Es del equipo!"
             }
           ],
           "answer": 0,
@@ -231,12 +310,15 @@
         {
           "id": "c01-l1-q-topic",
           "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Sui."
+          },
           "sentence": {
             "tokens": [
               {
-                "surface": "スイ",
-                "reading": "スイ",
-                "lemmaId": "sui"
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
               },
               {
                 "surface": "は",
@@ -260,16 +342,13 @@
               }
             ],
             "translation": {
-              "es": "Sui es del equipo."
+              "es": "Ren es del equipo."
             },
             "grammarIds": [
               "identity"
             ]
           },
           "blank": 1,
-          "prompt": {
-            "es": "Completa la frase de Ren."
-          },
           "options": [
             "は",
             "だ"
@@ -277,6 +356,1803 @@
           "answer": 0,
           "feedback": {
             "es": "は señala de quién se habla."
+          }
+        },
+        {
+          "id": "c01-l1-q-hayato",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Hayato dice 仲間です y no 仲間だ?"
+          },
+          "lineId": "c01-l1-hayato",
+          "options": [
+            {
+              "es": "Habla con cortesía; significa lo mismo."
+            },
+            {
+              "es": "Dice que Ren no es del equipo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "です es la forma cortés de だ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c01-l2",
+      "unit": "n5-02",
+      "title": {
+        "es": "La chica de la azotea"
+      },
+      "prep": {
+        "grammar": [
+          "negation"
+        ],
+        "vocab": [
+          "janai",
+          "jaarimasen",
+          "gakusei",
+          "hito",
+          "bakemono",
+          "hayato",
+          "sensei"
+        ],
+        "cards": [
+          "gakusei",
+          "hito",
+          "bakemono"
+        ]
+      },
+      "scene": {
+        "panel": "/monsters/student-disguise.webp",
+        "background": "/scenes/school-rooftop.webp",
+        "lines": [
+          {
+            "id": "c01-l2-bridge",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La foto nos llevó a una escuela cerrada. Les pedí por radio que subieran a la azotea: la reja de la foto era esa."
+            }
+          },
+          {
+            "id": "c01-l2-back",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Del otro lado de la reja, alguien les da la espalda. Lleva el mismo uniforme que la chica de la foto."
+            }
+          },
+          {
+            "id": "c01-l2-student",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es estudiante."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-shadow",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui no mira el uniforme. Mira el suelo. La chica está quieta, pero su sombra se estira hasta los zapatos de Sui."
+            }
+          },
+          {
+            "id": "c01-l2-not",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es estudiante."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          {
+            "id": "c01-l2-person",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "expression": "shaken",
+            "tokens": [
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es una persona."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-monster",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡No es una persona! ¡Es un monstruo!"
+            },
+            "grammarIds": [
+              "negation",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l2-rule",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui tiene buen ojo. Un nanashi copia la cara de la persona a la que robó, pero no siempre su sombra. Por eso Sui mira el suelo antes que la cara."
+            }
+          },
+          {
+            "id": "c01-l2-report",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ハヤト",
+                "reading": "ハヤト",
+                "lemmaId": "hayato"
+              },
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "じゃありません",
+                "reading": "じゃありません",
+                "lemmaId": "jaarimasen"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Profesor Hayato, no es estudiante."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          {
+            "id": "c01-l2-turn",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La chica se gira hacia ellos. Donde debería estar la cara, solo hay un borrón."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l2-q-why",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo sabe Sui que no es una estudiante?"
+          },
+          "options": [
+            {
+              "es": "Por su sombra."
+            },
+            {
+              "es": "Por su uniforme."
+            },
+            {
+              "es": "Por su voz."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Un nanashi copia la cara, pero no siempre la sombra."
+          }
+        },
+        {
+          "id": "c01-l2-q-monster",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué es la chica, según Sui?"
+          },
+          "lineId": "c01-l2-monster",
+          "options": [
+            {
+              "es": "Un monstruo, no una persona."
+            },
+            {
+              "es": "Una estudiante de la escuela."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "人じゃない: «no es una persona». 化け物: «monstruo»."
+          }
+        },
+        {
+          "id": "c01-l2-q-polite",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Ren le habla a su maestro. Completa con la forma cortés."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "じゃありません",
+                "reading": "じゃありません",
+                "lemmaId": "jaarimasen"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es estudiante."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "じゃありません",
+            "じゃない"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "じゃありません es la negación cortés de じゃない."
+          }
+        },
+        {
+          "id": "c01-l2-q-neg",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Sui."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡No es una persona!"
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "じゃない",
+            "だ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "じゃない niega: «no es»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c01-l3",
+      "unit": "n5-03",
+      "title": {
+        "es": "¿Quién eres?"
+      },
+      "prep": {
+        "grammar": [
+          "question"
+        ],
+        "vocab": [
+          "ka",
+          "dare",
+          "nani",
+          "hai"
+        ],
+        "cards": [
+          "dare",
+          "nani"
+        ]
+      },
+      "scene": {
+        "background": "/scenes/school-rooftop.webp",
+        "lines": [
+          {
+            "id": "c01-l3-blur",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El borrón no tiene ojos, pero los dos sienten que los mira."
+            }
+          },
+          {
+            "id": "c01-l3-who",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "expression": "shaken",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién eres?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-polite",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es usted?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-rule",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "No iba a contestar. Un nanashi no tiene nombre propio: lleva puesto uno robado. Si alguien dice en voz alta ese nombre exacto, el nanashi queda atado. Ese nombre era lo que teníamos que encontrar."
+            }
+          },
+          {
+            "id": "c01-l3-what",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-flee",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La silueta atraviesa la puerta cerrada de la azotea, como si no estuviera ahí, y baja por la escalera."
+            }
+          },
+          {
+            "id": "c01-l3-ask",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Profesor, ¿es un enemigo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l3-yes",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "expression": "serious",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, es un enemigo."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l3-run",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren no esperó a que yo dijera más. Corrió escaleras abajo detrás de ella. Sui lo siguió."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l3-q-polite",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo pregunta Ren «¿quién es?» con cortesía?"
+          },
+          "lineId": "c01-l3-polite",
+          "options": [
+            {
+              "es": "誰ですか？"
+            },
+            {
+              "es": "何ですか？"
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "誰 pregunta por una persona; ですか añade cortesía."
+          }
+        },
+        {
+          "id": "c01-l3-q-yes",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué responde Hayato?"
+          },
+          "lineId": "c01-l3-yes",
+          "options": [
+            {
+              "es": "Sí, es un enemigo."
+            },
+            {
+              "es": "No, no es un enemigo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "はい es «sí»."
+          }
+        },
+        {
+          "id": "c01-l3-q-ka",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Sui."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "敵",
+                "reading": "てき",
+                "lemmaId": "teki"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Profesor, ¿es un enemigo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          "blank": 4,
+          "options": [
+            "か",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "か al final convierte la frase en pregunta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c01-l4",
+      "unit": "n5-05",
+      "title": {
+        "es": "La foto"
+      },
+      "prep": {
+        "grammar": [
+          "additive-mo",
+          "possession"
+        ],
+        "vocab": [
+          "mo",
+          "no",
+          "namae",
+          "shashin",
+          "boku",
+          "ore",
+          "kai",
+          "mika"
+        ],
+        "cards": [
+          "shashin",
+          "namae",
+          "boku"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc1-kai-watching.webp",
+        "background": "/scenes/school-hallway.webp",
+        "lines": [
+          {
+            "id": "c01-l4-hall",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La escalera termina en un pasillo a oscuras. La silueta ya no está. Sui saca la foto del andén y la acerca a la ventana."
+            }
+          },
+          {
+            "id": "c01-l4-whose",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es tu foto, Ren?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l4-mine",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es mi foto."
+            },
+            "grammarIds": [
+              "possession",
+              "negation"
+            ]
+          },
+          {
+            "id": "c01-l4-boku",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren ya no dice 私. Con Sui dice 僕, como habla con sus amigos. En japonés, la palabra para «yo» cuenta mucho de quien la dice."
+            }
+          },
+          {
+            "id": "c01-l4-board",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "En el tablón del pasillo hay otra foto, con el mismo uniforme. Desde lo alto del depósito de agua del patio, alguien los observa."
+            }
+          },
+          {
+            "id": "c01-l4-kai",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un chico salta a la ventana y entra al pasillo. Lleva un farol rojo a la espalda, como Sui."
+            }
+          },
+          {
+            "id": "c01-l4-ore",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "カイ",
+                "reading": "カイ",
+                "lemmaId": "kai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Kai."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l4-ask",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "カイ",
+                "reading": "カイ",
+                "lemmaId": "kai"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Kai es del equipo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l4-no",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "expression": "angry",
+            "tokens": [
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soy del equipo."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          {
+            "id": "c01-l4-name",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La estudiante se llama Mika."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l4-also",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "En mi foto también sale Mika."
+            },
+            "grammarIds": [
+              "possession",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c01-l4-rule",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai es un tōmori de otra célula. Caza solo. Que reconociera a Mika quería decir algo importante: Mika existió, y alguien le robó el nombre. Mientras nadie lo dijera en voz alta, el nanashi seguiría usando su cara."
+            }
+          },
+          {
+            "id": "c01-l4-bang",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Un golpe seco resuena al fondo del pasillo, junto a la escalera de emergencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l4-q-photo",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Es de Ren la foto?"
+          },
+          "lineId": "c01-l4-mine",
+          "options": [
+            {
+              "es": "No, no es suya."
+            },
+            {
+              "es": "Sí, es suya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "僕の写真じゃない: «no es mi foto»."
+          }
+        },
+        {
+          "id": "c01-l4-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué sabe Kai?"
+          },
+          "lineId": "c01-l4-name",
+          "options": [
+            {
+              "es": "El nombre de la estudiante: Mika."
+            },
+            {
+              "es": "El nombre del monstruo: Kai."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "学生の名前: «el nombre de la estudiante»."
+          }
+        },
+        {
+          "id": "c01-l4-q-mo",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Sui."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "En mi foto también sale Mika."
+            },
+            "grammarIds": [
+              "possession",
+              "additive-mo"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "も",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "も: «también»."
+          }
+        },
+        {
+          "id": "c01-l4-q-no",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Kai."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La estudiante se llama Mika."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "の",
+            "は"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "A の B: el nombre de la estudiante."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c01-l5",
+      "unit": "n5-06",
+      "title": {
+        "es": "Apagón en la escuela"
+      },
+      "prep": {
+        "grammar": [
+          "demonstratives"
+        ],
+        "vocab": [
+          "kore",
+          "sore",
+          "are",
+          "kono",
+          "sono",
+          "ano",
+          "mono"
+        ],
+        "cards": [
+          "kore",
+          "sore",
+          "are"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/arc1-hayato-binds.webp",
+        "background": "/scenes/school-hallway.webp",
+        "lines": [
+          {
+            "id": "c01-l5-dark",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Las luces del pasillo se apagan todas a la vez. Sui llega primero al descanso de la escalera de emergencia."
+            }
+          },
+          {
+            "id": "c01-l5-there",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "あれ",
+                "reading": "あれ",
+                "lemmaId": "are"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Es aquello!"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-that",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Aquella estudiante?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-not",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "学生",
+                "reading": "がくせい",
+                "lemmaId": "gakusei"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquella persona no es estudiante. Es un monstruo."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "negation",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-photo",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui levanta la foto del andén. La figura se cubre el pecho, justo donde estaría el nombre bordado."
+            }
+          },
+          {
+            "id": "c01-l5-this",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Esta es la foto de Mika!"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l5-name",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "expression": "angry",
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Ese nombre!"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c01-l5-arrive",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Yo ya estaba en el descanso, con el farol en la mano, apagado. No hizo falta encenderlo: el nombre exacto, dicho sin dudar, ata más fuerte que la luz."
+            }
+          },
+          {
+            "id": "c01-l5-bind",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "expression": "serious",
+            "tokens": [
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mika."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c01-l5-threads",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Los hilos rojos atan al nanashi. Al deshacerse, deja caer lo que llevaba: una llave, una bufanda y otra foto."
+            }
+          },
+          {
+            "id": "c01-l5-what",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es esto?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c01-l5-mono",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "expression": "calm",
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eso es de Mika."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession"
+            ]
+          },
+          {
+            "id": "c01-l5-next",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Faltaba lo más difícil: devolver cada cosa a su dueño. Y la última foto no era de Mika."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c01-l5-q-are",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué Sui dice あれ y no これ?"
+          },
+          "lineId": "c01-l5-there",
+          "options": [
+            {
+              "es": "Porque la figura está lejos de los dos."
+            },
+            {
+              "es": "Porque la figura está en su mano."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "あれ señala lo que está lejos de quien habla y de quien escucha."
+          }
+        },
+        {
+          "id": "c01-l5-q-bind",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hace Hayato para atar al nanashi?"
+          },
+          "lineId": "c01-l5-bind",
+          "options": [
+            {
+              "es": "Dice su nombre exacto: Mika."
+            },
+            {
+              "es": "Enciende el farol."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El nombre exacto ata al nanashi."
+          }
+        },
+        {
+          "id": "c01-l5-q-kore",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Sui tiene la foto en la mano. Completa su frase."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "写真",
+                "reading": "しゃしん",
+                "lemmaId": "shashin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esta es la foto de Mika."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "これ",
+            "この",
+            "あれ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "これ va solo y señala lo que tiene quien habla."
+          }
+        },
+        {
+          "id": "c01-l5-q-sore",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Ren tiene la llave. Completa la frase de Hayato."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ミカ",
+                "reading": "ミカ",
+                "lemmaId": "mika"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eso es de Mika."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "それ",
+            "その"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "それ señala lo que tiene quien escucha."
           }
         }
       ]
@@ -298,175 +2174,14 @@
               "lemmaId": "wa"
             },
             {
-              "surface": "レン",
-              "reading": "レン",
-              "lemmaId": "ren"
-            },
-            {
-              "surface": "だ",
-              "reading": "だ",
-              "lemmaId": "da"
-            },
-            {
-              "surface": "。",
-              "reading": "。",
-              "lemmaId": "punct"
-            }
-          ],
-          "translation": {
-            "es": "Soy Ren."
-          },
-          "grammarIds": [
-            "identity"
-          ]
-        },
-        {
-          "tokens": [
-            {
               "surface": "スイ",
               "reading": "スイ",
               "lemmaId": "sui"
             },
             {
-              "surface": "は",
-              "reading": "わ",
-              "lemmaId": "wa"
-            },
-            {
-              "surface": "仲間",
-              "reading": "なかま",
-              "lemmaId": "nakama"
-            },
-            {
-              "surface": "です",
-              "reading": "です",
-              "lemmaId": "desu"
-            },
-            {
-              "surface": "。",
-              "reading": "。",
-              "lemmaId": "punct"
-            }
-          ],
-          "translation": {
-            "es": "Sui es del equipo."
-          },
-          "grammarIds": [
-            "identity"
-          ]
-        },
-        {
-          "tokens": [
-            {
-              "surface": "敵",
-              "reading": "てき",
-              "lemmaId": "teki"
-            },
-            {
               "surface": "だ",
               "reading": "だ",
               "lemmaId": "da"
-            },
-            {
-              "surface": "。",
-              "reading": "。",
-              "lemmaId": "punct"
-            }
-          ],
-          "translation": {
-            "es": "Es un enemigo."
-          },
-          "grammarIds": [
-            "identity"
-          ]
-        }
-      ]
-    ],
-    "evaluation": [
-      {
-        "id": "c01-eval-meaning",
-        "kind": "choice",
-        "grammarIds": [
-          "identity"
-        ],
-        "sentence": {
-          "tokens": [
-            {
-              "surface": "レン",
-              "reading": "レン",
-              "lemmaId": "ren"
-            },
-            {
-              "surface": "は",
-              "reading": "わ",
-              "lemmaId": "wa"
-            },
-            {
-              "surface": "仲間",
-              "reading": "なかま",
-              "lemmaId": "nakama"
-            },
-            {
-              "surface": "だ",
-              "reading": "だ",
-              "lemmaId": "da"
-            },
-            {
-              "surface": "。",
-              "reading": "。",
-              "lemmaId": "punct"
-            }
-          ],
-          "translation": {
-            "es": "Ren es del equipo."
-          },
-          "grammarIds": [
-            "identity"
-          ]
-        },
-        "prompt": {
-          "es": "¿Qué significa la frase?"
-        },
-        "options": [
-          {
-            "es": "Ren es del equipo."
-          },
-          {
-            "es": "Ren es un enemigo."
-          }
-        ],
-        "answer": 0,
-        "feedback": {
-          "es": "仲間 es «compañero de equipo»."
-        }
-      },
-      {
-        "id": "c01-eval-formal",
-        "kind": "cloze",
-        "grammarIds": [
-          "identity"
-        ],
-        "sentence": {
-          "tokens": [
-            {
-              "surface": "私",
-              "reading": "わたし",
-              "lemmaId": "watashi"
-            },
-            {
-              "surface": "は",
-              "reading": "わ",
-              "lemmaId": "wa"
-            },
-            {
-              "surface": "スイ",
-              "reading": "スイ",
-              "lemmaId": "sui"
-            },
-            {
-              "surface": "です",
-              "reading": "です",
-              "lemmaId": "desu"
             },
             {
               "surface": "。",
@@ -481,26 +2196,7 @@
             "identity"
           ]
         },
-        "blank": 3,
-        "prompt": {
-          "es": "Completa con la forma formal."
-        },
-        "options": [
-          "です",
-          "は"
-        ],
-        "answer": 0,
-        "feedback": {
-          "es": "です es la forma formal de だ."
-        }
-      },
-      {
-        "id": "c01-eval-build",
-        "kind": "build",
-        "grammarIds": [
-          "identity"
-        ],
-        "sentence": {
+        {
           "tokens": [
             {
               "surface": "レン",
@@ -513,14 +2209,24 @@
               "lemmaId": "wa"
             },
             {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
               "surface": "仲間",
               "reading": "なかま",
               "lemmaId": "nakama"
             },
             {
-              "surface": "です",
-              "reading": "です",
-              "lemmaId": "desu"
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
             },
             {
               "surface": "。",
@@ -529,21 +2235,885 @@
             }
           ],
           "translation": {
-            "es": "Ren es del equipo."
+            "es": "Ren es mi compañero de equipo."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ハヤト",
+              "reading": "ハヤト",
+              "lemmaId": "hayato"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hayato es mi maestro."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai no es del equipo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "学生",
+              "reading": "がくせい",
+              "lemmaId": "gakusei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquella estudiante no es una persona."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un monstruo."
           },
           "grammarIds": [
             "identity"
           ]
         },
-        "distractors": [
-          "teki"
+        {
+          "tokens": [
+            {
+              "surface": "学生",
+              "reading": "がくせい",
+              "lemmaId": "gakusei"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La estudiante se llama Mika."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mika no es el enemigo."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai tampoco."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la foto de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto también es de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "additive-mo",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "are"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es aquella foto?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es la foto de Mika."
+          },
+          "grammarIds": [
+            "possession",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tampoco es la foto de Ren."
+          },
+          "grammarIds": [
+            "possession",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es la foto, profesor?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c01-eval-kai",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dice Sui de Kai?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai tampoco es un enemigo."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "negation"
+          ]
+        },
+        "options": [
+          {
+            "es": "Que tampoco es un enemigo."
+          },
+          {
+            "es": "Que también es un enemigo."
+          },
+          {
+            "es": "Que es su compañero."
+          }
         ],
+        "answer": 0,
+        "feedback": {
+          "es": "も con じゃない: «tampoco»."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "negation"
+        ]
+      },
+      {
+        "id": "c01-eval-mo",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto también es de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "additive-mo",
+            "possession"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "も",
+          "は"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "も: «también»."
+        },
+        "grammarIds": [
+          "additive-mo"
+        ]
+      },
+      {
+        "id": "c01-eval-name",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué es Mika?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "学生",
+              "reading": "がくせい",
+              "lemmaId": "gakusei"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La estudiante se llama Mika."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        "options": [
+          {
+            "es": "El nombre de la estudiante."
+          },
+          {
+            "es": "La estudiante de Mika."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "A の B: el nombre (B) de la estudiante (A)."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      },
+      {
+        "id": "c01-eval-build",
+        "kind": "build",
         "prompt": {
           "es": "Ordena la frase."
         },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ミカ",
+              "reading": "ミカ",
+              "lemmaId": "mika"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la foto de Mika."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession"
+          ]
+        },
+        "distractors": [
+          "are"
+        ],
         "feedback": {
-          "es": "A は B です."
-        }
+          "es": "これ va solo; の une a Mika con la foto."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "id": "c01-eval-question",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta Sui?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "are"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es aquella foto?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "possession",
+            "question"
+          ]
+        },
+        "options": [
+          {
+            "es": "¿De quién es aquella foto?"
+          },
+          {
+            "es": "¿Quién es aquella persona?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "誰の: «de quién»; あれ: «aquello»."
+        },
+        "grammarIds": [
+          "question",
+          "demonstratives",
+          "possession"
+        ]
+      },
+      {
+        "id": "c01-eval-polite",
+        "kind": "choice",
+        "prompt": {
+          "es": "Ren le habla a Hayato. ¿Qué frase es cortés?"
+        },
+        "options": [
+          {
+            "es": "学生じゃありません。"
+          },
+          {
+            "es": "学生じゃない。"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃありません es la negación cortés."
+        },
+        "grammarIds": [
+          "negation"
+        ]
       }
     ]
   }

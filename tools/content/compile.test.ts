@@ -65,7 +65,7 @@ describe('story compilation (story × language)', () => {
 
   it('accepts mentor narration in the interface language without tokens or audio', () => {
     // Only studied-language lines and card words have audio here.
-    const studied = (key: string) => /\/word\/|c01-l1-(ren|sui|team|enemy)$/.test(key) ? audio(key) : undefined
+    const studied = (key: string) => /\/word\/|tokyo\/ja\/c01-/.test(key) ? audio(key) : undefined
     const [chapter] = compileStory(storySource(), catalog(), studied).chapters
     const narration = chapter!.lessons[0]!.scene.lines[0]!
     expect(narration).toMatchObject({ kind: 'narration', text: { es: expect.any(String) }, speakerName: 'Hayato' })
@@ -109,8 +109,8 @@ describe('story compilation (story × language)', () => {
 
   it('keeps the closing prose free of anything new', () => {
     const source = storySource()
-    source.chapters[0]!.data.closing.prose[0][0].grammarIds.push('negation')
-    expect(() => compile(source)).toThrow('Gramática no introducida: negation')
+    source.chapters[0]!.data.closing.prose[0][0].grammarIds.push('location')
+    expect(() => compile(source)).toThrow('Gramática no introducida: location')
   })
 
   it('requires every evaluation question to declare its grammar', () => {

@@ -46,7 +46,7 @@ const artDocs = ['docs/design/assets.md', ...(await folders('docs/stories')).map
 const images = new Set<string>()
 for (const doc of artDocs) {
   if (!await exists(doc)) continue
-  for (const match of (await readFile(doc, 'utf8')).matchAll(/`([a-z0-9-]+\/[a-z0-9-]+\.webp)`/g)) images.add('/' + match[1])
+  for (const match of (await readFile(doc, 'utf8')).matchAll(/`((?:[a-z0-9-]+\/)+[a-z0-9-]+\.webp)`/g)) images.add('/' + match[1])
 }
 
 await rm(join(out, 'content'), { recursive: true, force: true })

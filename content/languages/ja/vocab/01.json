@@ -20,9 +20,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "だ",
@@ -35,47 +35,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
-        "translation": {
-          "es": "Soy Sui."
-        }
-      },
-      {
-        "tokens": [
-          {
-            "surface": "私",
-            "reading": "わたし",
-            "lemmaId": "watashi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
-          },
-          {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "Soy del equipo."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ]
   },
@@ -90,44 +55,9 @@
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "grammarIds": [
-          "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
-      },
-      {
-        "tokens": [
-          {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "は",
@@ -150,12 +80,12 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Soy del equipo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Sui es del equipo."
-        }
+        ]
       }
     ]
   },
@@ -167,36 +97,6 @@
       "es": "Ren"
     },
     "examples": [
-      {
-        "tokens": [
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          }
-        ],
-        "grammarIds": [
-          "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
-      },
       {
         "tokens": [
           {
@@ -218,14 +118,54 @@
             "surface": "だ",
             "reading": "だ",
             "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
-        ],
-        "grammarIds": [
-          "identity"
         ],
         "translation": {
           "es": "Soy Ren."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "レン",
+            "reading": "レン",
+            "lemmaId": "ren"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ren es del equipo."
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ]
   },
@@ -258,14 +198,19 @@
             "surface": "です",
             "reading": "です",
             "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
-        ],
-        "grammarIds": [
-          "identity"
         ],
         "translation": {
           "es": "Soy Sui."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       },
       {
         "tokens": [
@@ -288,14 +233,19 @@
             "surface": "だ",
             "reading": "だ",
             "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
-        ],
-        "grammarIds": [
-          "identity"
         ],
         "translation": {
           "es": "Sui es del equipo."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ]
   },
@@ -316,19 +266,9 @@
       {
         "tokens": [
           {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "だ",
@@ -341,12 +281,12 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Es un enemigo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
+        ]
       }
     ]
   },
@@ -379,14 +319,19 @@
             "surface": "です",
             "reading": "です",
             "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
-        ],
-        "grammarIds": [
-          "identity"
         ],
         "translation": {
           "es": "Soy del equipo."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ],
     "forms": [
@@ -422,47 +367,47 @@
             "lemmaId": "nakama"
           },
           {
-            "surface": "です",
-            "reading": "です",
-            "lemmaId": "desu"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
-        ],
-        "grammarIds": [
-          "identity"
         ],
         "translation": {
           "es": "Soy del equipo."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       },
       {
         "tokens": [
-          {
-            "surface": "レン",
-            "reading": "レン",
-            "lemmaId": "ren"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
           {
             "surface": "仲間",
             "reading": "なかま",
             "lemmaId": "nakama"
           },
           {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Es del equipo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Ren es del equipo."
-        }
+        ]
       }
     ]
   },
@@ -477,14 +422,34 @@
       {
         "tokens": [
           {
-            "surface": "あの",
-            "reading": "あの",
-            "lemmaId": "ano"
-          },
-          {
             "surface": "人",
             "reading": "ひと",
             "lemmaId": "hito"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una persona."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "は",
@@ -492,23 +457,38 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "仲間",
-            "reading": "なかま",
-            "lemmaId": "nakama"
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
-          "es": "Aquella persona es compañera del equipo."
-        }
-      },
+          "es": "El enemigo no es una persona."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ano",
+    "surface": "あの",
+    "reading": "あの",
+    "meaning": {
+      "es": "aquel / aquella"
+    },
+    "examples": [
       {
         "tokens": [
           {
@@ -535,60 +515,20 @@
             "surface": "だ",
             "reading": "だ",
             "lemmaId": "da"
-          }
-        ],
-        "grammarIds": [
-          "identity"
-        ],
-        "translation": {
-          "es": "Aquella persona es un enemigo."
-        }
-      }
-    ]
-  },
-  {
-    "id": "ano",
-    "surface": "あの",
-    "reading": "あの",
-    "meaning": {
-      "es": "aquel / aquella"
-    },
-    "examples": [
-      {
-        "tokens": [
-          {
-            "surface": "あの",
-            "reading": "あの",
-            "lemmaId": "ano"
           },
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Aquella persona es un enemigo."
+        },
         "grammarIds": [
           "demonstratives",
-          "question"
-        ],
-        "translation": {
-          "es": "¿Qué es aquella foto?"
-        }
+          "identity"
+        ]
       }
     ]
   },
@@ -618,15 +558,25 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "¡Es un enemigo!"
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       },
       {
         "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
           {
             "surface": "敵",
             "reading": "てき",
@@ -643,12 +593,12 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Soy un enemigo."
+        },
         "grammarIds": [
           "identity"
-        ],
-        "translation": {
-          "es": "Es un enemigo."
-        }
+        ]
       }
     ]
   }

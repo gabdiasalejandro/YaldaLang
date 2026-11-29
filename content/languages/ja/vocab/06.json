@@ -176,19 +176,19 @@
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "どこ",
             "reading": "どこ",
             "lemmaId": "doko"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "？",
@@ -196,30 +196,30 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "location",
-          "question"
-        ],
         "translation": {
-          "es": "¿Dónde está el monstruo?"
-        }
+          "es": "¿De dónde es?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
       },
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
             "surface": "どこ",
             "reading": "どこ",
             "lemmaId": "doko"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "です",
@@ -237,13 +237,13 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "location",
-          "question"
-        ],
         "translation": {
-          "es": "¿Dónde está el monstruo?"
-        }
+          "es": "¿De dónde es usted?"
+        },
+        "grammarIds": [
+          "possession",
+          "question"
+        ]
       }
     ]
   },
@@ -328,9 +328,34 @@
       {
         "tokens": [
           {
-            "surface": "ミカ",
-            "reading": "ミカ",
-            "lemmaId": "mika"
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Y el nombre?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "の",
@@ -353,43 +378,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "possession",
-          "identity"
-        ],
         "translation": {
-          "es": "Es el nombre de Mika."
-        }
-      },
-      {
-        "tokens": [
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
+          "es": "Es el nombre de un compañero."
+        },
         "grammarIds": [
-          "question"
-        ],
-        "translation": {
-          "es": "¿Qué nombre tiene?"
-        }
+          "possession"
+        ]
       }
     ]
   },
@@ -419,12 +413,57 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "Es Mika."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "名前",
+            "reading": "なまえ",
+            "lemmaId": "namae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ミカ",
+            "reading": "ミカ",
+            "lemmaId": "mika"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El nombre de la estudiante es Mika."
+        },
+        "grammarIds": [
+          "possession"
+        ]
       }
     ]
   }

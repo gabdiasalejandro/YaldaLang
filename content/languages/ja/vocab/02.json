@@ -25,12 +25,47 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "Es estudiante."
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "学生",
+            "reading": "がくせい",
+            "lemmaId": "gakusei"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No soy estudiante."
+        },
+        "grammarIds": [
+          "negation"
+        ]
       }
     ]
   },
@@ -130,14 +165,9 @@
       {
         "tokens": [
           {
-            "surface": "あの",
-            "reading": "あの",
-            "lemmaId": "ano"
-          },
-          {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "は",
@@ -160,12 +190,47 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "Soy profesor."
+        },
         "grammarIds": [
           "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "先生",
+            "reading": "せんせい",
+            "lemmaId": "sensei"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "です",
+            "reading": "です",
+            "lemmaId": "desu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
         ],
         "translation": {
-          "es": "Aquella persona es el maestro."
-        }
+          "es": "El maestro es del equipo."
+        },
+        "grammarIds": [
+          "identity"
+        ]
       }
     ]
   },
@@ -195,12 +260,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "identity"
-        ],
         "translation": {
           "es": "¡Es un monstruo!"
-        }
+        },
+        "grammarIds": [
+          "identity"
+        ]
       },
       {
         "tokens": [
@@ -235,13 +300,13 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "No es estudiante. Es un monstruo."
+        },
         "grammarIds": [
           "negation",
           "identity"
-        ],
-        "translation": {
-          "es": "No es estudiante. Es un monstruo."
-        }
+        ]
       }
     ]
   },
@@ -281,12 +346,12 @@
             "lemmaId": "punct"
           }
         ],
-        "grammarIds": [
-          "negation"
-        ],
         "translation": {
           "es": "No soy un enemigo."
-        }
+        },
+        "grammarIds": [
+          "negation"
+        ]
       }
     ],
     "forms": [
@@ -317,9 +382,9 @@
             "lemmaId": "wa"
           },
           {
-            "surface": "学生",
-            "reading": "がくせい",
-            "lemmaId": "gakusei"
+            "surface": "敵",
+            "reading": "てき",
+            "lemmaId": "teki"
           },
           {
             "surface": "じゃありません",
@@ -332,12 +397,12 @@
             "lemmaId": "punct"
           }
         ],
+        "translation": {
+          "es": "No soy un enemigo."
+        },
         "grammarIds": [
           "negation"
-        ],
-        "translation": {
-          "es": "No soy estudiante."
-        }
+        ]
       }
     ]
   }
