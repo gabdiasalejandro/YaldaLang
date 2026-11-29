@@ -1,5 +1,13 @@
 # Voces de YaldaLang
 
+`generate.py` tiene un adaptador por idioma (`ja`, `de`, `ru`) con la misma interfaz:
+`parameters(voice)`, `text(tokens, field)` y `generate(text, params, dest)`. Cada personaje de
+`content/stories/<historia>/characters.json` indica en `voices[<idioma>]` el ID de un perfil de
+este documento. Las líneas sin `speaker` (prosa de cierre) y el audio de cada palabra usan el
+perfil `narrator` del idioma.
+
+## Japonés (Piper Plus)
+
 Cada perfil usa un modelo de Piper Plus. El adaptador ajusta la duración en
 Piper Plus y cambia el tono al cambiar la tasa de reproducción del WAV. El ritmo
 efectivo (duración / tono) queda en torno a 1.25, más lento que el natural para
@@ -88,7 +96,76 @@ que conviene cambiar. Sus licencias son las de Tsukuyomi-chan (abajo).
 > El proyecto no es comercial por ahora. Antes de un uso comercial hay que revisar
 > los términos de Tsukuyomi-chan y, si no encajan, cambiar de voz.
 
-## Licencias y atribución
+## Alemán y ruso (Piper)
+
+Usan `piper-tts` 1.8.0 (OHF-Voice/piper1-gpl, GPL-3.0), con espeak-ng como fonemizador. Los
+perfiles son genéricos, para que cualquier historia los reutilice. El ritmo es algo más lento
+que el natural (`length_scale` 1.15, y 1.25 para el narrador). Cada clip lleva 0.15 s de silencio
+al principio y 0.45 s al final. En ruso se sintetiza la lectura con el acento tónico (за́мок),
+porque espeak-ng respeta la marca; en alemán, la superficie.
+
+| ID del perfil | Modelo | Hablante | Uso comercial |
+| --- | --- | --- | --- |
+| `de-male-1` | `de_DE-thorsten-medium` | 0 | Sí |
+| `de-male-2` | `de_DE-mls-medium` | 6 | Sí, con atribución |
+| `de-female-1` | `de_DE-mls-medium` | 15 | Sí, con atribución |
+| `de-female-2` | `de_DE-mls-medium` | 10 | Sí, con atribución |
+| `narrator` (de) | `de_DE-thorsten-medium` | 0 | Sí |
+| `ru-male-1` | `ru_RU-dmitri-medium` | 0 | Sí, con atribución |
+| `ru-male-2` | `ru_RU-denis-medium` | 0 | Sí |
+| `ru-female-1` | `ru_RU-irina-medium` | 0 | No (licencia desconocida) |
+| `narrator` (ru) | `ru_RU-dmitri-medium` | 0 | Sí, con atribución |
+
+Los hablantes de `de_DE-mls-medium` (236 voces) se eligieron por su frecuencia fundamental
+mediana con la misma frase: 6 ≈ 103 Hz, 10 ≈ 227 Hz y 15 ≈ 238 Hz. Falta escucharlos con alumnos.
+
+Licencias según la ficha de cada modelo en
+[rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices):
+
+- `de_DE-thorsten-medium`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice),
+  CC0. Afinado desde el modelo base `rdh` (neerlandés de Flandes, CC0).
+- `de_DE-mls-medium`: [Multilingual LibriSpeech](http://openslr.org/94/), CC BY 4.0. Hay que
+  acreditar MLS al redistribuir el audio.
+- `ru_RU-dmitri-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets),
+  CC0. Afinado desde el modelo base `hifi_tts_92` (voz de Cori Samuel, conjunto Hi-Fi TTS, CC BY 4.0),
+  por lo que se conserva esa atribución.
+- `ru_RU-denis-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets), CC0.
+  Afinado desde el modelo base `rdh` (CC0).
+- `ru_RU-irina-medium`: conjunto de [RHVoice](https://github.com/RHVoice/RHVoice); la ficha indica
+  licencia «Unknown». Además, se afinó desde `en_US-lessac`, cuyo corpus (Blizzard 2013) solo
+  permite uso no comercial. Es la única voz femenina rusa disponible; una publicación comercial
+  exige sustituirla.
+- Se descartaron `de_DE-kerstin-low` (afinado desde `en_US-ryan`, CC BY-NC-SA 4.0),
+  `de_DE-ramona-low` y `de_DE-eva_k-x_low` (licencia M-AILABS sin aclarar) y `ru_RU-ruslan-medium`
+  (CC BY-NC-SA 4.0).
+
+Instalación (fuera del repositorio):
+
+```sh
+uv venv --python 3.13 ~/.local/share/piper-tts/venv
+uv pip install --python ~/.local/share/piper-tts/venv/bin/python piper-tts==1.8.0
+cd ~/.local/share/piper-tts
+venv/bin/python -m piper.download_voices --download-dir voices \
+  de_DE-thorsten-medium de_DE-mls-medium ru_RU-dmitri-medium ru_RU-denis-medium ru_RU-irina-medium
+```
+
+Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y sin
+`PIPER_VOICE_DIR` lee las voces de `~/.local/share/piper-tts/voices`.
+
+| Archivo de voz | SHA-256 de la versión comprobada |
+| --- | --- |
+| `de_DE-thorsten-medium.onnx` | `fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f` |
+| `de_DE-thorsten-medium.onnx.json` | `e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9` |
+| `de_DE-mls-medium.onnx` | `69cd1d2aa5a35839a518966fcc4924b5f93e5f8c948ed0752b1a616ad53f65bf` |
+| `de_DE-mls-medium.onnx.json` | `b0af1c89ddfdc72d32e015729b0e89b99eec13c2c8caa1db7488d98e9e570b40` |
+| `ru_RU-dmitri-medium.onnx` | `9ed9941bac7373f2ec1be36627e0e71a349a59ca5522d4363fd50701db05193a` |
+| `ru_RU-dmitri-medium.onnx.json` | `c3741c9c1558fc38e902fd80d39155c32a7d019d7d17e3a43eac66b7bd3fbe09` |
+| `ru_RU-denis-medium.onnx` | `879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841` |
+| `ru_RU-denis-medium.onnx.json` | `5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb` |
+| `ru_RU-irina-medium.onnx` | `8ff38212d23da300bbe3705c645e6e5b9475f0bfde01558eb17813e22acaaaaa` |
+| `ru_RU-irina-medium.onnx.json` | `c2ec28bb38e2b59e93b959b3e40348c1afebbd272f30fed5d41205d08e98a9d7` |
+
+## Licencias y atribución (japonés)
 
 - Piper Plus v2.1.0 de ayutaz, basado en Piper de Michael Hansen, se distribuye
   bajo MIT. Las distribuciones del ejecutable incluyen avisos de dependencias.
@@ -131,7 +208,15 @@ pnpm audio
 `generated/tts-models/`. Si defines `PIPER_PLUS`, el entorno se usa tal cual.
 
 El descargador requiere red. Con el modelo local, la síntesis funciona sin
-red y escribe WAV y un manifiesto en `generated/audio/`. El nombre de cada
+red y escribe WAV y un manifiesto en `generated/audio/`.
+
+`generate.py` recorre `content/stories/<historia>/<idioma>/chapters/*.json` (resumen, líneas de
+cada escena y oraciones de la prosa de cierre) y crea un clip por cada tarjeta (`prep.cards`) con
+la entrada de `content/languages/<idioma>/vocab/`. El contenido de `legacy/` no lleva audio. Las
+claves del manifiesto son `<historia>/<idioma>/<idLínea>` y `<idioma>/word/<slug>`. Opciones:
+`--language` (repetible; por defecto, todos), `--content-root`, `--output` y `--list` (muestra las
+claves y sus perfiles sin sintetizar). Al generar un solo idioma se conservan las claves de los
+demás. Las pruebas se ejecutan con `python -m unittest discover -s tools/tts`. El nombre de cada
 WAV incluye el hash del texto, el perfil de voz, los archivos del modelo y
 los parámetros de síntesis. Las ejecuciones sucesivas reutilizan los clips
 vigentes.
