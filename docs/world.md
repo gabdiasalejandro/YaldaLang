@@ -225,3 +225,48 @@ con Sui: cada uno conserva una tarea, no una solución mágica nueva.
 Los seis puestos usan rincones olvidados antes de la estación: esperar en el andén iluminado
 anularía R1. La célula aporta faroles, pero cada devolución sigue necesitando el recuerdo cercano.
 Ren acepta comida antes de salir: su cambio no se limita a una declaración de fuerza.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 18 | n4-26–29 | Sui desmiente la orden falsa con su observación. Kai y Mio comparten el coste de los lazos. El farol devuelve a Hayato; el muchacho cumple su promesa y suelta el nombre de Nao: R8. Haku recibe un nombre propio. | Hiruko escapa con su carpeta; Nao y Haku quedan como personas distintas en el registro. |
+
+La antigua pérdida de Nazukeoya explica su deseo de retener nombres, sin justificar las
+sustituciones. Su cortesía no certifica sus afirmaciones. El muchacho no lleva etiqueta, nadie lo
+ata y Nao está cerca: la devolución voluntaria muestra R8 antes de que Hayato la nombre. Tras
+nombrar al portador, Ren conserva solo la voz suficiente para que Nao lo reconozca (R5).
+
+Nazukeoya queda detenido en el puente sin portadores. Las células devuelven los otros nombres
+con los testigos y recuerdos preparados. Hiruko escapa en el último vagón. La mañana del registro
+paga el plan de cooperación y distingue recuperar a Nao de dar existencia propia a Haku.
+
+## 8. Alcance pedagógico comprobable del piloto rehecho
+
+Auditoría del contenido fuente de Tokio, capítulos 1–18 (2026-11-29). Los conteos se deduplican
+por ID de preparación; no incluyen las tarjetas legacy ni los nombres propios.
+
+| Medida | Hasta el capítulo 10 | Hasta el capítulo 18 |
+|---|---:|---:|
+| Lecciones | 43 | 76 |
+| Puntos gramaticales introducidos | 46 | 75 |
+| Entradas de vocabulario preparadas, incluidas partículas y auxiliares | 125 | 165 |
+| Tarjetas de vocabulario seleccionadas | 101 | 138 |
+| Kanji distintos presentes en la superficie de esas tarjetas | 77 | 95 |
+
+La historia recorre todas las unidades actuales: `n5-01`–`n5-46` y `n4-01`–`n4-29`. Cada punto
+introducido tiene explicación española, notas casual/formal, al menos dos ejemplos, comprobación
+de concepto y tres drills. Ese recorrido significa cobertura del temario local, no una equivalencia
+certificada con la totalidad de N5 o N4 del JLPT.
+
+Si el alumno retiene y aplica lo practicado, el piloto le da herramientas para reconocer formas
+básicas, seguir esta historia graduada y abordar pasivas, potenciales, propósitos, condiciones,
+causativos y honoríficos de reconocimiento. Las ayudas de lectura y la narración española siguen
+sosteniendo parte de esa comprensión. Que un kanji aparezca en una tarjeta no acredita su dominio.
+
+El vocabulario sigue siendo pequeño y concentrado en esta trama. Para afirmar un N4 global hace
+falta ampliar temas cotidianos, lectura de textos nuevos y escucha a varias voces sin depender de
+la traducción o del contexto memorizado, además de comprobarlo con evaluación independiente.
+Tampoco se ha medido comprensión autónoma de episodios de anime ni producción oral/escrita.
+
+Como referencia de alcance, la descripción del JLPT exige para N4 comprender textos cotidianos
+con vocabulario y kanji básicos y seguir conversaciones cotidianas habladas despacio. Véase la
+[descripción oficial reproducida por AATJ, página 4](https://www.aatj.org/resources/jlpt/2017JLPTRegistrationBookWithForm.pdf).

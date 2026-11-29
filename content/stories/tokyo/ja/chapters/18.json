@@ -1,0 +1,2704 @@
+{
+  "id": "tokyo-ja-c18",
+  "title": {
+    "es": "El primer tren"
+  },
+  "cover": "/arcs/arc-18.webp",
+  "recap": [
+    {
+      "id": "c18-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La radio habla con la voz de Hayato y ordena volver a casa. Ren se levanta; Sui sigue viendo a los portadores junto al túnel."
+      }
+    },
+    {
+      "id": "c18-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Kai pidió ayuda a su antigua célula. Mio explicó por qué perdió su nombre al protegerlo y por qué ir solo no reparó aquella noche."
+      }
+    },
+    {
+      "id": "c18-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Cada puesto tendrá un farol y un recuerdo. El ladrón del nombre de Hayato debe cruzar el puente antes del primer expreso."
+      }
+    },
+    {
+      "id": "c18-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Nao sigue esperando con el muchacho. Ren conserva el farol de su maestro y una promesa que todavía no ha visto cumplirse."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c18-l1",
+      "unit": "n4-26",
+      "title": {
+        "es": "La orden falsa"
+      },
+      "prep": {
+        "grammar": [
+          "hearsay-souda"
+        ],
+        "vocab": [
+          "souda",
+          "rashii"
+        ],
+        "cards": [
+          "souda",
+          "rashii"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch18-false-order.webp",
+        "background": "/scenes/platform.webp",
+        "lines": [
+          {
+            "id": "c18-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren y Kai esperan en un andén sin luz eléctrica. La radio usa la voz de Hayato para anunciar que el tren no llegará y que los nanashi escaparon. Kai ni siquiera recuerda a quién pertenece esa voz."
+            }
+          },
+          {
+            "id": "c18-l1-d1",
+            "kind": "dialogue",
+            "speaker": "radio",
+            "tokens": [
+              {
+                "surface": "特急",
+                "reading": "とっきゅう",
+                "lemmaId": "tokkyuu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "来ない",
+                "reading": "こない",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "らしい",
+                "reading": "らしい",
+                "lemmaId": "rashii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por lo visto no viene el expreso."
+            },
+            "grammarIds": [
+              "hearsay-souda"
+            ]
+          },
+          {
+            "id": "c18-l1-d2",
+            "kind": "dialogue",
+            "speaker": "radio",
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "逃げた",
+                "reading": "にげた",
+                "lemmaId": "nigeru"
+              },
+              {
+                "surface": "そうだ",
+                "reading": "そうだ",
+                "lemmaId": "souda"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dicen que el nanashi escapó."
+            },
+            "grammarIds": [
+              "hearsay-souda"
+            ]
+          },
+          {
+            "id": "c18-l1-d3",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "違う",
+                "reading": "ちがう",
+                "lemmaId": "chigau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "見た",
+                "reading": "みた",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. Yo lo vi."
+            },
+            "grammarIds": [
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c18-l1-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui habla desde el túnel: vio al portador junto al hombre del traje gris. El verdadero Hayato aún no sabe su nombre; no puede estar dando esa orden. Ren escucha a Sui y se queda en su puesto."
+            }
+          },
+          {
+            "id": "c18-l1-d5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "聞く",
+                "reading": "きく",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Escucho la voz de Sui."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c18-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué rechazan la orden de la radio?"
+          },
+          "options": [
+            {
+              "es": "Sui contradice el mensaje con lo que acaba de ver."
+            },
+            {
+              "es": "Toda frase cortés es necesariamente falsa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La voz imitada no reemplaza una observación comprobable."
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        },
+        {
+          "id": "c18-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Por lo visto no viene el expreso."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 特急は来ないらしいです。"
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "特急",
+                "reading": "とっきゅう",
+                "lemmaId": "tokkyuu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "来ない",
+                "reading": "こない",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "らしい",
+                "reading": "らしい",
+                "lemmaId": "rashii"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por lo visto no viene el expreso."
+            },
+            "grammarIds": [
+              "hearsay-souda"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c18-l2",
+      "unit": "n4-27",
+      "title": {
+        "es": "Los lazos en cadena"
+      },
+      "prep": {
+        "grammar": [
+          "causative"
+        ],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/scenes/name-bridge.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c18-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Desde la niebla avanza una fila de portadores. Nazukeoya va detrás. Mio llega por la orilla mientras su célula ocupa los rincones oscuros: los recuerdos ya están cerca de los nombres que deben devolver."
+            }
+          },
+          {
+            "id": "c18-l2-d1",
+            "kind": "dialogue",
+            "speaker": "nazukeoya",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "へ",
+                "reading": "え",
+                "lemmaId": "he"
+              },
+              {
+                "surface": "行かせます",
+                "reading": "いかせます",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Haré que todos vayan a la estación."
+            },
+            "grammarIds": [
+              "causative"
+            ]
+          },
+          {
+            "id": "c18-l2-d2",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "行かせない",
+                "reading": "いかせない",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No te dejo ir solo."
+            },
+            "grammarIds": [
+              "causative"
+            ]
+          },
+          {
+            "id": "c18-l2-d3",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "結ぶ",
+                "reading": "むすぶ",
+                "lemmaId": "musubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo ato el lazo a Ren."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c18-l2-d4",
+            "kind": "dialogue",
+            "speaker": "mio",
+            "tokens": [
+              {
+                "surface": "カイ",
+                "reading": "カイ",
+                "lemmaId": "kai"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "結ぶ",
+                "reading": "むすぶ",
+                "lemmaId": "musubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A Kai lo protejo yo con el lazo."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c18-l2-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai protege a Ren y deja expuesto su propio nombre. Mio protege a Kai. Cada uno sigue a la vista de quien lo cuida; no han eliminado el precio, lo comparten sin fingir que nadie corre peligro."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c18-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué permite la cadena de lazos?"
+          },
+          "options": [
+            {
+              "es": "Atar a todos sin exponer ningún nombre."
+            },
+            {
+              "es": "Protegerse entre compañeros manteniendo la vista y el coste de cada lazo."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "Aplican los límites conocidos; la cooperación no convierte el lazo en una protección gratuita."
+          },
+          "grammarIds": [
+            "causative"
+          ]
+        },
+        {
+          "id": "c18-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Haré que todos vayan a la estación."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 皆を駅へ行かせます。"
+          },
+          "grammarIds": [
+            "causative"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "へ",
+                "reading": "え",
+                "lemmaId": "he"
+              },
+              {
+                "surface": "行かせます",
+                "reading": "いかせます",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Haré que todos vayan a la estación."
+            },
+            "grammarIds": [
+              "causative"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c18-l3",
+      "unit": "n4-28",
+      "title": {
+        "es": "La cortesía del guardián"
+      },
+      "prep": {
+        "grammar": [
+          "keigo-recognition"
+        ],
+        "vocab": [
+          "nasaru",
+          "sama",
+          "irassharu"
+        ],
+        "cards": [
+          "nasaru",
+          "sama",
+          "irassharu"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/nazukeoya.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c18-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Nazukeoya se detiene ante Ren. Mira el farol de Hayato y habla con respeto frío. No levanta la voz, pero quiere que todos regresen y dejen ir a los portadores."
+            }
+          },
+          {
+            "id": "c18-l3-d1",
+            "kind": "dialogue",
+            "speaker": "nazukeoya",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "様",
+                "reading": "さま",
+                "lemmaId": "sama"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "なさる",
+                "reading": "なさる",
+                "lemmaId": "nasaru"
+              },
+              {
+                "surface": "んです",
+                "reading": "んです",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Señor Ren, ¿qué piensa hacer usted?"
+            },
+            "grammarIds": [
+              "keigo-recognition",
+              "n-da"
+            ]
+          },
+          {
+            "id": "c18-l3-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "返す",
+                "reading": "かえす",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Devolver el nombre del maestro."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c18-l3-d3",
+            "kind": "dialogue",
+            "speaker": "nazukeoya",
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いらっしゃいません",
+                "reading": "いらっしゃいません",
+                "lemmaId": "irassharu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El maestro no está aquí."
+            },
+            "grammarIds": [
+              "keigo-recognition"
+            ]
+          },
+          {
+            "id": "c18-l3-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Confiesa por qué dejó el farol: una noche no quedaba nada que recordara un nombre y no pudo devolverlo. Desde entonces prefiere guardarlos en criaturas antes que arriesgarse a perderlos. Ren levanta el farol que todavía recuerda a Hayato."
+            }
+          },
+          {
+            "id": "c18-l3-d5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El maestro existe. Este farol lo recuerda."
+            },
+            "grammarIds": [
+              "existence",
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c18-l3-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren pasa junto a él. La cortesía puede mandar a alguien a casa o acompañarlo cuando tiene miedo; él aprendió de Hayato la diferencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c18-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué no basta la cortesía de Nazukeoya para obedecerlo?"
+          },
+          "options": [
+            {
+              "es": "Su trato respetuoso intenta impedir que recuperen los nombres."
+            },
+            {
+              "es": "Los honoríficos son siempre errores gramaticales."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El trato formal no demuestra que una intención sea protectora."
+          },
+          "grammarIds": [
+            "keigo-recognition"
+          ]
+        },
+        {
+          "id": "c18-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Señor Ren, ¿qué piensa hacer usted?"
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: レン様、何をなさるんですか。"
+          },
+          "grammarIds": [
+            "keigo-recognition"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "様",
+                "reading": "さま",
+                "lemmaId": "sama"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "なさる",
+                "reading": "なさる",
+                "lemmaId": "nasaru"
+              },
+              {
+                "surface": "んです",
+                "reading": "んです",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Señor Ren, ¿qué piensa hacer usted?"
+            },
+            "grammarIds": [
+              "keigo-recognition",
+              "n-da"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c18-l4",
+      "unit": "n4-29",
+      "title": {
+        "es": "El nombre prestado"
+      },
+      "prep": {
+        "grammar": [
+          "you-da"
+        ],
+        "vocab": [
+          "kao"
+        ],
+        "cards": [
+          "kao"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch18-boy-lets-go.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c18-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El muchacho espera en medio del puente con Nao de la mano. Cumplió la mitad de su promesa. Al tocarse el pecho tiembla: lleva un nombre que nunca fue suyo y teme lo que quedará cuando lo suelte."
+            }
+          },
+          {
+            "id": "c18-l4-d1",
+            "kind": "dialogue",
+            "speaker": "boy",
+            "tokens": [
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "よう",
+                "reading": "よう",
+                "lemmaId": "youni"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es como la cara de Nao."
+            },
+            "grammarIds": [
+              "you-da"
+            ]
+          },
+          {
+            "id": "c18-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ハク",
+                "reading": "ハク",
+                "lemmaId": "haku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué te parece Haku?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c18-l4-d3",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "特急",
+                "reading": "とっきゅう",
+                "lemmaId": "tokkyuu"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "よう",
+                "reading": "よう",
+                "lemmaId": "youni"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Parece que ha llegado el expreso."
+            },
+            "grammarIds": [
+              "you-da"
+            ]
+          },
+          {
+            "id": "c18-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren le ofrece un nombre propio, Haku, sin atarle una etiqueta. Después corre al portador que arrastra el nombre de Hayato. Su farol prende y el hombre del traje gris levanta la cabeza al recuperarlo."
+            }
+          },
+          {
+            "id": "c18-l4-d5",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ハヤト",
+                "reading": "ハヤト",
+                "lemmaId": "hayato"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Hayato."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c18-l4-d6",
+            "kind": "dialogue",
+            "speaker": "boy",
+            "tokens": [
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "返す",
+                "reading": "かえす",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Nao. Te devuelvo el nombre."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c18-l4-n7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El muchacho suelta el nombre por voluntad propia, sin farol ni lazo. Nao está a su lado. Esa posibilidad no existía para los sustitutos atados por etiquetas: acabamos de ver R8, algo que Nazukeoya nunca permitió a sus criaturas elegir."
+            }
+          },
+          {
+            "id": "c18-l5-d5",
+            "kind": "dialogue",
+            "speaker": "nazukeoya",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "なさった",
+                "reading": "なさった",
+                "lemmaId": "nasaru"
+              },
+              {
+                "surface": "んです",
+                "reading": "んです",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué ha hecho usted?"
+            },
+            "grammarIds": [
+              "keigo-recognition",
+              "n-da"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c18-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué permite al muchacho devolver el nombre sin que lo aten?"
+          },
+          "options": [
+            {
+              "es": "Ren lo obliga a convertirse en un objeto."
+            },
+            {
+              "es": "Lo guarda sin etiqueta y decide soltarlo con Nao cerca."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "R8 cierra la promesa del muchacho y contradice el sistema de Nazukeoya."
+          },
+          "grammarIds": [
+            "you-da"
+          ]
+        },
+        {
+          "id": "c18-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Es como la cara de Nao."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: ナオの顔のようだ。"
+          },
+          "grammarIds": [
+            "you-da"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "よう",
+                "reading": "よう",
+                "lemmaId": "youni"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es como la cara de Nao."
+            },
+            "grammarIds": [
+              "you-da"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c18-l5",
+      "unit": "n4-29",
+      "title": {
+        "es": "Dos nombres en el registro"
+      },
+      "prep": {
+        "grammar": [],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch18-haku-register.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c18-l5-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "A la mañana siguiente abrimos el registro en el sentō. Ren cuenta cómo, al entrar el tren en el puente, apenas le quedó voz después de nombrar. Bastó para que Nao lo reconociera. Ahora su hermano lo mira desde el banco; Haku conserva una cara distinta."
+            }
+          },
+          {
+            "id": "c18-l5-d1",
+            "kind": "dialogue",
+            "speaker": "nao",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Ren?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c18-l5-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy yo. Soy Ren."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c18-l5-d3",
+            "kind": "dialogue",
+            "speaker": "haku",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ハク",
+                "reading": "ハク",
+                "lemmaId": "haku"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me llamo Haku."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c18-l5-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Los testigos cuentan cómo devolvieron los nombres en los otros puestos. Hiruko saltó al último vagón con su carpeta. Nazukeoya quedó en el puente sin portadores, rodeado por las células y sin explicar lo que había visto."
+            }
+          },
+          {
+            "id": "c18-l5-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "A la mañana siguiente abrimos un registro común en el sentō. Cada testigo anota lo ocurrido en su puesto. Ren escribe dos entradas: una para Nao y otra para Haku. Que ambos tengan un nombre no hace que sean la misma persona."
+            }
+          },
+          {
+            "id": "c18-l5-d7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "帰った",
+                "reading": "かえった",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "よう",
+                "reading": "よう",
+                "lemmaId": "youni"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Parece que todos han vuelto."
+            },
+            "grammarIds": [
+              "you-da"
+            ]
+          },
+          {
+            "id": "c18-l5-n8",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Lejos de la ciudad, Hiruko abre su carpeta en el último vagón. Aquí, Nao vuelve la cabeza cada vez que oye a Ren. Por hoy, el cuaderno puede cerrarse."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c18-l5-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué distingue las dos entradas del registro?"
+          },
+          "options": [
+            {
+              "es": "Nao recuperó su nombre y Haku tiene el suyo propio."
+            },
+            {
+              "es": "Haku y Nao son dos nombres del mismo hermano."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Se recupera una persona sin borrar la existencia de la otra."
+          },
+          "grammarIds": [
+            "you-da"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "特急",
+              "reading": "とっきゅう",
+              "lemmaId": "tokkyuu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "来ない",
+              "reading": "こない",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "らしい",
+              "reading": "らしい",
+              "lemmaId": "rashii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por lo visto no viene el expreso."
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "逃げた",
+              "reading": "にげた",
+              "lemmaId": "nigeru"
+            },
+            {
+              "surface": "そうだ",
+              "reading": "そうだ",
+              "lemmaId": "souda"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dicen que el nanashi escapó."
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見た",
+              "reading": "みた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui vio a los nanashi."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren escucha la voz de Sui."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "行かせます",
+              "reading": "いかせます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Haré que todos vayan a la estación."
+          },
+          "grammarIds": [
+            "causative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "行かせない",
+              "reading": "いかせない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No te dejo ir solo."
+          },
+          "grammarIds": [
+            "causative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "結ぶ",
+              "reading": "むすぶ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Kai ata el lazo a Ren."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ミオ",
+              "reading": "ミオ",
+              "lemmaId": "mio"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "結ぶ",
+              "reading": "むすぶ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mio ata el lazo a Kai."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "様",
+              "reading": "さま",
+              "lemmaId": "sama"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "なさる",
+              "reading": "なさる",
+              "lemmaId": "nasaru"
+            },
+            {
+              "surface": "んです",
+              "reading": "んです",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Señor Ren, ¿qué piensa hacer usted?"
+          },
+          "grammarIds": [
+            "keigo-recognition",
+            "n-da"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いらっしゃいません",
+              "reading": "いらっしゃいません",
+              "lemmaId": "irassharu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro no está aquí."
+          },
+          "grammarIds": [
+            "keigo-recognition"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este farol lo recuerda."
+          },
+          "grammarIds": [
+            "te-iru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "よう",
+              "reading": "よう",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es como la cara de Nao."
+          },
+          "grammarIds": [
+            "you-da"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "特急",
+              "reading": "とっきゅう",
+              "lemmaId": "tokkyuu"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "よう",
+              "reading": "よう",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Parece que ha llegado el expreso."
+          },
+          "grammarIds": [
+            "you-da"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Devuelve el nombre del maestro."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ハヤト",
+              "reading": "ハヤト",
+              "lemmaId": "hayato"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Hayato."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "返した",
+              "reading": "かえした",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "También devolvió el nombre de Nao."
+          },
+          "grammarIds": [
+            "past-verb",
+            "additive-mo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ハク",
+              "reading": "ハク",
+              "lemmaId": "haku"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "変わった",
+              "reading": "かわった",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La cara de Haku cambió."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "よう",
+              "reading": "よう",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Parece que su hermano recuerda a Ren."
+          },
+          "grammarIds": [
+            "you-da",
+            "te-iru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "逃げた",
+              "reading": "にげた",
+              "lemmaId": "nigeru"
+            },
+            {
+              "surface": "らしい",
+              "reading": "らしい",
+              "lemmaId": "rashii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por lo visto Hiruko escapó."
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ハク",
+              "reading": "ハク",
+              "lemmaId": "haku"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mi nombre es Haku."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c18-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué rechazan la orden de la radio?"
+        },
+        "options": [
+          {
+            "es": "Toda frase cortés es necesariamente falsa."
+          },
+          {
+            "es": "Sui contradice el mensaje con lo que acaba de ver."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "La voz imitada no reemplaza una observación comprobable."
+        },
+        "grammarIds": [
+          "hearsay-souda"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "特急",
+              "reading": "とっきゅう",
+              "lemmaId": "tokkyuu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "来ない",
+              "reading": "こない",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "らしい",
+              "reading": "らしい",
+              "lemmaId": "rashii"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por lo visto no viene el expreso."
+          },
+          "grammarIds": [
+            "hearsay-souda"
+          ]
+        }
+      },
+      {
+        "id": "c18-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué permite la cadena de lazos?"
+        },
+        "options": [
+          {
+            "es": "Protegerse entre compañeros manteniendo la vista y el coste de cada lazo."
+          },
+          {
+            "es": "Atar a todos sin exponer ningún nombre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Aplican los límites conocidos; la cooperación no convierte el lazo en una protección gratuita."
+        },
+        "grammarIds": [
+          "causative"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "へ",
+              "reading": "え",
+              "lemmaId": "he"
+            },
+            {
+              "surface": "行かせます",
+              "reading": "いかせます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Haré que todos vayan a la estación."
+          },
+          "grammarIds": [
+            "causative"
+          ]
+        }
+      },
+      {
+        "id": "c18-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué no basta la cortesía de Nazukeoya para obedecerlo?"
+        },
+        "options": [
+          {
+            "es": "Los honoríficos son siempre errores gramaticales."
+          },
+          {
+            "es": "Su trato respetuoso intenta impedir que recuperen los nombres."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "El trato formal no demuestra que una intención sea protectora."
+        },
+        "grammarIds": [
+          "keigo-recognition"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "様",
+              "reading": "さま",
+              "lemmaId": "sama"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "なさる",
+              "reading": "なさる",
+              "lemmaId": "nasaru"
+            },
+            {
+              "surface": "んです",
+              "reading": "んです",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Señor Ren, ¿qué piensa hacer usted?"
+          },
+          "grammarIds": [
+            "keigo-recognition",
+            "n-da"
+          ]
+        }
+      },
+      {
+        "id": "c18-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué permite al muchacho devolver el nombre sin que lo aten?"
+        },
+        "options": [
+          {
+            "es": "Lo guarda sin etiqueta y decide soltarlo con Nao cerca."
+          },
+          {
+            "es": "Ren lo obliga a convertirse en un objeto."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "R8 cierra la promesa del muchacho y contradice el sistema de Nazukeoya."
+        },
+        "grammarIds": [
+          "you-da"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "よう",
+              "reading": "よう",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es como la cara de Nao."
+          },
+          "grammarIds": [
+            "you-da"
+          ]
+        }
+      }
+    ]
+  }
+}
