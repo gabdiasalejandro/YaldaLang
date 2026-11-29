@@ -1,0 +1,3057 @@
+{
+  "id": "tokyo-ja-c10",
+  "title": {
+    "es": "La voz del techo"
+  },
+  "cover": "/arcs/arc-10.webp",
+  "recap": [
+    {
+      "id": "c10-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Entre las antenas, alguien habla con la voz de Sui. Sui está al lado de Ren y tiene los labios cerrados."
+      }
+    },
+    {
+      "id": "c10-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La cinta guarda un recuerdo del nombre perdido. La conservamos para devolver lo que el sabueso robó."
+      }
+    },
+    {
+      "id": "c10-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La radio imitó a Fumi y al hermano de Ren. Fumi confirmó que ella no pidió ayuda; Ren eligió comprobar antes de seguir la voz."
+      }
+    },
+    {
+      "id": "c10-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Las señales llevan a la torre más alta. A medianoche habrá un corte eléctrico breve: ese será nuestro momento para encender los faroles."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c10-l1",
+      "unit": "n5-43",
+      "title": {
+        "es": "Antes de las doce"
+      },
+      "prep": {
+        "grammar": [
+          "toki"
+        ],
+        "vocab": [
+          "toki"
+        ],
+        "cards": [
+          "toki"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/tower-rooftop.webp",
+        "background": "/scenes/tower-rooftop.webp",
+        "lines": [
+          {
+            "id": "c10-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Llegamos a la azotea antes de medianoche. Las torres eléctricas iluminan el papel rojo sin dejarlo arder. Señalo el reloj y después las antenas que quedarán a oscuras durante el corte."
+            }
+          },
+          {
+            "id": "c10-l1-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "電気",
+                "reading": "でんき",
+                "lemmaId": "denki"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つかない",
+                "reading": "つかない",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "とき",
+                "reading": "とき",
+                "lemmaId": "toki"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つける",
+                "reading": "つける",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Cuando no hay luz eléctrica, encendemos el farol."
+            },
+            "grammarIds": [
+              "toki",
+              "subject-ga",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c10-l1-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つかない",
+                "reading": "つかない",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "とき",
+                "reading": "とき",
+                "lemmaId": "toki"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y cuando el farol no prende?"
+            },
+            "grammarIds": [
+              "toki",
+              "question"
+            ]
+          },
+          {
+            "id": "c10-l1-d3",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "とき",
+                "reading": "とき",
+                "lemmaId": "toki"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "つく",
+                "reading": "つく",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Cuando estás tú, Ren, el farol prende."
+            },
+            "grammarIds": [
+              "toki",
+              "existence"
+            ]
+          },
+          {
+            "id": "c10-l1-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai no se ríe después de decirlo. Se queda junto a Sui mientras Ren ajusta el asa. El tiempo de la luz eléctrica y el de la duda son obstáculos distintos; ya conocen ambos."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c10-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué esperan al corte eléctrico?"
+          },
+          "options": [
+            {
+              "es": "La luz fuerte impide encender el farol."
+            },
+            {
+              "es": "La torre solo abre a medianoche."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "R1 sigue limitando el plan; el corte ofrece una oportunidad breve."
+          },
+          "grammarIds": [
+            "toki"
+          ]
+        },
+        {
+          "id": "c10-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Cuando no hay luz eléctrica, encendemos el farol."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 電気がつかないとき、灯をつける。"
+          },
+          "grammarIds": [
+            "toki"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "電気",
+                "reading": "でんき",
+                "lemmaId": "denki"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つかない",
+                "reading": "つかない",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "とき",
+                "reading": "とき",
+                "lemmaId": "toki"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つける",
+                "reading": "つける",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Cuando no hay luz eléctrica, encendemos el farol."
+            },
+            "grammarIds": [
+              "toki",
+              "subject-ga",
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c10-l2",
+      "unit": "n5-44",
+      "title": {
+        "es": "Las voces superpuestas"
+      },
+      "prep": {
+        "grammar": [
+          "tara"
+        ],
+        "vocab": [
+          "saisho",
+          "kiku",
+          "chigau"
+        ],
+        "cards": [
+          "saisho",
+          "kiku",
+          "chigau"
+        ]
+      },
+      "scene": {
+        "panel": "/monsters/senna-disguise.webp",
+        "background": "/scenes/tower-rooftop.webp",
+        "lines": [
+          {
+            "id": "c10-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Una mujer de traje espera en el borde. No tiene cara. Habla con la voz que le falta a Sui y luego con otra distinta, sin mover la cabeza. Es Sen’na."
+            }
+          },
+          {
+            "id": "c10-l2-d1",
+            "kind": "dialogue",
+            "speaker": "senna",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren, soy Sui."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l2-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es mi voz."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l2-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけたら",
+                "reading": "つけたら",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "最初",
+                "reading": "さいしょ",
+                "lemmaId": "saisho"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "分かる",
+                "reading": "わかる",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si enciendo el farol, reconoceré la primera voz."
+            },
+            "grammarIds": [
+              "tara",
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c10-l2-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Levanto un dedo y señalo sus bocas. Una criatura que guarda muchos nombres solo se ata con el primero que robó. Ren deja de buscar la voz más fuerte: tendrá que escuchar la que la luz señale primero."
+            }
+          },
+          {
+            "id": "c10-l2-d5",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "違う",
+                "reading": "ちがう",
+                "lemmaId": "chigau"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "言ったら",
+                "reading": "いったら",
+                "lemmaId": "iu"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "強く",
+                "reading": "つよく",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "なる",
+                "reading": "なる",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si dices un nombre equivocado, el monstruo se hace más fuerte."
+            },
+            "grammarIds": [
+              "tara",
+              "become"
+            ]
+          },
+          {
+            "id": "c10-l2-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai apunta a la placa del recuerdo que Ren lleva consigo: no debe adivinar otra vez. Sen’na se aleja hacia el reflejo de las torres. Faltan cinco minutos y seguimos sin el nombre."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c10-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué nombre necesitan para atar a Sen’na?"
+          },
+          "options": [
+            {
+              "es": "El primero que robó."
+            },
+            {
+              "es": "Cualquiera de los que imita."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "R7: los muchos nombres no sustituyen al primero; R4 obliga a verificarlo."
+          },
+          "grammarIds": [
+            "tara"
+          ]
+        },
+        {
+          "id": "c10-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Si enciendo el farol, reconoceré la primera voz."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 灯をつけたら、最初の声が分かる。"
+          },
+          "grammarIds": [
+            "tara"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけたら",
+                "reading": "つけたら",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "最初",
+                "reading": "さいしょ",
+                "lemmaId": "saisho"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "分かる",
+                "reading": "わかる",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si enciendo el farol, reconoceré la primera voz."
+            },
+            "grammarIds": [
+              "tara",
+              "like-dislike"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c10-l3",
+      "unit": "n5-45",
+      "title": {
+        "es": "Detrás de las antenas"
+      },
+      "prep": {
+        "grammar": [
+          "temo"
+        ],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch10-first-voice.webp",
+        "background": "/scenes/tower-rooftop.webp",
+        "lines": [
+          {
+            "id": "c10-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Nos refugiamos detrás de una antena. Carraspeo y recupero un hilo de voz, demasiado débil para nombrar. Sui aprieta la cinta dentro del bolsillo; Kai se encargará de alumbrar mientras Ren escucha."
+            }
+          },
+          {
+            "id": "c10-l3-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "言って",
+                "reading": "いって",
+                "lemmaId": "iu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aunque hable con la voz de Sui, no es Sui."
+            },
+            "grammarIds": [
+              "temo",
+              "place-de",
+              "negation"
+            ]
+          },
+          {
+            "id": "c10-l3-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "言って",
+                "reading": "いって",
+                "lemmaId": "iu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Aunque digamos un nombre, no sirve?"
+            },
+            "grammarIds": [
+              "temo",
+              "question"
+            ]
+          },
+          {
+            "id": "c10-l3-d3",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "最初",
+                "reading": "さいしょ",
+                "lemmaId": "saisho"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es el primer nombre."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l3-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren abre la tapa de la radio para bajar el volumen. En el metal interior hay un nombre rayado: Nao. No lo reconoce todavía, pero lo lee sin completarlo ni corregirlo."
+            }
+          },
+          {
+            "id": "c10-l3-d5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "聞く",
+                "reading": "きく",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren escucha la voz."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c10-l3-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La radio vuelve a llamarlo. Ren no da un paso hacia ella. Se queda con nosotros y mira el reloj hasta que la última luz de la torre se apaga."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c10-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hace Ren al encontrar el nombre de la radio?"
+          },
+          "options": [
+            {
+              "es": "Lo lee y espera a comprobarlo con la primera voz."
+            },
+            {
+              "es": "Lo grita de inmediato sin escuchar."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Aplica lo aprendido con Harumi: primero verifica; después nombra."
+          },
+          "grammarIds": [
+            "temo"
+          ]
+        },
+        {
+          "id": "c10-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Aunque hable con la voz de Sui, no es Sui."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: スイの声で言っても、スイじゃない。"
+          },
+          "grammarIds": [
+            "temo"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "言って",
+                "reading": "いって",
+                "lemmaId": "iu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aunque hable con la voz de Sui, no es Sui."
+            },
+            "grammarIds": [
+              "temo",
+              "place-de",
+              "negation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c10-l4",
+      "unit": "n5-46",
+      "title": {
+        "es": "La primera voz"
+      },
+      "prep": {
+        "grammar": [
+          "koto-dekiru"
+        ],
+        "vocab": [
+          "koto",
+          "dekiru",
+          "kaesu"
+        ],
+        "cards": [
+          "koto",
+          "dekiru",
+          "kaesu"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch10-sui-name-returns.webp",
+        "background": "/scenes/tower-rooftop.webp",
+        "lines": [
+          {
+            "id": "c10-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Las doce. El farol prende y la mujer de traje se rompe en siluetas superpuestas. Una sola boca queda iluminada. Ren escucha la voz de su hermano; reconoce el nombre rayado en la radio."
+            }
+          },
+          {
+            "id": "c10-l4-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "最初",
+                "reading": "さいしょ",
+                "lemmaId": "saisho"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "聞く",
+                "reading": "きく",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "こと",
+                "reading": "こと",
+                "lemmaId": "koto"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "できる",
+                "reading": "できる",
+                "lemmaId": "dekiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren puede escuchar la primera voz."
+            },
+            "grammarIds": [
+              "koto-dekiru",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c10-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi hermano se llama Nao."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l4-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Nao."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Las voces se callan una tras otra. Los hilos atan a Sen’na y Sui acerca la cinta al farol. Ella está presente; la cinta conserva el recuerdo. Se cumple la condición que les expliqué en el sentō."
+            }
+          },
+          {
+            "id": "c10-l4-d5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "返す",
+                "reading": "かえす",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "こと",
+                "reading": "こと",
+                "lemmaId": "koto"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "できる",
+                "reading": "できる",
+                "lemmaId": "dekiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Puedo devolver el nombre de Sui."
+            },
+            "grammarIds": [
+              "koto-dekiru",
+              "object-wo",
+              "possession"
+            ]
+          },
+          {
+            "id": "c10-l4-d6",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Sui. Lo recuerdo."
+            },
+            "grammarIds": [
+              "identity",
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c10-l4-n7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai la sostiene cuando le fallan las rodillas. La luz eléctrica vuelve; donde estaba Sen’na queda tinta seca. No celebramos todavía: esperamos a que Sui diga por sí misma cómo se llama."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c10-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué permite devolver el nombre de Sui?"
+          },
+          "options": [
+            {
+              "es": "Sen’na está atada y Sui tiene cerca la cinta que la recuerda."
+            },
+            {
+              "es": "Hiruko ha enviado un amuleto nuevo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El plan usa la primera voz para atar y el recuerdo conservado para devolver."
+          },
+          "grammarIds": [
+            "koto-dekiru"
+          ]
+        },
+        {
+          "id": "c10-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Ren puede escuchar la primera voz."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: レンは最初の声を聞くことができる。"
+          },
+          "grammarIds": [
+            "koto-dekiru"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "最初",
+                "reading": "さいしょ",
+                "lemmaId": "saisho"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "聞く",
+                "reading": "きく",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "こと",
+                "reading": "こと",
+                "lemmaId": "koto"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "できる",
+                "reading": "できる",
+                "lemmaId": "dekiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren puede escuchar la primera voz."
+            },
+            "grammarIds": [
+              "koto-dekiru",
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c10-l5",
+      "unit": "n5-46",
+      "title": {
+        "es": "El reloj detenido"
+      },
+      "prep": {
+        "grammar": [],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch10-figure-bridge.webp",
+        "background": "/scenes/base-sento.webp",
+        "lines": [
+          {
+            "id": "c10-l5-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Al día siguiente ponemos sobre la mesa los objetos que conservaban nombres. Cada uno debe volver a su dueño. Sui reconoce su cinta y se la ata al pelo sin pedir ayuda."
+            }
+          },
+          {
+            "id": "c10-l5-d1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui recuerda su nombre."
+            },
+            "grammarIds": [
+              "te-iru",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c10-l5-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es mío."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l5-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi hermano se llama Nao."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c10-l5-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Yū llega con un paquete de Fumi. Dentro hay un reloj de bolsillo parado, rescatado junto al paso del río. En la tapa tiene dibujado un puente. Ren lo gira entre las manos: ese dibujo sí le resulta familiar."
+            }
+          },
+          {
+            "id": "c10-l5-d5",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿De quién es?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c10-l5-d6",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "返す",
+                "reading": "かえす",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "こと",
+                "reading": "こと",
+                "lemmaId": "koto"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "できる",
+                "reading": "できる",
+                "lemmaId": "dekiru"
+              },
+              {
+                "surface": "と",
+                "reading": "と",
+                "lemmaId": "to"
+              },
+              {
+                "surface": "思う",
+                "reading": "おもう",
+                "lemmaId": "omou"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Creo que puedo devolverlo."
+            },
+            "grammarIds": [
+              "koto-dekiru",
+              "to-omou"
+            ]
+          },
+          {
+            "id": "c10-l5-n7",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Esa noche vamos al puente del dibujo. Ren lleva el reloj y Sui camina a su lado. Al otro extremo, detrás de la niebla, una figura los espera de espaldas a la ciudad."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c10-l5-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué queda pendiente después de recuperar a Sui?"
+          },
+          "options": [
+            {
+              "es": "Encontrar al dueño del reloj y seguir la pista de Nao."
+            },
+            {
+              "es": "Volver al túnel para pagarle a Hiruko."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "El reloj abre la siguiente búsqueda; recordar a Nao no equivale a haberlo encontrado."
+          },
+          "grammarIds": [
+            "koto-dekiru"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つかない",
+              "reading": "つかない",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "とき",
+              "reading": "とき",
+              "lemmaId": "toki"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つける",
+              "reading": "つける",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando no hay luz eléctrica, encendemos el farol."
+          },
+          "grammarIds": [
+            "toki"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "十二時",
+              "reading": "じゅうにじ",
+              "lemmaId": "juuniji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos esperan hasta las doce."
+          },
+          "grammarIds": [
+            "hours-range"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se oye la voz de Sui."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "言って",
+              "reading": "いって",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque hable con la voz de Sui, no es Sui."
+          },
+          "grammarIds": [
+            "temo",
+            "negation",
+            "place-de"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "最初",
+              "reading": "さいしょ",
+              "lemmaId": "saisho"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cuál es el primer nombre?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "違う",
+              "reading": "ちがう",
+              "lemmaId": "chigau"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言ったら",
+              "reading": "いったら",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なる",
+              "reading": "なる",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si dices un nombre equivocado, el monstruo se hace más fuerte."
+          },
+          "grammarIds": [
+            "tara",
+            "become"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけたら",
+              "reading": "つけたら",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "最初",
+              "reading": "さいしょ",
+              "lemmaId": "saisho"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "分かる",
+              "reading": "わかる",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si enciendo el farol, reconoceré la primera voz."
+          },
+          "grammarIds": [
+            "tara",
+            "like-dislike"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren escucha la voz."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque espere, sigue oyéndose una voz."
+          },
+          "grammarIds": [
+            "temo",
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es la voz de su hermano."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Su hermano se llama Nao."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できる",
+              "reading": "できる",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren puede decir el nombre."
+          },
+          "grammarIds": [
+            "koto-dekiru",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "まだ",
+              "reading": "まだ",
+              "lemmaId": "mada"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できない",
+              "reading": "できない",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro todavía no puede decirlo."
+          },
+          "grammarIds": [
+            "koto-dekiru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui está aquí."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "También hay algo que recuerda el nombre."
+          },
+          "grammarIds": [
+            "relative-clause",
+            "te-iru",
+            "existence",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できる",
+              "reading": "できる",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Podemos devolver el nombre de Sui."
+          },
+          "grammarIds": [
+            "koto-dekiru",
+            "object-wo",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Soy Sui."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui recuerda su nombre."
+          },
+          "grammarIds": [
+            "te-iru",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿De quién es esto?"
+          },
+          "grammarIds": [
+            "possession",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "とき",
+              "reading": "とき",
+              "lemmaId": "toki"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Al devolverlo, decimos el nombre."
+          },
+          "grammarIds": [
+            "toki",
+            "object-wo"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c10-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué esperan al corte eléctrico?"
+        },
+        "options": [
+          {
+            "es": "La torre solo abre a medianoche."
+          },
+          {
+            "es": "La luz fuerte impide encender el farol."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "R1 sigue limitando el plan; el corte ofrece una oportunidad breve."
+        },
+        "grammarIds": [
+          "toki"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つかない",
+              "reading": "つかない",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "とき",
+              "reading": "とき",
+              "lemmaId": "toki"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つける",
+              "reading": "つける",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando no hay luz eléctrica, encendemos el farol."
+          },
+          "grammarIds": [
+            "toki"
+          ]
+        }
+      },
+      {
+        "id": "c10-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué nombre necesitan para atar a Sen’na?"
+        },
+        "options": [
+          {
+            "es": "El primero que robó."
+          },
+          {
+            "es": "Cualquiera de los que imita."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "R7: los muchos nombres no sustituyen al primero; R4 obliga a verificarlo."
+        },
+        "grammarIds": [
+          "tara"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "違う",
+              "reading": "ちがう",
+              "lemmaId": "chigau"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言ったら",
+              "reading": "いったら",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なる",
+              "reading": "なる",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si dices un nombre equivocado, el monstruo se hace más fuerte."
+          },
+          "grammarIds": [
+            "tara",
+            "become"
+          ]
+        }
+      },
+      {
+        "id": "c10-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace Ren al encontrar el nombre de la radio?"
+        },
+        "options": [
+          {
+            "es": "Lo grita de inmediato sin escuchar."
+          },
+          {
+            "es": "Lo lee y espera a comprobarlo con la primera voz."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Aplica lo aprendido con Harumi: primero verifica; después nombra."
+        },
+        "grammarIds": [
+          "temo"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "言って",
+              "reading": "いって",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque hable con la voz de Sui, no es Sui."
+          },
+          "grammarIds": [
+            "temo",
+            "negation",
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "c10-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué permite devolver el nombre de Sui?"
+        },
+        "options": [
+          {
+            "es": "Sen’na está atada y Sui tiene cerca la cinta que la recuerda."
+          },
+          {
+            "es": "Hiruko ha enviado un amuleto nuevo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El plan usa la primera voz para atar y el recuerdo conservado para devolver."
+        },
+        "grammarIds": [
+          "koto-dekiru"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できる",
+              "reading": "できる",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren puede decir el nombre."
+          },
+          "grammarIds": [
+            "koto-dekiru",
+            "object-wo"
+          ]
+        }
+      }
+    ]
+  }
+}

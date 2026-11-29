@@ -303,70 +303,14 @@
             "lemmaId": "no"
           },
           {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
+            "surface": "声",
+            "reading": "こえ",
+            "lemmaId": "koe"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "何",
-            "reading": "なに",
-            "lemmaId": "nani"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Cuál es el primer nombre?"
-        },
-        "grammarIds": [
-          "possession",
-          "question"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "最初",
-            "reading": "さいしょ",
-            "lemmaId": "saisho"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "灯",
-            "reading": "あかり",
-            "lemmaId": "akari"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "つける",
-            "reading": "つける",
-            "lemmaId": "tsukeru"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
             "surface": "。",
@@ -375,11 +319,11 @@
           }
         ],
         "translation": {
-          "es": "Primero, enciendo el farol."
+          "es": "Es la primera voz."
         },
         "grammarIds": [
-          "time-ni",
-          "object-wo"
+          "possession",
+          "identity"
         ]
       }
     ]
@@ -405,9 +349,9 @@
             "lemmaId": "wo"
           },
           {
-            "surface": "返す",
-            "reading": "かえす",
-            "lemmaId": "kaesu"
+            "surface": "言う",
+            "reading": "いう",
+            "lemmaId": "iu"
           },
           {
             "surface": "こと",
@@ -431,56 +375,10 @@
           }
         ],
         "translation": {
-          "es": "Puedo devolver el nombre."
+          "es": "Puedo decir el nombre."
         },
         "grammarIds": [
           "koto-dekiru"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "声",
-            "reading": "こえ",
-            "lemmaId": "koe"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
-            "surface": "聞く",
-            "reading": "きく",
-            "lemmaId": "kiku"
-          },
-          {
-            "surface": "こと",
-            "reading": "こと",
-            "lemmaId": "koto"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "できない",
-            "reading": "できない",
-            "lemmaId": "dekiru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "No puedo oír la voz."
-        },
-        "grammarIds": [
-          "koto-dekiru",
-          "verb-negative"
         ]
       }
     ]
@@ -544,9 +442,9 @@
       {
         "tokens": [
           {
-            "surface": "兄",
-            "reading": "あに",
-            "lemmaId": "ani"
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
           },
           {
             "surface": "の",
@@ -564,8 +462,8 @@
             "lemmaId": "wo"
           },
           {
-            "surface": "聞いた",
-            "reading": "きいた",
+            "surface": "聞く",
+            "reading": "きく",
             "lemmaId": "kiku"
           },
           {
@@ -575,11 +473,11 @@
           }
         ],
         "translation": {
-          "es": "Oí la voz de mi hermano."
+          "es": "Escucho la voz de Sui."
         },
         "grammarIds": [
-          "possession",
-          "past-verb"
+          "object-wo",
+          "possession"
         ]
       }
     ]

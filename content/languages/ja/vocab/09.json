@@ -166,18 +166,33 @@
       {
         "tokens": [
           {
-            "surface": "僕",
-            "reading": "ぼく",
-            "lemmaId": "boku"
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
           },
           {
-            "surface": "できない",
-            "reading": "できない",
+            "surface": "つける",
+            "reading": "つける",
+            "lemmaId": "tsukeru"
+          },
+          {
+            "surface": "こと",
+            "reading": "こと",
+            "lemmaId": "koto"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "できる",
+            "reading": "できる",
             "lemmaId": "dekiru"
           },
           {
@@ -187,36 +202,10 @@
           }
         ],
         "translation": {
-          "es": "No puedo."
+          "es": "Puedo encender el farol."
         },
         "grammarIds": [
-          "verb-negative"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "できます",
-            "reading": "できます",
-            "lemmaId": "dekiru"
-          },
-          {
-            "surface": "か",
-            "reading": "か",
-            "lemmaId": "ka"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Puede hacerlo?"
-        },
-        "grammarIds": [
-          "verb-dictionary",
-          "question"
+          "koto-dekiru"
         ]
       }
     ]

@@ -132,48 +132,38 @@ hermano de Ren es la pieza del giro de N4. Hiruko sigue libre. La [propuesta de 
 
 ## 6. Continuidad del remake
 
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 1 | Foto de Mika y emblema de la estación; Kai ayuda sin integrarse. | ¿Qué hay detrás del segundo emblema? |
-| 2 | El emblema lleva al empleado; Ren elige quedarse y recibe su farol. Se muestran R1 y R2. El pasadizo paga la pista de la foto. | ¿Cómo se llega al edificio que el plano no conecta con ninguna calle? |
+La numeración de esta tabla corresponde a los capítulos del formato nuevo. El temario se recorre
+sin saltos: `n5-01`–`n5-46`. El vocabulario necesario para la trama se prepara antes de la escena;
+las reglas que todavía exceden la gramática disponible se narran en español.
 
-En el capítulo 2, Hayato lleva el farol hasta la salida del sentō y se lo entrega a Ren antes de
-entrar en la estación. La cena y el plano conectan la retirada con la búsqueda del capítulo 3.
-El diálogo y la prosa usan las unidades `n5-07`–`n5-10`; el horario del empleado y las reglas del
-farol se cuentan todavía en la narración española del mentor.
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 1 | n5-01–06 | Foto de Mika y emblema de la estación; Kai ayuda sin integrarse. | ¿Qué hay detrás del segundo emblema? |
+| 2 | n5-07–10 | Ren elige quedarse y recibe el farol. El empleado muestra R1 y R2; la foto lleva al pasadizo. | ¿Cómo llegar al edificio que el plano no conecta con ninguna calle? |
+| 3 | n5-11–14 | El muro da a la plaza. Dos criaturas obligan a Ren y Kai a cooperar: R3. Fumi entrega el croquis del río. | ¿Quién escucha desde el portal con un abrigo marrón? |
+| 4 | n5-15–24 | La nota explica la ausencia de Fumi; Yū reconoce la copia del croquis. Tres testimonios llevan al río. | Kai reconoce al desconocido: ¿por qué calla su nombre? |
+| 5 | n5-25–28 | El informe distingue observación y deducción. Ren falla al precipitarse y atrapa al último pequeño esperando; Kai le deja espacio. | La marca del río anuncia al sabueso: ¿qué lo vincula con el desconocido? |
+| 6 | n5-29–32 | Kai nombra al hombre: Hiruko. El error de Ren muestra R4. Hayato protege al oficinista con el lazo; R5 le deja sin voz y Ren verifica Harumi para terminar la caza. | ¿Por qué Hiruko ofrece ahora la ruta del sabueso? |
+| 7 | n5-33–35 | Ren protege a Yū sin adivinar el nombre del sabueso. El niño también esperaba a Hiruko; su tarjeta dibuja la entrada del túnel. | ¿Por qué citó Hiruko al niño y al equipo en la misma zona? |
+| 8 | n5-36–38 | Hiruko entrega al equipo a cambio de poder. El sabueso roba parte del nombre de Sui; Ren aplica el lazo. La criatura huye a las torres e Hiruko escapa. | Sui conserva una cinta que no reconoce: ¿puede recordar por ella? |
+| 9 | n5-39–42 | La cinta responde al farol: R6. Fumi desmiente la llamada; Ren reconoce la voz de su hermano pero no la sigue. El corte eléctrico prepara la subida. | ¿Qué nombre guarda Sen’na detrás de todas las voces? |
+| 10 | n5-43–46 | R7 y el apagón permiten escuchar la primera voz: Nao. La inscripción de la radio confirma el nombre. La cinta y la presencia de Sui permiten devolvérselo. | ¿Quién espera en el puente del reloj, y dónde está Nao? |
 
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 3 | El muro del plano da a la plaza; Fumi conserva su cara. Dos criaturas obligan a Ren y Kai a cooperar: R3. Fumi entrega el croquis del río. | ¿Quién escucha desde el portal con un abrigo marrón? |
+### Continuidad de las reglas y los objetos
 
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 4 | La nota explica la ausencia de Fumi; Yū reconoce la copia del croquis. Los tres testimonios llevan al río, pero Hayato abre el entrenamiento antes de perseguir al hombre. | Kai reconoce al desconocido: ¿por qué calla su nombre? |
+- En el capítulo 2, Hayato entrega el farol antes de entrar en la estación. La cena y el plano
+  conectan la retirada con la búsqueda del capítulo 3.
+- R4 y R5 se explican en escenas distintas del capítulo 6, después de mostrar su coste. Entre
+  ambas, el lazo protege al oficinista mientras Hayato lo ve y expone el nombre del guardián.
+  Solo protege a una persona y no se puede atar a uno mismo.
+- En el capítulo 8 se observan al entrar las bisagras oxidadas de la reja. Kai las ilumina para
+  sacar la hoja del perno: el farol no gana un poder de abrir cerraduras. El lazo protege lo que
+  queda del nombre de Sui; no deshace el robo anterior.
+- La cinta pasa del banco al bolsillo de Sui y después a la luz de la azotea. Su respuesta al
+  farol en el capítulo 9 prepara la devolución del 10; no resuelve la caza por sí sola.
+- La radio da voces sin demostrar identidades. Ren apaga el señuelo, conserva el aparato y lee
+  su inscripción antes de nombrar a Sen’na. Recordar el nombre de Nao no equivale a encontrarlo.
+- El reloj procede del paso del río y llega en el paquete de Fumi. Su puente dibujado abre la
+  continuación; Hiruko sigue libre y la desaparición de Nao sigue sin resolverse.
 
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 5 | El informe distingue observación y deducción. Ren falla al precipitarse y atrapa al último pequeño esperando; Kai le deja espacio. | La marca del río anuncia al sabueso: ¿qué lo vincula con el hombre del croquis? |
-
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 6 | Kai nombra al hombre del abrigo: Hiruko. El error de Ren muestra R4; Hayato protege al oficinista con el lazo y paga su exposición. R5 le deja sin voz y Ren verifica Harumi para terminar la caza. | Hiruko ofrece la ruta del sabueso a cambio del acceso al equipo. |
-
-En el remake, R4 y R5 se explican por separado, después de que su coste se ve en acción. El lazo
-se muestra entre ambas: proteger exige mantener a la otra persona a la vista, expone el nombre
-del guardián, solo protege a una persona y no se puede atar a uno mismo.
-
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 7 | Ren protege a Yū sin adivinar el nombre del sabueso. El niño también esperaba a Hiruko; su tarjeta dibuja la entrada del túnel. | ¿Por qué Hiruko citó al niño y al equipo en la misma zona? |
-
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 8 | Hiruko entrega al equipo a cambio de poder. El sabueso roba parte del nombre de Sui; Ren aplica el lazo que vio en el capítulo 6. La criatura huye hacia las torres; Hiruko escapa. | Sui conserva una cinta que no reconoce: ¿puede recordar por ella? |
-
-La reja del remake sale de sus bisagras oxidadas, observadas al entrar, mientras Kai ilumina el
-perno. El farol no gana un poder de abrir cerraduras. El lazo protege lo que queda del nombre de
-Sui; no deshace el robo que ya ocurrió.
-
-| Capítulo | Preparación o recompensa | Pregunta abierta |
-|---|---|---|
-| 9 | La cinta responde al farol aunque Sui no la recuerde: se explica R6. Fumi desmiente la llamada; Ren reconoce la voz de su hermano pero decide no seguirla. El corte eléctrico prepara la subida. | ¿Qué nombre guarda Sen'na detrás de todas las voces? |
+Todo el arte de estos capítulos se reutiliza del inventario de `docs/design/assets.md`.

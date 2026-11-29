@@ -536,8 +536,8 @@
             "lemmaId": "wo"
           },
           {
-            "surface": "返して",
-            "reading": "かえして",
+            "surface": "返す",
+            "reading": "かえす",
             "lemmaId": "kaesu"
           },
           {
@@ -547,24 +547,23 @@
           }
         ],
         "translation": {
-          "es": "Devuelve el nombre."
+          "es": "Devuelvo el nombre."
         },
         "grammarIds": [
-          "te-request",
           "object-wo"
         ]
       },
       {
         "tokens": [
           {
-            "surface": "灯",
-            "reading": "あかり",
-            "lemmaId": "akari"
+            "surface": "スイ",
+            "reading": "スイ",
+            "lemmaId": "sui"
           },
           {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
           },
           {
             "surface": "名前",
@@ -588,10 +587,11 @@
           }
         ],
         "translation": {
-          "es": "El farol devuelve los nombres."
+          "es": "Devuelvo el nombre de Sui."
         },
         "grammarIds": [
-          "object-wo"
+          "object-wo",
+          "possession"
         ]
       }
     ]
