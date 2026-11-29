@@ -22,8 +22,14 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
 | T1 | S2, S4 | delegated (parallel docs unit) | in progress | — |
-| T2 | S5 | delegated explorer (mapping trigger) | in progress | — |
-| T3 | S3, S5 | inline: technical design + roadmap | pending | — |
+| T2 | S5 | delegated explorer (mapping trigger) | done | — |
+| T3 | S3, S5 | inline: technical design + roadmap (docs/arquitectura-remake.md) | done | see log |
+| T4 | S5, S6, S7, S8 | delegated (parallel: foundation phases 1–2; context backstop) | in progress | — |
+| T5 | S12 | delegated (parallel: tools/tts de/ru adapters) | in progress | — |
+| T6 | S9, S10 | delegated after T4: engine grammar cards, diagnostic, reading mode | pending | — |
+| T7 | S11, S12 | delegated after T4: content (ja syllabus, Tokyo c01, fantasy c01 ja/de/ru, A1 syllabi) | pending | — |
+| T8 | S12 | delegated after T4: lang-de, lang-ru packs | pending | — |
+| T9 | S8, S10 | delegated after T6–T8: web player, selection, diagnostic, grammar review | pending | — |
 
 ## Log
 
