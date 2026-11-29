@@ -1,0 +1,1998 @@
+{
+  "id": "tokyo-ja-c16",
+  "title": {
+    "es": "El nombre del maestro"
+  },
+  "cover": "/arcs/arc-16.webp",
+  "recap": [
+    {
+      "id": "c16-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Ren reconoce una costura torcida en un abrigo demasiado grande. La hizo de niño; el hombre que lo lleva no vuelve la cabeza."
+      }
+    },
+    {
+      "id": "c16-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El muchacho confesó que guarda el nombre de Nao, pero no es Nao. Prometió sacar a su dueño del depósito."
+      }
+    },
+    {
+      "id": "c16-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Nazukeoya coloca nombres robados en sustitutos y reúne los objetos que podrían devolverlos."
+      }
+    },
+    {
+      "id": "c16-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Esta noche seguimos dos rescates: Ren volverá por Nao; yo llevaré a Yuki a la casa donde su madre conserva la bufanda."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c16-l1",
+      "unit": "n4-19",
+      "title": {
+        "es": "La manga cosida"
+      },
+      "prep": {
+        "grammar": [
+          "giving-receiving"
+        ],
+        "vocab": [
+          "morau",
+          "ageru"
+        ],
+        "cards": [
+          "morau",
+          "ageru"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch16-sleeve-seam.webp",
+        "background": "/scenes/lost-depot.webp",
+        "lines": [
+          {
+            "id": "c16-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El muchacho vuelve a abrir la puerta lateral. Entre cajas hay un hombre con la misma cara y diez años más. Ren se arrodilla junto a él. En el codo de su abrigo siguen las puntadas torcidas que hizo de niño; Nao nunca las deshizo."
+            }
+          },
+          {
+            "id": "c16-l1-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "もらった",
+                "reading": "もらった",
+                "lemmaId": "morau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi hermano me lo dio."
+            },
+            "grammarIds": [
+              "giving-receiving"
+            ]
+          },
+          {
+            "id": "c16-l1-d2",
+            "kind": "dialogue",
+            "speaker": "boy",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "返して",
+                "reading": "かえして",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "もらう",
+                "reading": "もらう",
+                "lemmaId": "morau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Recibirá su nombre de vuelta."
+            },
+            "grammarIds": [
+              "giving-receiving"
+            ]
+          },
+          {
+            "id": "c16-l1-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren recuerda el reloj y la radio que heredó de su hermano. Ahora no sabe qué decirle al hombre que los conservó. Nao mira la pared; a su lado, el muchacho baja los ojos."
+            }
+          },
+          {
+            "id": "c16-l1-d4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren vino por su hermano."
+            },
+            "grammarIds": [
+              "for-tame"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c16-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué permite reconocer al verdadero Nao?"
+          },
+          "options": [
+            {
+              "es": "La costura de su abrigo, un recuerdo vivido por Ren."
+            },
+            {
+              "es": "Una etiqueta con la cara de Hiruko."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La manga conserva una historia material que el parecido del muchacho no explicaba."
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        },
+        {
+          "id": "c16-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Mi hermano me lo dio."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 僕は兄にもらった。"
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "もらった",
+                "reading": "もらった",
+                "lemmaId": "morau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi hermano me lo dio."
+            },
+            "grammarIds": [
+              "giving-receiving"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c16-l2",
+      "unit": "n4-20",
+      "title": {
+        "es": "La bufanda regresa"
+      },
+      "prep": {
+        "grammar": [
+          "te-miru"
+        ],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/characters/mother.webp",
+        "background": "/scenes/apartment-hallway.webp",
+        "lines": [
+          {
+            "id": "c16-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "A la misma hora llego con Yuki al tercer piso. La bufanda no podía salir de esa casa, así que su dueño vino a ella. Su madre nos abre con la cadena puesta y duda antes de reconocernos."
+            }
+          },
+          {
+            "id": "c16-l2-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "見て",
+                "reading": "みて",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "みる",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pruebo a mirarlo con el farol."
+            },
+            "grammarIds": [
+              "te-miru"
+            ]
+          },
+          {
+            "id": "c16-l2-d2",
+            "kind": "dialogue",
+            "speaker": "mother",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "あげる",
+                "reading": "あげる",
+                "lemmaId": "ageru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Te doy esto."
+            },
+            "grammarIds": [
+              "giving-receiving"
+            ]
+          },
+          {
+            "id": "c16-l2-d3",
+            "kind": "dialogue",
+            "speaker": "worker",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "返して",
+                "reading": "かえして",
+                "lemmaId": "kaesu"
+              },
+              {
+                "surface": "もらった",
+                "reading": "もらった",
+                "lemmaId": "morau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me devolvieron el nombre."
+            },
+            "grammarIds": [
+              "giving-receiving"
+            ]
+          },
+          {
+            "id": "c16-l2-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La madre le entrega la bufanda cuando el otro Yuki llama desde el pasillo. Enciendo el farol. La luz alcanza el recuerdo en sus manos; el sustituto se deshace en etiquetas al otro lado de la puerta."
+            }
+          },
+          {
+            "id": "c16-l2-d5",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "やって",
+                "reading": "やって",
+                "lemmaId": "yaru"
+              },
+              {
+                "surface": "みる",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy a intentarlo."
+            },
+            "grammarIds": [
+              "te-miru"
+            ]
+          },
+          {
+            "id": "c16-l2-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Yuki dice su nombre ante su madre. No lo dejo solo todavía: un nombre recién recuperado sigue siendo una presa que otras criaturas pueden detectar."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c16-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué llevan a Yuki hasta su madre?"
+          },
+          "options": [
+            {
+              "es": "Solo allí funciona cualquier farol."
+            },
+            {
+              "es": "La bufanda que lo recuerda permanece en su casa."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "No es un poder nuevo: acercan al dueño al recuerdo que conservaron."
+          },
+          "grammarIds": [
+            "te-miru"
+          ]
+        },
+        {
+          "id": "c16-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Pruebo a mirarlo con el farol."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 灯で見てみる。"
+          },
+          "grammarIds": [
+            "te-miru"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "見て",
+                "reading": "みて",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "みる",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pruebo a mirarlo con el farol."
+            },
+            "grammarIds": [
+              "te-miru"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c16-l3",
+      "unit": "n4-21",
+      "title": {
+        "es": "La lista vendida"
+      },
+      "prep": {
+        "grammar": [
+          "sou-appearance"
+        ],
+        "vocab": [
+          "souyoutai"
+        ],
+        "cards": [
+          "souyoutai"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch16-hayato-name-stolen.webp",
+        "background": "/scenes/street-lamps.webp",
+        "lines": [
+          {
+            "id": "c16-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Yū baja la escalera sin poder dormir. Lleva el reloj de Nao en el puño. Desde la barandilla ve a Hiruko abrir su carpeta ante una silueta: tres casas están marcadas en rojo, incluida la suya."
+            }
+          },
+          {
+            "id": "c16-l3-d1",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "悪そう",
+                "reading": "わるそう",
+                "lemmaId": "souyoutai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hiruko parece malo."
+            },
+            "grammarIds": [
+              "sou-appearance"
+            ]
+          },
+          {
+            "id": "c16-l3-d2",
+            "kind": "dialogue",
+            "speaker": "kai",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "強そう",
+                "reading": "つよそう",
+                "lemmaId": "souyoutai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ese nanashi parece fuerte."
+            },
+            "grammarIds": [
+              "sou-appearance"
+            ]
+          },
+          {
+            "id": "c16-l3-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren me llama por radio para cubrir la salida de Nao. Llego con Yuki mientras Kai saca a Nao a la espalda. Las criaturas del depósito no vienen hacia nosotros: siguen el nombre recién devuelto de Yuki."
+            }
+          },
+          {
+            "id": "c16-l3-d4",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "結ぶ",
+                "reading": "むすぶ",
+                "lemmaId": "musubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo ato el lazo."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c16-l3-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Le ato el hilo y lo acompaño con la mirada hasta la esquina. El precio ya lo conocen. Detrás de mí, una figura sin cara se aparta arrastrando un trazo de tinta con la forma de un nombre."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c16-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué consigue Hiruko al vender las tres casas?"
+          },
+          "options": [
+            {
+              "es": "Revela dónde conservan los recuerdos."
+            },
+            {
+              "es": "Devuelve todos los nombres del depósito."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La separación protegía los objetos; la traición revela su ubicación."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        },
+        {
+          "id": "c16-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Hiruko parece malo."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: ヒルコは悪そうだ。"
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ヒルコ",
+                "reading": "ヒルコ",
+                "lemmaId": "hiruko"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "悪そう",
+                "reading": "わるそう",
+                "lemmaId": "souyoutai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hiruko parece malo."
+            },
+            "grammarIds": [
+              "sou-appearance"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c16-l4",
+      "unit": "n4-21",
+      "title": {
+        "es": "Sin el nombre de Hayato"
+      },
+      "prep": {
+        "grammar": [],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch16-hayato-name-stolen.webp",
+        "background": "/scenes/fumi-home-interior.webp",
+        "lines": [
+          {
+            "id": "c16-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren pronuncia Hayato por primera vez. Me vuelvo sin reconocerlo. Él alza el farol y ve al ladrón un instante antes de que se hunda en el depósito. Mi farol cae apagado al suelo."
+            }
+          },
+          {
+            "id": "c16-l4-d1",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién soy?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c16-l4-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守って",
+                "reading": "まもって",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "くれた",
+                "reading": "くれた",
+                "lemmaId": "kureru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El maestro me protegió."
+            },
+            "grammarIds": [
+              "kureru-request"
+            ]
+          },
+          {
+            "id": "c16-l4-d3",
+            "kind": "dialogue",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "分かりません",
+                "reading": "わかりません",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo entiendo."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c16-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Kai avanza detrás de mí y se detiene: ya no sabe a quién seguía. Sui recoge el farol y se lo pone a Ren en las manos. Ella se queda con la radio y guía a todos a casa de Fumi."
+            }
+          },
+          {
+            "id": "c16-l4-d5",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Este farol recuerda al maestro."
+            },
+            "grammarIds": [
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c16-l4-n6",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Al amanecer Nao duerme en el sofá y el muchacho permanece a su lado. Yū llega con el reloj y su testimonio sobre Hiruko. Kai vuelve del depósito vacío: el ladrón se llevó el nombre de Hayato, pero dejó el farol que todavía puede recordarlo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c16-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué conserva una posibilidad de recuperar a Hayato?"
+          },
+          "options": [
+            {
+              "es": "Una promesa nueva de Hiruko."
+            },
+            {
+              "es": "Su farol, que Sui entrega a Ren."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "El objeto y los testigos mantienen abierta la devolución aunque otros empiecen a olvidarlo."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "もらった",
+              "reading": "もらった",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持っている",
+              "reading": "もっている",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren lleva un objeto que recibió de su hermano."
+          },
+          "grammarIds": [
+            "giving-receiving",
+            "relative-clause"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Su hermano estaba aquí."
+          },
+          "grammarIds": [
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "取られた",
+              "reading": "とられた",
+              "lemmaId": "toru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Nao le robaron el nombre."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返して",
+              "reading": "かえして",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "もらう",
+              "reading": "もらう",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Recibirá su nombre de vuelta."
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ユキ",
+              "reading": "ユキ",
+              "lemmaId": "yuki"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro vino con Yuki."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El objeto está en casa."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "あげる",
+              "reading": "あげる",
+              "lemmaId": "ageru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Te doy esto."
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pruebo a mirarlo con el farol."
+          },
+          "grammarIds": [
+            "te-miru"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返して",
+              "reading": "かえして",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "もらった",
+              "reading": "もらった",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Le devolvieron el nombre."
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "やって",
+              "reading": "やって",
+              "lemmaId": "yaru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a intentarlo."
+          },
+          "grammarIds": [
+            "te-miru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "悪そう",
+              "reading": "わるそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko parece malo."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強そう",
+              "reading": "つよそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ese nanashi parece fuerte."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "結んだ",
+              "reading": "むすんだ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro ató el lazo."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ユキ",
+              "reading": "ユキ",
+              "lemmaId": "yuki"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰った",
+              "reading": "かえった",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yuki volvió a casa."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "取られた",
+              "reading": "とられた",
+              "lemmaId": "toru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Al maestro le robaron el nombre."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "誰",
+              "reading": "だれ",
+              "lemmaId": "dare"
+            },
+            {
+              "surface": "です",
+              "reading": "です",
+              "lemmaId": "desu"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién soy?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "僕",
+              "reading": "ぼく",
+              "lemmaId": "boku"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守って",
+              "reading": "まもって",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "くれた",
+              "reading": "くれた",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro me protegió."
+          },
+          "grammarIds": [
+            "kureru-request"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No sabe el nombre."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este farol recuerda al maestro."
+          },
+          "grammarIds": [
+            "te-iru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持っている",
+              "reading": "もっている",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren lleva el farol."
+          },
+          "grammarIds": [
+            "te-iru"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c16-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué permite reconocer al verdadero Nao?"
+        },
+        "options": [
+          {
+            "es": "Una etiqueta con la cara de Hiruko."
+          },
+          {
+            "es": "La costura de su abrigo, un recuerdo vivido por Ren."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "La manga conserva una historia material que el parecido del muchacho no explicaba."
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "もらった",
+              "reading": "もらった",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持っている",
+              "reading": "もっている",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren lleva un objeto que recibió de su hermano."
+          },
+          "grammarIds": [
+            "giving-receiving",
+            "relative-clause"
+          ]
+        }
+      },
+      {
+        "id": "c16-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué llevan a Yuki hasta su madre?"
+        },
+        "options": [
+          {
+            "es": "La bufanda que lo recuerda permanece en su casa."
+          },
+          {
+            "es": "Solo allí funciona cualquier farol."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "No es un poder nuevo: acercan al dueño al recuerdo que conservaron."
+        },
+        "grammarIds": [
+          "te-miru"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pruebo a mirarlo con el farol."
+          },
+          "grammarIds": [
+            "te-miru"
+          ]
+        }
+      },
+      {
+        "id": "c16-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué consigue Hiruko al vender las tres casas?"
+        },
+        "options": [
+          {
+            "es": "Devuelve todos los nombres del depósito."
+          },
+          {
+            "es": "Revela dónde conservan los recuerdos."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "La separación protegía los objetos; la traición revela su ubicación."
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "悪そう",
+              "reading": "わるそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko parece malo."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        }
+      }
+    ]
+  }
+}

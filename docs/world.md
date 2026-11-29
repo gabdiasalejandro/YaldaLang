@@ -209,3 +209,11 @@ identificación. Yū sigue al equipo por ayudar; lo llevan a casa antes de conti
 La confesión paga la canción y la cicatriz del capítulo 11. La promesa no explica todavía R8:
 solo se comprobará cuando el muchacho actúe. Se prepara la expresión `自分で` («por cuenta
 propia») como unidad de vocabulario para esa promesa.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 16 | n4-19–21 | La costura confirma al Nao real. La bufanda devuelve el nombre de Yuki. Yū ve a Hiruko vender las tres casas. Hayato protege a Yuki y pierde su propio nombre; Sui conserva el farol. | ¿Quién ayudará a recuperar a quien enseñó a proteger? |
+
+La vuelta de Yuki aplica R6 sin mover la bufanda. Hayato conserva la vista del protegido hasta
+la esquina; el robo a su espalda paga la exposición del lazo. El farol queda con Ren y la radio
+con Sui: cada uno conserva una tarea, no una solución mágica nueva.

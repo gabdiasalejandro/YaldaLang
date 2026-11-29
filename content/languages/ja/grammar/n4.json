@@ -6092,7 +6092,7 @@
     },
     "pattern": "A は B に N を あげる · B は A に N を もらう · V-て + あげる／もらう／くれる",
     "explanation": {
-      "es": "あげる es dar a otro; もらう es recibir, y に marca de quién: フミにもらった, «me lo dio Fumi». Detrás de la forma en て, son favores: 返してもらった, «me lo devolvieron»."
+      "es": "あげる es dar a otro; もらう es recibir, y に marca de quién: フミにもらった, «me lo dio Fumi». Detrás de la forma en て, son favores: 返してもらった, «me lo devolvieron». あげる mira desde quien da (私が、ユウにあげる); もらう, desde quien recibe (私は、フミにもらった). Con un verbo en て: 返してあげる, «te lo devuelvo yo»; 返してもらった, «me lo devolvieron». くれる, ya visto, es dar hacia mí: 守ってくれた, «me protegiste». あげます, もらいます: これを、あげてください, «déselo, por favor»."
     },
     "notes": [
       {
@@ -6241,6 +6241,219 @@
           "object-wo"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "giving-receiving-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Quién recibió algo en フミにもらった?"
+        },
+        "options": [
+          {
+            "es": "El hablante lo recibió de Fumi."
+          },
+          {
+            "es": "Fumi lo recibió del hablante."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "もらう mira desde quien recibe; あげる desde quien da. Con て pueden expresar favores."
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "giving-receiving-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Esto me lo dio Fumi."
+          },
+          {
+            "es": "Se lo di a Fumi."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "あげる es dar a otro; もらう es recibir, y に marca de quién: フミにもらった, «me lo dio Fumi». Detrás de la forma en て, son favores: 返してもらった, «me lo devolvieron»."
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "もらった",
+              "reading": "もらった",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto me lo dio Fumi."
+          },
+          "grammarIds": [
+            "giving-receiving"
+          ]
+        }
+      },
+      {
+        "id": "giving-receiving-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Dáselo a Yū."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "それ",
+              "reading": "それ",
+              "lemmaId": "sore"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "あげて",
+              "reading": "あげて",
+              "lemmaId": "ageru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dáselo a Yū."
+          },
+          "grammarIds": [
+            "giving-receiving",
+            "te-request"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón A は B に N を あげる · B は A に N を もらう · V-て + あげる／もらう／くれる"
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ]
+      },
+      {
+        "id": "giving-receiving-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "返して",
+              "reading": "かえして",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "もらった",
+              "reading": "もらった",
+              "lemmaId": "morau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me devolvieron el nombre."
+          },
+          "grammarIds": [
+            "giving-receiving",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "もらった",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es もらった; A は B に N を あげる · B は A に N を もらう · V-て + あげる／もらう／くれる"
+        },
+        "grammarIds": [
+          "giving-receiving"
+        ]
+      }
     ]
   },
   {
@@ -6251,7 +6464,7 @@
     },
     "pattern": "V-て + みる (やってみる · 見てみる)",
     "explanation": {
-      "es": "V-て + みる es «probar a hacer algo» para ver qué pasa: やってみる, «voy a intentarlo»."
+      "es": "V-て + みる es «probar a hacer algo» para ver qué pasa: やってみる, «voy a intentarlo». みる se escribe en hiragana y se conjuga como 見る: やってみる, やってみた. Quien lo dice no sabe todavía si saldrá bien. やってみます, «lo intentaré»."
     },
     "notes": [
       {
@@ -6334,6 +6547,194 @@
           "place-de"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "te-miru-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué afirma やってみる?"
+        },
+        "options": [
+          {
+            "es": "Que se probará a hacer algo para ver el resultado."
+          },
+          {
+            "es": "Que el resultado ya está garantizado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "てみる es un intento exploratorio, no una promesa de éxito."
+        },
+        "grammarIds": [
+          "te-miru"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "te-miru-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Voy a intentarlo."
+          },
+          {
+            "es": "No pienso intentarlo."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "V-て + みる es «probar a hacer algo» para ver qué pasa: やってみる, «voy a intentarlo»."
+        },
+        "grammarIds": [
+          "te-miru"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "やって",
+              "reading": "やって",
+              "lemmaId": "yaru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a intentarlo."
+          },
+          "grammarIds": [
+            "te-miru"
+          ]
+        }
+      },
+      {
+        "id": "te-miru-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Voy a mirarlo con el farol."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a mirarlo con el farol."
+          },
+          "grammarIds": [
+            "te-miru",
+            "place-de"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V-て + みる (やってみる · 見てみる)"
+        },
+        "grammarIds": [
+          "te-miru"
+        ]
+      },
+      {
+        "id": "te-miru-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "みる",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a mirarlo con el farol."
+          },
+          "grammarIds": [
+            "te-miru",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "みる",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es みる; V-て + みる (やってみる · 見てみる)"
+        },
+        "grammarIds": [
+          "te-miru"
+        ]
+      }
     ]
   },
   {
@@ -6344,7 +6745,7 @@
     },
     "pattern": "Adjetivo en い sin い + そう (強い → 強そう · 悪い → 悪そう)",
     "explanation": {
-      "es": "〜そう dice lo que algo parece a simple vista: 強そうだ, «parece fuerte». Es una impresión, no un dato."
+      "es": "〜そう dice lo que algo parece a simple vista: 強そうだ, «parece fuerte». Es una impresión, no un dato. Se quita la い final y se añade そう: 強い → 強そう, 悪い → 悪そう, 怖い → 怖そう. Va seguido de だ: あの人は、強そうだ. 強そうです."
     },
     "notes": [
       {
@@ -6441,6 +6842,212 @@
         ],
         "translation": {
           "es": "Hiruko parece malo."
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "sou-appearance-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿En qué se basa 強そうだ?"
+        },
+        "options": [
+          {
+            "es": "En un informe que alguien contó."
+          },
+          {
+            "es": "En la impresión que produce lo observado."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Raíz del adjetivo + そう expresa apariencia; no certifica la fuerza real."
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "sou-appearance-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Ese hombre parece fuerte."
+          },
+          {
+            "es": "Ese hombre parece débil."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜そう dice lo que algo parece a simple vista: 強そうだ, «parece fuerte». Es una impresión, no un dato."
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "強そう",
+              "reading": "つよそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ese hombre parece fuerte."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        }
+      },
+      {
+        "id": "sou-appearance-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Hiruko parece malo."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "悪そう",
+              "reading": "わるそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko parece malo."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Adjetivo en い sin い + そう (強い → 強そう · 悪い → 悪そう)"
+        },
+        "grammarIds": [
+          "sou-appearance"
+        ]
+      },
+      {
+        "id": "sou-appearance-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "悪そう",
+              "reading": "わるそう",
+              "lemmaId": "souyoutai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko parece malo."
+          },
+          "grammarIds": [
+            "sou-appearance"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "だ",
+          "じゃない"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es だ; Adjetivo en い sin い + そう (強い → 強そう · 悪い → 悪そう)"
         },
         "grammarIds": [
           "sou-appearance"
