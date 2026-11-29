@@ -24,9 +24,14 @@ NO_SPACE_AFTER = set("(«„")
 VOICE_PROFILES = {
     "de": {
         "de-male-1": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.15},
-        "de-male-2": {"model": "de_DE-mls-medium", "speaker": 6, "length_scale": 1.15},
-        "de-female-1": {"model": "de_DE-mls-medium", "speaker": 15, "length_scale": 1.15},
-        "de-female-2": {"model": "de_DE-mls-medium", "speaker": 10, "length_scale": 1.15},
+        # pitch_ratio < 1 lowers the voice by slowing playback, so length_scale is reduced to
+        # keep the effective pace (length_scale / pitch_ratio) near 1.15.
+        "de-male-2": {"model": "de_DE-thorsten-high", "speaker": 0, "length_scale": 1.0,
+                      "pitch_ratio": 0.88},
+        "de-female-1": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.15,
+                        "noise_scale": 0.333},
+        "de-female-2": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.03,
+                        "noise_scale": 0.333, "pitch_ratio": 0.9},
         "narrator": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.25},
     },
     "ru": {
@@ -123,7 +128,7 @@ class EspeakPiper:
         with wave.open(str(source), "rb") as audio:
             if audio.getsampwidth() != 2 or audio.getnchannels() != 1:
                 raise ValueError(f"Piper produjo un formato inesperado para {destination.name}")
-            rate = audio.getframerate()
+            rate = round(audio.getframerate() * parameters.get("pitch_ratio", 1.0))
             frames = audio.readframes(audio.getnframes())
         if not any(frames):
             raise ValueError("Piper produjo audio vacío")

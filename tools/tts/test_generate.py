@@ -3,6 +3,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+import unittest.mock
 import wave
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -165,6 +166,40 @@ class EspeakTextTest(unittest.TestCase):
     def test_german_uses_requested_field(self):
         adapter = EspeakPiper(Path("."), "de")
         self.assertEqual(adapter.text([token("Haus"), token("?")], "surface"), "Haus?")
+
+    def test_profile_overrides_base_settings(self):
+        with tempfile.TemporaryDirectory() as directory:
+            voices = Path(directory)
+            for suffix in (".onnx", ".onnx.json"):
+                (voices / f"de_DE-kerstin-medium{suffix}").write_bytes(b"model")
+            with unittest.mock.patch.dict("os.environ", {"PIPER_VOICE_DIR": directory}):
+                parameters = EspeakPiper(Path("."), "de").parameters("de-female-2")
+        self.assertEqual(parameters["noise_scale"], 0.333)
+        self.assertEqual(parameters["pitch_ratio"], 0.9)
+
+    def test_pitch_ratio_lowers_playback_rate(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            fake = root / "piper"
+            fake.write_text(
+                "#!/usr/bin/env python3\n"
+                "import sys, wave\n"
+                "out = sys.argv[sys.argv.index('--output-file') + 1]\n"
+                "with wave.open(out, 'wb') as audio:\n"
+                "    audio.setnchannels(1); audio.setsampwidth(2); audio.setframerate(22050)\n"
+                "    audio.writeframes(b'\\x10\\x00' * 2205)\n"
+            )
+            fake.chmod(0o755)
+            with unittest.mock.patch.dict("os.environ", {"PIPER_TTS": str(fake), "PIPER_VOICE_DIR": directory}):
+                adapter = EspeakPiper(Path("."), "de")
+            settings = adapter.base_settings | {"model": "m", "speaker": 0, "length_scale": 1.0}
+            for ratio, expected in ((None, 22050), (0.9, 19845)):
+                destination = root / f"clip-{ratio}.wav"
+                adapter.generate("Hallo.", settings | ({"pitch_ratio": ratio} if ratio else {}), destination)
+                with wave.open(str(destination), "rb") as audio:
+                    self.assertEqual(audio.getframerate(), expected)
+                    lead = round(expected * 0.15) + round(expected * 0.45)
+                    self.assertEqual(audio.getnframes(), 2205 + lead)
 
     def test_unknown_profile_fails(self):
         with self.assertRaisesRegex(ValueError, "ru-male-9"):

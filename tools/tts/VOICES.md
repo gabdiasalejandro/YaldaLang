@@ -102,30 +102,95 @@ Usan `piper-tts` 1.8.0 (OHF-Voice/piper1-gpl, GPL-3.0), con espeak-ng como fonem
 perfiles son genéricos, para que cualquier historia los reutilice. El ritmo es algo más lento
 que el natural (`length_scale` 1.15, y 1.25 para el narrador). Cada clip lleva 0.15 s de silencio
 al principio y 0.45 s al final. En ruso se sintetiza la lectura con el acento tónico (за́мок),
-porque espeak-ng respeta la marca; en alemán, la superficie.
+porque espeak-ng respeta la marca; en alemán, la superficie. Un perfil puede definir
+`pitch_ratio`: igual que en japonés, el WAV se escribe con una tasa de muestreo multiplicada por
+ese valor, lo que baja el tono y alarga el clip; por eso su `length_scale` se reduce para que el
+ritmo efectivo (`length_scale / pitch_ratio`) quede en torno a 1.15. Cada perfil puede además
+sustituir `noise_scale` (0.5 por defecto).
 
-| ID del perfil | Modelo | Hablante | Uso comercial |
+| ID del perfil | Modelo | Ajustes | Uso comercial |
 | --- | --- | --- | --- |
-| `de-male-1` | `de_DE-thorsten-medium` | 0 | Sí |
-| `de-male-2` | `de_DE-mls-medium` | 6 | Sí, con atribución |
-| `de-female-1` | `de_DE-mls-medium` | 15 | Sí, con atribución |
-| `de-female-2` | `de_DE-mls-medium` | 10 | Sí, con atribución |
-| `narrator` (de) | `de_DE-thorsten-medium` | 0 | Sí |
-| `ru-male-1` | `ru_RU-dmitri-medium` | 0 | Sí, con atribución |
-| `ru-male-2` | `ru_RU-denis-medium` | 0 | Sí |
-| `ru-female-1` | `ru_RU-irina-medium` | 0 | No (licencia desconocida) |
-| `narrator` (ru) | `ru_RU-dmitri-medium` | 0 | Sí, con atribución |
+| `de-male-1` | `de_DE-thorsten-medium` | `length_scale` 1.15 | Sí |
+| `de-male-2` | `de_DE-thorsten-high` | `length_scale` 1.0, `pitch_ratio` 0.88 | Sí |
+| `de-female-1` | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | Sí, con atribución |
+| `de-female-2` | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | Sí, con atribución |
+| `narrator` (de) | `de_DE-thorsten-medium` | `length_scale` 1.25 | Sí |
+| `ru-male-1` | `ru_RU-dmitri-medium` | `length_scale` 1.15 | Sí, con atribución |
+| `ru-male-2` | `ru_RU-denis-medium` | `length_scale` 1.15 | Sí |
+| `ru-female-1` | `ru_RU-irina-medium` | `length_scale` 1.15 | No (licencia desconocida) |
+| `narrator` (ru) | `ru_RU-dmitri-medium` | `length_scale` 1.25 | Sí, con atribución |
 
-Los hablantes de `de_DE-mls-medium` (236 voces) se eligieron por su frecuencia fundamental
-mediana con la misma frase: 6 ≈ 103 Hz, 10 ≈ 227 Hz y 15 ≈ 238 Hz. Falta escucharlos con alumnos.
+`de-male-2` es la misma persona que `de-male-1` (Thorsten), pero con otro modelo y el tono más
+grave (≈ 102 Hz frente a ≈ 110 Hz). `de-female-2` es Kerstin con el tono más grave (≈ 146 Hz
+frente a ≈ 170 Hz). No hay otra voz alemana de Piper con licencia comercial clara.
+
+### Inteligibilidad medida con reconocimiento de voz (2026-11-29)
+
+Nadie del equipo podía escuchar cada voz, así que se midió con un reconocedor automático: se
+sintetizan frases de `content/stories/fantasy/<idioma>/chapters/01.json`, se transcriben con
+`faster-whisper` (modelo `small` para la criba, `medium` para la comprobación final, CPU int8,
+idioma fijado, `beam_size` 5) y se calcula la tasa de error de palabras (WER) frente al texto, en
+minúsculas y sin puntuación. Buena parte del error que queda son nombres propios (Aljoscha,
+Zarjana, Tsuru, Wassilissa), que el reconocedor no conoce. La frecuencia fundamental mediana (F0)
+se estimó por autocorrelación.
+
+Criba alemana (7 frases, `small`; las cifras por encima del 100 % significan que el reconocedor
+«oye» frases largas que no existen):
+
+| Voz | WER | F0 |
+| --- | --- | --- |
+| `de_DE-thorsten-medium` | 2.5 % | 111 Hz |
+| `de_DE-thorsten-high` | 5.0 % | 109 Hz |
+| `de_DE-kerstin-medium` (`noise_scale` 0.333) | 2.5 % | 167 Hz |
+| `de_DE-kerstin-medium` (`noise_scale` 0.5) | 15 % | 168 Hz |
+| `de_DE-thorsten-medium`, `pitch_ratio` 0.9 | 2.5 % | 101 Hz |
+| `de_DE-kerstin-medium`, `pitch_ratio` 0.9 | 2.5 % | 150 Hz |
+| `de_DE-thorsten_emotional-medium` (8 emociones) | 2.5–22.5 % | 117–292 Hz |
+| `de_DE-mls-medium`, 62 hablantes (0, 4, 8 … 232, 6, 10, 15) | 157–330 % | — |
+
+Ningún hablante de `de_DE-mls-medium` resultó inteligible, incluidos el 6, el 10 y el 15 que se
+usaban: el modelo alarga cada frase (unos 4 s para «Die Mühle ist aus Eis.», frente a 1.6 s con
+Thorsten) y produce un balbuceo con apariencia de alemán. Bajar `noise_scale` y `noise_w` (0.1–0.333)
+no lo corrige, y `piper-tts` 1.2.0 se comporta igual, así que no es un fallo del fonemizador.
+
+Clips reales del capítulo 1 (`medium`, antes y después del cambio):
+
+| Perfil | Antes | Después |
+| --- | --- | --- |
+| `de-male-1` | 11.6 % | 14.0 % |
+| `de-male-2` | 316.7 % (MLS 6) | 0 % |
+| `de-female-1` | 300.0 % (MLS 15) | 18.2 % |
+| `de-female-2` | 211.6 % (MLS 10) | 20.9 % |
+| `narrator` (de, palabras sueltas) | 26.7 % | 6.7 % |
+| `ru-male-1` | 42.9 % | sin cambio |
+| `ru-male-2` | 43.3 % | sin cambio |
+| `ru-female-1` | 11.1 % | sin cambio |
+| `narrator` (ru, palabras sueltas) | 66.7 % | sin cambio |
+
+Las voces masculinas rusas se entienden bastante peor que Irina (23 frases, `medium`: Dmitri 35 %,
+Denis 38.8 %, Irina 13.8 %). Bajar el ruido (`noise_scale` 0.2, `noise_w` 0.1) apenas mejora (36.2 % y
+32.5 %) y quitar las marcas de acento tampoco. Irina con el tono bajado (`pitch_ratio` 0.78–0.85) da
+un 15 %, pero su licencia no permite uso comercial, así que no se cambiaron.
+
+Para repetir la medición (fuera del repositorio):
+
+```sh
+uv venv --python 3.12 ~/.local/share/whisper-venv
+uv pip install --python ~/.local/share/whisper-venv/bin/python faster-whisper numpy
+# Modelos en ~/.local/share/whisper-models/{small,medium} (config.json, model.bin,
+# tokenizer.json y vocabulary.txt de Systran/faster-whisper-<tamaño> en Hugging Face).
+```
 
 Licencias según la ficha de cada modelo en
 [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices):
 
 - `de_DE-thorsten-medium`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice),
   CC0. Afinado desde el modelo base `rdh` (neerlandés de Flandes, CC0).
-- `de_DE-mls-medium`: [Multilingual LibriSpeech](http://openslr.org/94/), CC BY 4.0. Hay que
-  acreditar MLS al redistribuir el audio.
+- `de_DE-thorsten-high`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), CC0.
+- `de_DE-kerstin-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets), CC0.
+  Afinado desde el modelo base `hifi_tts_92` (voz de Cori Samuel, conjunto Hi-Fi TTS, CC BY 4.0), por lo
+  que se conserva esa atribución.
+- `de_DE-thorsten_emotional-medium` (CC0) se probó, pero es la misma voz que `de-male-1`.
 - `ru_RU-dmitri-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets),
   CC0. Afinado desde el modelo base `hifi_tts_92` (voz de Cori Samuel, conjunto Hi-Fi TTS, CC BY 4.0),
   por lo que se conserva esa atribución.
@@ -135,9 +200,10 @@ Licencias según la ficha de cada modelo en
   licencia «Unknown». Además, se afinó desde `en_US-lessac`, cuyo corpus (Blizzard 2013) solo
   permite uso no comercial. Es la única voz femenina rusa disponible; una publicación comercial
   exige sustituirla.
-- Se descartaron `de_DE-kerstin-low` (afinado desde `en_US-ryan`, CC BY-NC-SA 4.0),
-  `de_DE-ramona-low` y `de_DE-eva_k-x_low` (licencia M-AILABS sin aclarar) y `ru_RU-ruslan-medium`
-  (CC BY-NC-SA 4.0).
+- Se descartaron `de_DE-mls-medium` (CC BY 4.0, ininteligible, ver arriba), `de_DE-kerstin-low`
+  (afinado desde `en_US-ryan`, CC BY-NC-SA 4.0), `de_DE-ramona-low`, `de_DE-eva_k-x_low` y
+  `de_DE-karlsson-low` (licencia M-AILABS sin aclarar; karlsson además se afinó desde `en_US-ryan`),
+  `de_DE-pavoque-low` (CC BY-NC-SA 4.0) y `ru_RU-ruslan-medium` (CC BY-NC-SA 4.0).
 
 Instalación (fuera del repositorio):
 
@@ -146,7 +212,7 @@ uv venv --python 3.13 ~/.local/share/piper-tts/venv
 uv pip install --python ~/.local/share/piper-tts/venv/bin/python piper-tts==1.8.0
 cd ~/.local/share/piper-tts
 venv/bin/python -m piper.download_voices --download-dir voices \
-  de_DE-thorsten-medium de_DE-mls-medium ru_RU-dmitri-medium ru_RU-denis-medium ru_RU-irina-medium
+  de_DE-thorsten-medium de_DE-thorsten-high de_DE-kerstin-medium ru_RU-dmitri-medium ru_RU-denis-medium ru_RU-irina-medium
 ```
 
 Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y sin
@@ -156,8 +222,10 @@ Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y si
 | --- | --- |
 | `de_DE-thorsten-medium.onnx` | `fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f` |
 | `de_DE-thorsten-medium.onnx.json` | `e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9` |
-| `de_DE-mls-medium.onnx` | `69cd1d2aa5a35839a518966fcc4924b5f93e5f8c948ed0752b1a616ad53f65bf` |
-| `de_DE-mls-medium.onnx.json` | `b0af1c89ddfdc72d32e015729b0e89b99eec13c2c8caa1db7488d98e9e570b40` |
+| `de_DE-thorsten-high.onnx` | `9df1c43c61149ef9b39e618e2b861fbe41e1fcea9390b2dac62e8761573ea4f1` |
+| `de_DE-thorsten-high.onnx.json` | `6de734444e4c3f9e33b7ebe2746dbc19b71e85f613e79c65acf623200b99a76a` |
+| `de_DE-kerstin-medium.onnx` | `c56d70475fb99248a20e60dafbcd107475e60d7e01deec18ba65201d288d015d` |
+| `de_DE-kerstin-medium.onnx.json` | `cf620f4fa16400f7e49d16b08fda3979d50f12d245870c0657e3b2e7ebf05081` |
 | `ru_RU-dmitri-medium.onnx` | `9ed9941bac7373f2ec1be36627e0e71a349a59ca5522d4363fd50701db05193a` |
 | `ru_RU-dmitri-medium.onnx.json` | `c3741c9c1558fc38e902fd80d39155c32a7d019d7d17e3a43eac66b7bd3fbe09` |
 | `ru_RU-denis-medium.onnx` | `879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841` |
