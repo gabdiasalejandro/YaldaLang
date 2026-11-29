@@ -173,11 +173,6 @@
             "lemmaId": "nagara"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "待つ",
             "reading": "まつ",
             "lemmaId": "matsu"
@@ -189,7 +184,7 @@
           }
         ],
         "translation": {
-          "es": "Espero sin dejar de mirar."
+          "es": "Espero mirando."
         },
         "grammarIds": [
           "nagara"
@@ -208,56 +203,6 @@
       {
         "tokens": [
           {
-            "surface": "ここ",
-            "reading": "ここ",
-            "lemmaId": "koko"
-          },
-          {
-            "surface": "に",
-            "reading": "に",
-            "lemmaId": "ni"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "霊",
-            "reading": "れい",
-            "lemmaId": "rei"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "いる",
-            "reading": "いる",
-            "lemmaId": "iru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Aquí hay un fantasma."
-        },
-        "grammarIds": [
-          "existence"
-        ]
-      },
-      {
-        "tokens": [
-          {
             "surface": "霊",
             "reading": "れい",
             "lemmaId": "rei"
@@ -271,29 +216,13 @@
             "surface": "。",
             "reading": "。",
             "lemmaId": "punct"
-          },
-          {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "No es un fantasma. Es un nanashi."
+          "es": "No es un fantasma."
         },
         "grammarIds": [
-          "negation",
-          "identity"
+          "negation"
         ]
       }
     ]
@@ -324,9 +253,9 @@
             "lemmaId": "namae"
           },
           {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
           },
           {
             "surface": "変わる",
@@ -343,39 +272,7 @@
           "es": "El nombre cambia."
         },
         "grammarIds": [
-          "subject-ga",
           "verb-dictionary"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "声",
-            "reading": "こえ",
-            "lemmaId": "koe"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "変わった",
-            "reading": "かわった",
-            "lemmaId": "kawaru"
-          },
-          {
-            "surface": "。",
-            "reading": "。",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "La voz ha cambiado."
-        },
-        "grammarIds": [
-          "subject-ga",
-          "past-verb"
         ]
       }
     ]
@@ -678,31 +575,6 @@
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
-          },
-          {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "名前",
-            "reading": "なまえ",
-            "lemmaId": "namae"
-          },
-          {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
-          },
-          {
             "surface": "食べて",
             "reading": "たべて",
             "lemmaId": "taberu"
@@ -719,11 +591,10 @@
           }
         ],
         "translation": {
-          "es": "El nanashi se ha comido el nombre."
+          "es": "Se lo ha comido."
         },
         "grammarIds": [
-          "te-shimau",
-          "object-wo"
+          "te-shimau"
         ]
       }
     ]
@@ -753,14 +624,19 @@
       {
         "tokens": [
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
           },
           {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
           },
           {
             "surface": "逃げる",
@@ -768,37 +644,16 @@
             "lemmaId": "nigeru"
           },
           {
-            "surface": "！",
-            "reading": "！",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "¡El nanashi se escapa!"
+          "es": "Esa persona huye."
         },
         "grammarIds": [
-          "subject-ga",
           "verb-dictionary"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "逃げて",
-            "reading": "にげて",
-            "lemmaId": "nigeru"
-          },
-          {
-            "surface": "！",
-            "reading": "！",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¡Huye!"
-        },
-        "grammarIds": [
-          "te-request"
         ]
       }
     ]

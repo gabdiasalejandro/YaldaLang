@@ -1,0 +1,2053 @@
+{
+  "id": "tokyo-ja-c12",
+  "title": {
+    "es": "La lavandería de los turnos"
+  },
+  "cover": "/arcs/arc-12.webp",
+  "recap": [
+    {
+      "id": "c12-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Una secadora gira vacía. Detrás del cristal aparece una mano y golpea desde dentro."
+      }
+    },
+    {
+      "id": "c12-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "La cara del muchacho se parece a Nao, pero no explicó la cicatriz de Ren. Dejó una llave que abrió una consigna."
+      }
+    },
+    {
+      "id": "c12-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Las tres etiquetas de la taquilla y su hoja de horas nos llevaron a una lavandería nocturna."
+      }
+    },
+    {
+      "id": "c12-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Les pedí que observaran antes de encender el farol. Si hay alguien que todavía conserva su nombre, lo primero será sacarlo de allí."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c12-l1",
+      "unit": "n4-05",
+      "title": {
+        "es": "Observar sin correr"
+      },
+      "prep": {
+        "grammar": [
+          "nagara"
+        ],
+        "vocab": [
+          "nagara"
+        ],
+        "cards": [
+          "nagara"
+        ]
+      },
+      "scene": {
+        "panel": "/scenes/laundromat.webp",
+        "background": "/scenes/laundromat.webp",
+        "lines": [
+          {
+            "id": "c12-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren y Sui entran con una bolsa de ropa. Detrás del mostrador, el empleado dobla sábanas. Sui se sienta frente a él; Ren abre un paquete de pan para que la espera no parezca una vigilancia."
+            }
+          },
+          {
+            "id": "c12-l1-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "見",
+                "reading": "み",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "ながら",
+                "reading": "ながら",
+                "lemmaId": "nagara"
+              },
+              {
+                "surface": "待つ",
+                "reading": "まつ",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Espero mirando."
+            },
+            "grammarIds": [
+              "nagara"
+            ]
+          },
+          {
+            "id": "c12-l1-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "食べ",
+                "reading": "たべ",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "ながら",
+                "reading": "ながら",
+                "lemmaId": "nagara"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Miro mientras como."
+            },
+            "grammarIds": [
+              "nagara"
+            ]
+          },
+          {
+            "id": "c12-l1-d3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "スイ",
+                "reading": "スイ",
+                "lemmaId": "sui"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "見ている",
+                "reading": "みている",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sui observa al empleado."
+            },
+            "grammarIds": [
+              "te-iru",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c12-l1-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Una máquina del fondo se pone en marcha sola. Cuando Ren levanta la vista, el empleado ha dejado de doblar. Ahora los mira a ellos. Sui cambia de asiento para ver también la puerta trasera."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hace Sui durante la espera?"
+          },
+          "options": [
+            {
+              "es": "Vigila al empleado sin llamar la atención."
+            },
+            {
+              "es": "Se marcha a buscar a Hiruko."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Las dos acciones transcurren a la vez; no esperan sin observar."
+          },
+          "grammarIds": [
+            "nagara"
+          ]
+        },
+        {
+          "id": "c12-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Espero mirando."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 見ながら待つ。"
+          },
+          "grammarIds": [
+            "nagara"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "見",
+                "reading": "み",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "ながら",
+                "reading": "ながら",
+                "lemmaId": "nagara"
+              },
+              {
+                "surface": "待つ",
+                "reading": "まつ",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Espero mirando."
+            },
+            "grammarIds": [
+              "nagara"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c12-l2",
+      "unit": "n4-06",
+      "title": {
+        "es": "El nombre tachado"
+      },
+      "prep": {
+        "grammar": [
+          "shi-reasons"
+        ],
+        "vocab": [
+          "shi-reason",
+          "kawaru",
+          "rei",
+          "onaji"
+        ],
+        "cards": [
+          "kawaru",
+          "rei",
+          "onaji"
+        ]
+      },
+      "scene": {
+        "panel": "/characters/worker.webp",
+        "background": "/scenes/laundromat.webp",
+        "lines": [
+          {
+            "id": "c12-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El empleado se acerca con una lista en la mano. Mira el turno de esta noche: donde debería estar su nombre hay una mancha negra. Se toca el delantal, como buscando una prueba de que ese trabajo es suyo."
+            }
+          },
+          {
+            "id": "c12-l2-d1",
+            "kind": "dialogue",
+            "speaker": "worker",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de noche y además cambian los nombres."
+            },
+            "grammarIds": [
+              "shi-reasons"
+            ]
+          },
+          {
+            "id": "c12-l2-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "同じ",
+                "reading": "おなじ",
+                "lemmaId": "onaji"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "霊",
+                "reading": "れい",
+                "lemmaId": "rei"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La persona es la misma y el nombre cambia: no es un fantasma."
+            },
+            "grammarIds": [
+              "shi-reasons"
+            ]
+          },
+          {
+            "id": "c12-l2-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "No es un fantasma, les digo por radio. Alguien está alterando los registros. El empleado recoge una cesta y entra en el cuarto del fondo. Al volver no trae la cesta y mantiene la misma sonrisa sin pestañear."
+            }
+          },
+          {
+            "id": "c12-l2-d4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "同じ",
+                "reading": "おなじ",
+                "lemmaId": "onaji"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿La misma persona?"
+            },
+            "grammarIds": [
+              "question",
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué diferencia al empleado que vuelve del cuarto?"
+          },
+          "options": [
+            {
+              "es": "Lleva el farol de Hayato."
+            },
+            {
+              "es": "Ya no trae la cesta y sonríe sin pestañear."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La lista tachada prepara la sustitución que están a punto de ver."
+          },
+          "grammarIds": [
+            "shi-reasons"
+          ]
+        },
+        {
+          "id": "c12-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Es de noche y además cambian los nombres."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 夜だし、名前も変わるし。"
+          },
+          "grammarIds": [
+            "shi-reasons"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "し",
+                "reading": "し",
+                "lemmaId": "shi-reason"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de noche y además cambian los nombres."
+            },
+            "grammarIds": [
+              "shi-reasons"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c12-l3",
+      "unit": "n4-07",
+      "title": {
+        "es": "Dos caras"
+      },
+      "prep": {
+        "grammar": [
+          "te-shimau"
+        ],
+        "vocab": [
+          "shimau",
+          "nigeru"
+        ],
+        "cards": [
+          "shimau",
+          "nigeru"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch12-two-workers.webp",
+        "background": "/scenes/laundromat.webp",
+        "lines": [
+          {
+            "id": "c12-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La secadora golpea el banco. Detrás del cristal está la misma cara que sigue sonriendo junto al mostrador. Sui tira de la puerta, pero el tambor no se detiene. El empleado de fuera retrocede hacia la salida."
+            }
+          },
+          {
+            "id": "c12-l3-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "食べて",
+                "reading": "たべて",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "しまった",
+                "reading": "しまった",
+                "lemmaId": "shimau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El nanashi se ha comido el nombre."
+            },
+            "grammarIds": [
+              "te-shimau"
+            ]
+          },
+          {
+            "id": "c12-l3-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "同じ",
+                "reading": "おなじ",
+                "lemmaId": "onaji"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay una persona igual."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c12-l3-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La puerta trasera se abre desde fuera. El muchacho del puente espera entre la niebla. El falso empleado sale hacia él. Ren da un paso para seguirlo y oye otro golpe dentro de la máquina."
+            }
+          },
+          {
+            "id": "c12-l3-d4",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "出て",
+                "reading": "でて",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "しまった",
+                "reading": "しまった",
+                "lemmaId": "shimau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ya salió."
+            },
+            "grammarIds": [
+              "te-shimau"
+            ]
+          },
+          {
+            "id": "c12-l3-d5",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "待って",
+                "reading": "まって",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ren, espera."
+            },
+            "grammarIds": [
+              "te-request"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué elección enfrenta Ren?"
+          },
+          "options": [
+            {
+              "es": "Seguir al muchacho o ayudar al empleado encerrado."
+            },
+            {
+              "es": "Entregar el reloj a Hiruko o romperlo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "No puede perseguir y rescatar al mismo tiempo."
+          },
+          "grammarIds": [
+            "te-shimau"
+          ]
+        },
+        {
+          "id": "c12-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "El nanashi se ha comido el nombre."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 化け物が名前を食べてしまった。"
+          },
+          "grammarIds": [
+            "te-shimau"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "食べて",
+                "reading": "たべて",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "しまった",
+                "reading": "しまった",
+                "lemmaId": "shimau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El nanashi se ha comido el nombre."
+            },
+            "grammarIds": [
+              "te-shimau"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c12-l4",
+      "unit": "n4-07",
+      "title": {
+        "es": "Primero la persona"
+      },
+      "prep": {
+        "grammar": [],
+        "vocab": [],
+        "cards": []
+      },
+      "scene": {
+        "panel": "/panels/ch12-boy-vanishes.webp",
+        "background": "/scenes/laundromat.webp",
+        "lines": [
+          {
+            "id": "c12-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui corta la luz y alza el farol. El empleado de la sonrisa fija se deshace en etiquetas al alcanzar la puerta, pero no se queda: el muchacho tira de él hacia el callejón. Ren se vuelve hacia la secadora."
+            }
+          },
+          {
+            "id": "c12-l4-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "助ける",
+                "reading": "たすける",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ayudo a esta persona."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c12-l4-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "やる",
+                "reading": "やる",
+                "lemmaId": "yaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Lo hago por todos."
+            },
+            "grammarIds": [
+              "for-tame"
+            ]
+          },
+          {
+            "id": "c12-l4-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Al quedar sin corriente, el tambor se detiene. Esperan a que ceda el seguro y Ren abre con ambas manos. El verdadero empleado cae al suelo. Cuando pueden mirar la salida, el muchacho ya no está."
+            }
+          },
+          {
+            "id": "c12-l4-d4",
+            "kind": "dialogue",
+            "speaker": "worker",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No sé mi nombre."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c12-l4-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Lo llevan al sentō, donde puede dormir sin otro turno encima. A la mañana siguiente revisamos lo visto, no lo supuesto. Llaman a la puerta: Hiruko nos espera con una carpeta y una reverencia."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué prioriza Ren?"
+          },
+          "options": [
+            {
+              "es": "Perseguir al muchacho y abandonar la lavandería."
+            },
+            {
+              "es": "Rescatar al empleado, aunque pierda al muchacho."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "El rescate pesa más que conservar una pista."
+          },
+          "grammarIds": [
+            "te-shimau"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "と",
+              "reading": "と",
+              "lemmaId": "to"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren y Sui esperan aquí."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "見",
+              "reading": "み",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "ながら",
+              "reading": "ながら",
+              "lemmaId": "nagara"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperan mirando."
+          },
+          "grammarIds": [
+            "nagara"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "食べ",
+              "reading": "たべ",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "ながら",
+              "reading": "ながら",
+              "lemmaId": "nagara"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren mira mientras come."
+          },
+          "grammarIds": [
+            "nagara"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "変わる",
+              "reading": "かわる",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche y además los nombres cambian."
+          },
+          "grammarIds": [
+            "shi-reasons"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "同じ",
+              "reading": "おなじ",
+              "lemmaId": "onaji"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La persona es la misma."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No saben el nombre."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "霊",
+              "reading": "れい",
+              "lemmaId": "rei"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es un fantasma."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "同じ",
+              "reading": "おなじ",
+              "lemmaId": "onaji"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay una persona igual aquí."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "食べて",
+              "reading": "たべて",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "しまった",
+              "reading": "しまった",
+              "lemmaId": "shimau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El nanashi se ha comido el nombre."
+          },
+          "grammarIds": [
+            "te-shimau"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "出て",
+              "reading": "でて",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "しまった",
+              "reading": "しまった",
+              "lemmaId": "shimau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquella persona ya salió."
+          },
+          "grammarIds": [
+            "te-shimau"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "みたいな",
+              "reading": "みたいな",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Había alguien parecido al hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "その",
+              "reading": "その",
+              "lemmaId": "sono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見た",
+              "reading": "みた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren vio a esa persona."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけた",
+              "reading": "つけた",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui encendió el farol."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助ける",
+              "reading": "たすける",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayudo a esta persona."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "くれた",
+              "reading": "くれた",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren nos ayudó."
+          },
+          "grammarIds": [
+            "kureru-request"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos vinieron aquí."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro escucha la voz."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "変わる",
+              "reading": "かわる",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "変わる",
+              "reading": "かわる",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cambia el nombre y también cambia la voz."
+          },
+          "grammarIds": [
+            "shi-reasons"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos esperan."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ヒルコ",
+              "reading": "ヒルコ",
+              "lemmaId": "hiruko"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hiruko llegó."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c12-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace Sui durante la espera?"
+        },
+        "options": [
+          {
+            "es": "Se marcha a buscar a Hiruko."
+          },
+          {
+            "es": "Vigila al empleado sin llamar la atención."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Las dos acciones transcurren a la vez; no esperan sin observar."
+        },
+        "grammarIds": [
+          "nagara"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "見",
+              "reading": "み",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "ながら",
+              "reading": "ながら",
+              "lemmaId": "nagara"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperan mirando."
+          },
+          "grammarIds": [
+            "nagara"
+          ]
+        }
+      },
+      {
+        "id": "c12-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué diferencia al empleado que vuelve del cuarto?"
+        },
+        "options": [
+          {
+            "es": "Ya no trae la cesta y sonríe sin pestañear."
+          },
+          {
+            "es": "Lleva el farol de Hayato."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La lista tachada prepara la sustitución que están a punto de ver."
+        },
+        "grammarIds": [
+          "shi-reasons"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "変わる",
+              "reading": "かわる",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "し",
+              "reading": "し",
+              "lemmaId": "shi-reason"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche y además los nombres cambian."
+          },
+          "grammarIds": [
+            "shi-reasons"
+          ]
+        }
+      },
+      {
+        "id": "c12-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué elección enfrenta Ren?"
+        },
+        "options": [
+          {
+            "es": "Entregar el reloj a Hiruko o romperlo."
+          },
+          {
+            "es": "Seguir al muchacho o ayudar al empleado encerrado."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "No puede perseguir y rescatar al mismo tiempo."
+        },
+        "grammarIds": [
+          "te-shimau"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "食べて",
+              "reading": "たべて",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "しまった",
+              "reading": "しまった",
+              "lemmaId": "shimau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El nanashi se ha comido el nombre."
+          },
+          "grammarIds": [
+            "te-shimau"
+          ]
+        }
+      }
+    ]
+  }
+}

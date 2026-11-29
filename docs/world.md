@@ -178,3 +178,11 @@ La continuación empieza en `n4-01`, después del capítulo 10.
 
 La cicatriz y la canción no son pruebas intercambiables: el nombre robado trae recuerdos, pero no
 convierte al muchacho en quien los vivió. La llave cae al mirar el reloj y se recoge por separado.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 12 | n4-05–07 | La lista de turnos anticipa al empleado duplicado. Ren prioriza rescatar al verdadero; el muchacho se lleva al sustituto. | Hiruko llega con una carpeta: ¿qué sabe del registro? |
+
+En la lavandería se corta la corriente, se detiene el tambor y cede el seguro antes de abrir la
+secadora. No se arranca una puerta de una máquina en movimiento. Las partículas como し se
+repasan en la tarjeta de gramática y en frases completas, sin tarjeta léxica aislada adicional.
