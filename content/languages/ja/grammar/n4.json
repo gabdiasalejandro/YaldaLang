@@ -7,7 +7,7 @@
     },
     "pattern": "N の ため(に)",
     "explanation": {
-      "es": "のために dice por quién o para qué se hace algo: 皆のために, «por todos»."
+      "es": "のために dice por quién o para qué se hace algo: 皆のために, «por todos». ため va detrás de の: この人のために結ぶ, «lo ato por esta persona». Al final de una frase corta, ために solo también se entiende: 皆のために. No cambia en formal: スイのためにやります."
     },
     "notes": [
       {
@@ -121,6 +121,230 @@
           "verb-dictionary"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "for-tame-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué expresa のために después de una persona?"
+        },
+        "options": [
+          {
+            "es": "Por quién se hace algo o a quién beneficia."
+          },
+          {
+            "es": "Quién realizó siempre la acción en el pasado."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Persona + のために indica el beneficiario; no sustituye al sujeto."
+        },
+        "grammarIds": [
+          "for-tame"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "for-tame-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Lo ato por esta persona."
+          },
+          {
+            "es": "Lo ato para perjudicar a esta persona."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "のために dice por quién o para qué se hace algo: 皆のために, «por todos»."
+        },
+        "grammarIds": [
+          "for-tame"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "この",
+              "reading": "この",
+              "lemmaId": "kono"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "結ぶ",
+              "reading": "むすぶ",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo ato por esta persona."
+          },
+          "grammarIds": [
+            "for-tame",
+            "demonstratives"
+          ]
+        }
+      },
+      {
+        "id": "for-tame-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Lo hago por Sui."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "やる",
+              "reading": "やる",
+              "lemmaId": "yaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo hago por Sui."
+          },
+          "grammarIds": [
+            "for-tame",
+            "verb-dictionary"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N の ため(に)"
+        },
+        "grammarIds": [
+          "for-tame"
+        ]
+      },
+      {
+        "id": "for-tame-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "やる",
+              "reading": "やる",
+              "lemmaId": "yaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo hago por Sui."
+          },
+          "grammarIds": [
+            "for-tame",
+            "verb-dictionary"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "やる",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es やる; N の ため(に)"
+        },
+        "grammarIds": [
+          "for-tame"
+        ]
+      }
     ]
   },
   {
@@ -131,7 +355,7 @@
     },
     "pattern": "N みたい だ · N みたいな N",
     "explanation": {
-      "es": "N + みたい dice que algo se parece a N sin serlo: 兄みたいな声, «una voz como la de mi hermano»."
+      "es": "N + みたい dice que algo se parece a N sin serlo: 兄みたいな声, «una voz como la de mi hermano». Al final de la frase, みたいだ: 兄みたいだ, «parece mi hermano». Delante de un nombre, みたいな: 化け物みたいな声. Con cortesía, みたいです. En textos formales se usa ようです, que verás más adelante. Al final de la frase, みたいだ: 兄みたいだ, «parece mi hermano». Delante de un nombre, みたいな: 化け物みたいな声. Con cortesía, みたいです. En textos formales se usa ようです, que verás más adelante."
     },
     "notes": [
       {
@@ -192,9 +416,9 @@
       {
         "tokens": [
           {
-            "surface": "人間",
-            "reading": "にんげん",
-            "lemmaId": "ningen"
+            "surface": "兄",
+            "reading": "あに",
+            "lemmaId": "ani"
           },
           {
             "surface": "みたいな",
@@ -202,9 +426,9 @@
             "lemmaId": "mitai"
           },
           {
-            "surface": "化け物",
-            "reading": "ばけもの",
-            "lemmaId": "bakemono"
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "だ",
@@ -218,7 +442,202 @@
           }
         ],
         "translation": {
-          "es": "Es un nanashi que parece una persona."
+          "es": "Es una persona parecida a mi hermano."
+        },
+        "grammarIds": [
+          "mitai",
+          "identity"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "mitai-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué 兄みたいな声 no demuestra que sea el hermano?"
+        },
+        "options": [
+          {
+            "es": "みたい confirma siempre quién habla."
+          },
+          {
+            "es": "Afirma un parecido, no una identidad."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "みたい compara con un sustantivo; delante de otro sustantivo lleva な."
+        },
+        "grammarIds": [
+          "mitai"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "mitai-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Parece la voz de Fumi."
+          },
+          {
+            "es": "Es con certeza la voz de Fumi."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "N + みたい dice que algo se parece a N sin serlo: 兄みたいな声, «una voz como la de mi hermano». Al final de la frase, みたいだ: 兄みたいだ, «parece mi hermano». Delante de un nombre, みたいな: 化け物みたいな声. Con cortesía, みたいです. En textos formales se usa ようです, que verás más adelante."
+        },
+        "grammarIds": [
+          "mitai"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "みたい",
+              "reading": "みたい",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Parece la voz de Fumi."
+          },
+          "grammarIds": [
+            "mitai",
+            "possession"
+          ]
+        }
+      },
+      {
+        "id": "mitai-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Es una persona parecida a mi hermano."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "みたいな",
+              "reading": "みたいな",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es una persona parecida a mi hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "identity"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón N みたい だ · N みたいな N"
+        },
+        "grammarIds": [
+          "mitai"
+        ]
+      },
+      {
+        "id": "mitai-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "みたいな",
+              "reading": "みたいな",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es una persona parecida a mi hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "identity"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "だ",
+          "じゃない"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es だ; N みたい だ · N みたいな N"
         },
         "grammarIds": [
           "mitai"
@@ -234,7 +653,7 @@
     },
     "pattern": "Frase simple + んだ · formal: 〜んです · pregunta: 〜んだ？／〜の？",
     "explanation": {
-      "es": "〜んだ añade una explicación o pide una: 待っていたんだ, «es que te estaba esperando». Con pregunta, pide que te expliquen: 何をしていたんだ？"
+      "es": "〜んだ añade una explicación o pide una: 待っていたんだ, «es que te estaba esperando». Con pregunta, pide que te expliquen: 何をしていたんだ？ La frase va en forma simple delante de んだ: 待っていたんだ, 知らないんだ, 強くなったんだ. En una pregunta casual también se usa solo の: どうしたの？ んだ pasa a んです: ここで待っていたんです."
     },
     "notes": [
       {
@@ -328,6 +747,200 @@
           "question"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "n-da-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo usarías 待っていたんだ?"
+        },
+        "options": [
+          {
+            "es": "Solo para ordenar a alguien que espere."
+          },
+          {
+            "es": "Para explicar una situación que el otro acaba de observar."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "んだ aporta explicación o conexión con el contexto; んです añade cortesía."
+        },
+        "grammarIds": [
+          "n-da"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "n-da-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Es que estaba esperando aquí."
+          },
+          {
+            "es": "Es una orden para que esperes aquí."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜んだ añade una explicación o pide una: 待っていたんだ, «es que te estaba esperando». Con pregunta, pide que te expliquen: 何をしていたんだ？"
+        },
+        "grammarIds": [
+          "n-da"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "待っていた",
+              "reading": "まっていた",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es que estaba esperando aquí."
+          },
+          "grammarIds": [
+            "n-da",
+            "te-iru"
+          ]
+        }
+      },
+      {
+        "id": "n-da-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: ¿Qué estabas haciendo?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "していた",
+              "reading": "していた",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué estabas haciendo?"
+          },
+          "grammarIds": [
+            "n-da",
+            "question"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón Frase simple + んだ · formal: 〜んです · pregunta: 〜んだ？／〜の？"
+        },
+        "grammarIds": [
+          "n-da"
+        ]
+      },
+      {
+        "id": "n-da-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "していた",
+              "reading": "していた",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué estabas haciendo?"
+          },
+          "grammarIds": [
+            "n-da",
+            "question"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "んだ",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es んだ; Frase simple + んだ · formal: 〜んです · pregunta: 〜んだ？／〜の？"
+        },
+        "grammarIds": [
+          "n-da"
+        ]
+      }
     ]
   },
   {
@@ -338,7 +951,7 @@
     },
     "pattern": "V う → V え + る (行く → 行ける) · V る → V られる (開ける → 開けられる) · 見える: verse",
     "explanation": {
-      "es": "El potencial dice lo que se puede hacer: 開けられる, «se puede abrir». 見える no es «poder mirar», sino «verse»: 駅が見える, «se ve la estación»."
+      "es": "El potencial dice lo que se puede hacer: 開けられる, «se puede abrir». 見える no es «poder mirar», sino «verse»: 駅が見える, «se ve la estación». Los verbos en う cambian a la e y añaden る: 行ける, «puedo ir». Los verbos en る cambian る por られる: 開けられる, 見られる. Lo que se puede hacer suele ir con が. El potencial es un verbo en る y pasa a ます como los demás: 行けます, 行けません."
     },
     "notes": [
       {
@@ -445,6 +1058,225 @@
         "grammarIds": [
           "potential",
           "place-de"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "potential-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué diferencia hay entre 見える y 見られる?"
+        },
+        "options": [
+          {
+            "es": "Las dos son siempre órdenes para mirar."
+          },
+          {
+            "es": "見える dice que algo es visible; 見られる expresa posibilidad de mirarlo."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "El potencial expresa capacidad o posibilidad; 見える describe visibilidad."
+        },
+        "grammarIds": [
+          "potential"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "potential-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Allí se ve la estación."
+          },
+          {
+            "es": "La estación está totalmente oculta."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El potencial dice lo que se puede hacer: 開けられる, «se puede abrir». 見える no es «poder mirar», sino «verse»: 駅が見える, «se ve la estación»."
+        },
+        "grammarIds": [
+          "potential"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Allí se ve la estación."
+          },
+          "grammarIds": [
+            "potential",
+            "location"
+          ]
+        }
+      },
+      {
+        "id": "potential-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Esto se puede abrir en la estación."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "開けられる",
+              "reading": "あけられる",
+              "lemmaId": "akeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto se puede abrir en la estación."
+          },
+          "grammarIds": [
+            "potential",
+            "place-de"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V う → V え + る (行く → 行ける) · V る → V られる (開ける → 開けられる) · 見える: verse"
+        },
+        "grammarIds": [
+          "potential"
+        ]
+      },
+      {
+        "id": "potential-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "開けられる",
+              "reading": "あけられる",
+              "lemmaId": "akeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto se puede abrir en la estación."
+          },
+          "grammarIds": [
+            "potential",
+            "place-de"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "開けられる",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 開けられる; V う → V え + る (行く → 行ける) · V る → V られる (開ける → 開けられる) · 見える: verse"
+        },
+        "grammarIds": [
+          "potential"
         ]
       }
     ]

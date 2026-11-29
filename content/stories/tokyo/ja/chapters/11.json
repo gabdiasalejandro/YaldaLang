@@ -1,0 +1,2069 @@
+{
+  "id": "tokyo-ja-c11",
+  "title": {
+    "es": "El hermano del otro lado"
+  },
+  "cover": "/arcs/arc-11.webp",
+  "recap": [
+    {
+      "id": "c11-recap0",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El muchacho se vuelve. Tiene la cara del hermano de Ren, pero la de hace diez años."
+      }
+    },
+    {
+      "id": "c11-recap1",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "El apagón permitió atar a Sen’na con su primer nombre robado: Nao. Sui recuperó su nombre gracias a la cinta que la recordaba."
+      }
+    },
+    {
+      "id": "c11-recap2",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Fumi envió un reloj de bolsillo rescatado del río. El dibujo de su tapa llevó a Ren hasta este puente."
+      }
+    },
+    {
+      "id": "c11-recap3",
+      "kind": "narration",
+      "speaker": "hayato",
+      "text": {
+        "es": "Ahora escucho por radio. Le pedí que no confundiera una cara conocida con una identidad comprobada."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tokyo-ja-c11-l1",
+      "unit": "n4-01",
+      "title": {
+        "es": "La cara del puente"
+      },
+      "prep": {
+        "grammar": [
+          "for-tame"
+        ],
+        "vocab": [
+          "tame"
+        ],
+        "cards": [
+          "tame"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch10-figure-bridge.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c11-l1-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren cruza con el reloj en una mano y el farol en la otra. El muchacho no intenta huir. Sus ojos siguen el reloj, como si lo reconocieran mejor que al propio Ren."
+            }
+          },
+          {
+            "id": "c11-l1-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vine por mi hermano."
+            },
+            "grammarIds": [
+              "for-tame",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c11-l1-d2",
+            "kind": "dialogue",
+            "speaker": "boy",
+            "tokens": [
+              {
+                "surface": "レン",
+                "reading": "レン",
+                "lemmaId": "ren"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "待っていた",
+                "reading": "まっていた",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estaba esperando por Ren."
+            },
+            "grammarIds": [
+              "for-tame",
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c11-l1-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ナオ",
+                "reading": "ナオ",
+                "lemmaId": "nao"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Te llamas Nao?"
+            },
+            "grammarIds": [
+              "question",
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l1-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "El muchacho baja la mirada en vez de contestar. Yo le pido a Ren que mantenga la distancia. Quien espera por ti todavía puede estar usando el nombre de otro."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l1-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué necesita comprobar Ren?"
+          },
+          "options": [
+            {
+              "es": "Si el reloj funciona con electricidad."
+            },
+            {
+              "es": "Si la cara pertenece realmente a su hermano."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "El parecido no basta para certificar una identidad."
+          },
+          "grammarIds": [
+            "for-tame"
+          ]
+        },
+        {
+          "id": "c11-l1-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "Vine por mi hermano."
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 兄のために来た。"
+          },
+          "grammarIds": [
+            "for-tame"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vine por mi hermano."
+            },
+            "grammarIds": [
+              "for-tame",
+              "past-verb"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c11-l2",
+      "unit": "n4-02",
+      "title": {
+        "es": "La llave que cae"
+      },
+      "prep": {
+        "grammar": [
+          "mitai"
+        ],
+        "vocab": [
+          "mitai"
+        ],
+        "cards": [
+          "mitai"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch11-dropped-key.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c11-l2-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Una llave cae del abrigo claro y rueda hasta los pies de Ren. El muchacho no la recoge. Mira la llave, el reloj y la estación de la otra orilla. Sui llega por detrás y sigue su mirada."
+            }
+          },
+          {
+            "id": "c11-l2-d1",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "みたいな",
+                "reading": "みたいな",
+                "lemmaId": "mitai"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es alguien parecido a tu hermano."
+            },
+            "grammarIds": [
+              "mitai"
+            ]
+          },
+          {
+            "id": "c11-l2-d2",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "みたい",
+                "reading": "みたい",
+                "lemmaId": "mitai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Parece la voz de mi hermano."
+            },
+            "grammarIds": [
+              "mitai",
+              "possession"
+            ]
+          },
+          {
+            "id": "c11-l2-d3",
+            "kind": "dialogue",
+            "speaker": "boy",
+            "tokens": [
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es la estación."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l2-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui recoge la llave con un pañuelo. El muchacho asiente cuando señala las consignas. Ren guarda el reloj separado de la llave; una pista no debe hacer desaparecer la otra."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l2-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué señala el muchacho sin explicarlo?"
+          },
+          "options": [
+            {
+              "es": "La estación y sus consignas."
+            },
+            {
+              "es": "El lugar donde murió Sui."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La llave conduce a una taquilla, no confirma todavía su nombre."
+          },
+          "grammarIds": [
+            "mitai"
+          ]
+        },
+        {
+          "id": "c11-l2-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Es alguien parecido a tu hermano."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: 兄みたいな人だ。"
+          },
+          "grammarIds": [
+            "mitai"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "兄",
+                "reading": "あに",
+                "lemmaId": "ani"
+              },
+              {
+                "surface": "みたいな",
+                "reading": "みたいな",
+                "lemmaId": "mitai"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es alguien parecido a tu hermano."
+            },
+            "grammarIds": [
+              "mitai"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c11-l3",
+      "unit": "n4-03",
+      "title": {
+        "es": "Las tres etiquetas"
+      },
+      "prep": {
+        "grammar": [
+          "n-da"
+        ],
+        "vocab": [
+          "nda"
+        ],
+        "cards": [
+          "nda"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch11-locker-labels.webp",
+        "background": "/scenes/coin-lockers.webp",
+        "lines": [
+          {
+            "id": "c11-l3-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "La llave abre una taquilla al fondo del pasillo. Dentro hay tres etiquetas de cartón atadas con hilo y una hoja de horas. Sui recuerda las etiquetas de los objetos del primer andén."
+            }
+          },
+          {
+            "id": "c11-l3-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "していた",
+                "reading": "していた",
+                "lemmaId": "suru"
+              },
+              {
+                "surface": "んだ",
+                "reading": "んだ",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué estabas haciendo?"
+            },
+            "grammarIds": [
+              "n-da",
+              "te-iru",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c11-l3-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待っていた",
+                "reading": "まっていた",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "んだ",
+                "reading": "んだ",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es que estaba esperando aquí."
+            },
+            "grammarIds": [
+              "n-da",
+              "te-iru",
+              "place-de"
+            ]
+          },
+          {
+            "id": "c11-l3-n3",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Sui explica por qué tardó en seguirlo: había vuelto a revisar el plano. Ahora anota dónde encontraron cada cosa y guarda la hoja. Todavía no sabemos quién entrega qué a esas horas."
+            }
+          },
+          {
+            "id": "c11-l3-d4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "ため",
+                "reading": "ため",
+                "lemmaId": "tame"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vinieron por todos."
+            },
+            "grammarIds": [
+              "for-tame"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l3-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué encontraron en la consigna?"
+          },
+          "options": [
+            {
+              "es": "El nombre completo del muchacho."
+            },
+            {
+              "es": "Tres etiquetas y una hoja con horas."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La hoja sugiere un horario de entregas; no resuelve su identidad."
+          },
+          "grammarIds": [
+            "n-da"
+          ]
+        },
+        {
+          "id": "c11-l3-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "¿Qué estabas haciendo?"
+            },
+            {
+              "es": "La frase niega lo que dice la traducción."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "La forma usada es: 何をしていたんだ？"
+          },
+          "grammarIds": [
+            "n-da"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "していた",
+                "reading": "していた",
+                "lemmaId": "suru"
+              },
+              {
+                "surface": "んだ",
+                "reading": "んだ",
+                "lemmaId": "nda"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué estabas haciendo?"
+            },
+            "grammarIds": [
+              "n-da",
+              "te-iru",
+              "object-wo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ja-c11-l4",
+      "unit": "n4-04",
+      "title": {
+        "es": "La canción y la mano"
+      },
+      "prep": {
+        "grammar": [
+          "potential"
+        ],
+        "vocab": [
+          "mieru",
+          "akeru",
+          "uta"
+        ],
+        "cards": [
+          "mieru",
+          "akeru",
+          "uta"
+        ]
+      },
+      "scene": {
+        "panel": "/panels/ch10-figure-bridge.webp",
+        "background": "/scenes/name-bridge.webp",
+        "lines": [
+          {
+            "id": "c11-l4-n0",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Al volver al puente, el muchacho tararea una canción lenta. Ren la reconoce y esconde la mano izquierda. Le pido por radio que se la muestre: la cicatriz pertenece a un recuerdo que solo su hermano debería conocer."
+            }
+          },
+          {
+            "id": "c11-l4-d1",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "歌",
+                "reading": "うた",
+                "lemmaId": "uta"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "聞く",
+                "reading": "きく",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "こと",
+                "reading": "こと",
+                "lemmaId": "koto"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "できる",
+                "reading": "できる",
+                "lemmaId": "dekiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Puedo escuchar una canción."
+            },
+            "grammarIds": [
+              "koto-dekiru"
+            ]
+          },
+          {
+            "id": "c11-l4-d2",
+            "kind": "dialogue",
+            "speaker": "sui",
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "見える",
+                "reading": "みえる",
+                "lemmaId": "mieru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí se ve la estación."
+            },
+            "grammarIds": [
+              "potential"
+            ]
+          },
+          {
+            "id": "c11-l4-d3",
+            "kind": "dialogue",
+            "speaker": "ren",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "開けられる",
+                "reading": "あけられる",
+                "lemmaId": "akeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto se puede abrir en la estación."
+            },
+            "grammarIds": [
+              "potential",
+              "place-de"
+            ]
+          },
+          {
+            "id": "c11-l4-n4",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "Ren enseña la mano. El muchacho aparta los ojos de la cicatriz y señala la otra orilla. Cuando Ren levanta el farol, solo queda niebla. Ha reconocido la canción; no ha explicado la herida."
+            }
+          },
+          {
+            "id": "c11-l4-n5",
+            "kind": "narration",
+            "speaker": "hayato",
+            "text": {
+              "es": "A la mañana siguiente, Kai nos espera en el sentō. Recorro la hoja de horas con el dedo. Sui le da la vuelta: detrás está la dirección de una lavandería abierta toda la noche."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l4-story",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué sigue abierta la duda sobre el muchacho?"
+          },
+          "options": [
+            {
+              "es": "Reconoce la canción, pero no explica la cicatriz."
+            },
+            {
+              "es": "No tiene ninguna relación con las etiquetas."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Saber una canción no demuestra haber vivido el recuerdo de la mano."
+          },
+          "grammarIds": [
+            "potential"
+          ]
+        },
+        {
+          "id": "c11-l4-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué comunica esta frase?"
+          },
+          "options": [
+            {
+              "es": "La frase niega lo que dice la traducción."
+            },
+            {
+              "es": "Allí se ve la estación."
+            }
+          ],
+          "answer": 1,
+          "feedback": {
+            "es": "La forma usada es: あそこに駅が見える。"
+          },
+          "grammarIds": [
+            "potential"
+          ],
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "駅",
+                "reading": "えき",
+                "lemmaId": "eki"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "見える",
+                "reading": "みえる",
+                "lemmaId": "mieru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí se ve la estación."
+            },
+            "grammarIds": [
+              "potential"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren vino por su hermano."
+          },
+          "grammarIds": [
+            "for-tame",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "みたいな",
+              "reading": "みたいな",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Había alguien parecido a su hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "みたい",
+              "reading": "みたい",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Parece la voz de su hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ナオ",
+              "reading": "ナオ",
+              "lemmaId": "nao"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Se llama Nao?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "まだ",
+              "reading": "まだ",
+              "lemmaId": "mada"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todavía no sabemos el nombre."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se ve la estación."
+          },
+          "grammarIds": [
+            "potential"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行った",
+              "reading": "いった",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren fue a la estación."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "開けられる",
+              "reading": "あけられる",
+              "lemmaId": "akeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esto se puede abrir en la estación."
+          },
+          "grammarIds": [
+            "potential",
+            "place-de"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay cosas."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見た",
+              "reading": "みた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui lo vio."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待っていた",
+              "reading": "まっていた",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es que estaba esperando aquí."
+          },
+          "grammarIds": [
+            "n-da",
+            "te-iru",
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "何",
+              "reading": "なに",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "していた",
+              "reading": "していた",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué estabas haciendo?"
+          },
+          "grammarIds": [
+            "n-da",
+            "te-iru",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui también vino aquí."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "lemmaId": "uta"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できる",
+              "reading": "できる",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pueden escuchar la canción."
+          },
+          "grammarIds": [
+            "koto-dekiru",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "lemmaId": "uta"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "覚えている",
+              "reading": "おぼえている",
+              "lemmaId": "oboeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren recuerda la canción."
+          },
+          "grammarIds": [
+            "te-iru",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mira esto."
+          },
+          "grammarIds": [
+            "te-request",
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "知っている",
+              "reading": "しっている",
+              "lemmaId": "shiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mi hermano lo sabe."
+          },
+          "grammarIds": [
+            "te-iru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰った",
+              "reading": "かえった",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquella persona se fue."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "守る",
+              "reading": "まもる",
+              "lemmaId": "mamoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Protegemos los nombres por todos."
+          },
+          "grammarIds": [
+            "for-tame",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待っている",
+              "reading": "まっている",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El maestro está esperando aquí."
+          },
+          "grammarIds": [
+            "te-iru",
+            "place-de"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c11-eval0",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué necesita comprobar Ren?"
+        },
+        "options": [
+          {
+            "es": "Si la cara pertenece realmente a su hermano."
+          },
+          {
+            "es": "Si el reloj funciona con electricidad."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El parecido no basta para certificar una identidad."
+        },
+        "grammarIds": [
+          "for-tame"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "ため",
+              "reading": "ため",
+              "lemmaId": "tame"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren vino por su hermano."
+          },
+          "grammarIds": [
+            "for-tame",
+            "past-verb"
+          ]
+        }
+      },
+      {
+        "id": "c11-eval1",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué señala el muchacho sin explicarlo?"
+        },
+        "options": [
+          {
+            "es": "El lugar donde murió Sui."
+          },
+          {
+            "es": "La estación y sus consignas."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "La llave conduce a una taquilla, no confirma todavía su nombre."
+        },
+        "grammarIds": [
+          "mitai"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "兄",
+              "reading": "あに",
+              "lemmaId": "ani"
+            },
+            {
+              "surface": "みたいな",
+              "reading": "みたいな",
+              "lemmaId": "mitai"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Había alguien parecido a su hermano."
+          },
+          "grammarIds": [
+            "mitai",
+            "existence",
+            "past-verb"
+          ]
+        }
+      },
+      {
+        "id": "c11-eval2",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué encontraron en la consigna?"
+        },
+        "options": [
+          {
+            "es": "Tres etiquetas y una hoja con horas."
+          },
+          {
+            "es": "El nombre completo del muchacho."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La hoja sugiere un horario de entregas; no resuelve su identidad."
+        },
+        "grammarIds": [
+          "n-da"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待っていた",
+              "reading": "まっていた",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "んだ",
+              "reading": "んだ",
+              "lemmaId": "nda"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es que estaba esperando aquí."
+          },
+          "grammarIds": [
+            "n-da",
+            "te-iru",
+            "place-de"
+          ]
+        }
+      },
+      {
+        "id": "c11-eval3",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué sigue abierta la duda sobre el muchacho?"
+        },
+        "options": [
+          {
+            "es": "No tiene ninguna relación con las etiquetas."
+          },
+          {
+            "es": "Reconoce la canción, pero no explica la cicatriz."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Saber una canción no demuestra haber vivido el recuerdo de la mano."
+        },
+        "grammarIds": [
+          "potential"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se ve la estación."
+          },
+          "grammarIds": [
+            "potential"
+          ]
+        }
+      }
+    ]
+  }
+}

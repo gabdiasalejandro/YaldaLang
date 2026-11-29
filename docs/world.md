@@ -166,4 +166,15 @@ las reglas que todavía exceden la gramática disponible se narran en español.
 - El reloj procede del paso del río y llega en el paquete de Fumi. Su puente dibujado abre la
   continuación; Hiruko sigue libre y la desaparición de Nao sigue sin resolverse.
 
-Todo el arte de estos capítulos se reutiliza del inventario de `docs/design/assets.md`.
+El arte se registra en `docs/design/assets.md`; el remake incorpora además fondos nuevos de calderas, túnel y casa de Fumi, generados e integrados en el mismo inventario.
+
+## 7. Continuidad N4 del remake
+
+La continuación empieza en `n4-01`, después del capítulo 10.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 11 | n4-01–04 | La cara y la canción sugieren a Nao, pero el muchacho no explica la cicatriz. Su llave lleva a tres etiquetas y un horario de la lavandería. | ¿Qué se entrega durante los turnos nocturnos? |
+
+La cicatriz y la canción no son pruebas intercambiables: el nombre robado trae recuerdos, pero no
+convierte al muchacho en quien los vivió. La llave cae al mirar el reloj y se recoge por separado.

@@ -193,6 +193,16 @@
       {
         "tokens": [
           {
+            "surface": "ここ",
+            "reading": "ここ",
+            "lemmaId": "koko"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
             "surface": "待っていた",
             "reading": "まっていた",
             "lemmaId": "matsu"
@@ -209,11 +219,12 @@
           }
         ],
         "translation": {
-          "es": "Es que te estaba esperando."
+          "es": "Es que estaba esperando aquí."
         },
         "grammarIds": [
           "n-da",
-          "te-iru"
+          "te-iru",
+          "place-de"
         ]
       }
     ]
@@ -243,21 +254,6 @@
       {
         "tokens": [
           {
-            "surface": "ここ",
-            "reading": "ここ",
-            "lemmaId": "koko"
-          },
-          {
-            "surface": "から",
-            "reading": "から",
-            "lemmaId": "kara"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
             "surface": "駅",
             "reading": "えき",
             "lemmaId": "eki"
@@ -279,11 +275,10 @@
           }
         ],
         "translation": {
-          "es": "Desde aquí se ve la estación."
+          "es": "Se ve la estación."
         },
         "grammarIds": [
-          "potential",
-          "subject-ga"
+          "potential"
         ]
       }
     ]
@@ -367,8 +362,8 @@
             "lemmaId": "wo"
           },
           {
-            "surface": "開けて",
-            "reading": "あけて",
+            "surface": "開ける",
+            "reading": "あける",
             "lemmaId": "akeru"
           },
           {
@@ -378,10 +373,9 @@
           }
         ],
         "translation": {
-          "es": "Abre esto."
+          "es": "Abro esto."
         },
         "grammarIds": [
-          "te-request",
           "object-wo"
         ]
       }
@@ -479,29 +473,19 @@
       {
         "tokens": [
           {
-            "surface": "この",
-            "reading": "この",
-            "lemmaId": "kono"
-          },
-          {
             "surface": "歌",
             "reading": "うた",
             "lemmaId": "uta"
           },
           {
-            "surface": "が",
-            "reading": "が",
-            "lemmaId": "ga"
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
           },
           {
-            "surface": "好き",
-            "reading": "すき",
-            "lemmaId": "suki"
-          },
-          {
-            "surface": "だ",
-            "reading": "だ",
-            "lemmaId": "da"
+            "surface": "聞く",
+            "reading": "きく",
+            "lemmaId": "kiku"
           },
           {
             "surface": "。",
@@ -510,10 +494,10 @@
           }
         ],
         "translation": {
-          "es": "Me gusta esta canción."
+          "es": "Escucho una canción."
         },
         "grammarIds": [
-          "like-dislike"
+          "object-wo"
         ]
       }
     ]
