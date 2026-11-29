@@ -161,3 +161,7 @@ farol se cuentan todavía en la narración española del mentor.
 En el remake, R4 y R5 se explican por separado, después de que su coste se ve en acción. El lazo
 se muestra entre ambas: proteger exige mantener a la otra persona a la vista, expone el nombre
 del guardián, solo protege a una persona y no se puede atar a uno mismo.
+
+| Capítulo | Preparación o recompensa | Pregunta abierta |
+|---|---|---|
+| 7 | Ren protege a Yū sin adivinar el nombre del sabueso. El niño también esperaba a Hiruko; su tarjeta dibuja la entrada del túnel. | ¿Por qué Hiruko citó al niño y al equipo en la misma zona? |

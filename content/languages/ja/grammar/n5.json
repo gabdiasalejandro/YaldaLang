@@ -9749,7 +9749,7 @@
     },
     "pattern": "V て · V て ください",
     "explanation": {
-      "es": "La forma en て sola pide algo con confianza; con ください, con cortesía: 待って／待ってください."
+      "es": "La forma en て sola pide algo con confianza; con ください, con cortesía: 待って／待ってください. Entre amigos basta la forma en て: 待って, «espera»; 見て, «mira»; 使って, «usa». Se forma desde el verbo: 待つ → 待って, 見る → 見て, 使う → 使って, する → して. Con desconocidos o mayores se añade ください: ここで待ってください, «esperen aquí, por favor»."
     },
     "notes": [
       {
@@ -9822,6 +9822,179 @@
           "place-de"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "te-request-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué cambia al añadir ください a 待って?"
+        },
+        "options": [
+          {
+            "es": "La petición se vuelve cortés."
+          },
+          {
+            "es": "La acción se vuelve pasada."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma en て permite pedir una acción; ください añade cortesía."
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "te-request-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¡Espera!"
+          },
+          {
+            "es": "Lo contrario: ¡Espera!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma en て sola pide algo con confianza; con ください, con cortesía: 待って／待ってください."
+        },
+        "grammarIds": [
+          "te-request"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Espera!"
+          },
+          "grammarIds": [
+            "te-request"
+          ]
+        }
+      },
+      {
+        "id": "te-request-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Esperen aquí, por favor."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperen aquí, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "place-de"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V て · V て ください"
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "id": "te-request-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperen aquí, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "place-de"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "ください",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ください; V て · V て ください"
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      }
     ]
   },
   {
@@ -9832,7 +10005,7 @@
     },
     "pattern": "V て いる · V て いた",
     "explanation": {
-      "es": "〜ている dice lo que está pasando ahora: 見ている, «está mirando». En pasado, 〜ていた."
+      "es": "〜ている dice lo que está pasando ahora: 見ている, «está mirando». En pasado, 〜ていた. Se une いる a la forma en て: 見て + いる = 見ている, «está mirando». 待っていた: «estaba esperando». En la conversación, い se suele perder: 見てる. En formal, いる pasa a います: 見ています, 待っていました."
     },
     "notes": [
       {
@@ -9917,6 +10090,180 @@
           "subject-ga"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "te-iru-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué diferencia hay entre 見る y 見ている?"
+        },
+        "options": [
+          {
+            "es": "見る puede expresar hábito o futuro; 見ている presenta la acción en curso."
+          },
+          {
+            "es": "見る siempre es pasado y 見ている siempre es futuro."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ている sitúa la acción en desarrollo; algunos verbos expresan un estado resultante."
+        },
+        "grammarIds": [
+          "te-iru"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "te-iru-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "El nanashi nos está mirando."
+          },
+          {
+            "es": "Lo contrario: El nanashi nos está mirando."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜ている dice lo que está pasando ahora: 見ている, «está mirando». En pasado, 〜ていた."
+        },
+        "grammarIds": [
+          "te-iru"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見ている",
+              "reading": "みている",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El nanashi nos está mirando."
+          },
+          "grammarIds": [
+            "te-iru",
+            "subject-ga"
+          ]
+        }
+      },
+      {
+        "id": "te-iru-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Todos están esperando."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "待っている",
+              "reading": "まっている",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos están esperando."
+          },
+          "grammarIds": [
+            "te-iru",
+            "subject-ga"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V て いる · V て いた"
+        },
+        "grammarIds": [
+          "te-iru"
+        ]
+      },
+      {
+        "id": "te-iru-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "待っている",
+              "reading": "まっている",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos están esperando."
+          },
+          "grammarIds": [
+            "te-iru",
+            "subject-ga"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "待っている",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 待っている; V て いる · V て いた"
+        },
+        "grammarIds": [
+          "te-iru"
+        ]
+      }
     ]
   },
   {
@@ -9927,7 +10274,7 @@
     },
     "pattern": "V て くれ · V て くれた",
     "explanation": {
-      "es": "〜てくれ pide un favor con confianza; 〜てくれた cuenta que alguien hizo algo por ti o por los tuyos."
+      "es": "〜てくれ pide un favor con confianza; 〜てくれた cuenta que alguien hizo algo por ti o por los tuyos. スイ、助けてくれ: «Sui, ayúdame (o ayúdalo)». レンが助けてくれた: «Ren me ayudó». La ayuda llega a quien habla o a su grupo. Con desconocidos se usa 〜てください: 助けてください. En formal, 〜てくれた pasa a 〜てくれました."
     },
     "notes": [
       {
@@ -10031,6 +10378,207 @@
           "kureru-request",
           "past-verb",
           "subject-ga"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "kureru-request-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué añade くれた a 助けて?"
+        },
+        "options": [
+          {
+            "es": "Que alguien hizo ese favor por el hablante o su grupo."
+          },
+          {
+            "es": "Que se prohíbe ayudar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "てくれ pide un favor con confianza; てくれた reconoce uno recibido."
+        },
+        "grammarIds": [
+          "kureru-request"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "kureru-request-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "¡Sui, ayuda a Yū!"
+          },
+          {
+            "es": "Lo contrario: ¡Sui, ayuda a Yū!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜てくれ pide un favor con confianza; 〜てくれた cuenta que alguien hizo algo por ti o por los tuyos."
+        },
+        "grammarIds": [
+          "kureru-request"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ユウ",
+              "reading": "ユウ",
+              "lemmaId": "yuu"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "くれ",
+              "reading": "くれ",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Sui, ayuda a Yū!"
+          },
+          "grammarIds": [
+            "kureru-request",
+            "object-wo"
+          ]
+        }
+      },
+      {
+        "id": "kureru-request-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Ren me ayudó."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "くれた",
+              "reading": "くれた",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren me ayudó."
+          },
+          "grammarIds": [
+            "kureru-request",
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V て くれ · V て くれた"
+        },
+        "grammarIds": [
+          "kureru-request"
+        ]
+      },
+      {
+        "id": "kureru-request-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "くれた",
+              "reading": "くれた",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren me ayudó."
+          },
+          "grammarIds": [
+            "kureru-request",
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "くれた",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es くれた; V て くれ · V て くれた"
+        },
+        "grammarIds": [
+          "kureru-request"
         ]
       }
     ]
