@@ -77,9 +77,12 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
   compiladas). Por defecto, japonés + Tokio. La elección se guarda en el dispositivo.
 - **Camino:** los capítulos de la historia en el orden sugerido. **Nada se bloquea.** Cada lección
   muestra su gramática y una vista previa de sus palabras nuevas. Un capítulo en modo lectura lleva
-  su etiqueta, y uno con fallos en la evaluación recomienda «Repasa: …».
-- **Reproductor:** «Antes, en…» → por lección, preparación (gramática, patrón, notas, ejemplos,
-  preguntas de concepto con reintento y vocabulario con audio y mini-ficha) → escena (viñeta grande
+  su etiqueta, y uno con fallos en la evaluación recomienda «Repasa: …». Una lección completada
+  lleva un pequeño sello «Hecho» arriba a la derecha de su tarjeta (su nodo conserva el número).
+- **Reproductor:** «Antes, en…» → por lección, preparación en tarjetas que se pasan una a una, como
+  en Busuu (puntos de progreso, atrás y siguiente, deslizar): primero una tarjeta por palabra nueva
+  (ayuda de lectura, audio, significado, mini-ficha y un ejemplo) y después la gramática, partida en
+  patrón con explicación, notas, ejemplos y una tarjeta por pregunta de concepto con reintento → escena (viñeta grande
   y luego novela visual: fondo, retrato de quien habla y una caja de texto que avanza con un toque,
   con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
   suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
@@ -167,6 +170,8 @@ que se muestra mientras el usuario no la domina y se oculta cuando sí.
   sustantivo la lleva aunque se lea como se escribe.
 - El motor define la interfaz `ReadingAid` (`needsAid` y `render`) y el paquete de idioma la
   implementa. En la web, todo texto tokenizado pasa por un solo componente (`ReadingText`).
+- El paquete también decide si hay espacio entre dos tokens al mostrarlos (`spaceBetween`): ja
+  nunca; de y ru entre palabras, con la puntuación pegada.
 - Cada idioma define *qué* es la ayuda:
   - **ja:** furigana
   - **ru:** marca de acento tónico (за́мок / замо́к)
@@ -253,6 +258,8 @@ pagos ni planes en el MVP.
   reproduce. El build solo extrae de ellos el inventario de tarjetas que conservan los usuarios.
 - Los IDs de tarjeta llevan prefijo (`ja:w:<slug>`, `ja:g:<slug>`) y no cambian nunca. En los archivos
   de contenido se escriben los slugs sin prefijo.
+- Los nombres propios (personajes, reinos, lugares) se marcan con `kind: "name"` en el vocabulario.
+  No son vocabulario: nunca van en `prep.vocab` ni como tarjeta, y sus tokens no necesitan introducción.
 - Las oraciones se guardan tokenizadas (superficie, lectura y `lemmaId` por token), para no
   depender de un tokenizador en tiempo de ejecución.
 - `tools/content/` compila el contenido a JSON estático para la app y **valida**:

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { joinTokens } from '@yalda/shared/language-pack'
 import { japanese } from './index'
 
 const word = (surface: string, id = 'w') => ({ id, surface, reading: surface, meaning: { es: id }, examples: [] })
@@ -14,6 +15,11 @@ describe('Japanese language pack', () => {
 
   it('never needs furigana when the surface already is the reading', () => {
     expect(japanese.readingAid.needsAid({ surface: 'わたし', reading: 'わたし', lemmaId: 'ja:w:watashi' }, word('わたし'))).toBe(false)
+  })
+
+  it('joins tokens without spaces, as written Japanese does', () => {
+    const tokens = ['俺', 'は', '行く', '。'].map(surface => ({ surface, reading: surface, lemmaId: surface === '。' ? 'punct' : surface }))
+    expect(joinTokens(japanese, tokens)).toBe('俺は行く。')
   })
 
   it('accepts only Japanese punctuation', () => {

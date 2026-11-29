@@ -1,5 +1,6 @@
 import { Fragment, isValidElement, type ReactElement, type ReactNode } from 'react'
 import { describe, expect, it } from 'vitest'
+import { joinTokens } from '@yalda/shared/language-pack'
 import { german } from './index'
 
 const word = (extra?: unknown) => ({ id: 'hund', surface: 'Hund', reading: 'Hund', meaning: { es: 'perro' }, examples: [], extra })
@@ -52,6 +53,12 @@ describe('German language pack', () => {
     expect(german.wordExtra.parse({ gender: 'm', plural: 'Hunde' })).toEqual({ gender: 'm', plural: 'Hunde' })
     expect(german.wordExtra.safeParse({ gender: 'x' }).success).toBe(false)
     expect(german.wordExtra.safeParse({ gender: 'm', kanji: [] }).success).toBe(false)
+  })
+
+  it('joins words with spaces but keeps punctuation attached, as written German does', () => {
+    const tokens = ['„', 'Hallo', ',', 'Mia', '!', '“', 'Er', 'geht', '(', 'schnell', ')', '–', 'ja', '…']
+      .map(surface => ({ surface, reading: surface, lemmaId: /\w/.test(surface) ? surface : 'punct' }))
+    expect(joinTokens(german, tokens)).toBe('„Hallo, Mia!“ Er geht (schnell) – ja…')
   })
 
   it('accepts only German punctuation', () => {

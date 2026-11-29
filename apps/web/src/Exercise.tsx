@@ -1,9 +1,9 @@
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
 import { es as m } from "@yalda/i18n";
 import type { CompiledLine, Exercise, Word } from "@yalda/shared/content";
 import { buildTiles, isCorrect, quotedLine, type Answer } from "./flow";
 import { Glyph, glyphs } from "./Icon";
-import { ReadingText, ReadingWord, useStudiedLang } from "./ReadingText";
+import { ReadingText, ReadingWord, useSpaceBetween, useStudiedLang } from "./ReadingText";
 import * as sfx from "./sfx";
 
 type Status = "open" | "right" | "wrong";
@@ -34,6 +34,7 @@ export function ExerciseView({
   onDone?: (firstCorrect: boolean) => void;
 }) {
   const htmlLang = useStudiedLang();
+  const spaceBetween = useSpaceBetween();
   const tiles = useMemo(() => (exercise.kind === "build" ? buildTiles(exercise, words) : []), [exercise, words]);
   const [answer, setAnswer] = useState<Answer>();
   const [built, setBuilt] = useState<string[]>([]);
@@ -94,15 +95,19 @@ export function ExerciseView({
       )}
       {exercise.kind === "cloze" && (
         <div className="quote cloze" lang={htmlLang}>
-          {exercise.sentence.tokens.map((token, index) =>
-            index === exercise.blank ? (
-              <span key={index} className="blank" aria-label={m.blank}>
-                {typeof answer === "number" ? exercise.options[answer] : m.blankSymbol}
-              </span>
-            ) : (
-              <ReadingWord key={index} token={token} />
-            ),
-          )}
+          {exercise.sentence.tokens.map((token, index, tokens) => (
+            <Fragment key={index}>
+              {/* The blank stands for its token, so it is spaced like the word it hides. */}
+              {index > 0 && spaceBetween(tokens[index - 1]!, token) && " "}
+              {index === exercise.blank ? (
+                <span className="blank" aria-label={m.blank}>
+                  {typeof answer === "number" ? exercise.options[answer] : m.blankSymbol}
+                </span>
+              ) : (
+                <ReadingWord token={token} />
+              )}
+            </Fragment>
+          ))}
         </div>
       )}
       {exercise.kind === "build" ? (

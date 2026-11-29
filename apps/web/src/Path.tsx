@@ -66,10 +66,13 @@ export function Path({
                 const done = completed.has(lesson.id);
                 return (
                   <li key={lesson.id} className="route-row">
-                    <span className={"node" + (done ? " done" : "")}>
-                      {done ? <Glyph icon={glyphs.check} /> : m.lessonNumber(i + 1)}
-                    </span>
+                    <span className={"node" + (done ? " node-done" : "")}>{m.lessonNumber(i + 1)}</span>
                     <article className="mission">
+                      {done && (
+                        <span className="done-stamp" role="img" aria-label={m.lessonCompleted(i + 1)}>
+                          <span aria-hidden="true">{m.completedStamp}</span>
+                        </span>
+                      )}
                       <label>{m.lesson(i + 1)}</label>
                       <h3>{lesson.title.es}</h3>
                       <ul className="chips grammar-chips">

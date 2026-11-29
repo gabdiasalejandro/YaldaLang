@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Chapter, Exercise, Grammar, StoryIndex, Word } from '../../packages/shared/src/content'
 import {
-  buildTarget, buildTiles, chapterSteps, isCorrect, lessonPreview, lessonStart, quotedLine, resumeStep, reviewPoints, shuffle,
+  buildTarget, buildTiles, chapterSteps, prepCards, isCorrect, lessonPreview, lessonStart, quotedLine, resumeStep, reviewPoints, shuffle,
 } from '../../apps/web/src/flow'
 import { availableSelections, chaptersOf, resolveSelection, studyContent } from '../../apps/web/src/course'
 
@@ -37,6 +37,34 @@ describe('chapter steps', () => {
     expect(resumeStep(steps, steps.length - 1)).toBe(0)
     expect(resumeStep(steps, 99)).toBe(0)
     expect(resumeStep(steps, undefined)).toBe(0)
+  })
+})
+
+describe('preparation cards', () => {
+  const word = (id: string) => ({ id, surface: id, reading: id, meaning: { es: id }, examples: [sentence(id)] }) as unknown as Word
+  const point = (id: string, extra: Partial<Grammar> = {}) =>
+    ({ id, title: { es: id }, pattern: 'p', explanation: { es: 'e' }, examples: [sentence('a'), sentence('b')], ...extra }) as unknown as Grammar
+  const check = (id: string) => ({ ...base, id, kind: 'choice', options: [{ es: 'a' }, { es: 'b' }], answer: 0 }) as Exercise
+  const words = new Map(['ja:w:x', 'ja:w:y'].map(id => [id, word(id)]))
+  const describeCards = (cards: ReturnType<typeof prepCards>) =>
+    cards.map(card => card.kind === 'word' ? `word:${card.word.id}` : card.kind === 'check' ? `check:${card.check.id}` : `${card.kind}:${card.point.id}`)
+
+  it('teaches every new word first, then splits each grammar point into small cards', () => {
+    const grammar = new Map([
+      ['ja:g:a', point('ja:g:a', { notes: [{ kind: 'casual', text: { es: 'n' } }], conceptChecks: [check('c1'), check('c2')] } as Partial<Grammar>)],
+      ['ja:g:b', point('ja:g:b')],
+    ])
+    const cards = prepCards(lesson(1, ['ja:g:a', 'ja:g:b'], ['ja:w:x', 'ja:w:y']) as unknown as Chapter['lessons'][number], words, grammar)
+    expect(describeCards(cards)).toEqual([
+      'word:ja:w:x', 'word:ja:w:y',
+      'pattern:ja:g:a', 'notes:ja:g:a', 'examples:ja:g:a', 'check:c1', 'check:c2',
+      'pattern:ja:g:b', 'examples:ja:g:b',
+    ])
+  })
+
+  it('skips ids missing from the compiled content', () => {
+    const cards = prepCards(lesson(1, ['ja:g:none'], ['ja:w:none']) as unknown as Chapter['lessons'][number], words, new Map())
+    expect(cards).toEqual([])
   })
 })
 

@@ -1,6 +1,6 @@
 import type { ComponentType, ReactNode } from "react";
 import type { WordSource } from "@yalda/shared/content";
-import type { LanguagePack } from "@yalda/shared/language-pack";
+import { noSpaceBetween, type LanguagePack } from "@yalda/shared/language-pack";
 import { japaneseNoteKinds, japanesePunctuation, japaneseWordExtra, kanjiEnrichment } from "./data";
 import { Furigana, KanjiNotes, japaneseReadingAid } from "./Japanese";
 
@@ -14,6 +14,7 @@ export const japanese = {
   punctuation: japanesePunctuation,
   wordExtra: japaneseWordExtra,
   grammarNoteKinds: japaneseNoteKinds,
+  spaceBetween: noSpaceBetween,
   readingAid: japaneseReadingAid,
   WordNotes: KanjiNotes,
   enrichment: kanjiEnrichment,

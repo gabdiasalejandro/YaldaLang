@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react'
 import { describe, expect, it } from 'vitest'
+import { joinTokens } from '@yalda/shared/language-pack'
 import { russian } from './index'
 
 const word = (surface: string, reading: string, forms?: { surface: string; reading: string }[]) =>
@@ -21,6 +22,12 @@ describe('Russian language pack', () => {
     const props = (visible: boolean) => (russian.readingAid.render(token, visible) as ReactElement<{ lang: string; children: string }>).props
     expect(props(true)).toEqual({ lang: 'ru', children: 'за́мок' })
     expect(props(false)).toEqual({ lang: 'ru', children: 'замок' })
+  })
+
+  it('joins words with spaces but keeps punctuation and guillemets attached', () => {
+    const tokens = ['Он', 'сказал', ':', '«', 'Привет', ',', 'друг', '!', '»', 'Да', '?']
+      .map(surface => ({ surface, reading: surface, lemmaId: /\p{L}/u.test(surface) ? surface : 'punct' }))
+    expect(joinTokens(russian, tokens)).toBe('Он сказал: «Привет, друг!» Да?')
   })
 
   it('checks at compile time that the reading is the surface plus stress marks', () => {

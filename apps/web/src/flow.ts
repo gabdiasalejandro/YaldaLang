@@ -36,6 +36,36 @@ export function resumeStep(steps: readonly Step[], saved: number | undefined): n
   return saved;
 }
 
+// ── Preparation cards ──────────────────────────────────────────────────────────────────────
+/**
+ * A lesson's preparation as a sequence of small cards (§4, Busuu style): one card per new word
+ * first, so the grammar examples only use words already shown, then each grammar point split
+ * into its pattern and explanation, its notes, its examples and one card per concept check.
+ */
+export type PrepCard =
+  | { kind: "word"; word: Word; card: boolean }
+  | { kind: "pattern"; point: Grammar }
+  | { kind: "notes"; point: Grammar }
+  | { kind: "examples"; point: Grammar }
+  | { kind: "check"; point: Grammar; check: Exercise };
+
+export function prepCards(
+  lesson: Pick<Chapter["lessons"][number], "prep">,
+  words: ReadonlyMap<string, Word>,
+  grammar: ReadonlyMap<string, Grammar>,
+): PrepCard[] {
+  const cards = new Set(lesson.prep.cards);
+  return [
+    ...lesson.prep.vocab.flatMap(id => words.get(id) ?? []).map(word => ({ kind: "word", word, card: cards.has(word.id) }) as const),
+    ...lesson.prep.grammar.flatMap(id => grammar.get(id) ?? []).flatMap((point): PrepCard[] => [
+      { kind: "pattern", point },
+      ...(point.notes?.length ? [{ kind: "notes", point } as const] : []),
+      { kind: "examples", point },
+      ...(point.conceptChecks ?? []).map(check => ({ kind: "check", point, check }) as const),
+    ]),
+  ];
+}
+
 // ── Exercises ──────────────────────────────────────────────────────────────────────────────
 /** A choice or cloze answer is the option index; a build answer is the sequence of tile ids. */
 export type Answer = number | readonly string[];

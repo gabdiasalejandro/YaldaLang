@@ -1132,10 +1132,39 @@ ol.route,
   padding: 0;
   margin: 0;
 }
-.node.done {
-  border-color: #5fb98a;
-  color: #5fb98a;
+.node.node-done {
+  border-color: var(--line);
+  color: var(--muted);
   box-shadow: none;
+}
+/* Completed lesson: a small hanko-style stamp in the card's top-right corner (§3.2). */
+.mission {
+  position: relative;
+}
+.done-stamp {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 6px;
+  border: 2px solid #5fb98a;
+  border-radius: 50%;
+  outline: 1px solid #5fb98a66;
+  outline-offset: 2px;
+  color: #5fb98a;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+.mission:has(.done-stamp) h3,
+.mission:has(.done-stamp) > label {
+  padding-right: 56px;
 }
 .mission label {
   color: var(--muted);
@@ -1362,16 +1391,14 @@ ol.route,
 .closing h1 {
   margin-bottom: 14px;
 }
-.grammar-point,
-.vocab {
+.grammar-point {
   padding: 18px;
   margin: 0 0 16px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--surface);
 }
-.grammar-point h2,
-.vocab h2 {
+.grammar-point h2 {
   font-size: 1.35rem;
   margin: 4px 0 8px;
 }
@@ -1410,26 +1437,12 @@ ol.route,
 .prose-paragraph .studied-line {
   font-size: 1.3rem;
 }
-.vocab ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 10px;
-}
-.vocab li {
-  border-top: 1px solid var(--line);
-  padding-top: 10px;
-}
 .vocab-word {
   display: flex;
   align-items: center;
   gap: 12px;
   font-size: 1.6rem;
   font-weight: 700;
-}
-.vocab li p {
-  margin: 2px 0;
 }
 .badge {
   display: inline-block;
@@ -1554,5 +1567,85 @@ ol.route,
   }
   .diagnostic-panel {
     order: 3;
+  }
+}
+
+/* Preparation cards (Busuu style): one small card at a time, clean like the exercises. */
+.prep-deck {
+  touch-action: pan-y;
+}
+.prep-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+}
+.prep-dots li {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--line);
+}
+.prep-dots .seen {
+  background: #5fb98a;
+}
+.prep-dots .current {
+  background: var(--cyan);
+  width: 20px;
+  border-radius: 4px;
+}
+.prep-card {
+  min-height: 240px;
+  padding: 18px;
+  margin: 0 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.prep-card > label {
+  color: var(--muted);
+}
+.word-card .vocab-word {
+  justify-content: center;
+  margin: 18px 0 6px;
+  font-size: 2.2rem;
+}
+.word-card .meaning {
+  text-align: center;
+  font-size: 1.15rem;
+  margin: 0 0 8px;
+}
+.word-card .badge {
+  display: block;
+  text-align: center;
+}
+.word-card .example h3 {
+  margin: 16px 0 4px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.prep-card .exercise {
+  margin: 10px 0 0;
+}
+.prep-nav {
+  display: flex;
+  gap: 10px;
+}
+.prep-nav .ghost-button {
+  flex: none;
+  width: 56px;
+  min-width: 52px;
+  padding: 0;
+  justify-content: center;
+}
+.prep-nav .primary {
+  flex: 1;
+  margin: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .prep-card {
+    animation: slide-in 0.18s ease-out;
   }
 }

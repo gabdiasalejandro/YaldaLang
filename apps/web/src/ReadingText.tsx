@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, Fragment, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import {
   readingAidRevealMs,
   readingAidState,
@@ -8,10 +8,11 @@ import {
 import { es as m } from "@yalda/i18n";
 import type { Sentence, Word } from "@yalda/shared/content";
 
-/** The studied language's reading aid and `lang` tag, taken from its language pack. */
+/** The studied language's reading aid, `lang` tag and word spacing, taken from its language pack. */
 interface StudiedLanguage {
   htmlLang: string;
   readingAid: ReadingAid<ReactNode>;
+  spaceBetween(previous: { surface: string }, next: { surface: string }): boolean;
 }
 /** Word entries by id, so the pack's aid can read a token's word (e.g. a German noun's gender). */
 type WordLookup = ReadonlyMap<string, Word>;
@@ -27,6 +28,9 @@ function useStudied(): StudiedLanguage {
 
 /** The `lang` tag of the studied language, for text outside `ReadingText` (options, tiles). */
 export const useStudiedLang = () => useStudied().htmlLang;
+
+/** The pack's rule for a space between two shown tokens (de/ru: between words; ja: never). */
+export const useSpaceBetween = () => useStudied().spaceBetween;
 
 /** A vocabulary entry seen as a token of its own lemma. */
 export const wordToken = (word: Pick<Word, "id" | "surface" | "reading">): ReadingToken => ({
@@ -128,14 +132,20 @@ export function ReadingText({
   /** Tapping a known word opens its sheet (reading text); off in exercises so answers stay hidden. */
   details?: boolean;
 }) {
-  const { htmlLang } = useStudied();
+  const { htmlLang, spaceBetween } = useStudied();
   const words = useContext(Words);
   const openWord = useContext(OpenWord);
+  const { tokens } = sentence;
   return (
     <div className="studied-line" lang={htmlLang}>
-      {sentence.tokens.map((token, index) => {
+      {tokens.map((token, index) => {
         const word = details && openWord ? words.get(token.lemmaId) : undefined;
-        return <ReadingWord key={index} token={token} onOpen={word && (() => openWord!(word))} />;
+        return (
+          <Fragment key={index}>
+            {index > 0 && spaceBetween(tokens[index - 1]!, token) && " "}
+            <ReadingWord token={token} onOpen={word && (() => openWord!(word))} />
+          </Fragment>
+        );
       })}
     </div>
   );

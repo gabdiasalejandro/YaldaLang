@@ -1,7 +1,8 @@
 /**
  * Offline walkthrough of the built app (`pnpm build`, `pnpm preview`, then `pnpm test:offline`).
  * Path → Tokyo chapter 1 (recap, every lesson's prep → scene → questions, closing, evaluation)
- * → deck with earned words and grammar → a grammar review → switch to the fantasy story.
+ * → deck with earned words and grammar → a grammar review → switch to the fantasy story → the
+ * German and Russian fantasy chapters, whose words are shown with spaces between them.
  * Answers come from the compiled chapters, so the walk is deterministic. Set SHOTS=<dir> to
  * save screenshots of each stage.
  */
@@ -98,6 +99,48 @@ try {
     return lines + 1;
   }
 
+  /** Expected number of preparation cards: one per new word, then each grammar point in pieces. */
+  const prepCardCount = (lesson, points) =>
+    lesson.prep.vocab.length +
+    lesson.prep.grammar.reduce((sum, id) => {
+      const point = points.get(id);
+      return sum + 2 + (point.notes?.length ? 1 : 0) + (point.conceptChecks?.length ?? 0);
+    }, 0);
+  /**
+   * Passes a lesson's preparation cards one by one: the new words come first, then the grammar.
+   * With `checks`, it also goes back once and answers a concept check wrongly and then rightly.
+   */
+  async function walkPrep(lesson, checks) {
+    const deck = page.locator(".prep-deck");
+    assert.equal(await deck.locator(".prep-dots li").count(), prepCardCount(lesson, grammar), "one dot per preparation card");
+    if (checks) {
+      await deck.locator(".word-card").waitFor();
+      assert.ok(await fits(), "the preparation cards fit the phone width");
+      await snap("prep-word");
+      await button("Siguiente", deck).click();
+      await button("Tarjeta anterior", deck).click();
+      await deck.locator(".word-card").waitFor();
+    }
+    const firstCheck = grammar.get(lesson.prep.grammar[0]).conceptChecks?.[0];
+    let checked = false;
+    while (await button("Siguiente", deck).count()) {
+      const section = firstCheck && deck.locator(`[data-exercise="${firstCheck.id}"]`);
+      if (checks && section && !checked && (await section.count())) {
+        // A concept check gives feedback and lets the viewer try again.
+        await button(firstCheck.options[(firstCheck.answer + 1) % firstCheck.options.length].es, section).click();
+        await button("Volver a elegir", section).click();
+        await button(firstCheck.options[firstCheck.answer].es, section).click();
+        await section.getByText("¡Correcto!").waitFor();
+        await snap("prep-check");
+        checked = true;
+      }
+      if (checks && !checked && (await deck.locator(".grammar-point label", { hasText: "Patrón" }).count())) await snap("prep-grammar");
+      await button("Siguiente", deck).click();
+    }
+    if (checks && firstCheck) assert.ok(checked, "the concept check was answered on its own card");
+    await button("Ir a la escena", deck).click();
+  }
+
   await button("Abrir capítulo").first().click();
   if (tokyo.recap?.length) {
     await page.getByText("Antes, en Cazadores de Tokio…").waitFor();
@@ -106,17 +149,7 @@ try {
   }
   for (const [n, lesson] of tokyo.lessons.entries()) {
     await page.locator(".prep").waitFor();
-    if (n === 0) {
-      // A concept check gives feedback and lets the viewer try again.
-      const check = grammar.get(lesson.prep.grammar[0]).conceptChecks[0];
-      const section = page.locator(`[data-exercise="${check.id}"]`);
-      await button(check.options[(check.answer + 1) % check.options.length].es, section).click();
-      await button("Volver a elegir", section).click();
-      await button(check.options[check.answer].es, section).click();
-      await section.getByText("¡Correcto!").waitFor();
-      await snap("prep");
-    }
-    await button("Ir a la escena").click();
+    await walkPrep(lesson, n === 0);
     if (lesson.scene.panel) {
       await page.locator(".scene-open .art").waitFor();
       if (n === 0) await snap("panel");
@@ -156,6 +189,13 @@ try {
   await snap("summary");
   await button("Volver al camino", page.locator(".done")).click();
   await page.locator(".review-chip").waitFor();
+  // Completed lessons carry a small stamp in their card's corner; their node keeps its number.
+  for (const n of tokyo.lessons.keys()) {
+    await page.getByRole("img", { name: `Lección ${String(n + 1).padStart(2, "0")} completada` }).first().waitFor();
+  }
+  assert.equal(await page.locator(".node .glyph").count() - (await page.locator(".closing-node .node .glyph").count()), 0, "no check glyph on lesson nodes");
+  await page.locator(".done-stamp").first().scrollIntoViewIfNeeded();
+  await snap("path-done");
 
   // The deck holds the earned words and grammar cards.
   await button("Flashcards").click();
@@ -197,8 +237,45 @@ try {
   assert.ok(await fits(), "the player fits the phone width");
   await snap("fantasy");
 
+  // German and Russian separate words with spaces and keep punctuation attached (the pack's rule,
+  // mirrored here as the oracle). A new word's example card shows it.
+  const noSpaceBefore = new Set(".,!?;:…)»“%");
+  const noSpaceAfter = new Set("(«„");
+  const join = (tokens) =>
+    tokens
+      .map((token, i) =>
+        (i > 0 && !noSpaceBefore.has(token.surface[0]) && !noSpaceAfter.has(tokens[i - 1].surface.at(-1)) ? " " : "") + token.surface)
+      .join("");
+  await button("Volver al camino", page.locator(".player-header")).click();
+  for (const lang of ["de", "ru"]) {
+    const studied = await json(`content/${lang}/language.json`);
+    const chapter = (await json(`stories/fantasy/${lang}/chapters.json`))[0];
+    await button("Ajustes").click();
+    await button(studied.language.name.es).click();
+    await button(stories.find((story) => story.id === "fantasy").title.es).click();
+    await button("Camino").click();
+    await button("Abrir capítulo").first().click();
+    if (chapter.recap?.length) await readLines("Continuar");
+    // The first new word whose example has more than one word.
+    const vocab = chapter.lessons[0].prep.vocab.map((id) => studied.words.find((word) => word.id === id));
+    const at = vocab.findIndex((word) => word.examples[0].tokens.filter((token) => token.lemmaId !== "punct").length > 1);
+    const first = vocab[at];
+    for (let i = 0; i < at; i++) await button("Siguiente", page.locator(".prep-deck")).click();
+    const line = page.locator(".word-card .example .studied-line");
+    const shown = await line.evaluate((element) => {
+      const copy = element.cloneNode(true);
+      // Drop the reading aids: German articles, furigana and Russian stress marks.
+      copy.querySelectorAll("sup, rt, style").forEach((aid) => aid.remove());
+      return copy.textContent.replace(/\u0301/g, "");
+    });
+    assert.equal(shown, join(first.examples[0].tokens), `${lang} words are spaced`);
+    assert.match(shown, / /, `${lang} example has spaces`);
+    await snap(`prep-${lang}`);
+    await button("Volver al camino", page.locator(".player-header")).click();
+  }
+
   assert.deepEqual(errors, []);
-  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review and fantasy c01.");
+  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review, fantasy c01 and spaced de/ru words.");
 } catch (error) {
   if (shots && failurePage) await failurePage.screenshot({ path: `${shots}/failure.png` }).catch(() => undefined);
   throw error;

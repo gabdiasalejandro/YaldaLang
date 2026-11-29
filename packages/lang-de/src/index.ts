@@ -1,6 +1,6 @@
 import type { ComponentType, ReactNode } from "react";
 import type { WordSource } from "@yalda/shared/content";
-import type { LanguagePack } from "@yalda/shared/language-pack";
+import { spaceBetweenWords, type LanguagePack } from "@yalda/shared/language-pack";
 import { germanNoteKinds, germanPunctuation, germanWordExtra } from "./data";
 import { germanReadingAid } from "./German";
 
@@ -14,5 +14,6 @@ export const german = {
   punctuation: germanPunctuation,
   wordExtra: germanWordExtra,
   grammarNoteKinds: germanNoteKinds,
+  spaceBetween: spaceBetweenWords,
   readingAid: germanReadingAid,
 } satisfies LanguagePack<ReactNode, ComponentType<{ word: Pick<WordSource, "extra"> }>>;

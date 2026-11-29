@@ -105,10 +105,12 @@ build  = { kind: 'build', sentence, distractors: slug[] }
 ### 3.4 Palabra
 
 ```ts
-word = { id, surface, reading, meaning: localized, forms?, examples: sentence[1–2], extra?: unknown }
+word = { id, kind?: 'name', surface, reading, meaning: localized, forms?, examples: sentence[1–2], extra?: unknown }
 ```
 
-`extra` lo valida el esquema del paquete de idioma: kanji en ja, `gender` en de, nada en ru.
+`kind: 'name'` marca un nombre propio (personaje, reino, lugar, criatura). No es vocabulario: nunca
+aparece en el vocabulario de una lección ni del temario, ni como tarjeta, y conserva siempre su ayuda
+de lectura. `extra` lo valida el esquema del paquete de idioma: kanji en ja, `gender` en de, nada en ru.
 
 ### 3.5 Token
 
@@ -156,6 +158,9 @@ El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estud
   el vocabulario introducidos en lecciones anteriores de la historia o en su propia preparación.
   La prosa de cierre no introduce nada nuevo.
 - Cada token coincide con su palabra o con una de sus formas.
+- Los nombres propios (`kind: 'name'`) no se introducen: sus tokens quedan exentos de i+1, pero deben
+  coincidir con su entrada. Un nombre en `prep.vocab`, en `prep.cards` o en el vocabulario del temario
+  es un error.
 - La gramática que se introduce en una lección pertenece a su unidad o a una unidad anterior.
 - Las traducciones están completas para los idiomas de interfaz habilitados (hoy solo `es`).
 - Hay audio para cada línea en el idioma que se estudia (`<story>/<lang>/<lineId>`) y para cada
@@ -199,6 +204,7 @@ interface LanguagePack<Node, Notes> {     // packages/shared/src/languagePack.ts
   wordExtra: ZodType               // valida word.extra ya enriquecido
   grammarNoteKinds: string[]       // ja: casual, formal, anime
   readingAid: ReadingAid           // needsAid(token, word?), render(token, visible, word?)
+  spaceBetween(prev, next): boolean // ja: nunca; de/ru: spaceBetweenWords
   WordNotes?: Component            // ja: mini-ficha de kanji (lee word.extra.kanji)
   enrichment?: WordEnrichment      // gancho de compilación para word.extra
 }
@@ -220,6 +226,12 @@ La web y el compilador eligen el paquete en un **registro único**: `packages/sh
 circular entre `@yalda/shared` y `@yalda/lang-*`. Fuera de `packages/lang-*` no puede existir
 `if (lang === 'ja')`. La única excepción es la normalización de IDs del motor (§5.2), que es un hecho
 del historial y no una regla del idioma.
+
+**Espacios entre tokens.** `spaceBetween` decide si se muestra un espacio entre dos tokens
+consecutivos. ja no separa palabras. de y ru usan `spaceBetweenWords` (`languagePack.ts`): espacio
+entre palabras, ninguno antes de `. , ! ? ; : … ) » “ %` y ninguno después de `( « „` (las mismas
+reglas que `tools/tts/piper_espeak.py`). `joinTokens(pack, tokens)` une las superficies con esa
+regla. `ReadingText` y la oración de `cloze` la aplican a todo el texto del idioma estudiado.
 
 Ayuda de lectura de cada idioma:
 - **ja:** furigana. Se oculta según el dominio de la palabra.
@@ -314,10 +326,10 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 |---|---|
 | `course.ts` | Carga `generated/` con `import.meta.glob`. `availableSelections` (historia × idioma compilados con capítulos), `resolveSelection` y `studyContent`, que arma el curso del mazo con **todas las historias del idioma** (el mazo es del idioma) y `lessonCardIds(prep)` como tarjetas de cada lección |
 | `settings.ts` | Guarda la selección en el almacén `metadata` de la base del motor (clave `settings:selection`). El motor aún no tiene API de ajustes; si la agrega, este módulo pasa a usarla |
-| `flow.ts` | Lógica pura: pasos del capítulo, reanudación, corrección de ejercicios, bloques de `build`, vista previa de cada lección y puntos por repasar |
+| `flow.ts` | Lógica pura: pasos del capítulo, tarjetas de la preparación (`prepCards`), reanudación, corrección de ejercicios, bloques de `build`, vista previa de cada lección y puntos por repasar |
 | `App.tsx` | Pantallas: camino, mazo, ajustes, reproductor, repaso y diagnóstico |
-| `Path.tsx` | Camino de la historia × idioma: nada bloqueado, gramática y palabras nuevas por lección, modo lectura y «Repasa: …» con `evaluationMisses` |
-| `ChapterPlayer.tsx`, `Prep.tsx`, `Scene.tsx` | Resumen → (preparación → escena → preguntas) por lección → prosa de cierre → evaluación → resumen. La posición se guarda con `saveBookmark(chapterId, { step })` |
+| `Path.tsx` | Camino de la historia × idioma: nada bloqueado, gramática y palabras nuevas por lección, sello «Hecho» arriba a la derecha de cada lección completada, modo lectura y «Repasa: …» con `evaluationMisses` |
+| `ChapterPlayer.tsx`, `Prep.tsx`, `Scene.tsx` | Resumen → (preparación → escena → preguntas) por lección → prosa de cierre → evaluación → resumen. La posición se guarda con `saveBookmark(chapterId, { step })`. La preparación son tarjetas que se pasan una a una (puntos de progreso, atrás y siguiente, deslizar): primero una por palabra nueva (ayuda, audio, significado, `WordNotes`, un ejemplo) y después cada punto gramatical en patrón con explicación, notas, ejemplos y una tarjeta por comprobación de concepto |
 | `Exercise.tsx` | `choice`, `cloze` y `build` con respuesta inmediata; con reintento (preguntas de escena y de concepto) o con una sola respuesta que cuenta (evaluación, drills, diagnóstico) |
 | `Review.tsx` | Palabras como antes; la gramática muestra `pickDrill` (palabras ganadas y pendientes, `cardWords`, semilla = repasos de la tarjeta) y califica con `drillRating` |
 | `Diagnostic.tsx` | `diagnosticItems` por unidad; se puede terminar antes; `scoreDiagnostic` → `completeDiagnostic` |

@@ -70,7 +70,12 @@ Los nombres アオイ y レン son de relleno: los personajes siguen pendientes 
   con borde `ink` y una caja de texto con borde `neon.cyan` (diálogo) o `city.amber` (narración).
   La viñeta inicial va grande, con borde `ink` y sombra dura: es el único elemento manga del paso.
 - **Preparación, preguntas, prosa de cierre y evaluación:** estilo limpio de ejercicios.
-- **Camino:** las lecciones muestran su gramática en etiquetas ámbar y las palabras nuevas en
+- **Preparación en tarjetas:** una tarjeta limpia a la vez (esquinas de 12 px, `surface`), con
+  puntos de progreso (`neon.cyan` la actual, `city.green` las vistas) y una barra con atrás y
+  siguiente de toque único; también se desliza.
+- **Camino:** una lección completada no cambia su nodo por una palomita: lleva un sello tipo hanko
+  pequeño (`city.green`, girado −12°, texto «Hecho») arriba a la derecha de su tarjeta. Las lecciones
+  muestran su gramática en etiquetas ámbar y las palabras nuevas en
   pastillas; el modo lectura usa `city.green` y «Repasa: …» un recuadro ámbar.
 
 ## Retratos del piloto
