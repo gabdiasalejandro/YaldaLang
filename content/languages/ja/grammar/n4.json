@@ -3513,7 +3513,7 @@
     },
     "pattern": "V う → V え + ば (行く → 行けば) · V る → V れ + ば (見る → 見れば) · ある → あれば · ない → なければ",
     "explanation": {
-      "es": "〜ば pone una condición: si se cumple, pasa lo que sigue. これがあれば, «si tenemos esto»; 行けば分かる, «si vamos, lo sabremos»."
+      "es": "〜ば pone una condición: si se cumple, pasa lo que sigue. これがあれば, «si tenemos esto»; 行けば分かる, «si vamos, lo sabremos». Verbos en う: la última sílaba pasa a la fila de え y se añade ば: 行く → 行けば. Verbos en る: る → れば: 見る → 見れば. ある → あれば; ない → なければ, «si no hay». Irregulares: する → すれば, 来る → 来れば. La condición no cambia en formal; solo la frase que sigue: これがあれば、できます. Verbos en う: la última sílaba pasa a la fila de え y se añade ば: 行く → 行けば. Verbos en る: る → れば: 見る → 見れば. ある → あれば; ない → なければ, «si no hay». Irregulares: する → すれば, 来る → 来れば. La condición no cambia en formal; solo la frase que sigue: これがあれば、できます."
     },
     "notes": [
       {
@@ -3636,6 +3636,228 @@
           "ba-conditional"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "ba-conditional-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué aporta ば en これがあれば?"
+        },
+        "options": [
+          {
+            "es": "Dice que esa cosa ya se perdió."
+          },
+          {
+            "es": "Presenta una condición necesaria para lo que sigue."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Verbo condicional en ば: ある → あれば; si se cumple, se hace posible el resultado."
+        },
+        "grammarIds": [
+          "ba-conditional"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "ba-conditional-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Si tenemos esto, podemos devolver el nombre."
+          },
+          {
+            "es": "Aunque tengamos esto, es imposible devolver el nombre."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "〜ば pone una condición: si se cumple, pasa lo que sigue. これがあれば, «si tenemos esto»; 行けば分かる, «si vamos, lo sabremos». Verbos en う: la última sílaba pasa a la fila de え y se añade ば: 行く → 行けば. Verbos en る: る → れば: 見る → 見れば. ある → あれば; ない → なければ, «si no hay». Irregulares: する → すれば, 来る → 来れば. La condición no cambia en formal; solo la frase que sigue: これがあれば、できます."
+        },
+        "grammarIds": [
+          "ba-conditional"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "ば",
+              "reading": "ば",
+              "lemmaId": "ba"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返す",
+              "reading": "かえす",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "こと",
+              "reading": "こと",
+              "lemmaId": "koto"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "できる",
+              "reading": "できる",
+              "lemmaId": "dekiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si tenemos esto, podemos devolver el nombre."
+          },
+          "grammarIds": [
+            "ba-conditional",
+            "koto-dekiru"
+          ]
+        }
+      },
+      {
+        "id": "ba-conditional-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Si vamos, lo sabremos."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "行け",
+              "reading": "いけ",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "ば",
+              "reading": "ば",
+              "lemmaId": "ba"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "分かる",
+              "reading": "わかる",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si vamos, lo sabremos."
+          },
+          "grammarIds": [
+            "ba-conditional"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V う → V え + ば (行く → 行けば) · V る → V れ + ば (見る → 見れば) · ある → あれば · ない → なければ"
+        },
+        "grammarIds": [
+          "ba-conditional"
+        ]
+      },
+      {
+        "id": "ba-conditional-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "行け",
+              "reading": "いけ",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "ば",
+              "reading": "ば",
+              "lemmaId": "ba"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "分かる",
+              "reading": "わかる",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si vamos, lo sabremos."
+          },
+          "grammarIds": [
+            "ba-conditional"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "分かる",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es 分かる; V う → V え + ば (行く → 行けば) · V る → V れ + ば (見る → 見れば) · ある → あれば · ない → なければ"
+        },
+        "grammarIds": [
+          "ba-conditional"
+        ]
+      }
     ]
   },
   {
@@ -3646,7 +3868,7 @@
     },
     "pattern": "V-た + とおりに (言ったとおりに) · N の + とおりに",
     "explanation": {
-      "es": "〜とおりに dice que algo se hace igual que otra cosa: 先生が言ったとおりにする, «lo hago tal como dijo el maestro»."
+      "es": "〜とおりに dice que algo se hace igual que otra cosa: 先生が言ったとおりにする, «lo hago tal como dijo el maestro». El verbo va en pasado delante de とおり: 言ったとおりに, 見たとおりに. Con un sustantivo se usa の: 地図のとおりに. Solo cambia el verbo final: 言ったとおりにします. El verbo va en pasado delante de とおり: 言ったとおりに, 見たとおりに. Con un sustantivo se usa の: 地図のとおりに. Solo cambia el verbo final: 言ったとおりにします."
     },
     "notes": [
       {
@@ -3770,6 +3992,250 @@
           "te-request"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "toori-ni-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué indica 言ったとおりに?"
+        },
+        "options": [
+          {
+            "es": "Actuar conforme a lo que se dijo."
+          },
+          {
+            "es": "Actuar antes de que alguien hable."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "とおりに toma una instrucción o modelo y pide seguirlo."
+        },
+        "grammarIds": [
+          "toori-ni"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "toori-ni-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Lo hago tal como dijo el maestro."
+          },
+          {
+            "es": "Lo hago al contrario de lo que dijo el maestro."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "〜とおりに dice que algo se hace igual que otra cosa: 先生が言ったとおりにする, «lo hago tal como dijo el maestro». El verbo va en pasado delante de とおり: 言ったとおりに, 見たとおりに. Con un sustantivo se usa の: 地図のとおりに. Solo cambia el verbo final: 言ったとおりにします."
+        },
+        "grammarIds": [
+          "toori-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "とおり",
+              "reading": "とおり",
+              "lemmaId": "toori"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo hago tal como dijo el maestro."
+          },
+          "grammarIds": [
+            "toori-ni",
+            "subject-ga"
+          ]
+        }
+      },
+      {
+        "id": "toori-ni-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Déjelo tal como le he dicho."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "とおり",
+              "reading": "とおり",
+              "lemmaId": "toori"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Déjelo tal como le he dicho."
+          },
+          "grammarIds": [
+            "toori-ni",
+            "te-request"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V-た + とおりに (言ったとおりに) · N の + とおりに"
+        },
+        "grammarIds": [
+          "toori-ni"
+        ]
+      },
+      {
+        "id": "toori-ni-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "言った",
+              "reading": "いった",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "とおり",
+              "reading": "とおり",
+              "lemmaId": "toori"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Déjelo tal como le he dicho."
+          },
+          "grammarIds": [
+            "toori-ni",
+            "te-request"
+          ]
+        },
+        "blank": 7,
+        "options": [
+          "ください",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es ください; V-た + とおりに (言ったとおりに) · N の + とおりに"
+        },
+        "grammarIds": [
+          "toori-ni"
+        ]
+      }
     ]
   },
   {
@@ -3780,7 +4246,7 @@
     },
     "pattern": "V (diccionario／〜ない) + ように",
     "explanation": {
-      "es": "〜ように da el propósito cuando no depende del todo de uno: 化け物に分からないように, «para que el nanashi no se dé cuenta»."
+      "es": "〜ように da el propósito cuando no depende del todo de uno: 化け物に分からないように, «para que el nanashi no se dé cuenta». Va detrás de un verbo en forma de diccionario o en 〜ない, a menudo de posibilidad o de algo que no se controla: 見えるように, 分からないように. Para un propósito que uno controla se usa ために. El verbo del final pasa a formal: 置いておきます. Va detrás de un verbo en forma de diccionario o en 〜ない, a menudo de posibilidad o de algo que no se controla: 見えるように, 分からないように. Para un propósito que uno controla se usa ために. El verbo del final pasa a formal: 置いておきます."
     },
     "notes": [
       {
@@ -3904,6 +4370,250 @@
           "object-wo"
         ]
       }
+    ],
+    "conceptChecks": [
+      {
+        "id": "you-ni-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué usar 分からないように al guardar algo?"
+        },
+        "options": [
+          {
+            "es": "El resultado buscado es que otro no lo descubra, algo que no depende solo de nuestra voluntad."
+          },
+          {
+            "es": "Porque ya se sabe que lo descubrió."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ように presenta un resultado deseado, a menudo con potenciales o negativos."
+        },
+        "grammarIds": [
+          "you-ni"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "you-ni-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo contrario: Lo guardo para que el nanashi no se dé cuenta."
+          },
+          {
+            "es": "Lo guardo para que el nanashi lo encuentre."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "〜ように da el propósito cuando no depende del todo de uno: 化け物に分からないように, «para que el nanashi no se dé cuenta». Va detrás de un verbo en forma de diccionario o en 〜ない, a menudo de posibilidad o de algo que no se controla: 見えるように, 分からないように. Para un propósito que uno controla se usa ために. El verbo del final pasa a formal: 置いておきます."
+        },
+        "grammarIds": [
+          "you-ni"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "ように",
+              "reading": "ように",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "置いて",
+              "reading": "おいて",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "おく",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo guardo para que el nanashi no se dé cuenta."
+          },
+          "grammarIds": [
+            "you-ni",
+            "te-oku"
+          ]
+        }
+      },
+      {
+        "id": "you-ni-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Enciendo el farol para que todos vean."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "ように",
+              "reading": "ように",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つける",
+              "reading": "つける",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Enciendo el farol para que todos vean."
+          },
+          "grammarIds": [
+            "you-ni",
+            "object-wo"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V (diccionario／〜ない) + ように"
+        },
+        "grammarIds": [
+          "you-ni"
+        ]
+      },
+      {
+        "id": "you-ni-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "ように",
+              "reading": "ように",
+              "lemmaId": "youni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つける",
+              "reading": "つける",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Enciendo el farol para que todos vean."
+          },
+          "grammarIds": [
+            "you-ni",
+            "object-wo"
+          ]
+        },
+        "blank": 7,
+        "options": [
+          "つける",
+          "です"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es つける; V (diccionario／〜ない) + ように"
+        },
+        "grammarIds": [
+          "you-ni"
+        ]
+      }
     ]
   },
   {
@@ -3914,7 +4624,7 @@
     },
     "pattern": "V／Adj (forma simple) + の + が／を／は (見えないのが怖い · 歌を聞くのが好きだ)",
     "explanation": {
-      "es": "の detrás de un verbo lo convierte en sustantivo, «el hecho de…»: 見えないのが怖い, «lo que da miedo es no ver»."
+      "es": "の detrás de un verbo lo convierte en sustantivo, «el hecho de…»: 見えないのが怖い, «lo que da miedo es no ver». El verbo va en forma simple (見える, 見えない, 見た) y の ocupa el lugar de un sustantivo: 見えるのも怖い, «verlo también da miedo». Con 好き, 嫌い, 怖い o 分かる es la forma más natural de hablar de una acción. Solo cambia el final de la frase: 見えないのが、怖いです. El verbo va en forma simple (見える, 見えない, 見た) y の ocupa el lugar de un sustantivo: 見えるのも怖い, «verlo también da miedo». Con 好き, 嫌い, 怖い o 分かる es la forma más natural de hablar de una acción. Solo cambia el final de la frase: 見えないのが、怖いです."
     },
     "notes": [
       {
@@ -4025,6 +4735,239 @@
         "grammarIds": [
           "no-nominalizer",
           "like-dislike"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "no-nominalizer-concept",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace の en 聞くのが好き?"
+        },
+        "options": [
+          {
+            "es": "Marca que la canción pertenece al verbo."
+          },
+          {
+            "es": "Convierte la acción de escuchar en el tema de lo que gusta."
+          }
+        ],
+        "answer": 1,
+        "feedback": {
+          "es": "Frase verbal + の funciona como un sustantivo; después se añade が o を según la oración."
+        },
+        "grammarIds": [
+          "no-nominalizer"
+        ]
+      }
+    ],
+    "drills": [
+      {
+        "id": "no-nominalizer-interpret",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "options": [
+          {
+            "es": "Lo que me da miedo es no ver."
+          },
+          {
+            "es": "Me alegra no poder ver."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "の detrás de un verbo lo convierte en sustantivo, «el hecho de…»: 見えないのが怖い, «lo que da miedo es no ver». El verbo va en forma simple (見える, 見えない, 見た) y の ocupa el lugar de un sustantivo: 見えるのも怖い, «verlo también da miedo». Con 好き, 嫌い, 怖い o 分かる es la forma más natural de hablar de una acción. Solo cambia el final de la frase: 見えないのが、怖いです."
+        },
+        "grammarIds": [
+          "no-nominalizer"
+        ],
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "見えない",
+              "reading": "みえない",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "怖い",
+              "reading": "こわい",
+              "lemmaId": "kowai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo que me da miedo es no ver."
+          },
+          "grammarIds": [
+            "no-nominalizer"
+          ]
+        }
+      },
+      {
+        "id": "no-nominalizer-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena: Me gusta escuchar canciones."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "lemmaId": "uta"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me gusta escuchar canciones."
+          },
+          "grammarIds": [
+            "no-nominalizer",
+            "like-dislike"
+          ]
+        },
+        "distractors": [],
+        "feedback": {
+          "es": "Usa el patrón V／Adj (forma simple) + の + が／を／は (見えないのが怖い · 歌を聞くのが好きだ)"
+        },
+        "grammarIds": [
+          "no-nominalizer"
+        ]
+      },
+      {
+        "id": "no-nominalizer-complete",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa según la traducción y el patrón estudiado."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "歌",
+              "reading": "うた",
+              "lemmaId": "uta"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "聞く",
+              "reading": "きく",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me gusta escuchar canciones."
+          },
+          "grammarIds": [
+            "no-nominalizer",
+            "like-dislike"
+          ]
+        },
+        "blank": 7,
+        "options": [
+          "だ",
+          "じゃない"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "La forma que corresponde es だ; V／Adj (forma simple) + の + が／を／は (見えないのが怖い · 歌を聞くのが好きだ)"
+        },
+        "grammarIds": [
+          "no-nominalizer"
         ]
       }
     ]

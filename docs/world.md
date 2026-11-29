@@ -193,3 +193,11 @@ repasan en la tarjeta de gramática y en frases completas, sin tarjeta léxica a
 
 La reja torcida del capítulo 8 se abre con la llave de Hiruko: Kai no adquiere un poder de abrir
 cerraduras con el farol. La orden de quedarse fuera deja un testigo; no es un castigo a Ren.
+
+| Capítulo | Unidades | Preparación y recompensa | Pregunta al cerrar |
+|---|---|---|---|
+| 14 | n4-12–15 | La madre de Yuki conserva la bufanda. Los objetos quedan en tres casas sin una lista única. El apagón abre la oportunidad de entrar al depósito. | ¿Qué revelará el farol entre los objetos etiquetados? |
+
+La bufanda se queda con su testigo: si no se puede mover el recuerdo, se llevará al dueño hasta
+él. El nuevo fondo del descansillo conserva la puerta con cadena y el calzado que prepara esa
+identificación. Yū sigue al equipo por ayudar; lo llevan a casa antes de continuar.

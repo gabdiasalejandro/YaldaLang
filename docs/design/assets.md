@@ -304,3 +304,5 @@ Generados con ImageGen integrado; WebP 1080×1350, calidad 82. Sin texto ni pers
 - [x] `scenes/sento-boiler-room.webp`: Sala de calderas del sentō: caja de entrenamiento abierta, tuberías y caldera, sin personajes.
 - [x] `scenes/river-tunnel-interior.webp`: Interior del túnel del río, reja atrás, tuberías y grieta en el techo. Sin personajes.
 - [x] `scenes/fumi-home-interior.webp`: Casa de Fumi vista desde la puerta, mesa baja, nota y lámpara de aceite. Sin personajes.
+
+- [x] `scenes/apartment-hallway.webp`: descansillo del bloque de Yuki, puerta con cadena y calzado visible al fondo, sin personajes. ImageGen integrado, WebP 1080×1350, calidad 82.
