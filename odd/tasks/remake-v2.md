@@ -28,10 +28,10 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 | T5 | S12 | delegated (parallel: tools/tts de/ru adapters) | done | see git log (feat(tts)) |
 | T6 | S9, S10 | delegated (parallel): engine grammar cards, diagnostic, reading mode | done | 998dbe1 |
 | T7a | S11, S12 | delegated (parallel): ja content (N5 syllabus, Tokyo c01, fantasy ja c01) | done (parent fixed nested image paths + 2 tests) | e14b851 |
-| T7b | S12 | delegated (parallel with T9): de/ru content | in progress | — |
+| T7b | S12 | delegated (parallel with T9): de/ru content | done | f51df93 |
 | T8 | S12 | delegated (parallel): lang-de, lang-ru packs | done | 152acc6 |
-| T9 | S8, S10 | delegated (context backstop): web player, selection, diagnostic, grammar review, reading-aid fix, L4 wiring test | in progress | — |
-| T10 | S3 | inline: audio for all languages, pnpm check, preview + Cloudflare quick tunnel (user request 2026-11-29) | pending | — |
+| T9 | S8, S10 | delegated (context backstop): web player, selection, diagnostic, grammar review, reading-aid fix, L4 wiring test | done | 9de6765 |
+| T10 | S3 | inline: audio for ja/de/ru, strict content build, pnpm check, preview + Cloudflare quick tunnel | done (tunnel is temporary) | 663674d, 9de6765 |
 
 ## Log
 
@@ -41,3 +41,4 @@ Direction source: docs/direccion-remake.md (agreed with the user 2026-11-29).
 - L4 (2026-11-29): Independent verifier on 30a31d0: v1 vs v2 decks identical across 7 event-log scenarios with real app wiring. Gap: preservation tests call deriveProgress without course/knownCards; T9 must add a test through `studyContent` wiring. Advisory: remove `--allow-missing-audio` once audio is generated.
 - L5 (2026-11-29, user, verbatim): "Cuando ya esté lista una primera versión, lanzar la versión de prueba y luego poner un Cloudflare Tunnel. Para que se pueda entrar a checar y ver cositas."
 - L6: Shared catalog examples must satisfy i+1 in every story that introduces the word, forcing a common core vocabulary and grammar order across stories of one language (finding from T7a).
+- L7 (2026-11-29): First version verified: `pnpm check` green (94 tests), `pnpm test:offline` green, strict content build with audio for ja/de/ru. Quick tunnel served the preview. Follow-ups: Brunhild portrait reads as male (regenerate art); closing prose has no audio (no sentence ids); cover domes may carry crosses; ja diagnostic only covers 6 points with items; settings written directly to IndexedDB from the web (engine has no settings API).
