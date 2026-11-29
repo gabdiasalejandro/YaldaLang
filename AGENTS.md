@@ -82,7 +82,7 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 - **Reproductor:** «Antes, en…» → por lección, preparación en tarjetas que se pasan una a una, como
   en Busuu (puntos de progreso, atrás y siguiente, deslizar): primero una tarjeta por palabra nueva
   (ayuda de lectura, audio, significado, mini-ficha y un ejemplo) y después la gramática, partida en
-  patrón con explicación, notas, ejemplos y una tarjeta por pregunta de concepto con reintento → escena (viñeta grande
+  patrón, bloques breves de explicación (párrafos, listas y tablas), notas, ejemplos y una tarjeta por pregunta de concepto con reintento → escena (viñeta grande
   y luego novela visual: fondo, retrato de quien habla y una caja de texto que avanza con un toque,
   con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
   suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
@@ -107,7 +107,8 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 - Cada tarjeta de vocabulario incluye **1–2 oraciones de ejemplo construidas solo con lo ya
   estudiado** y la mini-ficha de kanji.
 - Las tarjetas de gramática muestran un ejercicio (`drill`) con palabras ya ganadas y se califican
-  solas: acierto = *Bien*, fallo = *Otra vez*.
+  solas: acierto = *Bien*, fallo = *Otra vez*. Tras responder, se puede desplegar la explicación
+  y sus tablas; consultarlas no registra otro repaso.
 - Variantes de tarjeta (propuesta): reconocimiento (ja → es), lectura (kanji → kana) y
   audio → significado. La producción (es → ja) queda para después del MVP.
 - Tienen que sentirse ágiles y divertidas: microanimaciones, combos por aciertos seguidos y sesiones cortas.
@@ -387,14 +388,18 @@ caches de Python y de build.
 
 - El [roadmap vigente](docs/roadmap-anime.md) es la referencia de prioridades. Tokio se amplía
   a unos **40–50 capítulos totales**, con más gramática y vocabulario. Los capítulos 1–18 cierran
-  un arco; no se ha fijado aún el nivel ni la gramática de llegada de la ampliación. Los relatos
+  un arco; el inventario y reparto de la ampliación siguen pendientes. Los relatos
   de lore vienen después de esa ampliación.
 - La primera entrega es soporte de explicaciones didácticas con tablas en preparación y al
   consultar la respuesta de las tarjetas de gramática. Las tablas no adelantan contenido de
-  unidades posteriores ni revelan la respuesta antes del drill. Esta entrega está pendiente.
+  unidades posteriores ni revelan la respuesta antes del drill. Implementado: bloques tipados
+  compartidos y primer lote de los 21 puntos de fantasía en ja/de/ru.
 - El roadmap separa vocabulario, gramática y formas (conjugaciones/declinaciones). Los filtros
   y el tercer tipo de tarjeta son fases posteriores; sus contratos aún no están implementados.
   Las reglas de inflexión siguen perteneciendo a los paquetes de idioma.
 - Primer hito léxico: completar los pendientes de la lista editorial de 314 lemas; después
   avanzar hacia los 1.000 más frecuentes del corpus. Los conteos y presupuestos se actualizan
   sobre el contenido del remake; no se heredan sus porcentajes del piloto legacy.
+- Meta de planificación para Tokio a 50 capítulos: aproximadamente 600–700 lemas y 100–130
+  puntos gramaticales del inventario local, reforzando huecos de N5/N4 e introduciendo un tramo
+  amplio de N3. Requiere auditar y repartir el temario; no equivale a un nivel JLPT acreditado.

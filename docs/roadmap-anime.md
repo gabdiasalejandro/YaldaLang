@@ -43,7 +43,7 @@ pertenecen al piloto anterior y no se trasladan al remake.
 
 | Fase | Entrega | Estado y dependencia |
 |---|---|---|
-| 1 | Explicaciones por bloques y tablas consultables | **Siguiente entrega definida** |
+| 1 | Explicaciones por bloques y tablas consultables | **Implementada: soporte y primer lote de fantasía (21 puntos en ja/de/ru)** |
 | 2 | Filtros de repaso: todo, vocabulario y gramática | Planificada después de la fase 1 |
 | 3 | Datos y repaso independiente de formas en ja/de/ru | Planificada; requiere definir granularidad e introducciones |
 | 4 | Ampliar temario y planificar Tokio 19–40/50 con presupuesto léxico | Planificada; antes de escribir el capítulo 19 |
@@ -69,15 +69,15 @@ siguen reproducibles durante la transición.
 - Mantener los contenidos actuales que solo tienen `explanation`, notas y ejemplos. No reescribir
   de golpe los 75 puntos para estrenar el formato.
 
-### Diseño técnico propuesto para implementar
+### Diseño técnico implementado
 
-Añadir bloques de explicación tipados y ordenados: párrafo, lista y tabla. Evitar HTML libre y
+Se usan bloques de explicación tipados y ordenados: párrafo, lista y tabla. Evitar HTML libre y
 un intérprete general de Markdown. Las etiquetas y la prosa se localizan; los ejemplos en el
 idioma estudiado conservan tokens, lecturas y referencias de gramática. Los patrones abstractos
 se distinguen de las oraciones: no se usa una celda de texto libre para eludir i+1.
 
-El esquema exacto se fija al implementar y se documenta en arquitectura en el mismo cambio.
-El renderer será compartido por preparación y consulta, con tablas HTML semánticas, cabeceras
+El esquema está documentado en arquitectura §3.3.
+El renderer es compartido por preparación y consulta, con tablas HTML semánticas, cabeceras
 claras y adaptación móvil. Cada tarjeta debe seguir siendo breve; una tabla grande puede ser
 una pieza propia de la preparación.
 
@@ -86,13 +86,17 @@ forma de diccionario no adelanta pasados, potenciales o condicionales de unidade
 Los ejemplos de tabla deben pasar i+1 también en fantasía y en cualquier otra historia que
 introduzca el mismo punto. No se modifica el reparto de tarjetas ni el calendario de FSRS.
 
-### Primer lote de contenido propuesto
+### Primer lote de contenido implementado
 
 | Idioma | Primeros contrastes | Límite del lote |
 |---|---|---|
-| Japonés | Identidad/negación nominal; diccionario/cortesía; negativo verbal; pasado verbal/adjetival | Repartir las formas entre sus puntos actuales, respetando el orden de introducción |
-| Alemán | Artículos y género; contrastes ya presentes en A1 | No enseñar cuatro casos antes de incorporarlos al temario |
-| Ruso | Pronombres y formas ya presentes en A1; pauta de acento | No adelantar el paradigma completo de casos |
+| Japonés | Identidad, negación nominal, preguntas, も, posesión y demostrativos | Los seis puntos de fantasía; también benefician al inicio de Tokio |
+| Alemán | sein, ein/kein, preguntas, heißen, kommen aus, auch, das ist y artículos | Ocho puntos de fantasía; sin paradigmas de casos futuros |
+| Ruso | Identidad, negación, preguntas, зовут, из, тоже y это | Siete puntos de fantasía; sin paradigma completo de casos |
+
+Cada punto tiene una explicación de uso, una lista de construcción y un contraste en tabla,
+además de sus notas, ejemplos y comprobaciones existentes. Las tablas reutilizan ejemplos originales del catálogo y añaden un sintagma nominal neutro
+en alemán, siempre con palabras y formas ya introducidas; no se han ampliado las escenas.
 
 ### Criterios de cierre
 
@@ -156,9 +160,15 @@ trabajo, no sinopsis ni unidades ya escritas:
 | 27–34 | Desarrollar ese tramo con nuevas situaciones, más vocabulario y recuperación de formas anteriores |
 | 35–40/50 | Cerrar los arcos nuevos y el tramo pedagógico que se haya aprobado; validar transferencia antes de darlo por cubierto |
 
-**Propuesta a concretar:** avanzar hacia N3 tras auditar la base N5/N4. El usuario ha decidido
-ampliar gramática, pero aún no se ha fijado el nivel de llegada, el inventario de puntos ni su
-asignación por capítulo. No se promete completar N3 o N2 por llegar al capítulo 50.
+**Meta aceptada para 50 capítulos:** aproximadamente **600–700 lemas** y **100–130 puntos
+gramaticales del inventario local**, reforzando huecos de N5/N4 e introduciendo un tramo amplio
+de N3. Es un presupuesto de contenido: falta auditar el inventario y asignarlo por capítulo.
+No se promete completar N3 o N2 ni acreditar un nivel por llegar al capítulo 50.
+
+Tomando las 165 entradas actuales como referencia provisional, harían falta unas 14–17 altas
+por cada uno de los 32 capítulos restantes. El cierre debe contar lemas normalizados, no sumar
+superficies o inflexiones como palabras nuevas. Para gramática, el margen orientativo es de
+25–55 puntos adicionales, con recuperación de los anteriores.
 
 Antes del capítulo 19 se necesita una tabla de unidad → gramática → vocabulario → capítulo y
 una ampliación de la biblia con nuevos arcos. El reparto se ajusta a i+1 y al ritmo; no se llena

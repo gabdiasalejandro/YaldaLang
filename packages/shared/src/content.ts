@@ -64,10 +64,48 @@ const evaluationSchema = z.discriminatedUnion('kind', [
 
 // ── Grammar (§3.3) and words (§3.4) ─────────────────────────────────────────────────────────
 export const grammarNoteSchema = z.object({ kind: slug, text: localized })
+/** Prose is localized; studied-language examples retain the normal sentence/i+1 contract. */
+export const explanationCellSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('text'), text: localized }),
+  z.object({ kind: z.literal('example'), sentence: sentenceSchema }),
+])
+export const explanationBlockSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('paragraph'), title: localized, text: localized }),
+  z.object({ kind: z.literal('list'), title: localized, items: z.array(localized).min(1) }),
+  z.object({
+    kind: z.literal('table'), title: localized,
+    columns: z.array(localized).min(2),
+    rows: z.array(z.array(explanationCellSchema).min(2)).min(1),
+  }),
+]).superRefine((block, context) => {
+  if (block.kind !== 'table') return
+  block.rows.forEach((row, index) => {
+    if (row.length !== block.columns.length) {
+      context.addIssue({ code: 'custom', message: 'La fila debe tener una celda por columna', path: ['rows', index] })
+    }
+    if (row[0]?.kind !== 'text') {
+      context.addIssue({ code: 'custom', message: 'La primera celda es la etiqueta de la fila', path: ['rows', index, 0] })
+    }
+  })
+})
+export type ExplanationBlock = z.infer<typeof explanationBlockSchema>
+export type ExplanationCell = z.infer<typeof explanationCellSchema>
+
+/** One traversal shared by validation and namespacing, including every example cell. */
+export function mapExplanationSentences(
+  blocks: readonly ExplanationBlock[], map: (sentence: z.infer<typeof sentenceSchema>) => z.infer<typeof sentenceSchema>,
+): ExplanationBlock[] {
+  return blocks.map(block => block.kind !== 'table' ? block : {
+    ...block,
+    rows: block.rows.map(row => row.map(cell => cell.kind === 'example' ? { ...cell, sentence: map(cell.sentence) } : cell)),
+  })
+}
 export const grammarSchema = z.object({
   id: text, level: text, title: localized, pattern: text,
   /** The preparation section of the lesson that introduces the point. */
   explanation: localized,
+  /** When present, replaces the plain explanation in the teaching UI. Old content still works. */
+  explanationBlocks: z.array(explanationBlockSchema).min(1).optional(),
   /** Kinds are defined by the language pack (ja: casual, formal, anime). */
   notes: z.array(grammarNoteSchema).optional(),
   examples: z.array(sentenceSchema).min(2),

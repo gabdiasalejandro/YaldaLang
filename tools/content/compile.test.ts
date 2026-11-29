@@ -191,3 +191,56 @@ describe('story compilation (story × language)', () => {
     expect(warnings.some(key => key.includes('c01-l1-arrive'))).toBe(false)
   })
 })
+
+
+describe('didactic explanation tables', () => {
+  const fixture = () => {
+    const source = languageSource()
+    const point = source.grammar.find((g: { id: string }) => g.id === 'identity')
+    const table = point.explanationBlocks.find((b: { kind: string }) => b.kind === 'table')
+    return { source, table }
+  }
+
+  it('namespaces table examples just like other examples', () => {
+    const point = catalog().compiled.grammar.find(g => g.id === 'ja:g:identity')!
+    const table = point.explanationBlocks!.find(b => b.kind === 'table')!
+    expect(table.kind).toBe('table')
+    if (table.kind !== 'table') return
+    const cell = table.rows[0]![1]!
+    expect(cell.kind).toBe('example')
+    if (cell.kind !== 'example') return
+    expect(cell.sentence.grammarIds).toEqual(['ja:g:identity'])
+    expect(cell.sentence.tokens.filter(t => t.lemmaId !== 'punct').every(t => t.lemmaId.startsWith('ja:w:'))).toBe(true)
+  })
+
+  it('rejects ragged tables and missing translations', () => {
+    const { source, table } = fixture()
+    table.rows[0].pop()
+    expect(() => catalog(source)).toThrow()
+    const second = fixture()
+    second.table.columns[0] = {}
+    expect(() => catalog(second.source)).toThrow()
+  })
+
+  it('requires text row headings', () => {
+    const { source, table } = fixture()
+    table.rows[0][0] = table.rows[0][1]
+    expect(() => catalog(source)).toThrow()
+  })
+
+  it('rejects vocabulary not yet introduced in a table example', () => {
+    const { source, table } = fixture()
+    const word = source.words.find((w: { id: string }) => w.id === 'taberu')
+    table.rows[0][1].sentence.tokens = [{ surface: word.surface, reading: word.reading, lemmaId: word.id }]
+    expect(() => compile(storySource(), {}, catalog(source))).toThrow('Lema no introducido: taberu')
+  })
+
+  it('rejects future grammar and unregistered forms inside tables', () => {
+    const { source, table } = fixture()
+    table.rows[0][1].sentence.grammarIds.push('location')
+    expect(() => compile(storySource(), {}, catalog(source))).toThrow('Gramática no introducida: location')
+    const second = fixture()
+    second.table.rows[0][1].sentence.tokens[0].surface = 'incorrecto'
+    expect(() => compile(storySource(), {}, catalog(second.source))).toThrow('Forma sin registrar')
+  })
+})

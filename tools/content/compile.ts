@@ -1,6 +1,6 @@
 import {
   chapterId, chapterSchema, characterSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation, languageSchema,
-  lessonId, storySchema, syllabusSchema, wordId, wordSchema,
+  lessonId, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
   type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type Grammar,
   type Line, type Sentence, type Story, type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
@@ -131,6 +131,9 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
     ...point,
     id: grammarId(language.id, point.id),
     examples: point.examples.map(example => namespaceSentence(example, language.id)),
+    ...(point.explanationBlocks ? {
+      explanationBlocks: mapExplanationSentences(point.explanationBlocks, sentence => namespaceSentence(sentence, language.id)),
+    } : {}),
     ...(point.conceptChecks ? { conceptChecks: point.conceptChecks.map(check => namespaceExercise(check, language.id)) } : {}),
     ...(point.drills ? { drills: point.drills.map(drill => namespaceExercise(drill, language.id)) } : {}),
   }))
@@ -299,6 +302,10 @@ export function compileStory(
       for (const id of lesson.prep.grammar) {
         const point = catalog.grammar.get(id)!
         point.examples.forEach(example => checkSentence(example, `ejemplo de ${id}`))
+        mapExplanationSentences(point.explanationBlocks ?? [], sentence => {
+          checkSentence(sentence, `explicación de ${id}`)
+          return sentence
+        })
         for (const exercise of [...point.conceptChecks!, ...point.drills!]) checkExercise(exercise, new Map())
       }
       checkImage(lesson.scene.panel)

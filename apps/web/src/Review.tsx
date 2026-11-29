@@ -85,28 +85,38 @@ function GrammarCard({
   const [drill] = useState(() =>
     pickDrill(point, { earned: context.earned, due: context.due, cardWords: study.cardWords, seed: context.reps(point.id) }));
   const answered = useRef<{ rating: Rating; saved: Promise<boolean> }>(undefined);
+  const [hasAnswered, setHasAnswered] = useState(false);
   const [revealed, setRevealed] = useState(false);
   return (
     <>
       <label>{m.grammarCard}</label>
       <h1>{point.title.es}</h1>
       {drill ? (
-        <ExerciseView
-          exercise={drill}
-          once
-          words={study.words}
-          onAnswer={(correct) => {
-            const value = drillRating(correct);
-            answered.current = { rating: value, saved: onRecord(value) };
-          }}
-          onDone={() => {
-            const done = answered.current;
-            void done?.saved.then(ok => ok && onNext(done.rating));
-          }}
-        />
+        <>
+          <ExerciseView
+            exercise={drill}
+            once
+            words={study.words}
+            onAnswer={(correct) => {
+              const value = drillRating(correct);
+              answered.current = { rating: value, saved: onRecord(value) };
+              setHasAnswered(true);
+            }}
+            onDone={() => {
+              const done = answered.current;
+              void done?.saved.then(ok => ok && onNext(done.rating));
+            }}
+          />
+          {hasAnswered && (
+            <details className="grammar-consult">
+              <summary>{m.consultGrammar}</summary>
+              <GrammarSection point={point} />
+            </details>
+          )}
+        </>
       ) : revealed ? (
         <>
-          <GrammarSection point={point} words={study.words} />
+          <GrammarSection point={point} />
           <div className="ratings">
             {m.ratings.map((label, i) => (
               <button key={label} disabled={busy} onClick={() => onRate((i + 1) as Rating)}>

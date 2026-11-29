@@ -5,19 +5,22 @@ import { prepCards, type PrepCard } from "./flow";
 import { AudioButton } from "./AudioButton";
 import { ExerciseView } from "./Exercise";
 import { Glyph, glyphs } from "./Icon";
+import { GrammarExplanation } from "./GrammarExplanation";
 import { ReadingText, ReadingWord, useStudiedLang, wordToken } from "./ReadingText";
 
 export const noteLabel = (kind: string) => m.noteKinds[kind] ?? m.note;
 
-/** One grammar point as the preparation teaches it: explanation, pattern, notes, examples, checks. */
-export function GrammarSection({ point, words }: { point: Grammar; words: ReadonlyMap<string, Word> }) {
+/** Read-only reference: consulting a point never introduces another exercise or review event. */
+export function GrammarSection({ point }: { point: Grammar }) {
   const htmlLang = useStudiedLang();
   return (
     <article className="grammar-point">
       <label>{m.pattern}</label>
       <h2>{point.title.es}</h2>
       <p className="pattern" lang={htmlLang}>{point.pattern}</p>
-      <p className="explanation">{point.explanation.es}</p>
+      {point.explanationBlocks
+        ? point.explanationBlocks.map((block, i) => <GrammarExplanation key={i} block={block} />)
+        : <p className="explanation">{point.explanation.es}</p>}
       {point.notes?.map((note, i) => (
         <aside key={i} className={"note note-" + note.kind}>
           <strong>{noteLabel(note.kind)}</strong>
@@ -31,14 +34,6 @@ export function GrammarSection({ point, words }: { point: Grammar; words: Readon
           <small>{example.translation.es}</small>
         </div>
       ))}
-      {!!point.conceptChecks?.length && (
-        <>
-          <h3>{m.conceptChecks}</h3>
-          {point.conceptChecks.map(check => (
-            <ExerciseView key={check.id} exercise={check}  words={words} />
-          ))}
-        </>
-      )}
     </article>
   );
 }
@@ -84,7 +79,15 @@ function PrepCardView({
         <label>{m.pattern}</label>
         <h2>{point.title.es}</h2>
         <p className="pattern" lang={htmlLang}>{point.pattern}</p>
-        <p className="explanation">{point.explanation.es}</p>
+        {!point.explanationBlocks && <p className="explanation">{point.explanation.es}</p>}
+      </article>
+    );
+  if (card.kind === "explanation")
+    return (
+      <article className="prep-card grammar-point">
+        <label>{m.explanation}</label>
+        <h2>{point.title.es}</h2>
+        <GrammarExplanation block={card.block} />
       </article>
     );
   if (card.kind === "notes")

@@ -39,6 +39,8 @@ export const es = {
   chapterProgress: "Progreso del capítulo",
   nextStep: "Continuar",
   pattern: "Patrón",
+  explanation: "Explicación",
+  consultGrammar: "Ver explicación y tablas",
   examples: "Ejemplos",
   conceptChecks: "Comprueba la idea",
   noteKinds: {

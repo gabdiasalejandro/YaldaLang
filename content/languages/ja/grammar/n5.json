@@ -326,6 +326,129 @@
           "es": "だ cierra la frase en habla casual."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Presenta a una persona o identifica lo que es. El final de la frase cambia con la cortesía, no con «yo», «tú» o «él»."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Primero señala de quién hablas con は; después, qué es. は se pronuncia «wa»."
+          },
+          {
+            "es": "Entre compañeros cierra con だ; con respeto, con です. Si el tema está claro, puedes omitirlo."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Misma afirmación, distinto trato"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Casual"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "私",
+                    "reading": "わたし",
+                    "lemmaId": "watashi"
+                  },
+                  {
+                    "surface": "は",
+                    "reading": "わ",
+                    "lemmaId": "wa"
+                  },
+                  {
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
+                  },
+                  {
+                    "surface": "だ",
+                    "reading": "だ",
+                    "lemmaId": "da"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Soy del equipo."
+                },
+                "grammarIds": [
+                  "identity"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con respeto"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "敵",
+                    "reading": "てき",
+                    "lemmaId": "teki"
+                  },
+                  {
+                    "surface": "です",
+                    "reading": "です",
+                    "lemmaId": "desu"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Es un enemigo."
+                },
+                "grammarIds": [
+                  "identity"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -655,6 +778,129 @@
           "es": "じゃありません es a じゃない lo que です es a だ."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Niega una identidad o una categoría. No se niega igual que un verbo de acción: aquí se cambia el final nominal."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Sustituye だ por じゃない. El tema con は se conserva."
+          },
+          {
+            "es": "Para hablar con cortesía usa じゃありません. No añadas だ después de じゃない."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Dos maneras de negar una identidad"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Casual"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "私",
+                    "reading": "わたし",
+                    "lemmaId": "watashi"
+                  },
+                  {
+                    "surface": "は",
+                    "reading": "わ",
+                    "lemmaId": "wa"
+                  },
+                  {
+                    "surface": "敵",
+                    "reading": "てき",
+                    "lemmaId": "teki"
+                  },
+                  {
+                    "surface": "じゃない",
+                    "reading": "じゃない",
+                    "lemmaId": "janai"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No soy un enemigo."
+                },
+                "grammarIds": [
+                  "negation"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con respeto"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
+                  },
+                  {
+                    "surface": "じゃありません",
+                    "reading": "じゃありません",
+                    "lemmaId": "jaarimasen"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No es del equipo."
+                },
+                "grammarIds": [
+                  "negation"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -968,6 +1214,122 @@
         "feedback": {
           "es": "はい es «sí»."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Pregunta por una persona, una cosa o si una afirmación es cierta. En conversación casual la entonación puede convertir una frase en pregunta."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "誰 pregunta «quién»; 何 pregunta «qué». Ocupan el sitio de la respuesta."
+          },
+          {
+            "es": "Con cortesía termina con ですか. か cierra la pregunta; no se coloca antes del sustantivo."
+          },
+          {
+            "es": "Delante de です, 何 se lee なん; como pregunta aislada se lee なに."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Persona y cosa"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Persona, con respeto"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "誰",
+                    "reading": "だれ",
+                    "lemmaId": "dare"
+                  },
+                  {
+                    "surface": "です",
+                    "reading": "です",
+                    "lemmaId": "desu"
+                  },
+                  {
+                    "surface": "か",
+                    "reading": "か",
+                    "lemmaId": "ka"
+                  },
+                  {
+                    "surface": "？",
+                    "reading": "？",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Quién es?"
+                },
+                "grammarIds": [
+                  "question"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cosa, pregunta breve"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "何",
+                    "reading": "なに",
+                    "lemmaId": "nani"
+                  },
+                  {
+                    "surface": "？",
+                    "reading": "？",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Qué es?"
+                },
+                "grammarIds": [
+                  "question"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -1288,6 +1650,145 @@
         "feedback": {
           "es": "Primero el dueño, luego の y la cosa."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Expresa de quién es algo o a qué grupo pertenece. El dueño aparece antes que la cosa, al contrario del orden habitual del español."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Usa A の B: primero A, el dueño u origen; después B, la pertenencia."
+          },
+          {
+            "es": "誰の pregunta «de quién». Si la cosa está clara, puede omitirse después de の."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Identificar y preguntar por el dueño"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "De quién es"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "私",
+                    "reading": "わたし",
+                    "lemmaId": "watashi"
+                  },
+                  {
+                    "surface": "の",
+                    "reading": "の",
+                    "lemmaId": "no"
+                  },
+                  {
+                    "surface": "名前",
+                    "reading": "なまえ",
+                    "lemmaId": "namae"
+                  },
+                  {
+                    "surface": "だ",
+                    "reading": "だ",
+                    "lemmaId": "da"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Es mi nombre."
+                },
+                "grammarIds": [
+                  "possession"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Preguntar de quién es"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "誰",
+                    "reading": "だれ",
+                    "lemmaId": "dare"
+                  },
+                  {
+                    "surface": "の",
+                    "reading": "の",
+                    "lemmaId": "no"
+                  },
+                  {
+                    "surface": "名前",
+                    "reading": "なまえ",
+                    "lemmaId": "namae"
+                  },
+                  {
+                    "surface": "です",
+                    "reading": "です",
+                    "lemmaId": "desu"
+                  },
+                  {
+                    "surface": "か",
+                    "reading": "か",
+                    "lemmaId": "ka"
+                  },
+                  {
+                    "surface": "？",
+                    "reading": "？",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿De quién es el nombre?"
+                },
+                "grammarIds": [
+                  "possession",
+                  "question"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -1662,6 +2163,149 @@
         "feedback": {
           "es": "それ va solo y señala algo cerca de quien escucha."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Distingue lo cercano a quien habla, lo cercano a quien escucha y lo lejano a ambos. Hay una serie que va sola y otra que acompaña a un sustantivo."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Esto, eso y aquello: これ, それ y あれ funcionan solos."
+          },
+          {
+            "es": "Este, ese y aquel: この, その y あの necesitan un sustantivo detrás."
+          },
+          {
+            "es": "No mezcles las dos construcciones: delante de 人 usa この, no これ."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Dos construcciones para señalar"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Sin sustantivo después"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "これ",
+                    "reading": "これ",
+                    "lemmaId": "kore"
+                  },
+                  {
+                    "surface": "は",
+                    "reading": "わ",
+                    "lemmaId": "wa"
+                  },
+                  {
+                    "surface": "何",
+                    "reading": "なん",
+                    "lemmaId": "nani"
+                  },
+                  {
+                    "surface": "です",
+                    "reading": "です",
+                    "lemmaId": "desu"
+                  },
+                  {
+                    "surface": "か",
+                    "reading": "か",
+                    "lemmaId": "ka"
+                  },
+                  {
+                    "surface": "？",
+                    "reading": "？",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Qué es esto?"
+                },
+                "grammarIds": [
+                  "demonstratives",
+                  "question"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con sustantivo después"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "あの",
+                    "reading": "あの",
+                    "lemmaId": "ano"
+                  },
+                  {
+                    "surface": "人",
+                    "reading": "ひと",
+                    "lemmaId": "hito"
+                  },
+                  {
+                    "surface": "は",
+                    "reading": "わ",
+                    "lemmaId": "wa"
+                  },
+                  {
+                    "surface": "誰",
+                    "reading": "だれ",
+                    "lemmaId": "dare"
+                  },
+                  {
+                    "surface": "？",
+                    "reading": "？",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Quién es aquella persona?"
+                },
+                "grammarIds": [
+                  "demonstratives",
+                  "question"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -3871,6 +4515,140 @@
         "feedback": {
           "es": "A も B です: も en lugar de は."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Añade a otra persona a una información ya dicha. Con una frase negativa, lo compartido es la negación: «tampoco»."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "も ocupa el lugar de は: no se escriben juntas como はも."
+          },
+          {
+            "es": "Conserva el final de la frase: も no convierte por sí mismo una afirmación en negativa."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "También y tampoco"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Información afirmativa compartida"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "私",
+                    "reading": "わたし",
+                    "lemmaId": "watashi"
+                  },
+                  {
+                    "surface": "も",
+                    "reading": "も",
+                    "lemmaId": "mo"
+                  },
+                  {
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
+                  },
+                  {
+                    "surface": "だ",
+                    "reading": "だ",
+                    "lemmaId": "da"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Yo también soy del equipo."
+                },
+                "grammarIds": [
+                  "additive-mo"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Información negativa compartida"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "私",
+                    "reading": "わたし",
+                    "lemmaId": "watashi"
+                  },
+                  {
+                    "surface": "も",
+                    "reading": "も",
+                    "lemmaId": "mo"
+                  },
+                  {
+                    "surface": "敵",
+                    "reading": "てき",
+                    "lemmaId": "teki"
+                  },
+                  {
+                    "surface": "じゃない",
+                    "reading": "じゃない",
+                    "lemmaId": "janai"
+                  },
+                  {
+                    "surface": "。",
+                    "reading": "。",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Yo tampoco soy un enemigo."
+                },
+                "grammarIds": [
+                  "additive-mo",
+                  "negation"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },

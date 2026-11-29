@@ -2,7 +2,7 @@
  * Pure helpers of the chapter player, exercises and path (docs/arquitectura-remake.md §7).
  * No React and no language knowledge: they work on the compiled content shapes.
  */
-import { isPunctuation, type Chapter, type CompiledLine, type Exercise, type Grammar, type Word } from "@yalda/shared/content";
+import { isPunctuation, type Chapter, type CompiledLine, type Exercise, type ExplanationBlock, type Grammar, type Word } from "@yalda/shared/content";
 
 // ── Chapter steps ──────────────────────────────────────────────────────────────────────────
 /**
@@ -45,6 +45,7 @@ export function resumeStep(steps: readonly Step[], saved: number | undefined): n
 export type PrepCard =
   | { kind: "word"; word: Word; card: boolean }
   | { kind: "pattern"; point: Grammar }
+  | { kind: "explanation"; point: Grammar; block: ExplanationBlock }
   | { kind: "notes"; point: Grammar }
   | { kind: "examples"; point: Grammar }
   | { kind: "check"; point: Grammar; check: Exercise };
@@ -59,6 +60,7 @@ export function prepCards(
     ...lesson.prep.vocab.flatMap(id => words.get(id) ?? []).map(word => ({ kind: "word", word, card: cards.has(word.id) }) as const),
     ...lesson.prep.grammar.flatMap(id => grammar.get(id) ?? []).flatMap((point): PrepCard[] => [
       { kind: "pattern", point },
+      ...(point.explanationBlocks ?? []).map(block => ({ kind: "explanation", point, block }) as const),
       ...(point.notes?.length ? [{ kind: "notes", point } as const] : []),
       { kind: "examples", point },
       ...(point.conceptChecks ?? []).map(check => ({ kind: "check", point, check }) as const),

@@ -1411,6 +1411,78 @@ ol.route,
 .explanation {
   color: var(--paper);
 }
+.explanation-block p,
+.explanation-block li {
+  line-height: 1.65;
+}
+.explanation-block ul {
+  padding-left: 1.25rem;
+}
+.explanation-block li + li {
+  margin-top: 10px;
+}
+.explanation-table {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin: 14px 0;
+  border-radius: 8px;
+}
+.explanation-table:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+.explanation-table table {
+  width: 100%;
+  min-width: 18rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.explanation-table .explanation-pair {
+  min-width: 0;
+}
+.explanation-pair th:first-child {
+  width: 35%;
+}
+.explanation-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0 0 12px;
+}
+.explanation-table th,
+.explanation-table td {
+  border: 1px solid var(--line);
+  padding: 12px 10px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.explanation-table thead th {
+  background: var(--deep);
+}
+.explanation-table tbody th {
+  font-weight: 500;
+}
+.explanation-table .studied-line {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+.explanation-translation {
+  display: block;
+  color: var(--muted);
+}
+.grammar-consult {
+  margin-top: 16px;
+}
+.grammar-consult summary {
+  cursor: pointer;
+  padding: 14px 0;
+  color: var(--cyan);
+}
+.grammar-consult .grammar-point {
+  padding: 14px;
+}
 .note {
   margin: 10px 0;
   padding: 8px 12px;

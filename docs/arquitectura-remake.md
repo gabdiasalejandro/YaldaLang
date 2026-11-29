@@ -78,7 +78,8 @@ historia agrega además su propio vocabulario.
 ```ts
 grammar = {
   id, level, title: localized, pattern: text,
-  explanation: localized,                 // la sección de preparación
+  explanation: localized,                 // compatibilidad con contenido sin bloques
+  explanationBlocks?: explanationBlock[≥1], // reemplazan el párrafo simple en la interfaz
   notes?: [{ kind: string, text: localized }],  // las define el paquete: ja → casual/formal/anime
   examples: sentence[≥2],
   conceptChecks?: choice[≥1],             // «¿por qué は y no が?»: comprueba la comprensión
@@ -92,6 +93,28 @@ sigan siendo válidos. El compilador los exige para cada punto que introduce una
 Los puntos de ja se convirtieron desde el formato anterior: `level` sale de `minnaLessons` (1–25 → N5,
 26–50 → N4), `explanation` del antiguo `brief` y las notas `casual`, `formal` y `anime` de los campos
 del mismo nombre. `minnaLessons` desaparece: el orden lo da el temario.
+
+Los bloques son datos tipados, sin HTML ni Markdown libre:
+
+```ts
+explanationBlock =
+  | { kind: 'paragraph', title: localized, text: localized }
+  | { kind: 'list', title: localized, items: localized[≥1] }
+  | { kind: 'table', title: localized, columns: localized[≥2], rows: explanationCell[≥2][≥1] }
+explanationCell = { kind: 'text', text: localized } | { kind: 'example', sentence }
+```
+
+Cada fila tiene tantas celdas como cabeceras; su primera celda es texto y actúa como cabecera de
+fila. Las celdas de texto son etiquetas o explicación en el idioma de interfaz; las oraciones
+del idioma estudiado van en `example`, con tokens, traducción y `grammarIds`. El compilador
+aplica nombres de idioma e i+1 a todas esas oraciones en cada historia que introduce el punto,
+igual que a sus ejemplos normales. Tener tablas no permite adelantar formas ni vocabulario.
+
+`GrammarExplanation` comparte la presentación entre preparación y consulta: una tarjeta por
+bloque, después del patrón y antes de notas, ejemplos y preguntas. Las tablas usan cabeceras
+HTML semánticas y desplazamiento horizontal contenido. Los puntos sin bloques conservan su
+explicación simple. En repaso, la consulta solo aparece tras responder al drill y empieza cerrada;
+abrirla no genera eventos ni altera la calificación o FSRS.
 
 Ejercicios (`packages/shared/src/content.ts`):
 

@@ -343,6 +343,173 @@
           "es": "Ich bin: «yo soy»."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Sein significa «ser». Su forma cambia con el sujeto, incluso cuando en español puedes omitir «yo» o «nosotros»."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Di siempre el sujeto: ich, du, wir o un nombre. El verbo de estas afirmaciones va después."
+          },
+          {
+            "es": "Aprende las parejas: ich bin, du bist, er/sie ist y wir sind. No uses bin con todas las personas."
+          },
+          {
+            "es": "Con un nombre propio o al decir la profesión sin describirla no hace falta artículo."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "El sujeto decide la forma de sein"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Yo: bin"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "bin",
+                    "reading": "bin",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Aljoscha",
+                    "reading": "Aljoscha",
+                    "lemmaId": "aljoscha"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Soy Aljoscha."
+                },
+                "grammarIds": [
+                  "sein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Nosotros: sind"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "sind",
+                    "reading": "sind",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Freunde",
+                    "reading": "Freunde",
+                    "lemmaId": "freund"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Somos amigos."
+                },
+                "grammarIds": [
+                  "sein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un nombre: ist"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Aljoscha",
+                    "reading": "Aljoscha",
+                    "lemmaId": "aljoscha"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Ritter",
+                    "reading": "Ritter",
+                    "lemmaId": "ritter"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Aljoscha es caballero."
+                },
+                "grammarIds": [
+                  "sein"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -723,6 +890,191 @@
           "es": "Kein niega el sustantivo."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Ein introduce un sustantivo; kein niega esa categoría. La terminación depende del género del sustantivo, no del género de la persona que habla."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "En el nominativo que vemos aquí: masculino y neutro usan ein/kein; femenino, eine/keine."
+          },
+          {
+            "es": "Al decir la profesión se puede omitir el artículo afirmativo, pero la negación sigue usando kein o keine."
+          },
+          {
+            "es": "Nein responde «no» a una pregunta. Kein va dentro de la frase y acompaña al sustantivo."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Afirmar o negar la categoría"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Afirmación con artículo"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "bin",
+                    "reading": "bin",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "ein",
+                    "reading": "ein",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Schild",
+                    "reading": "Schild",
+                    "lemmaId": "schild"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Soy un escudo."
+                },
+                "grammarIds": [
+                  "sein",
+                  "ein-kein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negación femenina"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "bin",
+                    "reading": "bin",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "keine",
+                    "reading": "keine",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Ritterin",
+                    "reading": "Ritterin",
+                    "lemmaId": "ritterin"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No soy caballera."
+                },
+                "grammarIds": [
+                  "sein",
+                  "ein-kein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negación masculina"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Volker",
+                    "reading": "Volker",
+                    "lemmaId": "volker"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "kein",
+                    "reading": "kein",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Ritter",
+                    "reading": "Ritter",
+                    "lemmaId": "ritter"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Volker no es caballero."
+                },
+                "grammarIds": [
+                  "sein",
+                  "ein-kein"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -1068,6 +1420,174 @@
           "es": "El verbo delante marca la pregunta de sí o no."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "En alemán la posición del verbo ayuda a reconocer la pregunta. Separa las preguntas abiertas de las que se responden con sí o no."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Con wer, was o wie, coloca primero la palabra interrogativa y justo después el verbo."
+          },
+          {
+            "es": "Sin palabra interrogativa, empieza por el verbo y coloca después el sujeto."
+          },
+          {
+            "es": "Sie con mayúscula permite hablar de usted; en estos verbos usa la misma forma que wir."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Dos tipos de pregunta"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Quién: palabra interrogativa"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wer",
+                    "reading": "Wer",
+                    "lemmaId": "wer"
+                  },
+                  {
+                    "surface": "bist",
+                    "reading": "bist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "du",
+                    "reading": "du",
+                    "lemmaId": "du"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Quién eres?"
+                },
+                "grammarIds": [
+                  "sein",
+                  "fragen"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Sí o no: verbo primero"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Sind",
+                    "reading": "Sind",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Sie",
+                    "reading": "Sie",
+                    "lemmaId": "sie-formal"
+                  },
+                  {
+                    "surface": "Kapitänin",
+                    "reading": "Kapitänin",
+                    "lemmaId": "kapitaenin"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Es usted capitana?"
+                },
+                "grammarIds": [
+                  "fragen"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Qué: palabra interrogativa"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Was",
+                    "reading": "Was",
+                    "lemmaId": "was"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Qué es esto?"
+                },
+                "grammarIds": [
+                  "fragen"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -1334,6 +1854,130 @@
         "feedback": {
           "es": "Para el nombre se pregunta con wie."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Heißen expresa el nombre de una persona. No copies el pronombre «me» del español: el verbo alemán ya significa «llamarse»."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Con ich usa heiße; con du, heißt; con er o sie singular, heißt."
+          },
+          {
+            "es": "Con Sie de cortesía usa heißen. Al preguntar, wie va antes del verbo."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presentarte y preguntar con respeto"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Decir tu nombre"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "heiße",
+                    "reading": "heiße",
+                    "lemmaId": "heissen"
+                  },
+                  {
+                    "surface": "Wassilissa",
+                    "reading": "Wassilissa",
+                    "lemmaId": "vasilisa"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Me llamo Vasilisa."
+                },
+                "grammarIds": [
+                  "heissen"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Preguntar de usted"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wie",
+                    "reading": "Wie",
+                    "lemmaId": "wie"
+                  },
+                  {
+                    "surface": "heißen",
+                    "reading": "heißen",
+                    "lemmaId": "heissen"
+                  },
+                  {
+                    "surface": "Sie",
+                    "reading": "Sie",
+                    "lemmaId": "sie-formal"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Cómo se llama usted?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "heissen"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -1715,6 +2359,194 @@
           "es": "Kommen aus indica el origen."
         }
       }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Kommen aus indica procedencia. En una afirmación el verbo sigue al sujeto; al preguntar, woher ocupa el comienzo."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Cambia kommen con la persona: ich komme, du kommst, er/sie kommt y wir/Sie kommen."
+          },
+          {
+            "es": "Coloca aus antes del lugar. En estos nombres de reinos no se añade artículo."
+          },
+          {
+            "es": "Pregunta por el origen con woher; no con wer, que pregunta quién."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Procedencia y persona"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Yo: komme aus"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "komme",
+                    "reading": "komme",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": "aus",
+                    "reading": "aus",
+                    "lemmaId": "aus"
+                  },
+                  {
+                    "surface": "Zarjana",
+                    "reading": "Zarjana",
+                    "lemmaId": "zarjana"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Soy de Zarjana."
+                },
+                "grammarIds": [
+                  "kommen-aus"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Tú: kommst"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Woher",
+                    "reading": "Woher",
+                    "lemmaId": "woher"
+                  },
+                  {
+                    "surface": "kommst",
+                    "reading": "kommst",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": "du",
+                    "reading": "du",
+                    "lemmaId": "du"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿De dónde eres?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "kommen-aus"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo: kommen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Volker",
+                    "reading": "Volker",
+                    "lemmaId": "volker"
+                  },
+                  {
+                    "surface": "und",
+                    "reading": "und",
+                    "lemmaId": "und"
+                  },
+                  {
+                    "surface": "ich",
+                    "reading": "ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "kommen",
+                    "reading": "kommen",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": "aus",
+                    "reading": "aus",
+                    "lemmaId": "aus"
+                  },
+                  {
+                    "surface": "Rhenmark",
+                    "reading": "Rhenmark",
+                    "lemmaId": "rhenmark"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Volker y yo somos de Rhenmark."
+                },
+                "grammarIds": [
+                  "kommen-aus"
+                ]
+              }
+            }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -2004,6 +2836,135 @@
         "feedback": {
           "es": "Ich auch: «yo también»."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Relaciona a una persona con información que ya se comparte. En una respuesta breve no hace falta repetir toda la frase."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "En estas afirmaciones, auch va después del verbo conjugado."
+          },
+          {
+            "es": "Para responder brevemente, usa el pronombre seguido de auch. El contexto completa la información."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Respuesta completa o breve"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Frase completa"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "komme",
+                    "reading": "komme",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": "auch",
+                    "reading": "auch",
+                    "lemmaId": "auch"
+                  },
+                  {
+                    "surface": "aus",
+                    "reading": "aus",
+                    "lemmaId": "aus"
+                  },
+                  {
+                    "surface": "Zarjana",
+                    "reading": "Zarjana",
+                    "lemmaId": "zarjana"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Yo también soy de Zarjana."
+                },
+                "grammarIds": [
+                  "kommen-aus",
+                  "auch"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Respuesta breve"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "auch",
+                    "reading": "auch",
+                    "lemmaId": "auch"
+                  },
+                  {
+                    "surface": "!",
+                    "reading": "!",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¡Yo también!"
+                },
+                "grammarIds": [
+                  "auch"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -2321,6 +3282,183 @@
         "feedback": {
           "es": "Das ist: «esto es»."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "Das ist permite identificar una cosa o presentar a alguien. Ese das no es aquí el artículo del sustantivo."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "La construcción das ist se mantiene al presentar nombres masculinos, femeninos o neutros en singular."
+          },
+          {
+            "es": "El sustantivo puede llevar ein/eine. Un nombre propio no necesita artículo."
+          },
+          {
+            "es": "Pregunta por una cosa con was y por una persona con wer."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Una construcción para varios referentes"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Una cosa"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "ein",
+                    "reading": "ein",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Brief",
+                    "reading": "Brief",
+                    "lemmaId": "brief"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Esto es una carta."
+                },
+                "grammarIds": [
+                  "das-ist"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Una persona descrita"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "eine",
+                    "reading": "eine",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Hexe",
+                    "reading": "Hexe",
+                    "lemmaId": "hexe"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Es una bruja."
+                },
+                "grammarIds": [
+                  "das-ist"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un nombre propio"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Aljoscha",
+                    "reading": "Aljoscha",
+                    "lemmaId": "aljoscha"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Este es Aljoscha."
+                },
+                "grammarIds": [
+                  "das-ist"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -2652,6 +3790,174 @@
         "feedback": {
           "es": "Die Hexe: «la bruja»."
         }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Qué comunica"
+        },
+        "text": {
+          "es": "En estos ejemplos nominativos, der, die y das identifican el género del sustantivo. El género alemán puede diferir del español."
+        }
+      },
+      {
+        "kind": "list",
+        "title": {
+          "es": "Cómo se construye"
+        },
+        "items": [
+          {
+            "es": "Aprende cada sustantivo junto con der, die o das; no lo deduzcas de «el» o «la» en español."
+          },
+          {
+            "es": "Aquí vemos las formas de nominativo singular. Otras funciones de la frase tendrán otras formas que se enseñarán después."
+          },
+          {
+            "es": "Das delante de un sustantivo puede ser artículo; das ist presenta algo y tiene otra función."
+          }
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Artículos dentro de una frase"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino: die"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "aus",
+                    "reading": "aus",
+                    "lemmaId": "aus"
+                  },
+                  {
+                    "surface": "Eis",
+                    "reading": "Eis",
+                    "lemmaId": "eis"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molino es de hielo."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "kommen-aus"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino: der"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Müller",
+                    "reading": "Müller",
+                    "lemmaId": "mueller"
+                  },
+                  {
+                    "surface": "schreibt",
+                    "reading": "schreibt",
+                    "lemmaId": "schreiben"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molinero escribe."
+                },
+                "grammarIds": [
+                  "artikel"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro: das"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Eis",
+                    "reading": "Eis",
+                    "lemmaId": "eis"
+                  }
+                ],
+                "translation": {
+                  "es": "el hielo"
+                },
+                "grammarIds": [
+                  "artikel"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },

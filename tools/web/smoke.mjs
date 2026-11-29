@@ -104,7 +104,7 @@ try {
     lesson.prep.vocab.length +
     lesson.prep.grammar.reduce((sum, id) => {
       const point = points.get(id);
-      return sum + 2 + (point.notes?.length ? 1 : 0) + (point.conceptChecks?.length ?? 0);
+      return sum + 2 + (point.explanationBlocks?.length ?? 0) + (point.notes?.length ? 1 : 0) + (point.conceptChecks?.length ?? 0);
     }, 0);
   /**
    * Passes a lesson's preparation cards one by one: the new words come first, then the grammar.
@@ -123,7 +123,16 @@ try {
     }
     const firstCheck = grammar.get(lesson.prep.grammar[0]).conceptChecks?.[0];
     let checked = false;
+    let tableChecked = false;
     while (await button("Siguiente", deck).count()) {
+      if (checks && !tableChecked && await deck.locator(".explanation-table").count()) {
+        for (const width of [320, 390]) {
+          await page.setViewportSize({ width, height: 844 });
+          assert.ok(await fits(), `preparation table fits ${width}px`);
+          await snap(`table-ja-${width}`);
+        }
+        tableChecked = true;
+      }
       const section = firstCheck && deck.locator(`[data-exercise="${firstCheck.id}"]`);
       if (checks && section && !checked && (await section.count())) {
         // A concept check gives feedback and lets the viewer try again.
@@ -206,14 +215,35 @@ try {
   }
   await snap("deck");
 
+  const reviewEvents = () => page.evaluate(() => new Promise((resolve, reject) => {
+    const request = indexedDB.open("yaldalang-progress");
+    request.onerror = () => reject(request.error);
+    request.onsuccess = () => {
+      const db = request.result;
+      const read = db.transaction("events").objectStore("events").getAll();
+      read.onsuccess = () => { db.close(); resolve(read.result.filter(event => event.type === "card-reviewed").length); };
+      read.onerror = () => { db.close(); reject(read.error); };
+    };
+  }));
+
   // A review round until a grammar card shows its drill.
   await button("Repasar").first().click();
   let grammarReviews = 0;
   for (let guard = 0; guard < 80 && !grammarReviews; guard++) {
     await page.locator(".review-step").waitFor();
     if (await page.getByText("Tarjeta de gramática").count()) {
-      const section = await answer();
+      assert.equal(await page.locator(".grammar-consult").count(), 0, "explanation hidden before answering");
+      const before = await reviewEvents();
+      const section = await answer({ wrong: true });
+      const consult = page.locator(".grammar-consult");
+      await consult.waitFor();
+      assert.equal(await consult.getAttribute("open"), null, "consultation starts closed");
+      await consult.locator("summary").click();
+      await consult.locator("table").first().waitFor();
       await snap("grammar-review");
+      await consult.locator("summary").click();
+      await consult.locator("summary").click();
+      assert.equal(await reviewEvents(), before + 1, "consulting does not record extra reviews");
       await button("Continuar", section).click();
       grammarReviews++;
     } else {
@@ -271,6 +301,15 @@ try {
     assert.equal(shown, join(first.examples[0].tokens), `${lang} words are spaced`);
     assert.match(shown, / /, `${lang} example has spaces`);
     await snap(`prep-${lang}`);
+    while (!(await page.locator(".explanation-table").count())) {
+      await button("Siguiente", page.locator(".prep-deck")).click();
+    }
+    await page.locator(".explanation-table .studied-line").first().waitFor();
+    for (const width of [320, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      assert.ok(await fits(), `${lang} table fits ${width}px`);
+      await snap(`table-${lang}-${width}`);
+    }
     await button("Volver al camino", page.locator(".player-header")).click();
   }
 

@@ -44,7 +44,7 @@ describe('preparation cards', () => {
   const word = (id: string) => ({ id, surface: id, reading: id, meaning: { es: id }, examples: [sentence(id)] }) as unknown as Word
   const point = (id: string, extra: Partial<Grammar> = {}) =>
     ({ id, title: { es: id }, pattern: 'p', explanation: { es: 'e' }, examples: [sentence('a'), sentence('b')], ...extra }) as unknown as Grammar
-  const check = (id: string) => ({ ...base, id, kind: 'choice', options: [{ es: 'a' }, { es: 'b' }], answer: 0 }) as Exercise
+  const check = (id: string) => ({ ...base, id, kind: 'choice', options: [{ es: 'a' }, { es: 'b' }], answer: 0 }) as Extract<Exercise, { kind: 'choice' }>
   const words = new Map(['ja:w:x', 'ja:w:y'].map(id => [id, word(id)]))
   const describeCards = (cards: ReturnType<typeof prepCards>) =>
     cards.map(card => card.kind === 'word' ? `word:${card.word.id}` : card.kind === 'check' ? `check:${card.check.id}` : `${card.kind}:${card.point.id}`)
@@ -60,6 +60,20 @@ describe('preparation cards', () => {
       'pattern:ja:g:a', 'notes:ja:g:a', 'examples:ja:g:a', 'check:c1', 'check:c2',
       'pattern:ja:g:b', 'examples:ja:g:b',
     ])
+  })
+
+  it('keeps structured explanation blocks between the pattern and practice', () => {
+    const blocks: NonNullable<Grammar['explanationBlocks']> = [
+      { kind: 'paragraph', title: { es: 'Uso' }, text: { es: 'Explicación' } },
+      { kind: 'list', title: { es: 'Regla' }, items: [{ es: 'Paso' }] },
+      { kind: 'table', title: { es: 'Contraste' }, columns: [{ es: 'Uso' }, { es: 'Ejemplo' }],
+        rows: [[{ kind: 'text', text: { es: 'Caso' } }, { kind: 'example', sentence: sentence('a') }]] },
+    ]
+    const grammar = new Map([['ja:g:a', point('ja:g:a', { explanationBlocks: blocks, conceptChecks: [check('c1')] })]])
+    const cards = prepCards(lesson(1, ['ja:g:a'], ['ja:w:x']) as unknown as Chapter['lessons'][number], words, grammar)
+    expect(describeCards(cards)).toEqual(['word:ja:w:x', 'pattern:ja:g:a',
+      'explanation:ja:g:a', 'explanation:ja:g:a', 'explanation:ja:g:a', 'examples:ja:g:a', 'check:c1'])
+    expect(cards.filter(card => card.kind === 'explanation').map(card => card.block)).toEqual(blocks)
   })
 
   it('skips ids missing from the compiled content', () => {
