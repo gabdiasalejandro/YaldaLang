@@ -12,6 +12,10 @@ describe('Japanese language pack', () => {
     expect(needsAid({ surface: '。', reading: '。', lemmaId: 'punct' })).toBe(false)
   })
 
+  it('never needs furigana when the surface already is the reading', () => {
+    expect(japanese.readingAid.needsAid({ surface: 'わたし', reading: 'わたし', lemmaId: 'ja:w:watashi' }, word('わたし'))).toBe(false)
+  })
+
   it('accepts only Japanese punctuation', () => {
     expect(['、', '。', '！', '？'].every(mark => japanese.punctuation.test(mark))).toBe(true)
     expect(japanese.punctuation.test('.')).toBe(false)

@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { deriveProgress, type Event } from '../../packages/engine/src/index'
 import fixture from '../../packages/engine/src/fixtures/v1-deck.json'
 import { compileLegacy } from './legacy'
+import { studyContent } from '../../apps/web/src/course'
 
 const root = 'content/languages/ja/legacy'
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'))
@@ -40,6 +41,21 @@ describe('legacy inventory', () => {
     expect(progress.mastery).toEqual(Object.fromEntries(Object.entries(expected.mastery).map(([id, n]) => [prefix(id), n])))
     expect(JSON.parse(JSON.stringify(progress.cards))).toEqual(
       Object.fromEntries(Object.entries(expected.cards).map(([id, card]) => [prefix(id), card])))
+  })
+
+  it('reproduces the v1 deck through the inputs the web app derives progress from', () => {
+    // The same course, legacy inventory and known cards the app passes to deriveProgress (L4).
+    for (const story of ['tokyo', 'fantasy']) {
+      const { course, legacy, grammarCards } = studyContent({ language: 'ja', story })
+      const progress = deriveProgress(fixture.events as Event[], course, { now: new Date(fixture.now), legacy, knownCards: grammarCards })
+      const { expected } = fixture
+      expect(progress.unlocked).toEqual(expected.unlocked.map(prefix))
+      expect(progress.due).toEqual(expected.due.map(prefix))
+      expect(progress.practice).toEqual(expected.practice.map(prefix))
+      expect(progress.mastery).toEqual(Object.fromEntries(Object.entries(expected.mastery).map(([id, n]) => [prefix(id), n])))
+      expect(JSON.parse(JSON.stringify(progress.cards))).toEqual(
+        Object.fromEntries(Object.entries(expected.cards).map(([id, card]) => [prefix(id), card])))
+    }
   })
 
   it('fails when a legacy card is missing from the language catalog', () => {

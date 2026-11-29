@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { Token, WordSource } from "@yalda/shared/content";
+import type { PackReadingAid } from "@yalda/shared/language-pack";
 import { hasKanji, wordKanji } from "./data";
 
 export function Furigana({
@@ -25,7 +26,7 @@ export function Furigana({
  * Japanese implementation of the `ReadingAid` contract: the aid is furigana,
  * and only tokens written with kanji carry it.
  */
-export const japaneseReadingAid = {
+export const japaneseReadingAid: PackReadingAid<ReactNode> = {
   needsAid: (token: Token): boolean => hasKanji(token.surface),
   render: (token: Token, aidVisible: boolean): ReactNode => (
     <Furigana surface={token.surface} reading={token.reading} show={aidVisible} />

@@ -35,6 +35,12 @@ export const glyphs = {
   pause: <path d="M9 5v14m6-14v14" />,
   stop: <rect x="5" y="5" width="14" height="14" rx="1" />,
   close: <path d="m6 6 12 12M6 18 18 6" />,
+  gear: (
+    <>
+      <circle cx="12" cy="12" r="3" />
+      <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1" />
+    </>
+  ),
 };
 export function Glyph({ icon }: { icon: ReactNode }) {
   return (

@@ -65,6 +65,14 @@ Los nombres アオイ y レン son de relleno: los personajes siguen pendientes 
 - Esquinas de 12 px, botones de 52–64 px de alto y feedback en una barra inferior de color.
 - Toque mínimo de 44 px en todo.
 
+### Reproductor de capítulos
+- **Escena (novela visual):** fondo a sangre con degradado hacia `bg.app`, retrato de quien habla
+  con borde `ink` y una caja de texto con borde `neon.cyan` (diálogo) o `city.amber` (narración).
+  La viñeta inicial va grande, con borde `ink` y sombra dura: es el único elemento manga del paso.
+- **Preparación, preguntas, prosa de cierre y evaluación:** estilo limpio de ejercicios.
+- **Camino:** las lecciones muestran su gramática en etiquetas ámbar y las palabras nuevas en
+  pastillas; el modo lectura usa `city.green` y «Repasa: …» un recuadro ámbar.
+
 ## Retratos del piloto
 
 Ren y Sui comparten el andén nocturno de la primera escena. Cada intervención lleva el retrato del personaje junto a su nombre. Los archivos WebP son locales para que la escena siga disponible sin conexión.

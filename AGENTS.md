@@ -65,23 +65,30 @@ La arquitectura tiene que soportarlo desde el día uno (ver §6 y §7).
 - **Camino (roadmap) dividido en arcos/unidades.** A diferencia de Duolingo, cada nodo muestra
   **claramente qué se va a aprender**: título del concepto gramatical, palabras nuevas (con vista
   previa) y si es un nodo de repaso.
-- **Repasos pendientes** de flashcards, accesibles desde arriba.
+- **Repasos pendientes** de flashcards, accesibles desde arriba. El mazo es del idioma: junta las
+  tarjetas de todas sus historias.
 - **Racha** diaria.
 - Sin medidor de cobertura de anime y sin sistema de "vidas" (no se castiga equivocarse).
 
-### 3.3 Capítulos y sesiones del piloto
-La portada abre el capítulo en la primera sesión pendiente. Una sesión comienza con una viñeta
-y presenta hasta tres tarjetas en contexto. Cada estructura muestra un patrón y una frase
-breve, con ejemplos desplegables. El diálogo
-japonés respeta el orden de introducción de cada lema y forma. Un toque inicia la escucha
-secuencial y cada globo se puede volver a escuchar. Las actividades se intercalan donde aterriza
-la pista o al terminar la escena.
+### 3.3 Capítulos
+El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa así:
 
-Cada capítulo termina con un clímax y una práctica que continúa la historia. Los dos recuperan
-léxico y gramática ya vistos. La práctica incluye tres actividades con corrección y reintento.
-Las tarjetas pasan al mazo al completar la sesión donde se practican. El mazo conserva las
-tarjetas y los repasos del piloto anterior. El [mapa de capítulos](docs/propuesta-n5-n4.md) incluye la
-progresión y los hitos de comprensión que aún se deben medir con alumnos.
+- **Selección:** en Ajustes se elige el idioma que se estudia y la historia (solo las combinaciones
+  compiladas). Por defecto, japonés + Tokio. La elección se guarda en el dispositivo.
+- **Camino:** los capítulos de la historia en el orden sugerido. **Nada se bloquea.** Cada lección
+  muestra su gramática y una vista previa de sus palabras nuevas. Un capítulo en modo lectura lleva
+  su etiqueta, y uno con fallos en la evaluación recomienda «Repasa: …».
+- **Reproductor:** «Antes, en…» → por lección, preparación (gramática, patrón, notas, ejemplos,
+  preguntas de concepto con reintento y vocabulario con audio y mini-ficha) → escena (viñeta grande
+  y luego novela visual: fondo, retrato de quien habla y una caja de texto que avanza con un toque,
+  con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
+  suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
+  se registra, un fallo nunca bloquea y el resumen dice qué gramática repasar.
+- En **modo lectura** la preparación aparece plegada y se puede saltar.
+- El capítulo guarda la posición y se retoma donde se dejó; tocar una lección del camino empieza
+  en esa lección.
+- **Diagnóstico** (opcional, desde el camino o Ajustes): preguntas de gramática por unidad del
+  temario; se puede terminar en cualquier momento y lo no respondido cuenta como no sabido.
 
 ### 3.4 Tipos de ejercicio (MVP, propuesta)
 - Elegir el significado (ja → es)
@@ -96,6 +103,8 @@ progresión y los hitos de comprensión que aún se deben medir con alumnos.
 - Solo contienen lo que el usuario ya vio en lecciones.
 - Cada tarjeta de vocabulario incluye **1–2 oraciones de ejemplo construidas solo con lo ya
   estudiado** y la mini-ficha de kanji.
+- Las tarjetas de gramática muestran un ejercicio (`drill`) con palabras ya ganadas y se califican
+  solas: acierto = *Bien*, fallo = *Otra vez*.
 - Variantes de tarjeta (propuesta): reconocimiento (ja → es), lectura (kanji → kana) y
   audio → significado. La producción (es → ja) queda para después del MVP.
 - Tienen que sentirse ágiles y divertidas: microanimaciones, combos por aciertos seguidos y sesiones cortas.
@@ -153,7 +162,9 @@ que se muestra mientras el usuario no la domina y se oculta cuando sí.
 - «Practicar más» ofrece rondas de 10 tarjetas aunque no haya repasos pendientes: primero las de
   menor puntaje y al final las ya repasadas ese día, para que las rondas roten por el mazo.
 - Las palabras sin tarjeta (palabras de función, nombres propios) nunca se dominan, así que
-  conservan su ayuda. Un token cuya superficie es igual a su lectura no lleva ayuda.
+  conservan su ayuda. El paquete de idioma decide qué tokens llevan ayuda y recibe la palabra del
+  token: en ja y ru, un token cuya superficie es igual a su lectura no lleva ayuda; en de, un
+  sustantivo la lleva aunque se lea como se escribe.
 - El motor define la interfaz `ReadingAid` (`needsAid` y `render`) y el paquete de idioma la
   implementa. En la web, todo texto tokenizado pasa por un solo componente (`ReadingText`).
 - Cada idioma define *qué* es la ayuda:
@@ -331,8 +342,9 @@ caches de Python y de build.
 ### Comandos disponibles
 - Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
-- `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Durante la transición del TTS lleva `--allow-missing-audio`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
-- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada.
+- `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Falla si falta audio; mientras se escribe contenido nuevo se puede ejecutar a mano con `--allow-missing-audio` antes de `pnpm audio`. `pnpm test` compila el contenido antes de las pruebas, porque algunas leen `generated/`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
+- Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest solo busca en `packages/` y `tools/`).
+- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática y abre la historia de fantasía. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
 - La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
 

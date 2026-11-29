@@ -67,9 +67,24 @@ describe('adaptive reading aids', () => {
     expect(readingAidState(name, { mastered: new Set(progress.mastered), needsAid: always })).toBe('shown')
   })
 
-  it('never needs an aid when the surface already is the reading', () => {
-    const kana = { surface: 'ね', reading: 'ね', lemmaId: 'ne' }
-    expect(readingAidState(kana, { mastered: new Set(), needsAid: always })).toBe('none')
+  it('leaves tokens whose surface is the reading to the language pack', () => {
+    // German nouns read as written but still carry the gender aid.
+    const noun = { surface: 'Hund', reading: 'Hund', lemmaId: 'de:w:hund' }
+    expect(readingAidState(noun, { mastered: new Set(), needsAid: always })).toBe('shown')
+    expect(readingAidState(noun, { mastered: new Set(['de:w:hund']), needsAid: always })).toBe('hidden')
+  })
+
+  it('passes the token\'s word entry to the language pack', () => {
+    const noun = { surface: 'Hund', reading: 'Hund', lemmaId: 'de:w:hund' }
+    const word = { id: 'de:w:hund', extra: { gender: 'm' } }
+    const seen: unknown[] = []
+    const needsAid = (_token: unknown, entry?: unknown) => {
+      seen.push(entry)
+      return entry !== undefined
+    }
+    expect(readingAidState(noun, { mastered: new Set(), needsAid }, word)).toBe('shown')
+    expect(readingAidState(noun, { mastered: new Set(), needsAid })).toBe('none')
+    expect(seen).toEqual([word, undefined])
   })
 
   it('lets the language pack decide which tokens carry an aid', () => {

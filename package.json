@@ -5,11 +5,11 @@
   "packageManager": "pnpm@12.17.0",
   "scripts": {
     "audio": "python tools/tts/generate.py",
-    "content": "node --import tsx tools/content/build.ts --allow-missing-audio",
+    "content": "node --import tsx tools/content/build.ts",
     "dev": "pnpm content && vite --config vite.config.ts",
     "typecheck": "pnpm content && tsc --noEmit",
     "lint": "eslint .",
-    "test": "vitest run",
+    "test": "pnpm content && vitest run",
     "build": "pnpm typecheck && vite build && node tools/web/offline.mjs",
     "preview": "vite preview",
     "check": "pnpm lint && pnpm test && pnpm build",

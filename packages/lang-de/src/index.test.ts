@@ -25,6 +25,11 @@ describe('German language pack', () => {
     expect(needsAid(token)).toBe(false)
   })
 
+  it('needs the gender aid even though a noun reads exactly as it is written', () => {
+    expect(token.surface).toBe(token.reading)
+    expect(german.readingAid.needsAid(token, word({ gender: 'n' }))).toBe(true)
+  })
+
   it('colours a visible noun by gender and adds its article as a non-colour cue', () => {
     expect(markup(german.readingAid.render(token, true, word({ gender: 'f' }))))
       .toBe('<span.de-noun.de-gender-f[lang=de]>Hund<sup.de-article>die</></>')

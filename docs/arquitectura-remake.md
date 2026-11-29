@@ -170,10 +170,10 @@ El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estud
 - Cada token, `grammarId` y distractor de las preguntas de concepto y de los drills también cumple i+1
   en la lección que introduce el punto.
 
-**Transición del audio.** Mientras `tools/tts` no genere las claves nuevas, `pnpm content` se ejecuta
-con `--allow-missing-audio`, que convierte la falta de audio de las historias v2 en un aviso. Hay que
-quitar la bandera del script `content` de `package.json` en cuanto el pipeline de TTS escriba las claves
-nuevas. Sin `generated/audio/manifest.json` el build compila sin audio y lo avisa.
+**Audio.** `pnpm content` exige el audio de cada línea en el idioma estudiado y de cada tarjeta. La
+bandera `--allow-missing-audio` convierte la falta en un aviso; solo se usa a mano mientras se escribe
+contenido nuevo, antes de ejecutar `pnpm audio`. Sin `generated/audio/manifest.json` el build compila
+sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni audio.
 
 ### 3.8 Salidas del compilador
 
@@ -310,16 +310,29 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 
 ## 7. Web (`apps/web`)
 
-- **Selección** de idioma de estudio y de historia (ajustes; por defecto ja + tokyo).
-- **Camino** por historia × idioma. Nada se bloquea por dominio; el orden solo es sugerido.
-- **Reproductor de capítulo:**
-  1. Resumen.
-  2. Para cada lección: preparación (gramática, preguntas de concepto, vocabulario), escena (viñeta
-     inicial más novela visual línea por línea) y preguntas.
-  3. Prosa de cierre y evaluación.
-- **Diagnóstico:** una pantalla opcional desde el inicio.
-- **Repaso:** las tarjetas de vocabulario se mantienen como están y se agregan las de gramática con
-  sus drills.
+| Archivo | Qué hace |
+|---|---|
+| `course.ts` | Carga `generated/` con `import.meta.glob`. `availableSelections` (historia × idioma compilados con capítulos), `resolveSelection` y `studyContent`, que arma el curso del mazo con **todas las historias del idioma** (el mazo es del idioma) y `lessonCardIds(prep)` como tarjetas de cada lección |
+| `settings.ts` | Guarda la selección en el almacén `metadata` de la base del motor (clave `settings:selection`). El motor aún no tiene API de ajustes; si la agrega, este módulo pasa a usarla |
+| `flow.ts` | Lógica pura: pasos del capítulo, reanudación, corrección de ejercicios, bloques de `build`, vista previa de cada lección y puntos por repasar |
+| `App.tsx` | Pantallas: camino, mazo, ajustes, reproductor, repaso y diagnóstico |
+| `Path.tsx` | Camino de la historia × idioma: nada bloqueado, gramática y palabras nuevas por lección, modo lectura y «Repasa: …» con `evaluationMisses` |
+| `ChapterPlayer.tsx`, `Prep.tsx`, `Scene.tsx` | Resumen → (preparación → escena → preguntas) por lección → prosa de cierre → evaluación → resumen. La posición se guarda con `saveBookmark(chapterId, { step })` |
+| `Exercise.tsx` | `choice`, `cloze` y `build` con respuesta inmediata; con reintento (preguntas de escena y de concepto) o con una sola respuesta que cuenta (evaluación, drills, diagnóstico) |
+| `Review.tsx` | Palabras como antes; la gramática muestra `pickDrill` (palabras ganadas y pendientes, `cardWords`, semilla = repasos de la tarjeta) y califica con `drillRating` |
+| `Diagnostic.tsx` | `diagnosticItems` por unidad; se puede terminar antes; `scoreDiagnostic` → `completeDiagnostic` |
+| `ReadingText.tsx` | Todo texto tokenizado. Busca la palabra de cada token por `lemmaId` y se la pasa a `needsAid` y `render` del paquete |
+
+- Las líneas en el idioma de la interfaz se muestran como texto localizado; las del idioma estudiado,
+  con `ReadingText` (ayuda al tocar durante 2,5 s, ficha de la palabra) y su traducción a demanda.
+- El audio viene ya resuelto en `line.audio` y `word.audio`; si falta, no hay botón. La prosa de
+  cierre todavía no tiene audio.
+- Una imagen que falta conserva la proporción y muestra su descripción («Ilustración pendiente»).
+- La evaluación registra una respuesta por pregunta; para cada punto cuenta la última, así que
+  el resumen recomienda los puntos cuya última respuesta fue un fallo.
+- Las pruebas de la lógica pura están en `tools/web/*.test.ts`, y la del mazo legado a través de
+  `studyContent` en `tools/content/legacy.test.ts`. `tools/web/smoke.mjs` recorre la versión
+  compilada sin conexión.
 
 ## 8. Audio
 
@@ -337,7 +350,7 @@ el idioma (`<story>/<lang>/<lineId>`, `<lang>/word/<slug>`). Las voces y sus lic
 | 3 | Motor: tarjetas de gramática, eventos nuevos, diagnóstico, modo lectura | pendiente |
 | 4 | Paquetes `lang-de` y `lang-ru`; adaptadores TTS de/ru | pendiente |
 | 5 | Contenido: temario ja (N5 inicial), Tokio cap. 1 remake, fantasía cap. 1 en ja/de/ru, temarios A1 iniciales, diagnósticos | pendiente |
-| 6 | Web: selección, reproductor de capítulo, diagnóstico, repaso de gramática | pendiente |
+| 6 | Web: selección, reproductor de capítulo, diagnóstico, repaso de gramática | hecho |
 | 7 | Más capítulos de Tokio en formato nuevo; temarios hasta N2 y B2 | futuro |
 
 Arte pendiente:

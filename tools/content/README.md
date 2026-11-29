@@ -34,5 +34,5 @@ El contrato completo está en `docs/arquitectura-remake.md` §3.
 
 Cada línea en el idioma que se estudia necesita la clave `<story>/<lang>/<lineId>` del manifiesto
 (`generated/audio/manifest.json`), y cada tarjeta `<lang>/word/<slug>` (o la clave antigua
-`word-<slug>`). Con `--allow-missing-audio` la falta de audio es un aviso; la bandera solo existe
-mientras el pipeline de TTS adopta las claves nuevas. Sin manifiesto, el build compila sin audio.
+`word-<slug>`). Con `--allow-missing-audio` la falta de audio es un aviso; se usa a mano mientras se
+escribe contenido nuevo, antes de `pnpm audio`. Sin manifiesto, el build compila sin audio.

@@ -29,7 +29,11 @@ export interface ReadingAidContext {
 /** How long a tapped, mastered word keeps its aid visible. */
 export const readingAidRevealMs = 2500
 
-export function readingAidState(token: ReadingToken, { mastered, needsAid }: ReadingAidContext): ReadingAidState {
-  if (token.surface === token.reading || !needsAid(token)) return 'none'
+/**
+ * Whether a token shows its aid. The pack alone decides which tokens carry one (a German noun reads
+ * as written but still carries its gender), so it receives the token's word entry when known.
+ */
+export function readingAidState(token: ReadingToken, { mastered, needsAid }: ReadingAidContext, word?: unknown): ReadingAidState {
+  if (!needsAid(token, word)) return 'none'
   return mastered.has(token.lemmaId) ? 'hidden' : 'shown'
 }

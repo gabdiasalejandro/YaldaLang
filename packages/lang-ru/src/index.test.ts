@@ -12,6 +12,10 @@ describe('Russian language pack', () => {
     expect(needsAid({ surface: 'и', reading: 'и', lemmaId: 'i' })).toBe(false)
   })
 
+  it('never needs the stress aid when the surface already is the reading, even with a word entry', () => {
+    expect(russian.readingAid.needsAid({ surface: 'ёж', reading: 'ёж', lemmaId: 'ru:w:yozh' }, word('ёж', 'ёж'))).toBe(false)
+  })
+
   it('renders the stressed form while the aid is visible and the bare surface once hidden', () => {
     const token = { surface: 'замок', reading: 'за́мок', lemmaId: 'zamok' }
     const props = (visible: boolean) => (russian.readingAid.render(token, visible) as ReactElement<{ lang: string; children: string }>).props

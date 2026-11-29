@@ -13,12 +13,20 @@ interface StudiedLanguage {
   htmlLang: string;
   readingAid: ReadingAid<ReactNode>;
 }
+/** Word entries by id, so the pack's aid can read a token's word (e.g. a German noun's gender). */
+type WordLookup = ReadonlyMap<string, Word>;
+const Words = createContext<WordLookup>(new Map());
+/** Opens a word's sheet (the app's word dialog). */
+const OpenWord = createContext<((word: Word) => void) | undefined>(undefined);
 const Studied = createContext<StudiedLanguage | null>(null);
 function useStudied(): StudiedLanguage {
   const studied = useContext(Studied);
   if (!studied) throw new Error("ReadingAidProvider is missing");
   return studied;
 }
+
+/** The `lang` tag of the studied language, for text outside `ReadingText` (options, tiles). */
+export const useStudiedLang = () => useStudied().htmlLang;
 
 /** A vocabulary entry seen as a token of its own lemma. */
 export const wordToken = (word: Pick<Word, "id" | "surface" | "reading">): ReadingToken => ({
@@ -32,10 +40,14 @@ const MasteredWords = createContext<ReadonlySet<string>>(new Set());
 export function ReadingAidProvider({
   language,
   mastered,
+  words,
+  openWord,
   children,
 }: {
   language: StudiedLanguage;
   mastered: readonly string[];
+  words: WordLookup;
+  openWord?: (word: Word) => void;
   children: ReactNode;
 }) {
   // Keep the set stable while the mastered list keeps the same content.
@@ -43,7 +55,11 @@ export function ReadingAidProvider({
   const set = useMemo(() => new Set(key ? key.split("\n") : []), [key]);
   return (
     <Studied.Provider value={language}>
-      <MasteredWords.Provider value={set}>{children}</MasteredWords.Provider>
+      <Words.Provider value={words}>
+        <OpenWord.Provider value={openWord}>
+          <MasteredWords.Provider value={set}>{children}</MasteredWords.Provider>
+        </OpenWord.Provider>
+      </Words.Provider>
     </Studied.Provider>
   );
 }
@@ -71,14 +87,15 @@ type WordProps = {
 
 export function ReadingWord({ token, showAid, onOpen, interactive = true }: WordProps) {
   const mastered = useContext(MasteredWords);
+  const word = useContext(Words).get(token.lemmaId);
   const { readingAid: languageAid } = useStudied();
   const [revealed, setRevealed] = useReveal();
   const state =
     showAid === undefined
-      ? readingAidState(token, { mastered, needsAid: languageAid.needsAid })
+      ? readingAidState(token, { mastered, needsAid: languageAid.needsAid }, word)
       : "none";
   const hidden = state === "hidden" && !revealed;
-  const node = languageAid.render(token, showAid ?? !hidden);
+  const node = languageAid.render(token, showAid ?? !hidden, word);
   if (!interactive) return node;
   if (onOpen)
     return (
@@ -105,18 +122,21 @@ export function ReadingWord({ token, showAid, onOpen, interactive = true }: Word
 
 export function ReadingText({
   sentence,
-  open,
+  details = false,
 }: {
   sentence: Pick<Sentence, "tokens">;
-  /** Returns the opener of a token's detail, or nothing when the token has none. */
-  open?: (token: ReadingToken) => (() => void) | undefined;
+  /** Tapping a known word opens its sheet (reading text); off in exercises so answers stay hidden. */
+  details?: boolean;
 }) {
   const { htmlLang } = useStudied();
+  const words = useContext(Words);
+  const openWord = useContext(OpenWord);
   return (
     <div className="studied-line" lang={htmlLang}>
-      {sentence.tokens.map((token, index) => (
-        <ReadingWord key={index} token={token} onOpen={open?.(token)} />
-      ))}
+      {sentence.tokens.map((token, index) => {
+        const word = details && openWord ? words.get(token.lemmaId) : undefined;
+        return <ReadingWord key={index} token={token} onOpen={word && (() => openWord!(word))} />;
+      })}
     </div>
   );
 }
