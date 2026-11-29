@@ -47,6 +47,10 @@ Un capítulo encadena varias **lecciones** y cierra con una prosa larga.
 3. **Prosa de cierre**: un texto más largo que integra toda la gramática del capítulo, con una
    **evaluación de comprensión**.
 
+**Idioma de la narración** (2026-11-29): en los primeros niveles el mentor narra en el **idioma de
+la interfaz** (español). La narración pasa poco a poco al idioma estudiado conforme la gramática lo
+permite. El diálogo siempre está en el idioma estudiado.
+
 Cada lección suma un bloque pequeño de gramática y vocabulario sobre todo lo anterior (i+1), así
 que las escenas se vuelven más densas conforme se avanza.
 

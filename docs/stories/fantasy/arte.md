@@ -9,21 +9,26 @@ Todo lo de este documento es **Propuesta:** salvo las reglas que vienen de `docs
 
 ---
 
-## 1. Estilo: manga de fantasía pintado
+## 1. Estilo: anime de fantasía de los 90 con toques de finales de los 2010
 
-**Qué es.** Línea de tinta firme y limpia, como en el manga, con **acuarela suave** encima y una
-textura ligera de trama solo en las sombras. Luz de día o de interior cálido, aire y profundidad
-en los paisajes.
+Decisión del usuario (2026-11-29). **Base:** anime de fantasía de los noventa, con personajes
+estilizados de proporciones largas y elegantes, en cel con sombras planas y fondos pintados a mano.
+El tono es **dark fantasy moderado**: hay peligro, ruinas y signos del demonio, pero sin gore y
+dejando siempre luz y color en la escena. **Acentos:** en ciertas escenas y matices se toman recursos
+del anime de finales de los 2010: iluminación de composición digital (*bloom* suave, rayos de luz,
+partículas de magia, profundidad de campo) y gradación de color cinematográfica.
 
-**Por qué.**
-- **Se distingue de Tokio** al primer vistazo: Tokio es nocturno, de cel plano, con dos tonos de
-  sombra y un solo acento rojo. Esta historia es diurna, pintada y con un acento de color por reino.
-  Quien cambia de historia sabe en qué mundo está.
-- **Conserva la identidad manga de la app:** la línea de tinta, la trama en las sombras y el
-  encuadre de viñeta son los mismos recursos, así que convive con la navegación manga sin chocar.
-- **Sirve a la trama:** la acuarela permite que los tres reinos se lean por su luz y su color, y que
-  la historia se oscurezca por actos (más contraste y menos saturación en los actos III y IV) sin
-  cambiar de estilo.
+**Cuándo se usa cada uno:**
+- **Base de los 90:** retratos, escenas cotidianas, fondos de los reinos y la mayoría de las viñetas.
+- **Acentos de los 2010:** momentos de magia (sellos, el amuleto, la intangibilidad de Tanya),
+  apariciones del signo del demonio, clímax de capítulo y portadas.
+
+**Por qué funciona con el resto de la app:**
+- **Se distingue de Tokio,** que comparte el cel de los 90 pero es nocturno, de tinta índigo y con un
+  solo acento rojo. Esta historia es mayormente diurna, con fondos pintados más cálidos y un acento
+  de color por reino.
+- **Sirve a la trama:** la historia puede oscurecerse por actos, con más contraste y menos saturación
+  en los actos III y IV, sin cambiar de estilo.
 
 ## 2. Paleta
 
@@ -41,10 +46,12 @@ No usar el rojo de farol de papel de Tokio como acento, ni faroles rojos de pape
 
 ## 3. Línea y acabado
 
-- Tinta marrón oscuro (no negra pura), grosor variable, contornos cerrados.
-- Acuarela en capas planas con bordes suaves; trama de puntos solo en sombras profundas.
-- Rostros expresivos y legibles a 640 px; ojos de tamaño manga moderado, no exagerado.
-- Fondos con perspectiva clara; los personajes se recortan bien contra ellos.
+- Línea fina y limpia de cel de los 90, en marrón oscuro o índigo (no negro puro), con contornos cerrados.
+- Sombras planas en dos tonos y brillos duros en el pelo y en el metal de las armaduras.
+- Personajes estilizados con ojos almendrados de tamaño moderado, rostros legibles a 640 px y siluetas
+  reconocibles por reino.
+- Fondos pintados a mano con perspectiva clara, de modo que los personajes se recorten bien contra ellos.
+- Acentos de los 2010, solo donde se indique: *bloom*, rayos de luz, partículas y desenfoque de fondo.
 
 ## 4. Motivos por reino
 
@@ -63,7 +70,11 @@ Nunca se parecen a letras, runas legibles ni a ningún alfabeto real.
 
 Se antepone a cada prompt de la tabla:
 
-> *Original fantasy manga illustration, clean confident dark-brown ink linework with soft layered watercolor washes and light dot screentone only in deep shadows, airy daylight lighting, base palette of parchment cream, birch white, moss green and slate blue. Eurasian-inspired invented fantasy world. Original characters only, do not reproduce any existing series, film, game or historical person. Magic appears as geometric glowing pale-blue shapes, never as letters or runes. No text, no letters, no writing, no speech balloons, no panel border, no watermark.*
+> *Original 1990s fantasy anime illustration, hand-painted cel style with thin clean dark-brown linework, two-tone flat cel shading and painted backgrounds, elegant stylized characters with long proportions and almond eyes, moderate dark-fantasy mood (danger and ruins but never gory, always some warm light), base palette of parchment cream, birch white, moss green and slate blue. Eurasian-inspired invented fantasy world. Original characters only, do not reproduce any existing series, film, game or historical person. Magic appears as geometric glowing pale-blue shapes, never as letters or runes. No text, no letters, no writing, no speech balloons, no panel border, no watermark.*
+
+Para escenas marcadas como **acento 2010** (magia, signo del demonio, clímax, portadas) se añade:
+
+> *With late-2010s anime digital compositing touches: soft bloom, volumetric light rays, glowing magic particles, shallow depth of field and cinematic color grading, keeping the 1990s cel character rendering.*
 
 Para retratos se añade:
 
@@ -85,6 +96,11 @@ Para retratos se añade:
 Rutas bajo `apps/web/public/stories/fantasy/`. Tamaños: viñetas y fondos 4:5 (1080×1350),
 portada 2:1 (1080×600), retratos 1:1 (640×640). Los fondos de novela visual van sin personajes.
 Las imágenes son las mismas para alemán, ruso y japonés.
+
+**Acento 2010:** el prompt de estas imágenes se completa con el añadido de §5: `covers/ch01.webp`,
+`panels/ch01-cold-open.webp` (el hielo mágico del molino), `panels/ch01-l2-courtyard.webp` (el escudo
+de luz de Volker), `panels/ch01-closing.webp` (el clímax) y `characters/volker-proud.webp`. Las demás
+usan solo la base de los 90.
 
 | Ruta final | Estado | Formato | Descripción | Prompt de generación |
 |---|---|---|---|---|
