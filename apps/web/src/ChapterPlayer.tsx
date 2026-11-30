@@ -15,15 +15,18 @@ import * as sfx from "./sfx";
 /** Records an event and hands the new history to the app; failures surface as the storage error. */
 export type RecordEvent = (write: Promise<Event[]>) => Promise<boolean>;
 
-function Questions({
+/** A lesson's questions with retry; finishing them records `lesson-completed` with its cards. */
+export function Questions({
   lesson,
   words,
   record,
+  doneTitle = m.lessonDone,
   onDone,
 }: {
   lesson: CompiledLesson;
   words: ReadonlyMap<string, Word>;
   record: RecordEvent;
+  doneTitle?: string;
   onDone: () => void;
 }) {
   const [at, setAt] = useState(0);
@@ -47,7 +50,7 @@ function Questions({
         <div className="victory">
           <Glyph icon={glyphs.check} />
         </div>
-        <h1>{m.lessonDone}</h1>
+        <h1>{doneTitle}</h1>
         <p>{m.lessonCards(cards.length)}</p>
         <button className="primary" disabled={!saved} onClick={onDone}>
           {m.nextStep}

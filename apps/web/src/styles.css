@@ -1755,3 +1755,103 @@ ol.route,
 .practice-modes button:disabled {
   opacity: 0.55;
 }
+
+/* Lore stories: a special node in the path, the story's library and the reading. */
+.page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.library-open {
+  width: auto;
+  padding: 0 16px;
+  border-color: var(--amber);
+  color: var(--amber);
+  transform: rotate(-1.5deg);
+}
+.lore-node .node {
+  border-color: var(--amber);
+  color: var(--amber);
+  box-shadow: 0 0 14px #e8a84a2b;
+  font-size: 1.3rem;
+}
+.lore-node .mission {
+  border-color: #a57b42;
+  border-style: dashed;
+  background: radial-gradient(#e8a84a14 1px, transparent 1px) 0 0 / 6px 6px, var(--surface);
+}
+.lore-node .mission > label {
+  color: var(--amber);
+}
+.lore-info,
+.library-info {
+  color: var(--muted);
+  font-size: 0.84rem;
+  margin: 6px 0 12px;
+}
+.library-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+.library-entry {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--amber);
+  border-radius: 6px;
+  box-shadow: 4px 4px 0 #080c16;
+}
+.library-entry > .glyph {
+  flex: none;
+  color: var(--cyan);
+  font-size: 1.3rem;
+}
+.library-cover {
+  flex: none;
+  width: 88px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.library-cover.art-placeholder figcaption {
+  display: none;
+}
+.library-text {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+.library-text small {
+  color: var(--amber);
+}
+.library-text strong {
+  font-size: 1.1rem;
+}
+.library-text .mode-chip,
+.library-text .review-chip {
+  justify-self: start;
+  margin: 2px 0 0;
+}
+.lore-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 6px 0;
+}
+.lore-section .panel-art {
+  margin-bottom: 10px;
+}
+.library-cover.art-placeholder {
+  padding: 6px;
+}

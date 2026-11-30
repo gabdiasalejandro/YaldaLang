@@ -3,6 +3,7 @@
  * Path → Tokyo chapter 1 (recap, every lesson's prep → scene → questions, closing, evaluation)
  * → deck with earned words and grammar → a grammar review → a Flashcards round in one practice
  * mode, remembered after a reload → switch to the fantasy story → the
+ * fantasy legend, when one is compiled (library → preparation → reading → questions) → the
  * German and Russian fantasy chapters, whose words are shown with spaces between them.
  * Answers come from the compiled chapters, so the walk is deterministic. Set SHOTS=<dir> to
  * save screenshots of each stage.
@@ -16,7 +17,10 @@ const shots = process.env.SHOTS;
 const json = async (path) => JSON.parse(await readFile(new URL("../../generated/" + path, import.meta.url), "utf8"));
 const stories = await json("stories/index.json");
 const tokyo = (await json("stories/tokyo/ja/chapters.json"))[0];
-const fantasy = (await json("stories/fantasy/ja/chapters.json"))[0];
+const fantasyChapters = await json("stories/fantasy/ja/chapters.json");
+const fantasy = fantasyChapters[0];
+// Lore stories are optional: without a compiled `lore.json` the legend step is skipped.
+const fantasyLore = await json("stories/fantasy/ja/lore.json").catch(() => []);
 const language = await json("content/ja/language.json");
 assert.ok(tokyo && fantasy, "Tokyo and fantasy chapter 1 are compiled");
 const words = new Map(language.words.map((word) => [word.id, word]));
@@ -26,6 +30,7 @@ const exercises = new Map([
   ...language.grammar.flatMap((point) => [...(point.conceptChecks ?? []), ...(point.drills ?? [])]),
   ...tokyo.lessons.flatMap((lesson) => lesson.questions),
   ...tokyo.closing.evaluation,
+  ...fantasyLore.flatMap((lore) => lore.questions),
   // Forms cards show each example as a cloze whose id is `<rule id>#<example index>`.
   ...(language.forms ?? []).flatMap((rule) => rule.examples.map((example, i) =>
     ({ id: `${rule.id}#${i}`, kind: "cloze", options: example.options, answer: example.answer }))),
@@ -325,6 +330,36 @@ try {
         (i > 0 && !noSpaceBefore.has(token.surface[0]) && !noSpaceAfter.has(tokens[i - 1].surface.at(-1)) ? " " : "") + token.surface)
       .join("");
   await button("Volver al camino", page.locator(".player-header")).click();
+
+  // A legend: a special node after its chapter, and the library, where nothing is locked.
+  if (fantasyLore.length) {
+    const legend = fantasyLore[0];
+    if (legend.after <= fantasyChapters.length) {
+      await page.locator(".lore-node", { hasText: legend.title.es }).waitFor();
+    }
+    await button("Biblioteca").click();
+    const entry = page.locator(".library-entry", { hasText: legend.title.es });
+    await entry.getByText(`Recomendado después del cap. ${legend.after}`).waitFor();
+    assert.ok(await fits(), "the library fits the phone width");
+    await snap("library");
+    await entry.click();
+    await page.locator(".player-title", { hasText: legend.title.es }).waitFor();
+    if (legend.prep.vocab.length) {
+      assert.equal(await page.locator(".prep-dots li").count(), legend.prep.vocab.length, "one card per new word");
+      for (let i = 1; i < legend.prep.vocab.length; i++) await button("Siguiente", page.locator(".prep-deck")).click();
+      await button("Ir a la lectura").click();
+    }
+    assert.equal(await page.locator(".lore-section").count(), legend.sections.length, "one block per section");
+    assert.ok(await fits(), "the legend fits the phone width");
+    await snap("lore");
+    await button("Ir a las preguntas").click();
+    for (const _ of legend.questions) await button("Continuar", await answer()).click();
+    await page.getByText("Leyenda leída").waitFor();
+    await button("Continuar").click();
+    await entry.getByText("Leído", { exact: true }).waitFor();
+    await button("Camino").click();
+  }
+
   for (const lang of ["de", "ru"]) {
     const studied = await json(`content/${lang}/language.json`);
     const chapter = (await json(`stories/fantasy/${lang}/chapters.json`))[0];
@@ -367,7 +402,8 @@ try {
   }
 
   assert.deepEqual(errors, []);
-  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review, practice mode, fantasy c01 and spaced de/ru words.");
+  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review, practice mode, fantasy c01, " +
+    (fantasyLore.length ? "a legend, " : "") + "and spaced de/ru words.");
 } catch (error) {
   if (shots && failurePage) await failurePage.screenshot({ path: `${shots}/failure.png` }).catch(() => undefined);
   throw error;

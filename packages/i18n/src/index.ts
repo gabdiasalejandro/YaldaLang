@@ -22,6 +22,28 @@ export const es = {
   readingMode: "Modo lectura",
   readingModeInfo: "Ya conoces la gramática de este capítulo: la preparación aparece plegada.",
   reviewThese: (points: string) => "Repasa: " + points,
+
+  // Lore stories: an optional reading in the path and in the story's library
+  lore: "Leyenda",
+  loreInfo: "Lectura opcional: solo palabras nuevas, sin gramática nueva.",
+  loreCompleted: (title: string) => title + ": leída",
+  loreNamed: (title: string) => "Leyenda: " + title,
+  openLore: "Leer",
+  rereadLore: "Volver a leer",
+  library: "Biblioteca",
+  openLibrary: "Abrir la biblioteca",
+  libraryInfo: "Leyendas del mundo de la historia. Puedes leer cualquiera cuando quieras.",
+  loreRead: "Leído",
+  recommendedAfter: (n: number) => "Recomendado después del cap. " + n,
+  loreSteps: {
+    prep: "Palabras nuevas",
+    reading: "Lectura",
+    questions: "Preguntas",
+  },
+  loreProgress: "Progreso de la leyenda",
+  toReading: "Ir a la lectura",
+  loreDone: "Leyenda leída",
+  backToLibrary: "Volver a la biblioteca",
   listSeparator: ", ",
 
   // Chapter player

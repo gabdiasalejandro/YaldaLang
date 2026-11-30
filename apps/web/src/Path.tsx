@@ -1,13 +1,64 @@
 import { es as m } from "@yalda/i18n";
-import type { Chapter } from "@yalda/shared/content";
+import type { Chapter, Lore } from "@yalda/shared/content";
 import { City } from "./City";
 import { imageVar, type StudyContent } from "./course";
 import { lessonPreview, reviewPoints } from "./flow";
 import { Glyph, glyphs } from "./Icon";
+import { loreAfter, loreLesson } from "./lore";
 import { ReadingWord, wordToken } from "./ReadingText";
 
 /** How many new words a lesson node previews. */
 const previewWords = 4;
+
+/** A lore story right after the chapter it is recommended after: optional, never locked. */
+function LoreNode({
+  lore,
+  study,
+  done,
+  ready,
+  onOpen,
+}: {
+  lore: Lore;
+  study: StudyContent;
+  done: boolean;
+  ready: boolean;
+  onOpen: (lore: Lore) => void;
+}) {
+  const preview = lessonPreview(loreLesson(lore), study.words, study.grammar);
+  return (
+    <li className="route-row lore-node">
+      <span className={"node" + (done ? " node-done" : "")}>
+        <Glyph icon={glyphs.book} />
+      </span>
+      <article className="mission">
+        {done && (
+          <span className="done-stamp" role="img" aria-label={m.loreCompleted(lore.title.es)}>
+            <span aria-hidden="true">{m.completedStamp}</span>
+          </span>
+        )}
+        <label>{m.lore}</label>
+        <h3>{lore.title.es}</h3>
+        <p className="lore-info">{m.loreInfo}</p>
+        {!!preview.words.length && (
+          <div className="word-chips">
+            <small>{m.newWordsPreview}</small>
+            <ul>
+              {preview.words.slice(0, previewWords).map(word => (
+                <li key={word.id}>
+                  <ReadingWord token={wordToken(word)} showAid interactive={false} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <button className="ghost-button lore-open" disabled={!ready} aria-label={m.loreNamed(lore.title.es)} onClick={() => onOpen(lore)}>
+          {done ? m.rereadLore : m.openLore}
+          <Glyph icon={glyphs.arrow} />
+        </button>
+      </article>
+    </li>
+  );
+}
 
 /**
  * The path of one story × language (AGENTS.md §3.2): chapters and lessons in suggested order.
@@ -21,6 +72,7 @@ export function Path({
   misses,
   ready,
   onOpen,
+  onOpenLore,
 }: {
   study: StudyContent;
   completed: ReadonlySet<string>;
@@ -29,6 +81,7 @@ export function Path({
   ready: boolean;
   /** Opens a chapter; `lesson` starts at that lesson instead of the bookmark. */
   onOpen: (chapter: Chapter, lesson?: number) => void;
+  onOpenLore: (lore: Lore) => void;
 }) {
   return (
     <div className="arcs">
@@ -113,6 +166,9 @@ export function Path({
                   <h3>{m.closingNode}</h3>
                 </article>
               </li>
+              {loreAfter(study.lore, number + 1).map(item => (
+                <LoreNode key={item.id} lore={item} study={study} done={completed.has(item.id)} ready={ready} onOpen={onOpenLore} />
+              ))}
             </ol>
           </section>
         );

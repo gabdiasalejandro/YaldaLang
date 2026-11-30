@@ -136,11 +136,13 @@ function PrepDeck({
   cards,
   words,
   WordNotes,
+  doneLabel,
   onDone,
 }: {
   cards: readonly PrepCard[];
   words: ReadonlyMap<string, Word>;
   WordNotes?: ComponentType<{ word: Pick<WordSource, "extra"> }>;
+  doneLabel: string;
   onDone: () => void;
 }) {
   const [at, setAt] = useState(0);
@@ -177,7 +179,7 @@ function PrepDeck({
           <Glyph icon={glyphs.back} />
         </button>
         <button className="primary" onClick={next}>
-          {last ? m.toScene : m.nextCard}
+          {last ? doneLabel : m.nextCard}
           <Glyph icon={glyphs.arrow} />
         </button>
       </div>
@@ -196,6 +198,7 @@ export function Prep({
   words,
   reading,
   WordNotes,
+  doneLabel = m.toScene,
   onDone,
 }: {
   lesson: CompiledLesson;
@@ -203,10 +206,12 @@ export function Prep({
   words: ReadonlyMap<string, Word>;
   reading: boolean;
   WordNotes?: ComponentType<{ word: Pick<WordSource, "extra"> }>;
+  /** The last card's button; a lore story goes on to its reading instead of a scene. */
+  doneLabel?: string;
   onDone: () => void;
 }) {
   const cards = useMemo(() => prepCards(lesson, words, grammar), [lesson, words, grammar]);
-  const deck = <PrepDeck cards={cards} words={words} WordNotes={WordNotes} onDone={onDone} />;
+  const deck = <PrepDeck cards={cards} words={words} WordNotes={WordNotes} doneLabel={doneLabel} onDone={onDone} />;
   return (
     <div className="prep">
       <h1>{lesson.title.es}</h1>
@@ -215,7 +220,7 @@ export function Prep({
           <p className="reading-badge">{m.readingModeInfo}</p>
           <div className="step-controls">
             <button className="primary" onClick={onDone}>
-              {m.toScene}
+              {doneLabel}
               <Glyph icon={glyphs.arrow} />
             </button>
           </div>
