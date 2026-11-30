@@ -1,4 +1,5 @@
 import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
+import { isFormsCard } from './forms'
 import { isGrammarCard } from './grammar'
 
 export type Rating = 1 | 2 | 3 | 4
@@ -201,6 +202,12 @@ export interface CourseLesson {
   id: string
   /** Word ids that become flashcards once the lesson is completed. */
   cards: readonly string[]
+  /**
+   * Forms card ids (`<lang>:f:<slug>`) the lesson introduces. Unlike `cards`, they are derived
+   * from what the course declares today for every completed lesson, whatever snapshot its
+   * `lesson-completed` event stored, so earlier completions earn them without new events.
+   */
+  forms?: readonly string[]
   /** Times each word id appears in the lesson's story; counted once the lesson is completed. */
   exposures?: Readonly<Record<string, number>>
 }
@@ -226,6 +233,8 @@ export function deriveProgress(
   cards: Record<string, Card>
   /** Unlocked grammar cards (`<lang>:g:<slug>`), in deck order; also listed in `unlocked`. */
   grammar: string[]
+  /** Unlocked forms cards (`<lang>:f:<slug>`), in deck order; also listed in `unlocked`. */
+  forms: string[]
   /** Grammar cards the diagnostic found known, in deck order. */
   knownGrammar: string[]
   /**
@@ -239,12 +248,14 @@ export function deriveProgress(
   const cards = new Map<string, Card>()
   const activeDays = new Set<string>()
   const currentCards = new Map(lessons.map(lesson => [lesson.id, normalizeAll(lesson.cards)]))
+  const currentForms = new Map(lessons.map(lesson => [lesson.id, lesson.forms ?? []]))
   const pilotCards = normalizeLists(legacy?.pilotLessons)
   const chapterCards = normalizeLists(legacy?.chapters)
   const deferredCards = normalizeLists(legacy?.deferred)
   // Archived chapters come first, as the course did in v1, so the deck keeps its order.
   const knownIds = new Set([
     ...chapterCards.values(), ...pilotCards.values(), ...deferredCards.values(), ...currentCards.values(),
+    ...currentForms.values(),
     normalizeAll([...knownCards]),
   ].flat())
   const unlockedCards = new Set<string>()
@@ -269,7 +280,7 @@ export function deriveProgress(
       const earned = snapshot === undefined
         ? pilotCards.get(lessonId) ?? chapterCards.get(lessonId) ?? currentCards.get(lessonId) ?? []
         : snapshot.length === 0 ? deferredCards.get(lessonId) ?? [] : normalizeAll(snapshot)
-      for (const id of earned) {
+      for (const id of [...earned, ...currentForms.get(lessonId) ?? []]) {
         if (knownIds.has(id)) unlockedCards.add(id)
       }
       continue
@@ -343,6 +354,7 @@ export function deriveProgress(
   return {
     completed, unlocked, due, practice, mastery, mastered, cards: states,
     grammar: unlocked.filter(isGrammarCard),
+    forms: unlocked.filter(isFormsCard),
     knownGrammar: unlocked.filter(id => diagnosed.has(id)),
     evaluationMisses,
     streak: deriveStreak(activeDays, now),
@@ -351,3 +363,4 @@ export function deriveProgress(
 
 export * from './readingAid'
 export * from './grammar'
+export * from './forms'
