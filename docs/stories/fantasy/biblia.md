@@ -316,6 +316,76 @@ carta y qué le pasa al molino; reconocer la pregunta «¿de dónde eres?» en u
 La redacción final de cada línea la decide el temario de cada idioma (forma casual o formal en
 japonés, por ejemplo).
 
+## 8b. Capítulos 2–5: «El caso del molino» y la leyenda de Iliá
+
+Decisiones del 2026-11-29: un solo caso largo en vez de muchos casos. Tanya se escapa un par de veces
+del mismo caso y al final aparece el primer signo de Adramor. El caso se cierra pagando: Vasilisa
+negocia, Tanya deshace el hielo y, al soltarse la rueda, aparece el signo. **Tanya se asusta, toma
+unas notas del signo y se va.** Esa noche, junto al fuego, Vasilisa cuenta la leyenda de Iliá, que es
+el primer relato de lore (roadmap §7.2). Se producen en japonés y alemán; el ruso queda en pausa.
+
+**Gramática por capítulo** (calculada hacia atrás desde la leyenda, que va en pasado):
+
+| Cap. | Japonés (temario existente) | Alemán (unidades nuevas desde a1-08, salvo las dos primeras) |
+|---|---|---|
+| 2 | location, verb-dictionary, verb-negative | possessiv, haben, verbos regulares en presente |
+| 3 | object-wo, destination-ni, place-de, subject-ga | negación con *nicht*, acusativo, *es gibt* |
+| 4 | existence, adjectives, reason-kara | adjetivos predicativos, *war/hatte*, motivo con *denn* |
+| 5 | past-verb, past-adjective | Perfekt con *haben*, Perfekt con *sein* |
+
+En alemán, la leyenda va en Perfekt más *war/hatte*, el pasado del alemán hablado: Vasilisa la cuenta en
+voz alta. Los capítulos tienen el mismo número de lecciones en los dos idiomas (3, 3, 3 y 2), así que
+las viñetas sirven para ambos. **Propuesta:** el diálogo sigue en frases cortas; la narración de
+Vasilisa pasa al idioma estudiado cuando el temario lo permite (Q1).
+
+### 8b.1 Personaje nuevo: el molinero
+**Propuesta:** «Mikula», por Mikula Selianínovich, el labrador de las bylinas. Hombre de unos 50 años,
+ancho y harinoso, preocupado por el dinero. Habla poco y de forma práctica.
+
+### 8b.2 Capítulo 2: «La bruja del tejado» (propuesta de escenas)
+
+| # | Escena | Gramática nueva (ja / de) | Intención |
+|---|---|---|---|
+| L1 | **En el molino.** Mikula enseña la rueda helada. | ここ・そこ / *mein, dein* | «¿Dónde está la bruja?» «Ahí, en el tejado.» |
+| L2 | **Tanya habla.** Desde el tejado, aburrida, explica que deshace el hielo si le pagan. | forma de diccionario / *haben* | Tanya: «Yo no trabajo gratis.» Aljoscha: «¡Yo lucho!» |
+| L3 | **Primera huida.** Aljoscha salta; los aretes de Tanya brillan, se vuelve intangible y la espada la atraviesa. | negativo ない / verbos en presente | «La espada no corta.» Vasilisa, seca: «No es peligrosa. Es cara.» |
+
+### 8b.3 Capítulo 3: «La trampa»
+
+| # | Escena | Gramática nueva (ja / de) | Intención |
+|---|---|---|---|
+| L1 | **El plan.** Volker propone un cebo: una bolsa de monedas en el puente. | を / *nicht* | «Ponemos el dinero aquí.» |
+| L2 | **De noche, en el río.** El grupo se esconde junto al puente. | に・へ y で / acusativo | «Brunhild va al puente. Tsuru espera en el bosque.» |
+| L3 | **Segunda huida.** Tanya llega, Volker la encierra en un sello de escudos y ella sale atravesándolo, riéndose, con la bolsa. | が / *es gibt* | «¡Hay un sello!» «Ya no hay bolsa.» |
+
+### 8b.4 Capítulo 4: «La tarifa»
+
+| # | Escena | Gramática nueva (ja / de) | Intención |
+|---|---|---|---|
+| L1 | **La plaza.** Los aldeanos cuentan lo poco que tienen. | いる・ある / adjetivos | «Hay pan, pero no hay dinero.» |
+| L2 | **La negociación.** Vasilisa se burla de la tarifa y del atuendo de Tanya; Tanya ofrece un descuento con toda solemnidad. | adjetivos / *war, hatte* | «Tu precio es alto. Tu abrigo también.» |
+| L3 | **El trato.** El pueblo paga una tarifa rebajada y Tanya deshace el hielo con un gesto morado. | から / *denn* | «Pagamos, porque el molino es importante.» |
+
+### 8b.5 Capítulo 5: «El signo bajo el río»
+
+| # | Escena | Gramática nueva (ja / de) | Intención |
+|---|---|---|---|
+| L1 | **La rueda gira.** El agua corre otra vez y en el lecho del río aparece un círculo quemado: roto, con siete puntas, negro con brasa naranja. No es magia de Tanya. | pasado de verbos / Perfekt con *haben* | «¿Qué pasó aquí?» «El hielo lo tapó.» |
+| L2 | **Tanya se asusta.** Por primera vez no bromea. Toma unas notas del signo y se va sin cobrar lo que falta. | pasado de adjetivos / Perfekt con *sein* | «Eso no fue mío.» «Se fue.» |
+
+**Prosa de cierre:** esa noche, junto al fuego, el grupo no puede dormir. Aljoscha pregunta si alguien
+ha visto antes un signo así. Vasilisa dice que no, pero que conoce una historia. El cierre lleva al
+nodo de la leyenda.
+
+### 8b.6 Leyenda de Iliá (primer relato de lore)
+
+Vasilisa la cuenta junto al fuego, en pasado, como si no se la creyera del todo. Sin gramática nueva.
+**Contenido decidido:** Iliá fue el héroe más fuerte del lado de los buenos; su espada deshacía cualquier
+hechizo al primer contacto; la espada desapareció; se cree que está en una tumba protegida con sellos
+mágicos que nadie ha podido deshacer. **Propuesta de estructura:** quién era Iliá, qué hacía su espada,
+una hazaña breve (deshizo un sello enorme sobre una ciudad), cómo desapareció y dónde dicen que está
+la espada. Termina con Vasilisa: «Eso dicen.» y Aljoscha mirando el fuego.
+
 ## 9. Preguntas abiertas
 
 - **Q1 (resuelta, 2026-11-29).** La narración empieza en el idioma de la interfaz y pasa poco a poco al idioma estudiado.
