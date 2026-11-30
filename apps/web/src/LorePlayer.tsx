@@ -67,7 +67,11 @@ export function LorePlayer({
   const [at, setAt] = useState(0);
   const step = steps[at]!;
   const top = useRef<HTMLElement>(null);
-  useEffect(() => top.current?.scrollIntoView({ block: "start" }), [at]);
+  useEffect(() => {
+    // A block body: newer browsers return a promise from scrollIntoView, which React would
+    // otherwise call as the effect's cleanup.
+    top.current?.scrollIntoView({ block: "start" });
+  }, [at]);
   const next = () => setAt(Math.min(at + 1, steps.length - 1));
   return (
     <main className={"player lore-player step-" + step} ref={top}>

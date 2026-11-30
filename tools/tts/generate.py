@@ -3,6 +3,7 @@
 Layout (docs/arquitectura-remake.md §2):
   content/stories/<story>/characters.json        voices[lang] -> voice profile id
   content/stories/<story>/<lang>/chapters/*.json  recap, scene lines, closing prose
+  content/stories/<story>/<lang>/lore/*.json      lore section lines and lore cards
   content/languages/<lang>/vocab/*.json           words; a clip per card word
 
 Manifest keys: `<story>/<lang>/<lineId>` and `<lang>/word/<slug>`.
@@ -80,6 +81,15 @@ def chapter_lines(chapter):
         yield from (sentence for sentence in prose_sentences(paragraph) if "id" in sentence)
 
 
+def lore_lines(lore):
+    for section in lore.get("sections", []):
+        yield from section.get("lines", [])
+
+
+# Each kind of story file and how its lines are found.
+STORY_FILES = (("chapters", chapter_lines), ("lore", lore_lines))
+
+
 def voice_for(cast, speaker, language, where):
     if speaker is None:
         return NARRATOR
@@ -98,19 +108,20 @@ def story_clips(content_root, languages):
     for story_dir in sorted(path for path in stories.iterdir() if path.is_dir()):
         cast = characters(story_dir)
         for language in languages:
-            chapters = story_dir / language / "chapters"
-            if not chapters.is_dir():
-                continue
-            for path in sorted(chapters.glob("*.json")):
-                for line in chapter_lines(read_json(path)):
-                    where = f"{story_dir.name}/{language}/{path.name}"
-                    if "id" not in line:
-                        raise ValueError(f"{where}: línea sin id")
-                    if "tokens" not in line:
-                        continue  # Narration in the interface language: no studied-language audio.
-                    voice = voice_for(cast, line.get("speaker"), language, where)
-                    yield Clip(f"{story_dir.name}/{language}/{line['id']}", language, voice,
-                               line["tokens"], "surface")
+            for folder, lines in STORY_FILES:
+                files = story_dir / language / folder
+                if not files.is_dir():
+                    continue
+                for path in sorted(files.glob("*.json")):
+                    for line in lines(read_json(path)):
+                        where = f"{story_dir.name}/{language}/{path.name}"
+                        if "id" not in line:
+                            raise ValueError(f"{where}: línea sin id")
+                        if "tokens" not in line:
+                            continue  # Narration in the interface language: no studied-language audio.
+                        voice = voice_for(cast, line.get("speaker"), language, where)
+                        yield Clip(f"{story_dir.name}/{language}/{line['id']}", language, voice,
+                                   line["tokens"], "surface")
 
 
 def card_slugs(content_root, language):
@@ -122,6 +133,9 @@ def card_slugs(content_root, language):
         for lesson in read_json(path).get("lessons", []):
             for slug in (lesson.get("prep") or {}).get("cards", []):
                 slugs.setdefault(slug, path)
+    for path in sorted(stories.glob(f"*/{language}/lore/*.json")):
+        for slug in (read_json(path).get("prep") or {}).get("cards", []):
+            slugs.setdefault(slug, path)
     return slugs
 
 

@@ -349,6 +349,7 @@ try {
       for (let i = 1; i < legend.prep.vocab.length; i++) await button("Siguiente", page.locator(".prep-deck")).click();
       await button("Ir a la lectura").click();
     }
+    await page.locator(".lore-section").first().waitFor();
     assert.equal(await page.locator(".lore-section").count(), legend.sections.length, "one block per section");
     assert.ok(await fits(), "the legend fits the phone width");
     await snap("lore");

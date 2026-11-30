@@ -157,7 +157,9 @@ function Summary({
   onReview: () => void;
 }) {
   const points = reviewPoints(chapter, missed, grammar);
-  useEffect(() => sfx.complete(), []);
+  useEffect(() => {
+    sfx.complete();
+  }, []);
   return (
     <section className="done">
       <div className="victory">

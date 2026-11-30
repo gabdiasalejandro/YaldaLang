@@ -106,6 +106,20 @@ class WalkerTest(unittest.TestCase):
         self.assertEqual(clips["de/word/haus"].field, "reading")
         self.assertEqual(clips["fable/de/c1-l1-1"].field, "surface")
 
+    def test_lore_lines_and_cards_get_audio(self):
+        write(self.root / "content/stories/fable/de/lore/01.json", {
+            "id": "fable-de-lore01",
+            "prep": {"vocab": ["held"], "cards": ["held"]},
+            "sections": [{"lines": [
+                {"id": "lore01-1", "kind": "narration", "speaker": "mentor", "tokens": [token("Held"), token(".")]},
+            ]}],
+        })
+        vocab = self.root / "content/languages/de/vocab/core.json"
+        write(vocab, [{"id": "haus", "surface": "Haus", "reading": "Haus"}, {"id": "held", "surface": "Held", "reading": "Held"}])
+        clips = {clip.key: clip.voice for clip in generate.collect(self.root / "content", ["de"])}
+        self.assertEqual(clips["fable/de/lore01-1"], "de-male-1")
+        self.assertEqual(clips["de/word/held"], "narrator")
+
     def test_language_filter(self):
         keys = [clip.key for clip in generate.collect(self.root / "content", ["ru"])]
         self.assertEqual(sorted(keys), ["fable/ru/c1-l1-1", "ru/word/zamok"])
