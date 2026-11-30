@@ -108,21 +108,31 @@ ese valor, lo que baja el tono y alarga el clip; por eso su `length_scale` se re
 ritmo efectivo (`length_scale / pitch_ratio`) quede en torno a 1.15. Cada perfil puede además
 sustituir `noise_scale` (0.5 por defecto).
 
-| ID del perfil | Modelo | Ajustes | Uso comercial |
-| --- | --- | --- | --- |
-| `de-male-1` | `de_DE-thorsten-medium` | `length_scale` 1.15 | Sí |
-| `de-male-2` | `de_DE-thorsten-high` | `length_scale` 1.0, `pitch_ratio` 0.88 | Sí |
-| `de-female-1` | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | Sí, con atribución |
-| `de-female-2` | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | Sí, con atribución |
-| `narrator` (de) | `de_DE-thorsten-medium` | `length_scale` 1.25 | Sí |
-| `ru-male-1` | `ru_RU-dmitri-medium` | `length_scale` 1.15 | Sí, con atribución |
-| `ru-male-2` | `ru_RU-denis-medium` | `length_scale` 1.15 | Sí |
-| `ru-female-1` | `ru_RU-irina-medium` | `length_scale` 1.15 | No (licencia desconocida) |
-| `narrator` (ru) | `ru_RU-dmitri-medium` | `length_scale` 1.25 | Sí, con atribución |
+Criterio (decisión del 2026-11-29): primero que se entienda bien y que la voz se pueda usar en una
+app gratuita; después, que cada personaje suene distinto. Se admiten licencias no comerciales
+(CC BY-NC, CC BY-NC-SA, «Unknown» derivada de lessac); no se admiten las que impidan distribuir la
+app gratis. Si algún día hace falta una voz comercial, se sustituirán (por ejemplo, con ElevenLabs).
 
-`de-male-2` es la misma persona que `de-male-1` (Thorsten), pero con otro modelo y el tono más
-grave (≈ 102 Hz frente a ≈ 110 Hz). `de-female-2` es Kerstin con el tono más grave (≈ 146 Hz
-frente a ≈ 170 Hz). No hay otra voz alemana de Piper con licencia comercial clara.
+| ID del perfil | Uso | Modelo | Ajustes | WER sin nombres | F0 | Licencia | App gratuita | Uso comercial |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `de-male-1` | Aljoscha | `de_DE-thorsten-medium` | `length_scale` 1.15 | 1.5 % | 113 Hz | CC0 | Sí | Sí |
+| `de-male-2` | Volker | `de_DE-thorsten_emotional-medium`, hablante 0 («amused») | `length_scale` 0.98, `pitch_ratio` 0.85 | 8.0 % | 132 Hz | CC0 | Sí | Sí |
+| `de-female-1` | Brunhild, Tsuru | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 7.4 % | 170 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-2` | Wassilissa, Tanja | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `narrator` (de) | Palabras sueltas y prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
+| `ru-male-1` | Volker | `ru_RU-ruslan-medium` | `length_scale` 1.06, `noise_scale` 0.333, `pitch_ratio` 0.92 | 13.3 % | 118 Hz | CC BY-NC-SA 4.0 (base lessac, no comercial) | Sí, con atribución y misma licencia | No |
+| `ru-male-2` | Aljoscha | `ru_RU-denis-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 14.3 % | 158 Hz | CC0 | Sí | Sí |
+| `ru-female-1` | Brunhild | `ru_RU-irina-medium` | `length_scale` 1.15 | 12.7 % | 168 Hz | «Unknown» (base lessac, no comercial) | Sí | No |
+| `ru-female-2` | Tsuru, Tanja | `ru_RU-irina-medium` | `length_scale` 1.26, `pitch_ratio` 1.1 | 13.3 % | 184 Hz | «Unknown» (base lessac, no comercial) | Sí | No |
+| `ru-female-3` | Vasilisa | `ru_RU-irina-medium` | `length_scale` 1.08, `noise_scale` 0.333, `pitch_ratio` 0.94 | 12.9 % | 157 Hz | «Unknown» (base lessac, no comercial) | Sí | No |
+| `narrator` (ru) | Palabras sueltas y prosa sin hablante | `ru_RU-irina-medium` | `length_scale` 1.25 | 25 % (palabras sueltas) | — | «Unknown» (base lessac, no comercial) | Sí | No |
+
+La columna «Uso» describe el reparto de `content/stories/fantasy/characters.json`. El WER es el promedio
+de las rondas del 2026-11-29 con `medium` sobre las 41 líneas del capítulo 1 (abajo). `pitch_ratio` > 1
+sube el tono y acelera el clip, por eso `ru-female-2` alarga `length_scale`. En alemán, Volker deja de ser
+Thorsten con el tono bajado: el hablante «amused» de `thorsten_emotional` tiene otra entonación y, con el
+tono bajado, queda entre Aljoscha y las voces femeninas. Las voces femeninas alemanas no cambian: las
+alternativas son menos inteligibles (abajo).
 
 ### Inteligibilidad medida con reconocimiento de voz (2026-11-29)
 
@@ -170,7 +180,64 @@ Clips reales del capítulo 1 (`medium`, antes y después del cambio):
 Las voces masculinas rusas se entienden bastante peor que Irina (23 frases, `medium`: Dmitri 35 %,
 Denis 38.8 %, Irina 13.8 %). Bajar el ruido (`noise_scale` 0.2, `noise_w` 0.1) apenas mejora (36.2 % y
 32.5 %) y quitar las marcas de acento tampoco. Irina con el tono bajado (`pitch_ratio` 0.78–0.85) da
-un 15 %, pero su licencia no permite uso comercial, así que no se cambiaron.
+un 15 %, pero entonces se exigía uso comercial y no se cambiaron. Esta primera medición cuenta los
+nombres propios; la segunda (abajo) los excluye y sustituye este reparto.
+
+#### Segunda medición (2026-11-29, voces no comerciales admitidas)
+
+Mismo método, pero sobre las 41 líneas con texto del capítulo 1 (las rondas de 20 líneas usan una de
+cada dos) y con un WER que excluye los nombres propios (Aljoscha, Brunhild, Tsuru, Volker, Vasilisa,
+Tanja, Zarjana, Akitsu, Rhenmark): no cuentan los errores en esas palabras ni las inserciones junto a
+ellas. Como la síntesis es aleatoria, los finalistas se generaron de 2 a 4 veces; cada celda da los
+resultados de cada ronda y su promedio. Parte del error que queda en ruso es ortográfico o de
+homófonos para el reconocedor (маг → «мак», вы маг → «вымаг»), no de pronunciación.
+
+Ruso (WER sin nombres):
+
+| Variante | Rondas (20 / 41 líneas) | Promedio | F0 |
+| --- | --- | --- | --- |
+| `ruslan` (`noise_scale` 0.5) | 23.4 | 23.4 % | 129 Hz |
+| `ruslan`, `noise_scale` 0.333 | 10.6 / 20.4, 14.3, 16.3 | 15.4 % | 126 Hz |
+| `ruslan`, `noise_scale` 0.333, `pitch_ratio` 0.92 → `ru-male-1` | 10.2, 12.2, 12.2, 18.4 | 13.3 % | 118 Hz |
+| `ruslan`, `noise_scale` 0.333, `pitch_ratio` 1.12 | 14.3, 18.4, 20.4 | 17.7 % | 143 Hz |
+| `ruslan`, `pitch_ratio` 0.9 | 17.0 | 17.0 % | 119 Hz |
+| `denis` (`noise_scale` 0.5, perfil anterior) | 23.4 | 23.4 % | 149 Hz |
+| `denis`, `noise_scale` 0.333 → `ru-male-2` | 16.3, 10.2, 16.3, 14.3 | 14.3 % | 158 Hz |
+| `dmitri` (perfil anterior) | 14.9 / 22.4, 22.4 | 19.9 % | 184 Hz |
+| `dmitri`, `noise_scale` 0.333 | 26.5 | 26.5 % | 184 Hz |
+| `irina` → `ru-female-1` | 12.8 / 10.2, 16.3, 12.2 | 12.9 % | 168 Hz |
+| `irina`, `noise_scale` 0.333 | 10.6 / 12.2 | 11.4 % | 167 Hz |
+| `irina`, `pitch_ratio` 1.1 → `ru-female-2` | 12.8 / 14.3, 14.3, 10.2 | 12.9 % | 184 Hz |
+| `irina`, `noise_scale` 0.333, `pitch_ratio` 0.94 → `ru-female-3` | 12.2, 12.2, 14.3 | 12.9 % | 157 Hz |
+| `irina`, `pitch_ratio` 0.92 | 16.3, 16.3 | 16.3 % | 155 Hz |
+| `irina`, `pitch_ratio` 0.85–0.88 | 14.9 / 18.4, 14.3, 16.3 | 16.0 % | 142–150 Hz |
+
+Palabras sueltas del vocabulario ruso (40 palabras, `length_scale` 1.25 o equivalente): `dmitri` 62.5 %,
+`ruslan` (como `ru-male-1`) 31.2 %, `irina` 25 %. Por eso el narrador ruso pasa a Irina. Una palabra sin
+contexto es difícil para el reconocedor (я, ты, мы), así que la cifra exagera el problema.
+
+Alemán (WER sin nombres):
+
+| Variante | Rondas (20 / 41 líneas) | Promedio | F0 |
+| --- | --- | --- | --- |
+| `thorsten-medium` → `de-male-1` | 1.6 / 1.4 | 1.5 % | 113 Hz |
+| `thorsten-high`, `pitch_ratio` 0.88 (perfil anterior de `de-male-2`) | 6.2 / 4.3 | 5.2 % | 101 Hz |
+| `thorsten_emotional` «amused» | 8.7, 5.8 | 7.3 % | 158 Hz |
+| `thorsten_emotional` «amused», `pitch_ratio` 0.85 → `de-male-2` | 10.1, 5.8 | 8.0 % | 132 Hz |
+| `thorsten_emotional` «neutral» / «surprised» / «angry» | 7.2 / 10.1 / 11.6 | — | 121 / 127 / 229 Hz |
+| `karlsson-low` | 9.4 / 8.7, 10.1, 13.0 | 10.3 % | 120 Hz |
+| `karlsson-low`, `noise_scale` 0.333 | 15.6 | 15.6 % | 124 Hz |
+| `pavoque-low` (`noise_scale` 0.5 / 0.333) | 12.5 / 12.5 | 12.5 % | 121 Hz |
+| `kerstin-medium`, `noise_scale` 0.333 → `de-female-1` | 4.7 / 10.1 | 7.4 % | 170 Hz |
+| `kerstin-medium`, `noise_scale` 0.333, `pitch_ratio` 0.9 → `de-female-2` | 4.7 / 7.2 | 6.0 % | 154 Hz |
+| `eva_k-x_low`, `noise_scale` 0.333 | 9.4 / 10.1, 13.0 | 10.8 % | 196 Hz |
+| `eva_k-x_low`, `noise_scale` 0.333, `pitch_ratio` 0.9 | 10.1, 13.0 | 11.6 % | 175 Hz |
+| `eva_k-x_low` (`noise_scale` 0.5) / `noise_scale` 0.2 y `noise_w` 0.2 | 18.8 / 13.0 | — | 195–200 Hz |
+| `ramona-low` (`noise_scale` 0.5 / 0.333) | 32.8 / 39.1 | — | 182–186 Hz |
+
+Karlsson y Pavoque son hombres distintos de Thorsten, pero se entienden peor que el hablante «amused»;
+Eva K. es una mujer distinta de Kerstin, pero su error es casi el doble, así que no se usó. El script de
+medición es desechable y no se versiona.
 
 Para repetir la medición (fuera del repositorio):
 
@@ -186,24 +253,28 @@ Licencias según la ficha de cada modelo en
 
 - `de_DE-thorsten-medium`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice),
   CC0. Afinado desde el modelo base `rdh` (neerlandés de Flandes, CC0).
-- `de_DE-thorsten-high`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), CC0.
+- `de_DE-thorsten-high` (ya no se usa): conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), CC0.
 - `de_DE-kerstin-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets), CC0.
   Afinado desde el modelo base `hifi_tts_92` (voz de Cori Samuel, conjunto Hi-Fi TTS, CC BY 4.0), por lo
   que se conserva esa atribución.
-- `de_DE-thorsten_emotional-medium` (CC0) se probó, pero es la misma voz que `de-male-1`.
-- `ru_RU-dmitri-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets),
-  CC0. Afinado desde el modelo base `hifi_tts_92` (voz de Cori Samuel, conjunto Hi-Fi TTS, CC BY 4.0),
-  por lo que se conserva esa atribución.
+- `de_DE-thorsten_emotional-medium`: conjunto [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice)
+  (8 emociones), CC0. Afinado desde `de_DE-thorsten-medium`.
+- `ru_RU-dmitri-medium` (ya no se usa): [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets),
+  CC0, afinado desde `hifi_tts_92` (CC BY 4.0).
 - `ru_RU-denis-medium`: [OHF-Voice/voice-datasets](https://github.com/OHF-Voice/voice-datasets), CC0.
   Afinado desde el modelo base `rdh` (CC0).
+- `ru_RU-ruslan-medium`: corpus [RUSLAN](https://ruslan-corpus.github.io/), CC BY-NC-SA 4.0; afinado desde
+  `en_US-lessac` (Blizzard 2013, solo no comercial). Se puede usar en una app gratuita con atribución al
+  corpus RUSLAN y compartiendo el audio derivado con la misma licencia.
 - `ru_RU-irina-medium`: conjunto de [RHVoice](https://github.com/RHVoice/RHVoice); la ficha indica
   licencia «Unknown». Además, se afinó desde `en_US-lessac`, cuyo corpus (Blizzard 2013) solo
-  permite uso no comercial. Es la única voz femenina rusa disponible; una publicación comercial
-  exige sustituirla.
-- Se descartaron `de_DE-mls-medium` (CC BY 4.0, ininteligible, ver arriba), `de_DE-kerstin-low`
-  (afinado desde `en_US-ryan`, CC BY-NC-SA 4.0), `de_DE-ramona-low`, `de_DE-eva_k-x_low` y
-  `de_DE-karlsson-low` (licencia M-AILABS sin aclarar; karlsson además se afinó desde `en_US-ryan`),
-  `de_DE-pavoque-low` (CC BY-NC-SA 4.0) y `ru_RU-ruslan-medium` (CC BY-NC-SA 4.0).
+  permite uso no comercial. Es la única voz femenina rusa disponible.
+- Una publicación comercial exige sustituir Ruslan e Irina (por ejemplo, con ElevenLabs).
+- Probadas y no usadas por inteligibilidad (licencias admitidas para una app gratuita):
+  `de_DE-karlsson-low` (M-AILABS, licencia tipo BSD que permite uso comercial, pero afinado desde
+  `en_US-ryan`, CC BY-NC-SA 4.0), `de_DE-pavoque-low` (CC BY-NC-SA 4.0), `de_DE-eva_k-x_low` y
+  `de_DE-ramona-low` (M-AILABS, tipo BSD, entrenadas desde cero) y `de_DE-mls-medium` (CC BY 4.0,
+  ininteligible, ver arriba). `de_DE-kerstin-low` (afinado desde `en_US-ryan`) no se probó.
 
 Instalación (fuera del repositorio):
 
@@ -212,7 +283,7 @@ uv venv --python 3.13 ~/.local/share/piper-tts/venv
 uv pip install --python ~/.local/share/piper-tts/venv/bin/python piper-tts==1.8.0
 cd ~/.local/share/piper-tts
 venv/bin/python -m piper.download_voices --download-dir voices \
-  de_DE-thorsten-medium de_DE-thorsten-high de_DE-kerstin-medium ru_RU-dmitri-medium ru_RU-denis-medium ru_RU-irina-medium
+  de_DE-thorsten-medium de_DE-thorsten_emotional-medium de_DE-kerstin-medium ru_RU-ruslan-medium ru_RU-denis-medium ru_RU-irina-medium
 ```
 
 Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y sin
@@ -228,6 +299,10 @@ Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y si
 | `de_DE-kerstin-medium.onnx.json` | `cf620f4fa16400f7e49d16b08fda3979d50f12d245870c0657e3b2e7ebf05081` |
 | `ru_RU-dmitri-medium.onnx` | `9ed9941bac7373f2ec1be36627e0e71a349a59ca5522d4363fd50701db05193a` |
 | `ru_RU-dmitri-medium.onnx.json` | `c3741c9c1558fc38e902fd80d39155c32a7d019d7d17e3a43eac66b7bd3fbe09` |
+| `de_DE-thorsten_emotional-medium.onnx` | `c1764e652266cd6dcebf1b95c61973df5970a5f5272e94b655ff1ddf9a99d1ff` |
+| `de_DE-thorsten_emotional-medium.onnx.json` | `92895b9e99f7cfc13f4a9879da615c3d6e0baa4d660e26d7b685abdd27a6d1d3` |
+| `ru_RU-ruslan-medium.onnx` | `72a5f88e0b20928064eb45d88e1daa21f8af62d18613580d32cbb4aed48dcf7f` |
+| `ru_RU-ruslan-medium.onnx.json` | `706a4fb17bc304abd07809b552deae615e64dcbffbfbd09854ba37ca59e88117` |
 | `ru_RU-denis-medium.onnx` | `879bc365cb14d1380e3f5ed6044162ccf54c99f6161871569b7f830aec3ce841` |
 | `ru_RU-denis-medium.onnx.json` | `5891b94580ae739a8cdc5d17591db6800333f85164d13599aca893883d99b9eb` |
 | `ru_RU-irina-medium.onnx` | `8ff38212d23da300bbe3705c645e6e5b9475f0bfde01558eb17813e22acaaaaa` |

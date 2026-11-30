@@ -24,10 +24,11 @@ NO_SPACE_AFTER = set("(«„")
 VOICE_PROFILES = {
     "de": {
         "de-male-1": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.15},
-        # pitch_ratio < 1 lowers the voice by slowing playback, so length_scale is reduced to
-        # keep the effective pace (length_scale / pitch_ratio) near 1.15.
-        "de-male-2": {"model": "de_DE-thorsten-high", "speaker": 0, "length_scale": 1.0,
-                      "pitch_ratio": 0.88},
+        # pitch_ratio < 1 lowers the voice by slowing playback (> 1 raises and speeds it), so
+        # length_scale is adjusted to keep the effective pace (length_scale / pitch_ratio) near 1.15.
+        # Thorsten's "amused" speaker sounds like a different, livelier man than de-male-1.
+        "de-male-2": {"model": "de_DE-thorsten_emotional-medium", "speaker": 0, "length_scale": 0.98,
+                      "pitch_ratio": 0.85},
         "de-female-1": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.15,
                         "noise_scale": 0.333},
         "de-female-2": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.03,
@@ -35,11 +36,17 @@ VOICE_PROFILES = {
         "narrator": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.25},
     },
     "ru": {
-        "ru-male-1": {"model": "ru_RU-dmitri-medium", "speaker": 0, "length_scale": 1.15},
-        "ru-male-2": {"model": "ru_RU-denis-medium", "speaker": 0, "length_scale": 1.15},
-        # Irina's licence is unknown (see VOICES.md): non-commercial use only until verified.
+        # Ruslan, Irina (CC BY-NC-SA / unknown, lessac-derived) are non-commercial: see VOICES.md.
+        "ru-male-1": {"model": "ru_RU-ruslan-medium", "speaker": 0, "length_scale": 1.06,
+                      "noise_scale": 0.333, "pitch_ratio": 0.92},
+        "ru-male-2": {"model": "ru_RU-denis-medium", "speaker": 0, "length_scale": 1.15,
+                      "noise_scale": 0.333},
         "ru-female-1": {"model": "ru_RU-irina-medium", "speaker": 0, "length_scale": 1.15},
-        "narrator": {"model": "ru_RU-dmitri-medium", "speaker": 0, "length_scale": 1.25},
+        "ru-female-2": {"model": "ru_RU-irina-medium", "speaker": 0, "length_scale": 1.26,
+                        "pitch_ratio": 1.1},
+        "ru-female-3": {"model": "ru_RU-irina-medium", "speaker": 0, "length_scale": 1.08,
+                        "noise_scale": 0.333, "pitch_ratio": 0.94},
+        "narrator": {"model": "ru_RU-irina-medium", "speaker": 0, "length_scale": 1.25},
     },
 }
 
