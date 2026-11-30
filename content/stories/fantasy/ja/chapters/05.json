@@ -1,0 +1,1775 @@
+{
+  "id": "fantasy-ja-c05",
+  "title": {
+    "es": "El signo bajo el río"
+  },
+  "cover": "/stories/fantasy/covers/ch05.webp",
+  "recap": [
+    {
+      "id": "c05-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "村",
+          "reading": "むら",
+          "lemmaId": "mura"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "払う",
+          "reading": "はらう",
+          "lemmaId": "harau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ターニャ",
+          "reading": "ターニャ",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "魔法",
+          "reading": "まほう",
+          "lemmaId": "mahou"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La aldea paga. Tanya usa su magia."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c05-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "氷",
+          "reading": "こおり",
+          "lemmaId": "koori"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "溶ける",
+          "reading": "とける",
+          "lemmaId": "tokeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El hielo se derrite."
+      },
+      "grammarIds": [
+        "subject-ga"
+      ]
+    },
+    {
+      "id": "c05-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Por la mañana, la rueda tenía que volver a girar. Mikula no había dormido."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c05-l1",
+      "unit": "n5-26",
+      "title": {
+        "es": "La rueda gira"
+      },
+      "prep": {
+        "grammar": [
+          "past-verb"
+        ],
+        "vocab": [
+          "kinou",
+          "shirushi",
+          "kakusu",
+          "mizu",
+          "nagareru"
+        ],
+        "cards": [
+          "kinou",
+          "shirushi",
+          "kakusu",
+          "mizu",
+          "nagareru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch05-l1-sign.webp",
+        "background": "/stories/fantasy/backgrounds/riverbank.webp",
+        "lines": [
+          {
+            "id": "c05-l1-fall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Con el primer sol, el hielo cayó al río en placas enormes. La rueda crujió, dudó… y giró."
+            }
+          },
+          {
+            "id": "c05-l1-moved",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "expression": "relieved",
+            "tokens": [
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "動いた",
+                "reading": "うごいた",
+                "lemmaId": "ugoku"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡El molino se ha movido!"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l1-water",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "水",
+                "reading": "みず",
+                "lemmaId": "mizu"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "流れた",
+                "reading": "ながれた",
+                "lemmaId": "nagareru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El agua volvió a correr."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l1-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "あれ",
+                "reading": "あれ",
+                "lemmaId": "are"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l1-circle",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el lecho del río, bajo el agua clara, había un círculo quemado en la piedra. Roto, con siete puntas. Negro, con brasas naranjas que no se apagaban bajo el agua."
+            }
+          },
+          {
+            "id": "c05-l1-mark",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es una marca."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c05-l1-happened",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "あった",
+                "reading": "あった",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué pasó aquí?"
+            },
+            "grammarIds": [
+              "place-de",
+              "subject-ga",
+              "existence",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l1-hid",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "隠した",
+                "reading": "かくした",
+                "lemmaId": "kakusu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El hielo tapó la marca."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "object-wo",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l1-yesterday",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "あった",
+                "reading": "あった",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Ayer también estaba?"
+            },
+            "grammarIds": [
+              "additive-mo",
+              "existence",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l1-was",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "あった",
+                "reading": "あった",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estaba."
+            },
+            "grammarIds": [
+              "existence",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l1-burn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Estaba antes que el hielo, y no era magia de Tanya. La magia de Tanya brilla en morado. Esto no brillaba: ardía."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c05-l1-q-hid",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué tapaba el hielo?"
+          },
+          "lineId": "c05-l1-hid",
+          "options": [
+            {
+              "es": "Una marca quemada."
+            },
+            {
+              "es": "Una bolsa de dinero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "氷が印を隠した: «el hielo tapó la marca»."
+          }
+        },
+        {
+          "id": "c05-l1-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pasó con el molino?"
+          },
+          "lineId": "c05-l1-moved",
+          "options": [
+            {
+              "es": "Se movió otra vez."
+            },
+            {
+              "es": "Se rompió."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "動いた: pasado de 動く."
+          }
+        },
+        {
+          "id": "c05-l1-q-past",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "隠した",
+                "reading": "かくした",
+                "lemmaId": "kakusu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El hielo tapó la marca."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "object-wo",
+              "past-verb"
+            ]
+          },
+          "blank": 4,
+          "options": [
+            "隠した",
+            "隠す"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "隠す → 隠した: el pasado casual acaba en た."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c05-l2",
+      "unit": "n5-27",
+      "title": {
+        "es": "Tanya se asusta"
+      },
+      "prep": {
+        "grammar": [
+          "past-adjective"
+        ],
+        "vocab": [
+          "sugoi",
+          "kowai",
+          "kaku",
+          "hanashi"
+        ],
+        "cards": [
+          "sugoi",
+          "kowai",
+          "kaku",
+          "hanashi"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch05-l2-notes.webp",
+        "background": "/stories/fantasy/backgrounds/riverbank.webp",
+        "lines": [
+          {
+            "id": "c05-l2-bank",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya bajó a la orilla. Por primera vez no bromeaba. Se agachó junto al agua y miró el signo mucho rato."
+            }
+          },
+          {
+            "id": "c05-l2-yours",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es magia de Tanya?"
+            },
+            "grammarIds": [
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l2-notmine",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "scared",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "じゃなかった",
+                "reading": "じゃなかった",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No fue magia mía."
+            },
+            "grammarIds": [
+              "past-adjective",
+              "possession"
+            ]
+          },
+          {
+            "id": "c05-l2-notebook",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Sacó un cuaderno negro y copió el círculo con trazos rápidos. Las siete puntas, una por una."
+            }
+          },
+          {
+            "id": "c05-l2-wrote",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "書いた",
+                "reading": "かいた",
+                "lemmaId": "kaku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya apuntó la marca."
+            },
+            "grammarIds": [
+              "object-wo",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l2-scared",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "怖かった",
+                "reading": "こわかった",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Te dio miedo?"
+            },
+            "grammarIds": [
+              "past-adjective",
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l2-silent",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "text": {
+              "es": "Tanya no contestó. Guardó el cuaderno, se levantó y se fue sin pedir lo que le faltaba por cobrar."
+            }
+          },
+          {
+            "id": "c05-l2-money",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y el dinero?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c05-l2-gone",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "行った",
+                "reading": "いった",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Se fue."
+            },
+            "grammarIds": [
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c05-l2-fear",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "怖かった",
+                "reading": "こわかった",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Daba miedo."
+            },
+            "grammarIds": [
+              "past-adjective"
+            ]
+          },
+          {
+            "id": "c05-l2-how",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ミクラ",
+                "reading": "ミクラ",
+                "lemmaId": "mikula"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mikula, ¿qué tal el molino?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c05-l2-fine",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "expression": "relieved",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "よくなかった",
+                "reading": "よくなかった",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bien. Ayer no estaba bien."
+            },
+            "grammarIds": [
+              "adjectives",
+              "past-adjective"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c05-l2-q-tanya",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Tanya de la marca?"
+          },
+          "lineId": "c05-l2-notmine",
+          "options": [
+            {
+              "es": "Que no fue magia suya."
+            },
+            {
+              "es": "Que es su sello."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "私の魔法じゃなかった: «no fue magia mía»."
+          }
+        },
+        {
+          "id": "c05-l2-q-gone",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hizo Tanya después?"
+          },
+          "lineId": "c05-l2-gone",
+          "options": [
+            {
+              "es": "Se fue sin cobrar."
+            },
+            {
+              "es": "Pidió más dinero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "行った: «se fue»."
+          }
+        },
+        {
+          "id": "c05-l2-q-yoku",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "よくなかった",
+                "reading": "よくなかった",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ayer no estaba bien."
+            },
+            "grammarIds": [
+              "past-adjective"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "よくなかった",
+            "よくない"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "いい es irregular: よくない → よくなかった."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer, el molino era hielo."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "動いた",
+              "reading": "うごいた",
+              "lemmaId": "ugoku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino se movió."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "水",
+              "reading": "みず",
+              "lemmaId": "mizu"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "流れた",
+              "reading": "ながれた",
+              "lemmaId": "nagareru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El agua corrió."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "川",
+              "reading": "かわ",
+              "lemmaId": "kawa"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あった",
+              "reading": "あった",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En el río había una marca."
+          },
+          "grammarIds": [
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "隠した",
+              "reading": "かくした",
+              "lemmaId": "kakusu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El hielo tapó la marca."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "じゃなかった",
+              "reading": "じゃなかった",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No fue magia de Tanya."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "怖かった",
+              "reading": "こわかった",
+              "lemmaId": "kowai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya tuvo miedo."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "書いた",
+              "reading": "かいた",
+              "lemmaId": "kaku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya apuntó la marca."
+          },
+          "grammarIds": [
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Y el dinero?"
+          },
+          "grammarIds": [
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "行った",
+              "reading": "いった",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya se fue."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "何",
+              "reading": "なん",
+              "lemmaId": "nani"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué era aquella marca?"
+          },
+          "grammarIds": [
+            "demonstratives",
+            "past-adjective",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "分からない",
+              "reading": "わからない",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No lo sé."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "話",
+              "reading": "はなし",
+              "lemmaId": "hanashi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero hay una historia."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "話",
+              "reading": "はなし",
+              "lemmaId": "hanashi"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La historia de Iliá."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c05-eval-hid",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "隠した",
+              "reading": "かくした",
+              "lemmaId": "kakusu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El hielo tapó la marca."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        "options": [
+          {
+            "es": "El hielo tapó la marca."
+          },
+          {
+            "es": "La marca tapó el hielo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "氷が (quien actúa) 印を (lo que recibe la acción) 隠した (pasado)."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      },
+      {
+        "id": "c05-eval-moved",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "動いた",
+              "reading": "うごいた",
+              "lemmaId": "ugoku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino se movió."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "past-verb"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "動いた",
+          "動かない"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "動く → 動いた: pasado."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      },
+      {
+        "id": "c05-eval-notmine",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dice la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "じゃなかった",
+              "reading": "じゃなかった",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No fue magia de Tanya."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "options": [
+          {
+            "es": "No fue magia de Tanya."
+          },
+          {
+            "es": "Fue magia de Tanya."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "じゃなかった es el pasado de じゃない."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      },
+      {
+        "id": "c05-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer, el molino era hielo."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        "distractors": [
+          "mizu"
+        ],
+        "feedback": {
+          "es": "だった es el pasado de だ."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      }
+    ]
+  }
+}

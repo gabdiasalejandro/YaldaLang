@@ -202,8 +202,8 @@
       {
         "tokens": [
           {
-            "surface": "動かないで",
-            "reading": "うごかないで",
+            "surface": "動かない",
+            "reading": "うごかない",
             "lemmaId": "ugoku"
           },
           {
@@ -213,10 +213,10 @@
           }
         ],
         "translation": {
-          "es": "No te muevas."
+          "es": "No se mueve."
         },
         "grammarIds": [
-          "naide"
+          "verb-negative"
         ]
       },
       {
@@ -237,13 +237,8 @@
             "lemmaId": "ga"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "動いた",
-            "reading": "うごいた",
+            "surface": "動く",
+            "reading": "うごく",
             "lemmaId": "ugoku"
           },
           {
@@ -253,11 +248,11 @@
           }
         ],
         "translation": {
-          "es": "Aquella persona se ha movido."
+          "es": "Aquella persona se mueve."
         },
         "grammarIds": [
           "subject-ga",
-          "past-verb"
+          "verb-dictionary"
         ]
       }
     ]

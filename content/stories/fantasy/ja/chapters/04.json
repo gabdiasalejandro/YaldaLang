@@ -1,0 +1,2045 @@
+{
+  "id": "fantasy-ja-c04",
+  "title": {
+    "es": "La tarifa"
+  },
+  "cover": "/stories/fantasy/covers/ch04.webp",
+  "recap": [
+    {
+      "id": "c04-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "ターニャ",
+          "reading": "ターニャ",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "橋",
+          "reading": "はし",
+          "lemmaId": "hashi"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "来る",
+          "reading": "くる",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Por la noche, Tanya viene al puente."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "destination-ni"
+      ]
+    },
+    {
+      "id": "c04-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "フォルカー",
+          "reading": "フォルカー",
+          "lemmaId": "volker"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "封印",
+          "reading": "ふういん",
+          "lemmaId": "fuuin"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "使う",
+          "reading": "つかう",
+          "lemmaId": "tsukau"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Volker usa un sello."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c04-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "ターニャ",
+          "reading": "ターニャ",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "お金",
+          "reading": "おかね",
+          "lemmaId": "okane"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "持つ",
+          "reading": "もつ",
+          "lemmaId": "motsu"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tanya se lleva el dinero."
+      },
+      "grammarIds": [
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c04-recap-4",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Dos veces se nos ha escapado. El hielo sigue en la rueda y la aldea ya no tiene ni la bolsa. Así que hoy hacemos lo que hace todo el mundo con Tanya: negociar."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c04-l1",
+      "unit": "n5-17",
+      "title": {
+        "es": "La plaza"
+      },
+      "prep": {
+        "grammar": [
+          "existence"
+        ],
+        "vocab": [
+          "iru",
+          "aru",
+          "pan",
+          "demo",
+          "mugi",
+          "ugoku"
+        ],
+        "cards": [
+          "iru",
+          "aru",
+          "pan",
+          "demo",
+          "mugi",
+          "ugoku"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l1-square.webp",
+        "background": "/stories/fantasy/backgrounds/village-square.webp",
+        "lines": [
+          {
+            "id": "c04-l1-square",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Por la mañana, Mikula reunió a la gente en la plaza. Cada familia trajo lo que tenía sobre un paño: pan, sacos de grano, unas pocas monedas."
+            }
+          },
+          {
+            "id": "c04-l1-bread",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "パン",
+                "reading": "パン",
+                "lemmaId": "pan"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ない",
+                "reading": "ない",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay pan, pero no hay dinero."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c04-l1-grain",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "麦",
+                "reading": "むぎ",
+                "lemmaId": "mugi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "También hay grano."
+            },
+            "grammarIds": [
+              "existence",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c04-l1-still",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "動かない",
+                "reading": "うごかない",
+                "lemmaId": "ugoku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molino no se mueve."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c04-l1-winter",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Sin molino no hay harina, y sin harina el invierno es muy largo. Lo sabía cualquiera en esa plaza."
+            }
+          },
+          {
+            "id": "c04-l1-where",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde está Tanya?"
+            },
+            "grammarIds": [
+              "existence",
+              "question"
+            ]
+          },
+          {
+            "id": "c04-l1-voice",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No tuve que contestar. Desde el tejado de la casa de enfrente nos llegó una voz aburrida."
+            }
+          },
+          {
+            "id": "c04-l1-here",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estoy aquí."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c04-l1-there",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ahí está."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l1-q-bread",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hay en la aldea?"
+          },
+          "lineId": "c04-l1-bread",
+          "options": [
+            {
+              "es": "Pan, pero no dinero."
+            },
+            {
+              "es": "Mucho dinero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "パンはある。でも、お金はない。"
+          }
+        },
+        {
+          "id": "c04-l1-q-iru",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estoy aquí."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "いる",
+            "ある"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "いる se usa para personas y animales; ある, para cosas."
+          }
+        },
+        {
+          "id": "c04-l1-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al molino?"
+          },
+          "lineId": "c04-l1-still",
+          "options": [
+            {
+              "es": "No se mueve."
+            },
+            {
+              "es": "Gira otra vez."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "動かない: «no se mueve»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c04-l2",
+      "unit": "n5-20",
+      "title": {
+        "es": "La negociación"
+      },
+      "prep": {
+        "grammar": [
+          "adjectives",
+          "dou-question"
+        ],
+        "vocab": [
+          "ii",
+          "daijoubu",
+          "dou",
+          "takai",
+          "fuku",
+          "waribiki"
+        ],
+        "cards": [
+          "ii",
+          "daijoubu",
+          "dou",
+          "takai",
+          "fuku",
+          "waribiki"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l2-haggle.webp",
+        "background": "/stories/fantasy/backgrounds/village-square.webp",
+        "lines": [
+          {
+            "id": "c04-l2-barrel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "text": {
+              "es": "Tanya bajó del tejado sin prisa: para cobrar, siempre tiene tiempo. Nos sentamos con un barril entre las dos, como en un mercado."
+            }
+          },
+          {
+            "id": "c04-l2-money",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y bien? ¿Qué tal el dinero?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c04-l2-high",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "高い",
+                "reading": "たかい",
+                "lemmaId": "takai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es caro."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l2-clothes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "服",
+                "reading": "ふく",
+                "lemmaId": "fuku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "高い",
+                "reading": "たかい",
+                "lemmaId": "takai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esa ropa también es cara."
+            },
+            "grammarIds": [
+              "adjectives",
+              "demonstratives",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c04-l2-look",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "text": {
+              "es": "Lo dije con la misma cara con que doy una orden. Ese abrigo con cuello de piel no es para el frío: es para que la miren."
+            }
+          },
+          {
+            "id": "c04-l2-good",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "この",
+                "reading": "この",
+                "lemmaId": "kono"
+              },
+              {
+                "surface": "服",
+                "reading": "ふく",
+                "lemmaId": "fuku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esta ropa es buena."
+            },
+            "grammarIds": [
+              "adjectives",
+              "demonstratives"
+            ]
+          },
+          {
+            "id": "c04-l2-notgood",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "よくない",
+                "reading": "よくない",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo es."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l2-solemn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya se llevó un dedo a los labios, lo pensó, y levantó la mano con la solemnidad de una reina que concede una gracia."
+            }
+          },
+          {
+            "id": "c04-l2-discount",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "割引",
+                "reading": "わりびき",
+                "lemmaId": "waribiki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "割引",
+                "reading": "わりびき",
+                "lemmaId": "waribiki"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un descuento. ¿Qué tal un descuento?"
+            },
+            "grammarIds": [
+              "identity",
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c04-l2-ok",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿está bien así?"
+            },
+            "grammarIds": [
+              "adjectives",
+              "question"
+            ]
+          },
+          {
+            "id": "c04-l2-fine",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Está bien."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l2-q-clothes",
+          "kind": "choice",
+          "prompt": {
+            "es": "Según Vasilisa, ¿qué más es caro?"
+          },
+          "lineId": "c04-l2-clothes",
+          "options": [
+            {
+              "es": "La ropa de Tanya."
+            },
+            {
+              "es": "El pan de la aldea."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "その服も高い: «esa ropa también es cara»."
+          }
+        },
+        {
+          "id": "c04-l2-q-discount",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ofrece Tanya?"
+          },
+          "lineId": "c04-l2-discount",
+          "options": [
+            {
+              "es": "Un descuento."
+            },
+            {
+              "es": "Luchar."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "割引はどう？: «¿qué tal un descuento?»."
+          }
+        },
+        {
+          "id": "c04-l2-q-takai",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "服",
+                "reading": "ふく",
+                "lemmaId": "fuku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "高い",
+                "reading": "たかい",
+                "lemmaId": "takai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esa ropa también es cara."
+            },
+            "grammarIds": [
+              "adjectives",
+              "demonstratives",
+              "additive-mo"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "高い",
+            "いい"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "高い: «caro». Un adjetivo en い va solo al final, sin だ en la forma casual."
+          }
+        },
+        {
+          "id": "c04-l2-q-dou",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "割引",
+                "reading": "わりびき",
+                "lemmaId": "waribiki"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué tal un descuento?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "どう",
+            "誰"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "N はどう？ pide una opinión: «¿qué tal…?»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c04-l3",
+      "unit": "n5-21",
+      "title": {
+        "es": "El trato"
+      },
+      "prep": {
+        "grammar": [
+          "reason-kara"
+        ],
+        "vocab": [
+          "kara",
+          "harau",
+          "taisetsu",
+          "tokeru"
+        ],
+        "cards": [
+          "harau",
+          "taisetsu",
+          "tokeru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l3-deal.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c04-l3-bank",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Cerramos el trato en la orilla, delante de la rueda: la mitad ahora y la otra mitad cuando la rueda girase. Mikula contó las monedas dos veces. Le temblaban las manos."
+            }
+          },
+          {
+            "id": "c04-l3-pay",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大切",
+                "reading": "たいせつ",
+                "lemmaId": "taisetsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "払う",
+                "reading": "はらう",
+                "lemmaId": "harau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pagamos, porque el molino es importante."
+            },
+            "grammarIds": [
+              "reason-kara",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l3-work",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "働く",
+                "reading": "はたらく",
+                "lemmaId": "hataraku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Como hay dinero, trabajo."
+            },
+            "grammarIds": [
+              "reason-kara",
+              "existence",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c04-l3-gesture",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya chasqueó los dedos enguantados. Una luz morada corrió por el hielo de arriba abajo, como agua al revés."
+            }
+          },
+          {
+            "id": "c04-l3-melt",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "溶ける",
+                "reading": "とける",
+                "lemmaId": "tokeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡El hielo se derrite!"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c04-l3-seal",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un sello. Un buen sello."
+            },
+            "grammarIds": [
+              "identity",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l3-knot",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Un sello que guardaba frío. Lo deshizo como quien desata un nudo que ella misma ató."
+            }
+          },
+          {
+            "id": "c04-l3-nar",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ミクラ",
+                "reading": "ミクラ",
+                "lemmaId": "mikula"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mikula está bien."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c04-l3-relief",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "expression": "relieved",
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ya está bien."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l3-q-why",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué paga la aldea?"
+          },
+          "lineId": "c04-l3-pay",
+          "options": [
+            {
+              "es": "Porque el molino es importante."
+            },
+            {
+              "es": "Porque Tanya es peligrosa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "大切だから: «porque es importante»."
+          }
+        },
+        {
+          "id": "c04-l3-q-tanya",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué trabaja Tanya?"
+          },
+          "lineId": "c04-l3-work",
+          "options": [
+            {
+              "es": "Porque hay dinero."
+            },
+            {
+              "es": "Porque Vasilisa la obliga."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "お金があるから、働く: から va detrás del motivo."
+          }
+        },
+        {
+          "id": "c04-l3-q-kara",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大切",
+                "reading": "たいせつ",
+                "lemmaId": "taisetsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "払う",
+                "reading": "はらう",
+                "lemmaId": "harau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pagamos, porque el molino es importante."
+            },
+            "grammarIds": [
+              "reason-kara",
+              "adjectives"
+            ]
+          },
+          "blank": 4,
+          "options": [
+            "から",
+            "か"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "から va detrás del motivo y une las dos partes."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "パン",
+              "reading": "パン",
+              "lemmaId": "pan"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En la aldea hay pan."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "麦",
+              "reading": "むぎ",
+              "lemmaId": "mugi"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "También hay grano."
+          },
+          "grammarIds": [
+            "existence",
+            "additive-mo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero no hay dinero."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "服",
+              "reading": "ふく",
+              "lemmaId": "fuku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "高い",
+              "reading": "たかい",
+              "lemmaId": "takai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La ropa de Tanya es cara."
+          },
+          "grammarIds": [
+            "adjectives",
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "割引",
+              "reading": "わりびき",
+              "lemmaId": "waribiki"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El descuento de Tanya es bueno."
+          },
+          "grammarIds": [
+            "adjectives",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大切",
+              "reading": "たいせつ",
+              "lemmaId": "taisetsu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "払う",
+              "reading": "はらう",
+              "lemmaId": "harau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino es importante, así que la aldea paga."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "adjectives"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "働く",
+              "reading": "はたらく",
+              "lemmaId": "hataraku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como hay dinero, Tanya trabaja."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "溶ける",
+              "reading": "とける",
+              "lemmaId": "tokeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El hielo se derrite."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ミクラ",
+              "reading": "ミクラ",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mikula está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c04-eval-why",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué trabaja Tanya?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "働く",
+              "reading": "はたらく",
+              "lemmaId": "hataraku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Como hay dinero, Tanya trabaja."
+          },
+          "grammarIds": [
+            "reason-kara",
+            "existence"
+          ]
+        },
+        "options": [
+          {
+            "es": "Porque hay dinero."
+          },
+          {
+            "es": "Porque hace frío."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "お金があるから: el motivo va antes de から."
+        },
+        "grammarIds": [
+          "reason-kara"
+        ]
+      },
+      {
+        "id": "c04-eval-aru",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "パン",
+              "reading": "パン",
+              "lemmaId": "pan"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En la aldea hay pan."
+          },
+          "grammarIds": [
+            "existence"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "ある",
+          "いる"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El pan es una cosa: ある."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "id": "c04-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "服",
+              "reading": "ふく",
+              "lemmaId": "fuku"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "高い",
+              "reading": "たかい",
+              "lemmaId": "takai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La ropa de Tanya es cara."
+          },
+          "grammarIds": [
+            "adjectives",
+            "possession"
+          ]
+        },
+        "distractors": [
+          "ii"
+        ],
+        "feedback": {
+          "es": "El adjetivo va al final."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "id": "c04-eval-discount",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta Tanya en la negociación?"
+        },
+        "lineId": "c04-l2-discount",
+        "options": [
+          {
+            "es": "¿Qué tal un descuento?"
+          },
+          {
+            "es": "¿Dónde está el dinero?"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "割引はどう？"
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      }
+    ]
+  }
+}

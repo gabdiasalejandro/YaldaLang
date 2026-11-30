@@ -1,0 +1,730 @@
+[
+  {
+    "id": "mikula",
+    "kind": "name",
+    "surface": "ミクラ",
+    "reading": "ミクラ",
+    "meaning": {
+      "es": "Mikula (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ミクラ",
+            "reading": "ミクラ",
+            "lemmaId": "mikula"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es Mikula."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yane",
+    "surface": "屋根",
+    "reading": "やね",
+    "meaning": {
+      "es": "tejado"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "屋根",
+            "reading": "やね",
+            "lemmaId": "yane"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un tejado."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "水車",
+            "reading": "すいしゃ",
+            "lemmaId": "suisha"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "屋根",
+            "reading": "やね",
+            "lemmaId": "yane"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el tejado del molino."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kawa",
+    "surface": "川",
+    "reading": "かわ",
+    "meaning": {
+      "es": "río"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "氷",
+            "reading": "こおり",
+            "lemmaId": "koori"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El río es hielo."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquello es un río."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tatakau",
+    "surface": "戦う",
+    "reading": "たたかう",
+    "meaning": {
+      "es": "luchar"
+    },
+    "forms": [
+      {
+        "surface": "戦わない",
+        "reading": "たたかわない"
+      },
+      {
+        "surface": "戦います",
+        "reading": "たたかいます"
+      },
+      {
+        "surface": "戦った",
+        "reading": "たたかった"
+      },
+      {
+        "surface": "戦って",
+        "reading": "たたかって"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "僕",
+            "reading": "ぼく",
+            "lemmaId": "boku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "戦う",
+            "reading": "たたかう",
+            "lemmaId": "tatakau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo lucho."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "騎士",
+            "reading": "きし",
+            "lemmaId": "kishi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "戦う",
+            "reading": "たたかう",
+            "lemmaId": "tatakau"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El caballero lucha."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "okane",
+    "surface": "お金",
+    "reading": "おかね",
+    "meaning": {
+      "es": "dinero"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "お金",
+            "reading": "おかね",
+            "lemmaId": "okane"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es dinero."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "村",
+            "reading": "むら",
+            "lemmaId": "mura"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "お金",
+            "reading": "おかね",
+            "lemmaId": "okane"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es el dinero de la aldea."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ken",
+    "surface": "剣",
+    "reading": "けん",
+    "meaning": {
+      "es": "espada"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "剣",
+            "reading": "けん",
+            "lemmaId": "ken"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una espada."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "騎士",
+            "reading": "きし",
+            "lemmaId": "kishi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "剣",
+            "reading": "けん",
+            "lemmaId": "ken"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta es la espada del caballero."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hataraku",
+    "surface": "働く",
+    "reading": "はたらく",
+    "meaning": {
+      "es": "trabajar"
+    },
+    "forms": [
+      {
+        "surface": "働かない",
+        "reading": "はたらかない"
+      },
+      {
+        "surface": "働きます",
+        "reading": "はたらきます"
+      },
+      {
+        "surface": "働きません",
+        "reading": "はたらきません"
+      },
+      {
+        "surface": "働いた",
+        "reading": "はたらいた"
+      },
+      {
+        "surface": "働かなかった",
+        "reading": "はたらかなかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "働く",
+            "reading": "はたらく",
+            "lemmaId": "hataraku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo trabajo."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "魔女",
+            "reading": "まじょ",
+            "lemmaId": "majo"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "働かない",
+            "reading": "はたらかない",
+            "lemmaId": "hataraku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja no trabaja."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tada",
+    "surface": "ただ",
+    "reading": "ただ",
+    "meaning": {
+      "es": "gratis"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "ただ",
+            "reading": "ただ",
+            "lemmaId": "tada"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Gratis?"
+        },
+        "grammarIds": [
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "ただ",
+            "reading": "ただ",
+            "lemmaId": "tada"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No es gratis."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kiru",
+    "surface": "切る",
+    "reading": "きる",
+    "meaning": {
+      "es": "cortar"
+    },
+    "forms": [
+      {
+        "surface": "切らない",
+        "reading": "きらない"
+      },
+      {
+        "surface": "切ります",
+        "reading": "きります"
+      },
+      {
+        "surface": "切った",
+        "reading": "きった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "剣",
+            "reading": "けん",
+            "lemmaId": "ken"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "切る",
+            "reading": "きる",
+            "lemmaId": "kiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La espada corta."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "切らない",
+            "reading": "きらない",
+            "lemmaId": "kiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No corta."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kiken",
+    "surface": "危険",
+    "reading": "きけん",
+    "meaning": {
+      "es": "peligro; peligroso (危険だ)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "危険",
+            "reading": "きけん",
+            "lemmaId": "kiken"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es peligroso."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "魔女",
+            "reading": "まじょ",
+            "lemmaId": "majo"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "危険",
+            "reading": "きけん",
+            "lemmaId": "kiken"
+          },
+          {
+            "surface": "じゃない",
+            "reading": "じゃない",
+            "lemmaId": "janai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja no es peligrosa."
+        },
+        "grammarIds": [
+          "negation"
+        ]
+      }
+    ]
+  }
+]

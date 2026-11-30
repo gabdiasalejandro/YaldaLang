@@ -2367,14 +2367,14 @@
         "id": "location-concept",
         "kind": "choice",
         "prompt": {
-          "es": "¿Por qué Sui dice そこ cuando señala el lugar junto a Ren?"
+          "es": "¿Por qué se dice そこ al señalar un lugar junto a quien escucha?"
         },
         "options": [
           {
             "es": "Porque el lugar está cerca de quien la escucha."
           },
           {
-            "es": "Porque Sui va hacia ese lugar."
+            "es": "Porque quien habla va hacia ese lugar."
           }
         ],
         "answer": 0,
@@ -2499,14 +2499,14 @@
         "id": "location-use",
         "kind": "choice",
         "prompt": {
-          "es": "¿Por qué Sui dice そこ cuando señala el lugar junto a Ren?"
+          "es": "¿Por qué se dice そこ al señalar un lugar junto a quien escucha?"
         },
         "options": [
           {
             "es": "Porque el lugar está cerca de quien la escucha."
           },
           {
-            "es": "Porque Sui va hacia ese lugar."
+            "es": "Porque quien habla va hacia ese lugar."
           }
         ],
         "answer": 0,
@@ -2772,7 +2772,7 @@
         "id": "verb-dictionary-concept",
         "kind": "choice",
         "prompt": {
-          "es": "Ren decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
+          "es": "Alguien decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
         },
         "options": [
           {
@@ -2892,7 +2892,7 @@
         "id": "verb-dictionary-use",
         "kind": "choice",
         "prompt": {
-          "es": "Ren decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
+          "es": "Alguien decide marcharse ahora. ¿Por qué puede decir 帰る sin una marca de futuro?"
         },
         "options": [
           {
@@ -3522,19 +3522,19 @@
         "id": "object-wo-concept",
         "kind": "choice",
         "prompt": {
-          "es": "¿Por qué Sui lleva を en 僕はスイを守る？"
+          "es": "¿Por qué 仲間 lleva を en 僕は仲間を守る？"
         },
         "options": [
           {
             "es": "Porque recibe la protección."
           },
           {
-            "es": "Porque es quien protege a Ren."
+            "es": "Porque es quien protege."
           }
         ],
         "answer": 0,
         "feedback": {
-          "es": "僕 es el tema y quien actúa; スイを indica a quién protege."
+          "es": "僕 es el tema y quien actúa; 仲間を indica a quién protege."
         },
         "grammarIds": [
           "object-wo"
@@ -3652,19 +3652,19 @@
         "id": "object-wo-use",
         "kind": "choice",
         "prompt": {
-          "es": "¿Por qué Sui lleva を en 僕はスイを守る？"
+          "es": "¿Por qué 仲間 lleva を en 僕は仲間を守る？"
         },
         "options": [
           {
             "es": "Porque recibe la protección."
           },
           {
-            "es": "Porque es quien protege a Ren."
+            "es": "Porque es quien protege."
           }
         ],
         "answer": 0,
         "feedback": {
-          "es": "僕 es el tema y quien actúa; スイを indica a quién protege."
+          "es": "僕 es el tema y quien actúa; 仲間を indica a quién protege."
         },
         "grammarIds": [
           "object-wo"
@@ -3737,9 +3737,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "スイ",
-                    "reading": "スイ",
-                    "lemmaId": "sui"
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
                   },
                   {
                     "surface": "を",
@@ -3758,7 +3758,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Protegeré a Sui."
+                  "es": "Protegeré a mi compañero."
                 },
                 "grammarIds": [
                   "object-wo",
@@ -4283,9 +4283,9 @@
             "lemmaId": "de"
           },
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "を",
@@ -4304,7 +4304,7 @@
           }
         ],
         "translation": {
-          "es": "Protegeré a Sui con el farol."
+          "es": "Protegeré a mi compañero con el farol."
         },
         "grammarIds": [
           "place-de",
@@ -4353,7 +4353,7 @@
         ],
         "answer": 0,
         "feedback": {
-          "es": "で señala el lugar donde ocurre una acción, o el medio que usas para realizarla. En ここで食べる señala dónde comes; en 灯でスイを守る, con qué proteges a Sui. Se distingue de に con movimiento: 家に行く indica adónde vas, no dónde actúas. La partícula se conserva al pasar el verbo a ます."
+          "es": "で señala el lugar donde ocurre una acción, o el medio que usas para realizarla. En ここで食べる señala dónde comes; en 灯で仲間を守る, con qué proteges a tu compañero. Se distingue de に con movimiento: 家に行く indica adónde vas, no dónde actúas. La partícula se conserva al pasar el verbo a ます."
         },
         "grammarIds": [
           "place-de"
@@ -4393,7 +4393,7 @@
         "id": "place-de-build",
         "kind": "build",
         "prompt": {
-          "es": "Ordena: Protegeré a Sui con el farol."
+          "es": "Ordena: Protegeré a mi compañero con el farol."
         },
         "sentence": {
           "tokens": [
@@ -4408,9 +4408,9 @@
               "lemmaId": "de"
             },
             {
-              "surface": "スイ",
-              "reading": "スイ",
-              "lemmaId": "sui"
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
             },
             {
               "surface": "を",
@@ -4429,7 +4429,7 @@
             }
           ],
           "translation": {
-            "es": "Protegeré a Sui con el farol."
+            "es": "Protegeré a mi compañero con el farol."
           },
           "grammarIds": [
             "place-de",
@@ -4463,9 +4463,9 @@
               "lemmaId": "de"
             },
             {
-              "surface": "スイ",
-              "reading": "スイ",
-              "lemmaId": "sui"
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
             },
             {
               "surface": "を",
@@ -4484,7 +4484,7 @@
             }
           ],
           "translation": {
-            "es": "Protegeré a Sui con el farol."
+            "es": "Protegeré a mi compañero con el farol."
           },
           "grammarIds": [
             "place-de",
@@ -4593,9 +4593,9 @@
                     "lemmaId": "de"
                   },
                   {
-                    "surface": "スイ",
-                    "reading": "スイ",
-                    "lemmaId": "sui"
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
                   },
                   {
                     "surface": "を",
@@ -4614,7 +4614,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Protegeré a Sui con el farol."
+                  "es": "Protegeré a mi compañero con el farol."
                 },
                 "grammarIds": [
                   "place-de",
@@ -7180,9 +7180,9 @@
       {
         "tokens": [
           {
-            "surface": "スイ",
-            "reading": "スイ",
-            "lemmaId": "sui"
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
           },
           {
             "surface": "は",
@@ -7206,7 +7206,7 @@
           }
         ],
         "translation": {
-          "es": "Sui no está bien."
+          "es": "Mi compañero no está bien."
         },
         "grammarIds": [
           "adjectives"
@@ -7344,9 +7344,9 @@
         "sentence": {
           "tokens": [
             {
-              "surface": "スイ",
-              "reading": "スイ",
-              "lemmaId": "sui"
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
             },
             {
               "surface": "は",
@@ -7370,7 +7370,7 @@
             }
           ],
           "translation": {
-            "es": "Sui no está bien."
+            "es": "Mi compañero no está bien."
           },
           "grammarIds": [
             "adjectives"
@@ -7426,9 +7426,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "スイ",
-                    "reading": "スイ",
-                    "lemmaId": "sui"
+                    "surface": "仲間",
+                    "reading": "なかま",
+                    "lemmaId": "nakama"
                   },
                   {
                     "surface": "は",
@@ -7452,7 +7452,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Sui está bien."
+                  "es": "Mi compañero está bien."
                 },
                 "grammarIds": [
                   "adjectives",
@@ -8290,9 +8290,14 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "写真",
-                    "reading": "しゃしん",
-                    "lemmaId": "shashin"
+                    "surface": "この",
+                    "reading": "この",
+                    "lemmaId": "kono"
+                  },
+                  {
+                    "surface": "家",
+                    "reading": "いえ",
+                    "lemmaId": "ie"
                   },
                   {
                     "surface": "は",
@@ -8311,11 +8316,12 @@
                   }
                 ],
                 "translation": {
-                  "es": "¿Qué tal la foto?"
+                  "es": "¿Qué tal esta casa?"
                 },
                 "grammarIds": [
                   "dou-question",
-                  "question"
+                  "question",
+                  "demonstratives"
                 ]
               }
             }
@@ -10751,9 +10757,14 @@
             "lemmaId": "punct"
           },
           {
-            "surface": "フミ",
-            "reading": "フミ",
-            "lemmaId": "fumi"
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "は",
@@ -10772,7 +10783,7 @@
           }
         ],
         "translation": {
-          "es": "Ayer Fumi no estaba."
+          "es": "Ayer aquella persona no estaba."
         },
         "grammarIds": [
           "past-verb",
@@ -10872,7 +10883,7 @@
         "id": "past-verb-build",
         "kind": "build",
         "prompt": {
-          "es": "Ordena: Ayer Fumi no estaba."
+          "es": "Ordena: Ayer aquella persona no estaba."
         },
         "sentence": {
           "tokens": [
@@ -10887,9 +10898,14 @@
               "lemmaId": "punct"
             },
             {
-              "surface": "フミ",
-              "reading": "フミ",
-              "lemmaId": "fumi"
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
             },
             {
               "surface": "は",
@@ -10908,7 +10924,7 @@
             }
           ],
           "translation": {
-            "es": "Ayer Fumi no estaba."
+            "es": "Ayer aquella persona no estaba."
           },
           "grammarIds": [
             "past-verb",
@@ -10942,9 +10958,14 @@
               "lemmaId": "punct"
             },
             {
-              "surface": "フミ",
-              "reading": "フミ",
-              "lemmaId": "fumi"
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
             },
             {
               "surface": "は",
@@ -10963,14 +10984,14 @@
             }
           ],
           "translation": {
-            "es": "Ayer Fumi no estaba."
+            "es": "Ayer aquella persona no estaba."
           },
           "grammarIds": [
             "past-verb",
             "existence"
           ]
         },
-        "blank": 4,
+        "blank": 5,
         "options": [
           "いなかった",
           "です"

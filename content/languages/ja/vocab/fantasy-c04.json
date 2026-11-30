@@ -1,0 +1,615 @@
+[
+  {
+    "id": "pan",
+    "surface": "パン",
+    "reading": "パン",
+    "meaning": {
+      "es": "pan"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "パン",
+            "reading": "パン",
+            "lemmaId": "pan"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay pan."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "パン",
+            "reading": "パン",
+            "lemmaId": "pan"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ない",
+            "reading": "ない",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hay pan."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo",
+    "surface": "でも",
+    "reading": "でも",
+    "meaning": {
+      "es": "pero (al empezar la frase)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "パン",
+            "reading": "パン",
+            "lemmaId": "pan"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "でも",
+            "reading": "でも",
+            "lemmaId": "demo"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "お金",
+            "reading": "おかね",
+            "lemmaId": "okane"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "ない",
+            "reading": "ない",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay pan. Pero no hay dinero."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mugi",
+    "surface": "麦",
+    "reading": "むぎ",
+    "meaning": {
+      "es": "grano, trigo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "麦",
+            "reading": "むぎ",
+            "lemmaId": "mugi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay grano."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "村",
+            "reading": "むら",
+            "lemmaId": "mura"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "麦",
+            "reading": "むぎ",
+            "lemmaId": "mugi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el grano de la aldea."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "takai",
+    "surface": "高い",
+    "reading": "たかい",
+    "meaning": {
+      "es": "caro; alto"
+    },
+    "forms": [
+      {
+        "surface": "高くない",
+        "reading": "たかくない"
+      },
+      {
+        "surface": "高かった",
+        "reading": "たかかった"
+      },
+      {
+        "surface": "高くなかった",
+        "reading": "たかくなかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "高い",
+            "reading": "たかい",
+            "lemmaId": "takai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es caro."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "服",
+            "reading": "ふく",
+            "lemmaId": "fuku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "高くない",
+            "reading": "たかくない",
+            "lemmaId": "takai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta ropa no es cara."
+        },
+        "grammarIds": [
+          "adjectives",
+          "demonstratives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fuku",
+    "surface": "服",
+    "reading": "ふく",
+    "meaning": {
+      "es": "ropa"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "服",
+            "reading": "ふく",
+            "lemmaId": "fuku"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es buena ropa."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "魔女",
+            "reading": "まじょ",
+            "lemmaId": "majo"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "服",
+            "reading": "ふく",
+            "lemmaId": "fuku"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la ropa de la bruja."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "waribiki",
+    "surface": "割引",
+    "reading": "わりびき",
+    "meaning": {
+      "es": "descuento"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "割引",
+            "reading": "わりびき",
+            "lemmaId": "waribiki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un descuento."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "割引",
+            "reading": "わりびき",
+            "lemmaId": "waribiki"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "どう",
+            "reading": "どう",
+            "lemmaId": "dou"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué tal un descuento?"
+        },
+        "grammarIds": [
+          "dou-question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taisetsu",
+    "surface": "大切",
+    "reading": "たいせつ",
+    "meaning": {
+      "es": "importante (大切だ)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "水車",
+            "reading": "すいしゃ",
+            "lemmaId": "suisha"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大切",
+            "reading": "たいせつ",
+            "lemmaId": "taisetsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El molino es importante."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大切",
+            "reading": "たいせつ",
+            "lemmaId": "taisetsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "から",
+            "reading": "から",
+            "lemmaId": "kara"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "守る",
+            "reading": "まもる",
+            "lemmaId": "mamoru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mis compañeros son importantes, así que los protejo."
+        },
+        "grammarIds": [
+          "reason-kara",
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tokeru",
+    "surface": "溶ける",
+    "reading": "とける",
+    "meaning": {
+      "es": "derretirse"
+    },
+    "forms": [
+      {
+        "surface": "溶けない",
+        "reading": "とけない"
+      },
+      {
+        "surface": "溶けた",
+        "reading": "とけた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "氷",
+            "reading": "こおり",
+            "lemmaId": "koori"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "溶ける",
+            "reading": "とける",
+            "lemmaId": "tokeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo se derrite."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "氷",
+            "reading": "こおり",
+            "lemmaId": "koori"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "溶けない",
+            "reading": "とけない",
+            "lemmaId": "tokeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo no se derrite."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+]

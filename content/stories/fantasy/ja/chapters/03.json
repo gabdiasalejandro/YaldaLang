@@ -1,0 +1,2385 @@
+{
+  "id": "fantasy-ja-c03",
+  "title": {
+    "es": "La trampa"
+  },
+  "cover": "/stories/fantasy/covers/ch03.webp",
+  "recap": [
+    {
+      "id": "c03-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "En la aldea del molino helado encontramos a Tanya sentada en un tejado. Pidió dinero por deshacer el hielo."
+      }
+    },
+    {
+      "id": "c03-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Aljoscha la atacó. La espada la atravesó sin tocarla, y ella se fue a casa tan tranquila."
+      }
+    },
+    {
+      "id": "c03-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "ターニャ",
+          "reading": "ターニャ",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "働かない",
+          "reading": "はたらかない",
+          "lemmaId": "hataraku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "お金",
+          "reading": "おかね",
+          "lemmaId": "okane"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "魔女",
+          "reading": "まじょ",
+          "lemmaId": "majo"
+        },
+        {
+          "surface": "だ",
+          "reading": "だ",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tanya no trabaja gratis. Es una bruja de dinero."
+      },
+      "grammarIds": [
+        "verb-negative",
+        "possession"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c03-l1",
+      "unit": "n5-10",
+      "title": {
+        "es": "El plan"
+      },
+      "prep": {
+        "grammar": [
+          "object-wo"
+        ],
+        "vocab": [
+          "wo",
+          "akari",
+          "mamoru",
+          "motsu",
+          "tsukau",
+          "wana"
+        ],
+        "cards": [
+          "akari",
+          "mamoru",
+          "motsu",
+          "tsukau",
+          "wana"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l1-plan.webp",
+        "lines": [
+          {
+            "id": "c03-l1-tavern",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa noche, en la taberna, Volker no podía estarse quieto. Tenía un plan, y los planes de Volker siempre empiezan con «es sencillo»."
+            }
+          },
+          {
+            "id": "c03-l1-trap",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "罠",
+                "reading": "わな",
+                "lemmaId": "wana"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Una trampa!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l1-use",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "使う",
+                "reading": "つかう",
+                "lemmaId": "tsukau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Usamos el dinero. La bruja verá el dinero."
+            },
+            "grammarIds": [
+              "object-wo",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l1-shields",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "使う",
+                "reading": "つかう",
+                "lemmaId": "tsukau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Y yo uso mis escudos."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l1-protect",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守る",
+                "reading": "まもる",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo protejo al grupo."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l1-lantern",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持つ",
+                "reading": "もつ",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo llevo el farol."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l1-blade",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持つ",
+                "reading": "もつ",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo llevo la espada!"
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l1-pouch",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Mikula dejó sobre la mesa una bolsa de cuero con lo poco que la aldea había reunido. La miró como se mira a un hijo que se va a la guerra."
+            }
+          },
+          {
+            "id": "c03-l1-village",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es el dinero de la aldea."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l1-guard",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守る",
+                "reading": "まもる",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Protegeremos el dinero."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l1-q-plan",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué propone Volker?"
+          },
+          "lineId": "c03-l1-use",
+          "options": [
+            {
+              "es": "Usar el dinero como cebo."
+            },
+            {
+              "es": "Pagar a Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "お金を使う: «usamos el dinero»."
+          }
+        },
+        {
+          "id": "c03-l1-q-tsuru",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué lleva Tsuru?"
+          },
+          "lineId": "c03-l1-lantern",
+          "options": [
+            {
+              "es": "El farol."
+            },
+            {
+              "es": "La espada."
+            },
+            {
+              "es": "El escudo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "灯を持つ: «llevo el farol»."
+          }
+        },
+        {
+          "id": "c03-l1-q-wo",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守る",
+                "reading": "まもる",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo protejo al grupo."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "を",
+            "の"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "を marca a quien recibe la acción: a quién protege."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c03-l2",
+      "unit": "n5-12",
+      "title": {
+        "es": "De noche, en el río"
+      },
+      "prep": {
+        "grammar": [
+          "destination-ni",
+          "place-de"
+        ],
+        "vocab": [
+          "ni",
+          "he",
+          "de",
+          "ie",
+          "hashi",
+          "mori",
+          "matsu",
+          "oku",
+          "yoru",
+          "ett"
+        ],
+        "cards": [
+          "ie",
+          "hashi",
+          "mori",
+          "matsu",
+          "oku",
+          "yoru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l2-bridge.webp",
+        "background": "/stories/fantasy/backgrounds/river-bridge-night.webp",
+        "lines": [
+          {
+            "id": "c03-l2-posts",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al anochecer repartí los puestos. Un plan sencillo necesita gente que sepa esperar."
+            }
+          },
+          {
+            "id": "c03-l2-night",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de noche."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l2-bridge",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "橋",
+                "reading": "はし",
+                "lemmaId": "hashi"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "置く",
+                "reading": "おく",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dejamos el dinero en el puente."
+            },
+            "grammarIds": [
+              "object-wo",
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c03-l2-brunhild",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ブリュンヒルト",
+                "reading": "ブリュンヒルト",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "橋",
+                "reading": "はし",
+                "lemmaId": "hashi"
+              },
+              {
+                "surface": "へ",
+                "reading": "え",
+                "lemmaId": "he"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild va al puente."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c03-l2-go",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l2-forest",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "森",
+                "reading": "もり",
+                "lemmaId": "mori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待つ",
+                "reading": "まつ",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru espera en el bosque."
+            },
+            "grammarIds": [
+              "place-de"
+            ]
+          },
+          {
+            "id": "c03-l2-wait",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "森",
+                "reading": "もり",
+                "lemmaId": "mori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待ちます",
+                "reading": "まちます",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Espero en el bosque."
+            },
+            "grammarIds": [
+              "place-de"
+            ]
+          },
+          {
+            "id": "c03-l2-volker",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "盾",
+                "reading": "たて",
+                "lemmaId": "tate"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "使う",
+                "reading": "つかう",
+                "lemmaId": "tsukau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker usa sus escudos aquí."
+            },
+            "grammarIds": [
+              "place-de",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c03-l2-me",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y yo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c03-l2-home",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha se va a casa."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c03-l2-eh",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "えっ",
+                "reading": "えっ",
+                "lemmaId": "ett"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Eh?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c03-l2-joke",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Era broma. A medias. Lo mandé a la otra orilla, donde su risa no espantara a nadie."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l2-q-brunhild",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Adónde va Brunhild?"
+          },
+          "lineId": "c03-l2-brunhild",
+          "options": [
+            {
+              "es": "Al puente."
+            },
+            {
+              "es": "Al bosque."
+            },
+            {
+              "es": "A casa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "橋へ行く: «va al puente»."
+          }
+        },
+        {
+          "id": "c03-l2-q-tsuru",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde espera Tsuru?"
+          },
+          "lineId": "c03-l2-forest",
+          "options": [
+            {
+              "es": "En el bosque."
+            },
+            {
+              "es": "En el puente."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "森で待つ: «espera en el bosque»."
+          }
+        },
+        {
+          "id": "c03-l2-q-ni",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la orden de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "橋",
+                "reading": "はし",
+                "lemmaId": "hashi"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "置く",
+                "reading": "おく",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dejamos el dinero en el puente."
+            },
+            "grammarIds": [
+              "object-wo",
+              "destination-ni"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "に",
+            "で"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "に marca adónde va algo: el dinero acaba en el puente."
+          }
+        },
+        {
+          "id": "c03-l2-q-de",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "森",
+                "reading": "もり",
+                "lemmaId": "mori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "待つ",
+                "reading": "まつ",
+                "lemmaId": "matsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru espera en el bosque."
+            },
+            "grammarIds": [
+              "place-de"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "で",
+            "に"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "で marca dónde ocurre la acción: espera en el bosque."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c03-l3",
+      "unit": "n5-15",
+      "title": {
+        "es": "Segunda huida"
+      },
+      "prep": {
+        "grammar": [
+          "subject-ga"
+        ],
+        "vocab": [
+          "ga",
+          "tsuku",
+          "kuru",
+          "fuuin",
+          "warau"
+        ],
+        "cards": [
+          "tsuku",
+          "kuru",
+          "fuuin",
+          "warau"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l3-seal.webp",
+        "background": "/stories/fantasy/backgrounds/river-bridge-night.webp",
+        "lines": [
+          {
+            "id": "c03-l3-hours",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Pasó la medianoche. Pasó otra hora. Brunhild no se movió ni para sacudirse la escarcha."
+            }
+          },
+          {
+            "id": "c03-l3-light",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つく",
+                "reading": "つく",
+                "lemmaId": "tsuku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Se enciende una luz."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l3-path",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la otra orilla, una luz lila avanzaba despacio por el camino. Tranquila, como quien va a recoger algo que ya es suyo."
+            }
+          },
+          {
+            "id": "c03-l3-who",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién viene?"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "question"
+            ]
+          },
+          {
+            "id": "c03-l3-comes",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Viene la bruja."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c03-l3-pick",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya llegó al centro del puente, se agachó y recogió la bolsa. Entonces Volker cerró la mano."
+            }
+          },
+          {
+            "id": "c03-l3-seal",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un sello!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c03-l3-cage",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Seis escudos de luz se cerraron alrededor de ella como una jaula. Un buen sello. De verdad, uno bueno."
+            }
+          },
+          {
+            "id": "c03-l3-sealq",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un sello?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c03-l3-walk",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los aretes brillaron. Tanya salió de la jaula caminando, atravesando los escudos como quien cruza una cortina."
+            }
+          },
+          {
+            "id": "c03-l3-laugh",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "笑う",
+                "reading": "わらう",
+                "lemmaId": "warau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya se ríe."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l3-mine",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El dinero es mío."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c03-l3-flee",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "逃げる",
+                "reading": "にげる",
+                "lemmaId": "nigeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La bruja se escapa!"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l3-bye",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Me voy a casa."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c03-l3-myseal",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi sello."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c03-l3-worry",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker no había fallado: el sello era bueno. Lo que fuera que Tanya llevaba en las orejas no rompía sellos, los ignoraba. Eso me preocupó más que la bolsa."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l3-q-who",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién viene por el camino?"
+          },
+          "lineId": "c03-l3-comes",
+          "options": [
+            {
+              "es": "La bruja."
+            },
+            {
+              "es": "Mikula."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "魔女が来る: が presenta a quien llega, una información nueva."
+          }
+        },
+        {
+          "id": "c03-l3-q-money",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Tanya del dinero?"
+          },
+          "lineId": "c03-l3-mine",
+          "options": [
+            {
+              "es": "Que es suyo."
+            },
+            {
+              "es": "Que es de la aldea."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "私のだ: «es mío»."
+          }
+        },
+        {
+          "id": "c03-l3-q-ga",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "来る",
+                "reading": "くる",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Viene la bruja."
+            },
+            "grammarIds": [
+              "subject-ga"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "が",
+            "を"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "が marca a quien hace la acción cuando es información nueva."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "橋",
+              "reading": "はし",
+              "lemmaId": "hashi"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "置く",
+              "reading": "おく",
+              "lemmaId": "oku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dejamos el dinero en el puente."
+          },
+          "grammarIds": [
+            "object-wo",
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "橋",
+              "reading": "はし",
+              "lemmaId": "hashi"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild va al puente."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "森",
+              "reading": "もり",
+              "lemmaId": "mori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru espera en el bosque."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つく",
+              "reading": "つく",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se enciende una luz."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Viene la bruja."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使う",
+              "reading": "つかう",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker usa un sello."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya mira el sello."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "笑う",
+              "reading": "わらう",
+              "lemmaId": "warau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya se ríe."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El dinero ya no es de la aldea."
+          },
+          "grammarIds": [
+            "possession",
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de Tanya."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja se va a casa."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "盾",
+              "reading": "たて",
+              "lemmaId": "tate"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker mira sus escudos."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c03-eval-bridge",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace Brunhild?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "橋",
+              "reading": "はし",
+              "lemmaId": "hashi"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild va al puente."
+          },
+          "grammarIds": [
+            "destination-ni"
+          ]
+        },
+        "options": [
+          {
+            "es": "Va al puente."
+          },
+          {
+            "es": "Espera en el bosque."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "橋に行く: に marca el destino."
+        },
+        "grammarIds": [
+          "destination-ni"
+        ]
+      },
+      {
+        "id": "c03-eval-wo",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使う",
+              "reading": "つかう",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker usa un sello."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "を",
+          "で"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "を marca lo que se usa."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "id": "c03-eval-ga",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つく",
+              "reading": "つく",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se enciende una luz."
+          },
+          "grammarIds": [
+            "subject-ga"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "が",
+          "を"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "が marca lo que se enciende."
+        },
+        "grammarIds": [
+          "subject-ga"
+        ]
+      },
+      {
+        "id": "c03-eval-pouch",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pasa con la bolsa de la aldea?"
+        },
+        "lineId": "c03-l3-mine",
+        "options": [
+          {
+            "es": "Tanya se la lleva."
+          },
+          {
+            "es": "Se queda en el puente."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "お金は私のだ: Tanya dice que el dinero es suyo."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      },
+      {
+        "id": "c03-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "森",
+              "reading": "もり",
+              "lemmaId": "mori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待つ",
+              "reading": "まつ",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru espera en el bosque."
+          },
+          "grammarIds": [
+            "place-de"
+          ]
+        },
+        "distractors": [
+          "ni"
+        ],
+        "feedback": {
+          "es": "で marca dónde ocurre la espera."
+        },
+        "grammarIds": [
+          "place-de"
+        ]
+      }
+    ]
+  }
+}

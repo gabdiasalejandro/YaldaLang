@@ -1,0 +1,449 @@
+[
+  {
+    "id": "iliya",
+    "kind": "name",
+    "surface": "イリヤ",
+    "reading": "イリヤ",
+    "meaning": {
+      "es": "Iliá (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "イリヤ",
+            "reading": "イリヤ",
+            "lemmaId": "iliya"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es Iliá."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shirushi",
+    "surface": "印",
+    "reading": "しるし",
+    "meaning": {
+      "es": "marca, signo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay una marca."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "あった",
+            "reading": "あった",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "En el río había una marca."
+        },
+        "grammarIds": [
+          "existence",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kakusu",
+    "surface": "隠す",
+    "reading": "かくす",
+    "meaning": {
+      "es": "esconder, tapar"
+    },
+    "forms": [
+      {
+        "surface": "隠さない",
+        "reading": "かくさない"
+      },
+      {
+        "surface": "隠した",
+        "reading": "かくした"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "氷",
+            "reading": "こおり",
+            "lemmaId": "koori"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "隠した",
+            "reading": "かくした",
+            "lemmaId": "kakusu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo tapó la marca."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "object-wo",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "隠さない",
+            "reading": "かくさない",
+            "lemmaId": "kakusu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lo escondo."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mizu",
+    "surface": "水",
+    "reading": "みず",
+    "meaning": {
+      "es": "agua"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "流れる",
+            "reading": "ながれる",
+            "lemmaId": "nagareru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El agua corre."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es agua del río."
+        },
+        "grammarIds": [
+          "possession"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nagareru",
+    "surface": "流れる",
+    "reading": "ながれる",
+    "meaning": {
+      "es": "correr (el agua), fluir"
+    },
+    "forms": [
+      {
+        "surface": "流れない",
+        "reading": "ながれない"
+      },
+      {
+        "surface": "流れた",
+        "reading": "ながれた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "流れた",
+            "reading": "ながれた",
+            "lemmaId": "nagareru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El agua corrió."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "流れない",
+            "reading": "ながれない",
+            "lemmaId": "nagareru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El río no corre."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kaku",
+    "surface": "書く",
+    "reading": "かく",
+    "meaning": {
+      "es": "escribir; apuntar"
+    },
+    "forms": [
+      {
+        "surface": "書かない",
+        "reading": "かかない"
+      },
+      {
+        "surface": "書いた",
+        "reading": "かいた"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "書く",
+            "reading": "かく",
+            "lemmaId": "kaku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Apunto la marca."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "魔女",
+            "reading": "まじょ",
+            "lemmaId": "majo"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "書いた",
+            "reading": "かいた",
+            "lemmaId": "kaku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja apuntó la marca."
+        },
+        "grammarIds": [
+          "object-wo",
+          "past-verb"
+        ]
+      }
+    ]
+  }
+]

@@ -118,6 +118,14 @@
       {
         "surface": "払いましょう",
         "reading": "はらいましょう"
+      },
+      {
+        "surface": "払わない",
+        "reading": "はらわない"
+      },
+      {
+        "surface": "払った",
+        "reading": "はらった"
       }
     ],
     "examples": [
@@ -155,29 +163,19 @@
       {
         "tokens": [
           {
-            "surface": "それ",
-            "reading": "それ",
-            "lemmaId": "sore"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
-            "surface": "で",
-            "reading": "で",
-            "lemmaId": "de"
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
           },
           {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "払って",
-            "reading": "はらって",
+            "surface": "払わない",
+            "reading": "はらわない",
             "lemmaId": "harau"
-          },
-          {
-            "surface": "ください",
-            "reading": "ください",
-            "lemmaId": "kudasai"
           },
           {
             "surface": "。",
@@ -186,11 +184,10 @@
           }
         ],
         "translation": {
-          "es": "Pague con eso, por favor."
+          "es": "Yo no pago."
         },
         "grammarIds": [
-          "place-de",
-          "te-request"
+          "verb-negative"
         ]
       }
     ]
@@ -422,9 +419,9 @@
       {
         "tokens": [
           {
-            "surface": "フミ",
-            "reading": "フミ",
-            "lemmaId": "fumi"
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
           },
           {
             "surface": "の",
@@ -453,9 +450,10 @@
           }
         ],
         "translation": {
-          "es": "Lo dejo en casa de Fumi."
+          "es": "Lo dejo en mi casa."
         },
         "grammarIds": [
+          "possession",
           "destination-ni"
         ]
       }

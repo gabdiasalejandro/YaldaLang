@@ -1,0 +1,2097 @@
+{
+  "id": "fantasy-ja-c02",
+  "title": {
+    "es": "La bruja del tejado"
+  },
+  "cover": "/stories/fantasy/covers/ch02.webp",
+  "recap": [
+    {
+      "id": "c02-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "El rey nos mandó a una aldea del norte. Su molino es puro hielo, y el río tampoco se mueve."
+      }
+    },
+    {
+      "id": "c02-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Quien lo hizo tiene nombre: Tanya, una bruja que congela lo que hace falta y luego cobra por deshacerlo."
+      }
+    },
+    {
+      "id": "c02-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Aljoscha ya la llama enemiga. Todavía no la ha visto."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c02-l1",
+      "unit": "n5-07",
+      "title": {
+        "es": "En el molino"
+      },
+      "prep": {
+        "grammar": [
+          "location"
+        ],
+        "vocab": [
+          "koko",
+          "soko",
+          "asoko",
+          "bakemono",
+          "yane",
+          "kawa"
+        ],
+        "cards": [
+          "koko",
+          "soko",
+          "asoko",
+          "bakemono",
+          "yane",
+          "kawa"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l1-mill.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l1-arrive",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Llegamos a la aldea a media tarde. Nos esperaba junto a la rueda un hombre ancho, con harina hasta en la barba y cara de haber contado cada moneda dos veces."
+            }
+          },
+          {
+            "id": "c02-l1-mikula",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "ミクラ",
+                "reading": "ミクラ",
+                "lemmaId": "mikula"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Mikula. El molino está aquí."
+            },
+            "grammarIds": [
+              "identity",
+              "location"
+            ]
+          },
+          {
+            "id": "c02-l1-wheel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La rueda estaba metida en un bloque de hielo, con carámbanos largos como lanzas. Debajo, muy al fondo, brillaba algo morado."
+            }
+          },
+          {
+            "id": "c02-l1-ice",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es hielo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-river",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "川",
+                "reading": "かわ",
+                "lemmaId": "kawa"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "氷",
+                "reading": "こおり",
+                "lemmaId": "koori"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. El río también es hielo."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l1-monster",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un monstruo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-witch",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "いいえ",
+                "reading": "いいえ",
+                "lemmaId": "iie"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. Una bruja."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l1-where",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde está la bruja?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l1-roof",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "水車",
+                "reading": "すいしゃ",
+                "lemmaId": "suisha"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "屋根",
+                "reading": "やね",
+                "lemmaId": "yane"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí. En el tejado del molino."
+            },
+            "grammarIds": [
+              "location",
+              "possession"
+            ]
+          },
+          {
+            "id": "c02-l1-woman",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el borde del tejado, sentada como en un banco, una mujer de abrigo negro nos miraba con la barbilla apoyada en la mano."
+            }
+          },
+          {
+            "id": "c02-l1-here",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí estoy."
+            },
+            "grammarIds": [
+              "location"
+            ]
+          },
+          {
+            "id": "c02-l1-tanya",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es Tanya."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l1-q-where",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde está la bruja?"
+          },
+          "lineId": "c02-l1-roof",
+          "options": [
+            {
+              "es": "En el tejado del molino."
+            },
+            {
+              "es": "En el río."
+            },
+            {
+              "es": "En la casa de Mikula."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "水車の屋根: «el tejado del molino»."
+          }
+        },
+        {
+          "id": "c02-l1-q-river",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al río?"
+          },
+          "lineId": "c02-l1-river",
+          "options": [
+            {
+              "es": "También es hielo."
+            },
+            {
+              "es": "Corre con fuerza."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "川も氷です: «el río también es hielo»."
+          }
+        },
+        {
+          "id": "c02-l1-q-asoko",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Mikula señala el tejado, lejos de todos. Completa su frase."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La bruja está allí."
+            },
+            "grammarIds": [
+              "location"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "あそこ",
+            "何"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "あそこ: «allí», lejos de quien habla y de quien escucha."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c02-l2",
+      "unit": "n5-08",
+      "title": {
+        "es": "Tanya habla"
+      },
+      "prep": {
+        "grammar": [
+          "verb-dictionary"
+        ],
+        "vocab": [
+          "boku",
+          "iku",
+          "kaeru",
+          "miru",
+          "tatakau",
+          "okane",
+          "ken"
+        ],
+        "cards": [
+          "iku",
+          "kaeru",
+          "miru",
+          "tatakau",
+          "okane",
+          "ken"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l2-roof.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l2-roof",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya nos miró como quien mira llover. No se levantó."
+            }
+          },
+          {
+            "id": "c02-l2-me",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy una bruja."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l2-knight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "騎士",
+                "reading": "きし",
+                "lemmaId": "kishi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo soy Aljoscha! ¡Soy caballero!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l2-deal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya ni lo miró. Explicó el trato sin moverse, con la voz de quien lo repite por décima vez: el hielo se queda hasta que el pueblo pague. Ella lo deshace y cobra. Siempre igual."
+            }
+          },
+          {
+            "id": "c02-l2-money",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dinero."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l2-money-q",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dinero?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l2-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "戦う",
+                "reading": "たたかう",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo lucho!"
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l2-fight-q",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "戦う",
+                "reading": "たたかう",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Luchar? Pues yo miro."
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l2-watch",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también miro."
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c02-l2-sword",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡A la espada! ¡Voy!"
+            },
+            "grammarIds": [
+              "identity",
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l2-lesson",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No lo detuve. Hay lecciones que solo se aprenden con la cara en la nieve."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l2-q-money",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pide Tanya?"
+          },
+          "lineId": "c02-l2-money",
+          "options": [
+            {
+              "es": "Dinero."
+            },
+            {
+              "es": "Una espada."
+            },
+            {
+              "es": "Hielo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "お金: «dinero»."
+          }
+        },
+        {
+          "id": "c02-l2-q-fight",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Aljoscha?"
+          },
+          "lineId": "c02-l2-fight",
+          "options": [
+            {
+              "es": "Que va a luchar."
+            },
+            {
+              "es": "Que se va a casa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "戦う: «luchar»."
+          }
+        },
+        {
+          "id": "c02-l2-q-miru",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "見る",
+                "reading": "みる",
+                "lemmaId": "miru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también miro."
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "additive-mo"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "見る",
+            "行く"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "見る: «mirar». La forma de diccionario sirve para lo que haces ahora o vas a hacer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c02-l3",
+      "unit": "n5-09",
+      "title": {
+        "es": "Primera huida"
+      },
+      "prep": {
+        "grammar": [
+          "verb-negative"
+        ],
+        "vocab": [
+          "hataraku",
+          "tada",
+          "kiru",
+          "kiken",
+          "nigeru",
+          "wakaru"
+        ],
+        "cards": [
+          "hataraku",
+          "tada",
+          "kiru",
+          "kiken",
+          "nigeru",
+          "wakaru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l3-escape.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l3-free",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "ただ",
+                "reading": "ただ",
+                "lemmaId": "tada"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "働かない",
+                "reading": "はたらかない",
+                "lemmaId": "hataraku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Gratis? Yo no trabajo."
+            },
+            "grammarIds": [
+              "question",
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-jump",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Aljoscha trepó por la rueda helada y saltó al tejado con la espada en alto. Rápido, hay que reconocérselo."
+            }
+          },
+          {
+            "id": "c02-l3-through",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los aretes de Tanya brillaron en morado. Su cuerpo se volvió transparente, y la espada la atravesó de lado a lado como si cortara humo."
+            }
+          },
+          {
+            "id": "c02-l3-nocut",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "切らない",
+                "reading": "きらない",
+                "lemmaId": "kiru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La espada no la corta!"
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-home",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo me voy a casa."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l3-gone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Y se fue. En el tejado solo quedaba un polvo lila que se apagaba."
+            }
+          },
+          {
+            "id": "c02-l3-flee",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "逃げる",
+                "reading": "にげる",
+                "lemmaId": "nigeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Se escapa!"
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c02-l3-nothere",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí ya no está."
+            },
+            "grammarIds": [
+              "location",
+              "negation"
+            ]
+          },
+          {
+            "id": "c02-l3-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "あれ",
+                "reading": "あれ",
+                "lemmaId": "are"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なん",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso? ¿Es magia?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c02-l3-dunno",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo sé."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c02-l3-honest",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Es verdad. No sé qué lleva en las orejas. Sé lo que no es: no es un sello que yo sepa romper."
+            }
+          },
+          {
+            "id": "c02-l3-danger",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "危険",
+                "reading": "きけん",
+                "lemmaId": "kiken"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La bruja es peligrosa!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c02-l3-cheap",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "危険",
+                "reading": "きけん",
+                "lemmaId": "kiken"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お金",
+                "reading": "おかね",
+                "lemmaId": "okane"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es peligrosa. Es una bruja de dinero."
+            },
+            "grammarIds": [
+              "negation",
+              "possession"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l3-q-sword",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pasa con la espada de Aljoscha?"
+          },
+          "lineId": "c02-l3-nocut",
+          "options": [
+            {
+              "es": "Atraviesa a Tanya sin cortarla."
+            },
+            {
+              "es": "Rompe el hielo del tejado."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "切らない: «no corta»."
+          }
+        },
+        {
+          "id": "c02-l3-q-work",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "働かない",
+                "reading": "はたらかない",
+                "lemmaId": "hataraku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo no trabajo."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "働かない",
+            "働く"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "働く → 働かない: la negación cambia la última sílaba por la de la fila «a» y añade ない."
+          }
+        },
+        {
+          "id": "c02-l3-q-dunno",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué responde Vasilisa a Tsuru?"
+          },
+          "lineId": "c02-l3-dunno",
+          "options": [
+            {
+              "es": "Que no lo sabe."
+            },
+            {
+              "es": "Que es un sello."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "分からない: «no lo sé»."
+          }
+        },
+        {
+          "id": "c02-l3-q-tanya",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué piensa Vasilisa de Tanya?"
+          },
+          "lineId": "c02-l3-cheap",
+          "options": [
+            {
+              "es": "Que no es peligrosa: solo le interesa el dinero."
+            },
+            {
+              "es": "Que es muy peligrosa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "危険じゃない: «no es peligrosa»."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la aldea."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino está allí."
+          },
+          "grammarIds": [
+            "location"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "川",
+              "reading": "かわ",
+              "lemmaId": "kawa"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "氷",
+              "reading": "こおり",
+              "lemmaId": "koori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El río también es hielo."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "identity"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja se llama Tanya."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "働かない",
+              "reading": "はたらかない",
+              "lemmaId": "hataraku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya no trabaja."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "お金",
+              "reading": "おかね",
+              "lemmaId": "okane"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es una bruja de dinero."
+          },
+          "grammarIds": [
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "戦う",
+              "reading": "たたかう",
+              "lemmaId": "tatakau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha lucha."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "切らない",
+              "reading": "きらない",
+              "lemmaId": "kiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La espada no la corta."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰る",
+              "reading": "かえる",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya se va a casa."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo miro."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "危険",
+              "reading": "きけん",
+              "lemmaId": "kiken"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya no es peligrosa."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どこ",
+              "reading": "どこ",
+              "lemmaId": "doko"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Dónde está la bruja?"
+          },
+          "grammarIds": [
+            "location",
+            "question"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c02-eval-work",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "働かない",
+              "reading": "はたらかない",
+              "lemmaId": "hataraku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya no trabaja."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "options": [
+          {
+            "es": "Tanya no trabaja."
+          },
+          {
+            "es": "Tanya trabaja."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "働かない es la negación de 働く."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "id": "c02-eval-asoko",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "水車",
+              "reading": "すいしゃ",
+              "lemmaId": "suisha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "あそこ",
+              "reading": "あそこ",
+              "lemmaId": "asoko"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino está allí."
+          },
+          "grammarIds": [
+            "location"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "あそこ",
+          "誰"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "あそこ: «allí»."
+        },
+        "grammarIds": [
+          "location"
+        ]
+      },
+      {
+        "id": "c02-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "戦う",
+              "reading": "たたかう",
+              "lemmaId": "tatakau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha lucha."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        "distractors": [
+          "kaeru"
+        ],
+        "feedback": {
+          "es": "Tema con は y el verbo al final."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "id": "c02-eval-sword",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué no sirve la espada contra Tanya?"
+        },
+        "lineId": "c02-l3-nocut",
+        "options": [
+          {
+            "es": "Porque Tanya se vuelve transparente."
+          },
+          {
+            "es": "Porque la espada está rota."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "剣は切らない: la espada la atraviesa sin cortarla."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+}

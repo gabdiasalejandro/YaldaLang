@@ -71,9 +71,45 @@
       {
         "tokens": [
           {
-            "surface": "ここ",
-            "reading": "ここ",
-            "lemmaId": "koko"
+            "surface": "いい",
+            "reading": "いい",
+            "lemmaId": "ii"
+          },
+          {
+            "surface": "話",
+            "reading": "はなし",
+            "lemmaId": "hanashi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una buena historia."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
           },
           {
             "surface": "の",
@@ -86,68 +122,21 @@
             "lemmaId": "hanashi"
           },
           {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
           },
           {
-            "surface": "知っている",
-            "reading": "しっている",
-            "lemmaId": "shiru"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
+            "surface": "。",
+            "reading": "。",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "¿Sabes lo que se cuenta de este sitio?"
+          "es": "Es la historia de aquella persona."
         },
         "grammarIds": [
-          "possession",
-          "object-wo",
-          "te-iru"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "その",
-            "reading": "その",
-            "lemmaId": "sono"
-          },
-          {
-            "surface": "話",
-            "reading": "はなし",
-            "lemmaId": "hanashi"
-          },
-          {
-            "surface": "は",
-            "reading": "わ",
-            "lemmaId": "wa"
-          },
-          {
-            "surface": "、",
-            "reading": "、",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "本当",
-            "reading": "ほんとう",
-            "lemmaId": "hontou"
-          },
-          {
-            "surface": "？",
-            "reading": "？",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "¿Es verdad esa historia?"
-        },
-        "grammarIds": [
-          "question"
+          "possession"
         ]
       }
     ]
@@ -622,6 +611,10 @@
       {
         "surface": "逃げろ",
         "reading": "にげろ"
+      },
+      {
+        "surface": "逃げない",
+        "reading": "にげない"
       }
     ],
     "examples": [
