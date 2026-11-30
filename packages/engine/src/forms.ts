@@ -2,15 +2,13 @@
  * Forms cards and practice modes (docs/roadmap-anime.md §5). Pure and language-agnostic: a forms
  * card practises one transformation rule or irregular; which forms exist belongs to the content.
  */
-import { parseCardId } from '@yalda/shared/ids'
 import { isGrammarCard } from './grammar'
-import { normalizeCardId } from './index'
 
-/** Forms card ids follow `<lang>:f:<slug>`. */
-export const isFormsCard = (id: string) => parseCardId(id)?.kind === 'forms'
+/** Forms card ids follow `<lang>:f:<slug>` (same structural check as `isGrammarCard`). */
+export const isFormsCard = (id: string) => /^[a-z]+:f:/.test(id)
 
-/** Word card ids follow `<lang>:w:<slug>`; a bare v1 id reads as a Japanese word. */
-export const isWordCard = (id: string) => parseCardId(normalizeCardId(id))?.kind === 'word'
+/** Word card ids follow `<lang>:w:<slug>`; a bare v1 id reads as a Japanese word (`normalizeCardId`). */
+export const isWordCard = (id: string) => !id.includes(':') || /^[a-z]+:w:/.test(id)
 
 /** What the Flashcards section practises; `mixed` is the whole deck, as in "Mi mazo". */
 export type PracticeMode = 'mixed' | 'forms' | 'vocab' | 'grammar'

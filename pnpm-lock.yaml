@@ -232,9 +232,6 @@ importers:
 
   packages/engine:
     dependencies:
-      '@yalda/shared':
-        specifier: workspace:*
-        version: link:../shared
       ts-fsrs:
         specifier: ^5.2.0
         version: 5.4.2
