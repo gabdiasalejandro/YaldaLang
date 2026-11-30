@@ -114,6 +114,9 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 - Tienen que sentirse ágiles y divertidas: microanimaciones, combos por aciertos seguidos y sesiones cortas.
 - «Mi mazo» repasa todo mezclado. La sección Flashcards permite elegir el modo: mezclado, formas,
   vocabulario o ejercicios de gramática (ver el roadmap, §5).
+- Las tarjetas de formas (`<lang>:f:<slug>`) son una por regla más una por irregular importante, con
+  1–3 ejemplos que rotan. Se practican eligiendo la forma en una oración con hueco y entran al mazo
+  con la lección que las enseña.
 
 ---
 

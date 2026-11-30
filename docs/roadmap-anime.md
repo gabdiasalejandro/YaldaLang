@@ -58,7 +58,7 @@ pertenecen al piloto anterior y no se trasladan al remake.
 |---|---|---|
 | 1 | Explicaciones por bloques y tablas consultables | **Implementada: fantasía (21 puntos en ja/de/ru) y Tokio 1–18 (75 puntos)** |
 | 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Siguiente**; el modo Formas depende de la fase 3 |
-| 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | Se diseña con la fase 2; requiere las decisiones de §5 |
+| 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | Decidida (§5); se entrega con la fase 2 |
 | 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | Después de las fases 2–3 |
 | 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | Después de la fase 4 (§7) |
 | 6 | Carga diferida del contenido y caché por capítulo | Después de la fase 5 |
@@ -171,7 +171,7 @@ como hasta ahora. La sección Flashcards permite elegir qué practicar:
 Cada modo muestra sus pendientes. Ningún modo duplica tarjetas, reinicia estabilidad ni altera los
 eventos anteriores: un repaso hecho en un modo cuenta igual en «Mi mazo». «Practicar más» trabaja
 dentro del modo elegido. **Propuesta:** el último modo elegido se recuerda en el dispositivo.
-El modo Formas necesita las decisiones de la fase 3.
+El modo Formas usa las tarjetas de la fase 3.
 
 ### Fase 3: formas
 
@@ -181,25 +181,35 @@ El modo Formas necesita las decisiones de la fase 3.
 | Gramática | Función y elección de una estructura | Distinguir petición, permiso y prohibición |
 | Formas | Construcción y selección de una inflexión | Producir o reconocer una forma verbal, un artículo o un caso requerido |
 
-**Propuesta de partida:** progreso FSRS independiente para formas, con ejercicios cortos en contexto.
-Empezar por familias de transformaciones y un conjunto pequeño de irregularidades. No crear de
-oficio una tarjeta por cada combinación de palabra, caso, número, género, persona y tiempo.
+Progreso FSRS independiente para formas. Los rasgos, reglas y excepciones pertenecen a cada
+paquete de idioma: en alemán, artículos, adjetivos, pronombres y sustantivos; en japonés, grupos
+verbales, irregularidades y contrastes casual/formal. El ruso queda en pausa. El motor solo recibe
+contratos genéricos de tarjeta y ejercicio.
 
-Los rasgos, reglas y excepciones pertenecen a cada paquete de idioma. En alemán se contemplan
-artículos, adjetivos, pronombres y sustantivos; en ruso, casos, concordancia y acento, además de
-verbos; en japonés, grupos verbales, irregularidades y contrastes casual/formal. El motor solo
-recibe contratos genéricos de tarjeta y ejercicio.
+**Decisiones (2026-11-29):**
 
-Antes de implementar esta fase hay que definir:
-
-1. Granularidad de una tarjeta: regla/familia, irregularidad o dificultad de una palabra concreta.
-2. Identidad estable para las nuevas tarjetas y compatibilidad de los eventos antiguos; no se
-   convierten tarjetas de vocabulario en tarjetas de formas.
-3. Requisitos de desbloqueo: palabra aprendida más forma introducida en el temario. Tener una forma
-   escrita en `word.forms` no la convierte en aprendida; hoy ese array no tiene rasgos pedagógicos.
-4. Datos que puedan alimentar tanto la tabla como el drill, sin mantener paradigmas contradictorios.
-5. Cómo separar errores de significado, elección gramatical y construcción de forma sin penalizar
-   automáticamente tres tarjetas por una sola respuesta.
+1. **Granularidad: regla más irregulares.** Una tarjeta por familia de transformación (por
+   ejemplo, forma 〜た de los verbos godan en 〜く, o acusativo masculino der → den) y una tarjeta
+   propia por cada irregular importante (行く → 行った, する, くる; sein, haben). La idea es
+   practicar las conjugaciones, declinaciones y formas generales. No se crea una tarjeta por cada
+   combinación de palabra y forma.
+2. **Ejemplos:** de 1 a 3 oraciones escritas a mano por regla, que rotan en cada repaso y cumplen
+   i+1. **Riesgo conocido:** con pocos ejemplos se puede memorizar la oración en lugar de la regla.
+   Si pasa, se añade generación de ejemplos sin cambiar los IDs.
+3. **Identidad:** IDs `<lang>:f:<slug>`, con el mismo contrato que `w` y `g`: no cambian nunca y
+   ninguna tarjeta existente se convierte en tarjeta de formas.
+4. **Desbloqueo:** la preparación de una lección declara qué reglas e irregulares introduce, y entran
+   al mazo al completarla, como la gramática. El progreso las deriva de las lecciones completadas y
+   de lo que el curso declara hoy, así que quien ya completó lecciones las recibe sin eventos nuevos
+   ni cambios en los existentes. `word.forms` sigue sirviendo solo para reconocer tokens.
+5. **Ejercicio: elegir la forma en contexto.** Una oración con hueco y la palabra base, con 3 o 4
+   opciones que son otras formas de la misma palabra. Tras responder se puede consultar la
+   explicación y su tabla, como en las tarjetas de gramática.
+6. **Errores:** cada pregunta de lección o de evaluación declara un solo objetivo (punto de
+   gramática, regla de formas o palabra), y un fallo solo adelanta ese repaso. En las flashcards,
+   cada repaso califica solo su propia tarjeta.
+7. **Primer lote:** solo las formas que ya se enseñan, es decir, las conjugaciones de Tokio 1–18 y,
+   en alemán, *sein* y los artículos de fantasía. Los capítulos nuevos añaden las suyas.
 
 ## 6. Tokio hasta 40–50 capítulos
 
