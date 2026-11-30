@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { japanese } from '../../packages/lang-ja/src/index'
-import { compileLanguage, compileStory, type CompileOptions } from './compile'
+import { compileLanguage, compileStory, undeclaredForms, type CompileOptions } from './compile'
 
 const lang = 'content/languages/ja'
 // Fixtures are mutated freely to break one rule at a time.
@@ -242,5 +242,112 @@ describe('didactic explanation tables', () => {
     const second = fixture()
     second.table.rows[0][1].sentence.tokens[0].surface = 'incorrecto'
     expect(() => compile(storySource(), {}, catalog(second.source))).toThrow('Forma sin registrar')
+  })
+})
+
+describe('forms rules (prep.forms)', () => {
+  const identityExample = () => languageSource().grammar.find((g: { id: string }) => g.id === 'identity').examples[0]
+  // Lesson 1 of Tokyo introduces `identity`; だ is the token at index 3 of its first example.
+  const rule = () => ({
+    id: 'copula-da', title: { es: 'Cópula だ' }, kind: 'rule', grammar: 'identity', pattern: 'N + だ',
+    explanationBlocks: [{
+      kind: 'table', title: { es: 'Casual y formal' }, columns: [{ es: 'Registro' }, { es: 'Ejemplo' }],
+      rows: [[{ kind: 'text', text: { es: 'Casual' } }, { kind: 'example', sentence: identityExample() }]],
+    }],
+    examples: [{ sentence: identityExample(), blank: 3, base: 'だ', options: ['だ', 'です', 'じゃない'], answer: 0 }],
+  })
+  const withRule = (edit: (r: ReturnType<typeof rule>) => void = () => {}) => {
+    const source = { ...languageSource(), forms: [rule()] }
+    edit(source.forms[0]!)
+    return source
+  }
+  const declaring = (...forms: string[]) => {
+    const source = storySource()
+    lesson(source).prep.forms = forms
+    return source
+  }
+
+  it('compiles a rule with namespaced ids and namespaces prep.forms', () => {
+    const language = catalog(withRule())
+    const compiled = language.compiled.forms[0]!
+    expect(compiled.id).toBe('ja:f:copula-da')
+    expect(compiled.grammar).toBe('ja:g:identity')
+    expect(compiled.examples[0]!.sentence.tokens[0]!.lemmaId).toBe('ja:w:watashi')
+    expect(compiled.examples[0]!.sentence.grammarIds).toEqual(['ja:g:identity'])
+    const table = compiled.explanationBlocks[0]!
+    if (table.kind !== 'table') throw new Error('expected a table')
+    const cell = table.rows[0]![1]!
+    expect(cell.kind === 'example' && cell.sentence.tokens[0]!.lemmaId).toBe('ja:w:watashi')
+    const [chapter] = compile(declaring('copula-da'), {}, language).chapters
+    expect(chapter!.lessons[0]!.prep.forms).toEqual(['ja:f:copula-da'])
+  })
+
+  it('still compiles a lesson without forms as before', () => {
+    const [chapter] = compile().chapters
+    const first = chapter!.lessons[0]!
+    expect(first.prep).toEqual({
+      grammar: ['ja:g:identity'],
+      vocab: ['ja:w:watashi', 'ja:w:wa', 'ja:w:da', 'ja:w:desu', 'ja:w:nakama', 'ja:w:teki'],
+      cards: ['ja:w:watashi', 'ja:w:nakama', 'ja:w:teki'],
+      forms: [],
+    })
+    expect(catalog().compiled.forms).toEqual([])
+  })
+
+  it('rejects a forms example that breaks i+1 at the introducing lesson', () => {
+    const language = catalog(withRule(r => { r.examples[0]!.sentence.grammarIds.push('negation') }))
+    expect(() => compile(declaring('copula-da'), {}, language)).toThrow('Gramática no introducida: negation (ejemplo de formas copula-da)')
+  })
+
+  it('rejects an explanation-table example that breaks i+1 at the introducing lesson', () => {
+    const language = catalog(withRule(r => {
+      const cell = r.explanationBlocks[0]!.rows[0]![1] as { sentence: { tokens: unknown[] } }
+      cell.sentence.tokens = [{ surface: '学生', reading: 'がくせい', lemmaId: 'gakusei' }]
+    }))
+    expect(() => compile(declaring('copula-da'), {}, language)).toThrow('Lema no introducido: gakusei (explicación de formas copula-da)')
+  })
+
+  it('rejects a blanked token whose surface is not the answer', () => {
+    expect(() => catalog(withRule(r => { r.examples[0]!.answer = 1 }))).toThrow('Respuesta inválida en formas: copula-da')
+    expect(() => catalog(withRule(r => { r.examples[0]!.blank = 4 }))).toThrow('Respuesta inválida en formas: copula-da')
+    expect(() => catalog(withRule(r => { r.examples[0]!.blank = 9 }))).toThrow('Respuesta inválida en formas: copula-da')
+  })
+
+  it('rejects an answer out of range', () => {
+    expect(() => catalog(withRule(r => { r.examples[0]!.answer = 3 }))).toThrow('Respuesta inválida en formas: copula-da')
+  })
+
+  it('rejects repeated options', () => {
+    expect(() => catalog(withRule(r => { r.examples[0]!.options = ['だ', 'です', 'です'] }))).toThrow('Opciones repetidas en formas: copula-da')
+  })
+
+  it('rejects a lesson that declares an unknown forms rule', () => {
+    expect(() => compile(declaring('ghost'), {}, catalog(withRule()))).toThrow('Formas desconocidas: ghost')
+  })
+
+  it('rejects a forms rule declared twice in a story × language', () => {
+    const source = declaring('copula-da')
+    source.chapters[0]!.data.lessons[1].prep.forms = ['copula-da']
+    expect(() => compile(source, {}, catalog(withRule()))).toThrow('Formas reintroducidas: copula-da (tokyo-ja-c01-l2)')
+  })
+
+  it('rejects a rule whose grammar is not introduced at or before the lesson', () => {
+    const language = catalog(withRule(r => { r.grammar = 'negation' }))
+    expect(() => compile(declaring('copula-da'), {}, language)).toThrow('Gramática de formas no introducida: negation (copula-da, tokyo-ja-c01-l1)')
+    const later = declaring()
+    later.chapters[0]!.data.lessons[1].prep.forms = ['copula-da']
+    expect(compile(later, {}, language).chapters[0]!.lessons[1]!.prep.forms).toEqual(['ja:f:copula-da'])
+  })
+
+  it('rejects a rule whose grammar does not exist', () => {
+    expect(() => catalog(withRule(r => { r.grammar = 'ghost' }))).toThrow('Gramática desconocida en formas: ghost')
+  })
+
+  it('reports a rule no lesson declares as a warning, not an error', () => {
+    const language = catalog(withRule())
+    const unused = compile(storySource(), {}, language)
+    expect(undeclaredForms(language.compiled, unused.chapters)).toEqual(['ja:f:copula-da'])
+    const used = compile(declaring('copula-da'), {}, language)
+    expect(undeclaredForms(language.compiled, used.chapters)).toEqual([])
   })
 })

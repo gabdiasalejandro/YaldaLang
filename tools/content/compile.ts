@@ -1,9 +1,10 @@
 import {
-  chapterId, chapterSchema, characterSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation, languageSchema,
-  lessonId, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
-  type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type Grammar,
-  type Line, type Sentence, type Story, type Unit, type Word, type WordSource,
+  chapterId, chapterSchema, characterSchema, formRuleSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation,
+  languageSchema, lessonId, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
+  type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type FormRule,
+  type Grammar, type Line, type Sentence, type Story, type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
+import { formsId } from '../../packages/shared/src/ids'
 import type { LanguagePack } from '../../packages/shared/src/languagePack'
 
 /**
@@ -34,6 +35,8 @@ export interface LanguageSource {
   language: unknown
   syllabus: unknown
   grammar: unknown[]
+  /** Forms rules and irregulars (`forms/`); absent when the language has none yet. */
+  forms?: unknown[]
   words: unknown[]
   /** Pack data folders (e.g. `kanji`) as flat entry lists. */
   data: Record<string, unknown[]>
@@ -45,6 +48,8 @@ export interface LanguageCatalog {
   units: Unit[]
   words: ReadonlyMap<string, WordSource>
   grammar: ReadonlyMap<string, Grammar>
+  /** Forms rules by source slug; their examples are checked for i+1 at the lesson that declares them. */
+  forms: ReadonlyMap<string, FormRule>
   /** Syllabus position of each grammar slug. */
   grammarUnit: ReadonlyMap<string, number>
   compiled: CompiledLanguage
@@ -91,11 +96,23 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
   if (syllabus.language !== language.id) throw new Error(`Temario de otro idioma: ${syllabus.language}`)
   const grammar = index(grammarSchema.array().parse(source.grammar), point => point.id)
   const words = index(wordSchema.array().parse(source.words), word => word.id)
+  const forms = index(formRuleSchema.array().parse(source.forms ?? []), rule => rule.id)
   const levels = new Set(language.levels)
   for (const point of grammar.values()) {
     if (!levels.has(point.level)) throw new Error(`Nivel desconocido: ${point.level} (${point.id})`)
     for (const note of point.notes ?? []) {
       if (!pack.grammarNoteKinds.includes(note.kind)) throw new Error(`Tipo de nota desconocido: ${note.kind} (${point.id})`)
+    }
+  }
+  // Lesson-independent checks of forms rules; i+1 waits for the lesson that declares each rule.
+  for (const rule of forms.values()) {
+    if (!grammar.has(rule.grammar)) throw new Error(`Gramática desconocida en formas: ${rule.grammar} (${rule.id})`)
+    for (const example of rule.examples) {
+      if (new Set(example.options).size !== example.options.length) throw new Error(`Opciones repetidas en formas: ${rule.id}`)
+      const target = example.sentence.tokens[example.blank]
+      if (!target || isPunctuation(target) || example.options[example.answer] !== target.surface) {
+        throw new Error(`Respuesta inválida en formas: ${rule.id}`)
+      }
     }
   }
   index(syllabus.units, unit => unit.id)
@@ -137,8 +154,15 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
     ...(point.conceptChecks ? { conceptChecks: point.conceptChecks.map(check => namespaceExercise(check, language.id)) } : {}),
     ...(point.drills ? { drills: point.drills.map(drill => namespaceExercise(drill, language.id)) } : {}),
   }))
+  const compiledForms: FormRule[] = [...forms.values()].map(rule => ({
+    ...rule,
+    id: formsId(language.id, rule.id),
+    grammar: grammarId(language.id, rule.grammar),
+    explanationBlocks: mapExplanationSentences(rule.explanationBlocks, sentence => namespaceSentence(sentence, language.id)),
+    examples: rule.examples.map(example => ({ ...example, sentence: namespaceSentence(example.sentence, language.id) })),
+  }))
   return {
-    pack, units: syllabus.units, words, grammar, grammarUnit,
+    pack, units: syllabus.units, words, grammar, forms, grammarUnit,
     compiled: {
       language,
       syllabus: {
@@ -150,6 +174,7 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
         })),
       },
       grammar: compiledGrammar,
+      forms: compiledForms,
       words: compiledWords,
     },
   }
@@ -191,6 +216,8 @@ export function compileStory(
   const knownWords = new Set(catalog.units.slice(0, from).flatMap(unit => unit.vocab))
   const knownGrammar = new Set(catalog.units.slice(0, from).flatMap(unit => unit.grammar))
   const lineIds = new Set<string>()
+  // A forms rule is introduced once per story × language, like grammar and vocabulary.
+  const introducedForms = new Set<string>()
   // Proper names are not vocabulary: their tokens need no introduction (§3.7).
   const isName = (id: string) => catalog.words.get(id)?.kind === 'name'
   const isKnown = (id: string) => knownWords.has(id) || isName(id)
@@ -308,6 +335,19 @@ export function compileStory(
         })
         for (const exercise of [...point.conceptChecks!, ...point.drills!]) checkExercise(exercise, new Map())
       }
+      // Forms are checked after this lesson's grammar and vocabulary are known, like grammar examples.
+      index(lesson.prep.forms, id => id)
+      for (const id of lesson.prep.forms) {
+        const rule = requireValue(catalog.forms, id, 'Formas desconocidas')
+        if (introducedForms.has(id)) throw new Error(`Formas reintroducidas: ${id} (${lesson.id})`)
+        introducedForms.add(id)
+        if (!knownGrammar.has(rule.grammar)) throw new Error(`Gramática de formas no introducida: ${rule.grammar} (${id}, ${lesson.id})`)
+        rule.examples.forEach(example => checkSentence(example.sentence, `ejemplo de formas ${id}`))
+        mapExplanationSentences(rule.explanationBlocks, sentence => {
+          checkSentence(sentence, `explicación de formas ${id}`)
+          return sentence
+        })
+      }
       checkImage(lesson.scene.panel)
       checkImage(lesson.scene.background)
       const lines = lesson.scene.lines.map(compileLine)
@@ -319,6 +359,7 @@ export function compileStory(
           grammar: lesson.prep.grammar.map(id => grammarId(lang, id)),
           vocab: lesson.prep.vocab.map(id => wordId(lang, id)),
           cards: lesson.prep.cards.map(id => wordId(lang, id)),
+          forms: lesson.prep.forms.map(id => formsId(lang, id)),
         },
         scene: { ...lesson.scene, lines },
         questions: lesson.questions.map(question => namespaceExercise(question, lang)),
@@ -341,6 +382,16 @@ export function compileStory(
     }
   })
   return { story, chapters, warnings }
+}
+
+/**
+ * Forms rules of a language that no lesson of any of its stories declares. `build.ts` reports
+ * them as a warning instead of failing: a rule can be written ahead of the lesson that will teach
+ * it, and an undeclared rule never reaches the deck, so it cannot break i+1 for the learner.
+ */
+export function undeclaredForms(language: CompiledLanguage, chapters: readonly Chapter[]): string[] {
+  const declared = new Set(chapters.flatMap(chapter => chapter.lessons.flatMap(lesson => lesson.prep.forms)))
+  return language.forms.map(rule => rule.id).filter(id => !declared.has(id))
 }
 
 function lineFields(line: Exclude<Line, { text: unknown }>) {

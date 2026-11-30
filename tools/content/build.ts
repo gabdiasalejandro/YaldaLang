@@ -2,7 +2,8 @@ import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { z } from 'zod'
 import { languagePack } from '../../packages/shared/src/languages'
-import { compileLanguage, compileStory, type AudioLookup, type LanguageCatalog } from './compile'
+import { compileLanguage, compileStory, undeclaredForms, type AudioLookup, type LanguageCatalog } from './compile'
+import type { Chapter } from '../../packages/shared/src/content'
 import { imageStatus } from './images'
 import { compileLegacy } from './legacy'
 
@@ -67,6 +68,8 @@ for (const lang of await folders(join(contentRoot, 'languages'))) {
     language: await readJson(join(dir, 'language.json')),
     syllabus: await readJson(join(dir, 'syllabus.json')),
     grammar: await readList(join(dir, 'grammar')),
+    // `readList` tolerates a missing folder: a language without forms rules (e.g. ru) compiles as before.
+    forms: await readList(join(dir, 'forms')),
     words: await readList(join(dir, 'vocab')),
     data,
   }, pack, audio)
@@ -92,6 +95,7 @@ const pending = new Set<string>()
 const castPortraits = new Set<string>()
 const usedImages = new Set<string>()
 const missingAudio: string[] = []
+const chaptersByLanguage = new Map<string, Chapter[]>()
 for (const storyId of await folders(join(contentRoot, 'stories'))) {
   const dir = join(contentRoot, 'stories', storyId)
   const story = await readJson(join(dir, 'story.json'))
@@ -114,6 +118,7 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
     if (result.story.id !== storyId) throw new Error(`La carpeta ${storyId} declara la historia ${result.story.id}`)
     declared = result.story
     missingAudio.push(...result.warnings)
+    chaptersByLanguage.set(lang, [...chaptersByLanguage.get(lang) ?? [], ...result.chapters])
     await writeOut(`stories/${storyId}/${lang}/chapters.json`, result.chapters)
     for (const chapter of result.chapters) {
       usedImages.add(chapter.cover)
@@ -130,6 +135,12 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
   if (declared) index.push(declared)
 }
 await writeOut('stories/index.json', index)
+
+// A forms rule no story declares never reaches the deck; it is a warning (see `undeclaredForms`).
+for (const [lang, catalog] of catalogs) {
+  const unused = undeclaredForms(catalog.compiled, chaptersByLanguage.get(lang) ?? [])
+  if (unused.length) console.warn(`Formas sin lección que las declare (${lang}): ${unused.join(', ')}`)
+}
 
 // A missing illustration is pending (the reader falls back); an empty cast portrait is an error (see images.ts).
 for (const path of usedImages) {

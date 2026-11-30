@@ -116,6 +116,29 @@ export const grammarSchema = z.object({
   conceptChecks: z.array(choiceSchema).min(1).optional(),
   drills: z.array(drillSchema).min(3).optional(),
 })
+// ── Forms cards (docs/roadmap-anime.md §5, phase 3) ─────────────────────────────────────────
+/**
+ * One example of a forms card: the token at `blank` is the target form. `options` are surfaces
+ * of other forms of the same word, and `base` is the hint shown next to the gap (e.g. 食べる).
+ */
+export const formExampleSchema = z.object({
+  sentence: sentenceSchema,
+  blank: z.number().int().nonnegative(),
+  base: text,
+  options: z.array(text).min(3).max(4),
+  answer: z.number().int().nonnegative(),
+})
+/** A transformation family (`rule`) or one key irregular (`irregular`), with 1–3 rotating examples. */
+export const formRuleSchema = z.object({
+  id: slug, title: localized,
+  kind: z.enum(['rule', 'irregular']),
+  /** The grammar point that teaches the form; the lesson introducing the rule must know it. */
+  grammar: slug,
+  pattern: text,
+  explanationBlocks: z.array(explanationBlockSchema).min(1),
+  examples: z.array(formExampleSchema).min(1).max(3),
+})
+/** Token recognition only: a surface variant of a word, without pedagogical features. */
 export const formSchema = z.object({ surface: text, reading: text })
 export const wordSchema = z.object({
   id: text, surface: text, reading: text, meaning: localized,
@@ -157,7 +180,11 @@ export const isInterfaceLine = (line: z.infer<typeof lineSchema>): line is z.inf
 
 export const chapterLessonSchema = z.object({
   id: text, unit: slug, title: localized,
-  prep: z.object({ grammar: z.array(slug), vocab: z.array(slug), cards: z.array(slug) }),
+  prep: z.object({
+    grammar: z.array(slug), vocab: z.array(slug), cards: z.array(slug),
+    /** Forms rules and irregulars the lesson introduces; they join the deck when it is completed. */
+    forms: z.array(slug).default([]),
+  }),
   scene: z.object({ panel: imagePath.optional(), background: imagePath.optional(), lines: z.array(lineSchema).min(1) }),
   questions: z.array(exerciseSchema).min(1).max(4),
 })
@@ -180,6 +207,8 @@ export type Syllabus = z.infer<typeof syllabusSchema>
 export type Exercise = z.infer<typeof exerciseSchema>
 export type Drill = z.infer<typeof drillSchema>
 export type Grammar = z.infer<typeof grammarSchema>
+export type FormExample = z.infer<typeof formExampleSchema>
+export type FormRule = z.infer<typeof formRuleSchema>
 export type WordSource = z.infer<typeof wordSchema>
 export type Story = z.infer<typeof storySchema>
 export type Character = z.infer<typeof characterSchema>
@@ -202,6 +231,8 @@ export interface CompiledLanguage {
   language: Language
   syllabus: Syllabus
   grammar: Grammar[]
+  /** Forms rules and irregulars with namespaced ids (`<lang>:f:<slug>`). */
+  forms: FormRule[]
   words: Word[]
 }
 /** `generated/stories/index.json`. */
