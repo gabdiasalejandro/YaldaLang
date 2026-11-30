@@ -63,6 +63,19 @@ describe('story compilation (story × language)', () => {
     expect(first.scene.lines[1]).toMatchObject({ tokens: [{ lemmaId: 'ja:w:watashi' }, { lemmaId: 'ja:w:wa' }, {}, {}, { lemmaId: 'punct' }] })
   })
 
+  it('keeps the opening and closing panels of a chapter, and omits them when absent', () => {
+    const source = storySource()
+    const plain = compile(source).chapters[0]!
+    expect(plain).not.toHaveProperty('opening')
+    expect(plain.closing).not.toHaveProperty('panel')
+    const data = source.chapters[0]!.data
+    data.opening = data.cover
+    data.closing = { ...data.closing, panel: data.cover }
+    const [chapter] = compile(source).chapters
+    expect(chapter!.opening).toBe(data.cover)
+    expect(chapter!.closing.panel).toBe(data.cover)
+  })
+
   it('accepts mentor narration in the interface language without tokens or audio', () => {
     // Only studied-language lines and card words have audio here.
     const studied = (key: string) => /\/word\/|tokyo\/ja\/c01-/.test(key) ? audio(key) : undefined

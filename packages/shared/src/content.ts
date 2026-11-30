@@ -190,9 +190,13 @@ export const chapterLessonSchema = z.object({
 })
 export const chapterSchema = z.object({
   id: text, title: localized, cover: imagePath,
+  /** The cold-open panel, shown large before the recap narration. */
+  opening: imagePath.optional(),
   recap: z.array(lineSchema).optional(),
   lessons: z.array(chapterLessonSchema).min(1),
   closing: z.object({
+    /** The closing panel, shown above the closing prose. */
+    panel: imagePath.optional(),
     /** Each paragraph is a list of sentences; the prose introduces nothing new. */
     prose: z.array(z.array(sentenceSchema).min(1)).min(1),
     evaluation: z.array(evaluationSchema).min(3),

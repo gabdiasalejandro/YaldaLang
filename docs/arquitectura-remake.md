@@ -167,6 +167,7 @@ character = { id, portraits: { neutral: path, [expression]: path }, names: { [la
 
 chapter = {
   id, title: localized, cover: path,
+  opening?: path,                         // viñeta de apertura, grande antes de «Antes, en…»
   recap?: line[],                         // «Antes, en…», narrado por el mentor
   lessons: [{
     id, unit: unitId, title: localized,
@@ -174,7 +175,7 @@ chapter = {
     scene: { panel?: path, background?: path, lines: line[] },  // novela visual, sin interrupciones
     questions: exercise[1–4],             // al terminar la escena
   }],
-  closing: { prose: paragraph[], evaluation: exercise[≥3] },   // cada pregunta declara grammarIds
+  closing: { panel?: path, prose: paragraph[], evaluation: exercise[≥3] },   // panel: sobre la prosa; cada pregunta declara grammarIds
 }
 paragraph = sentence[≥1]
 line = studiedLine | interfaceLine

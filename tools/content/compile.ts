@@ -291,6 +291,8 @@ export function compileStory(
     const expectedId = chapterId(story.id, lang, number)
     if (chapter.id !== expectedId) throw new Error(`Identificador de capítulo inesperado: ${chapter.id} (se esperaba ${expectedId})`)
     checkImage(chapter.cover)
+    checkImage(chapter.opening)
+    checkImage(chapter.closing.panel)
     const recap = chapter.recap?.map(compileLine)
     const lessons = chapter.lessons.map((lesson, position) => {
       const expectedLesson = lessonId(chapter.id, position + 1)
@@ -371,11 +373,13 @@ export function compileStory(
     chapter.closing.evaluation.forEach(exercise => checkExercise(exercise, allLines))
     return {
       id: chapter.id, title: chapter.title, cover: chapter.cover,
+      ...(chapter.opening ? { opening: chapter.opening } : {}),
       story: story.id,
       language: lang,
       ...(recap ? { recap } : {}),
       lessons,
       closing: {
+        ...(chapter.closing.panel ? { panel: chapter.closing.panel } : {}),
         prose: chapter.closing.prose.map(paragraph => paragraph.map(sentence => namespaceSentence(sentence, lang))),
         evaluation: chapter.closing.evaluation.map(exercise => namespaceExercise(exercise, lang)),
       },

@@ -333,6 +333,11 @@ try {
     await button(stories.find((story) => story.id === "fantasy").title.es).click();
     await button("Camino").click();
     await button("Abrir capítulo").first().click();
+    // A cold-open panel comes first, then the recap narration.
+    if (chapter.opening) {
+      await page.locator(".scene-open .art").waitFor();
+      await button("Empezar escena").click();
+    }
     if (chapter.recap?.length) await readLines("Continuar");
     // The first new word whose example has more than one word.
     const vocab = chapter.lessons[0].prep.vocab.map((id) => studied.words.find((word) => word.id === id));

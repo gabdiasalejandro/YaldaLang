@@ -7,7 +7,8 @@ import { chapterSteps, reviewPoints, type Step } from "./flow";
 import { Glyph, glyphs } from "./Icon";
 import { Prep } from "./Prep";
 import { ReadingText } from "./ReadingText";
-import { LineBox, Scene } from "./Scene";
+import { Art } from "./Art";
+import { LineBox, PanelOpen, Scene } from "./Scene";
 import type { StudyContent } from "./course";
 import * as sfx from "./sfx";
 
@@ -70,11 +71,25 @@ function Questions({
   );
 }
 
+/** The recap narration, after the chapter's cold-open panel when it has one. */
+function Opening({ chapter, storyTitle, onDone }: { chapter: Chapter; storyTitle: string; onDone: () => void }) {
+  const [started, setStarted] = useState(!chapter.opening);
+  if (!started && chapter.opening)
+    return <PanelOpen panel={chapter.opening} title={chapter.title.es} onStart={() => setStarted(true)} />;
+  return (
+    <>
+      <label className="step-label">{m.recapTitle(storyTitle)}</label>
+      <LineBox lines={chapter.recap ?? []} background={chapter.cover} onDone={onDone} doneLabel={m.nextStep} />
+    </>
+  );
+}
+
 function Closing({ chapter, onDone }: { chapter: Chapter; onDone: () => void }) {
   return (
     <article className="closing">
       <label className="step-label">{m.stepNames.closing}</label>
       <h1>{m.closingTitle}</h1>
+      {chapter.closing.panel && <Art src={chapter.closing.panel} alt={m.panelAlt(chapter.title.es)} className="panel-art" />}
       {chapter.closing.prose.map((paragraph, i) => (
         <section key={i} className="prose-paragraph">
           {paragraph.map((sentence, j) => (
@@ -224,12 +239,7 @@ export function ChapterPlayer({
         <small>{lesson ? m.lessonStep(chapter.lessons.indexOf(lesson) + 1, stepName(step)) : stepName(step)}</small>
       </header>
       <progress className="stage-progress" aria-label={m.chapterProgress} max={steps.length - 1} value={at} />
-      {step.kind === "recap" && chapter.recap && (
-        <>
-          <label className="step-label">{m.recapTitle(storyTitle)}</label>
-          <LineBox lines={chapter.recap} background={chapter.cover} onDone={next} doneLabel={m.nextStep} />
-        </>
-      )}
+      {step.kind === "recap" && chapter.recap && <Opening chapter={chapter} storyTitle={storyTitle} onDone={next} />}
       {step.kind === "prep" && lesson && (
         <Prep
           key={lesson.id}
