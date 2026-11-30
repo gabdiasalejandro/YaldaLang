@@ -1,4 +1,6 @@
+import type { PracticeMode } from "@yalda/engine";
 import type { Selection } from "./course";
+import { isPracticeMode } from "./deck";
 
 /**
  * Per-viewer settings, stored in the `metadata` store of the progress database next to the
@@ -8,6 +10,7 @@ import type { Selection } from "./course";
  */
 const databaseName = "yaldalang-progress";
 const selectionKey = "settings:selection";
+const practiceModeKey = "settings:practice-mode";
 
 function request<T>(req: IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
@@ -26,16 +29,16 @@ function open(): Promise<IDBDatabase> {
   return request(req);
 }
 
-export async function loadSelection(): Promise<Partial<Selection> | undefined> {
+async function load(key: string): Promise<unknown> {
   const db = await open();
   try {
-    return await request(db.transaction("metadata").objectStore("metadata").get(selectionKey));
+    return await request(db.transaction("metadata").objectStore("metadata").get(key));
   } finally {
     db.close();
   }
 }
 
-export async function saveSelection(selection: Selection): Promise<void> {
+async function save(key: string, value: unknown): Promise<void> {
   const db = await open();
   try {
     const transaction = db.transaction("metadata", "readwrite");
@@ -43,9 +46,22 @@ export async function saveSelection(selection: Selection): Promise<void> {
       transaction.oncomplete = () => resolve();
       transaction.onabort = () => reject(transaction.error);
     });
-    transaction.objectStore("metadata").put({ language: selection.language, story: selection.story }, selectionKey);
+    transaction.objectStore("metadata").put(value, key);
     await done;
   } finally {
     db.close();
   }
 }
+
+export const loadSelection = () => load(selectionKey) as Promise<Partial<Selection> | undefined>;
+
+export const saveSelection = (selection: Selection) =>
+  save(selectionKey, { language: selection.language, story: selection.story });
+
+/** The practice mode last chosen in Flashcards; an unknown stored value reads as none. */
+export const loadPracticeMode = async (): Promise<PracticeMode | undefined> => {
+  const value = await load(practiceModeKey);
+  return isPracticeMode(value) ? value : undefined;
+};
+
+export const savePracticeMode = (mode: PracticeMode) => save(practiceModeKey, mode);

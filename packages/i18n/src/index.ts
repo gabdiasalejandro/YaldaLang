@@ -104,8 +104,30 @@ export const es = {
   reviewInfo: "Practica las tarjetas pendientes.",
   caughtUp: "Ya repasaste todas las tarjetas pendientes.",
   pending: (n: number) => plural(n, "repaso pendiente", "repasos pendientes"),
-  learned: (words: number, grammar: number) =>
-    plural(words, "palabra", "palabras") + " y " + plural(grammar, "punto de gramática", "puntos de gramática") + " en tu mazo",
+  deckForms: "Formas",
+  learned: (words: number, grammar: number, forms = 0) =>
+    plural(words, "palabra", "palabras") + (forms ? ", " : " y ") +
+    plural(grammar, "punto de gramática", "puntos de gramática") +
+    (forms ? " y " + plural(forms, "forma", "formas") : "") + " en tu mazo",
+  practiceModeLabel: "Qué practicar",
+  practiceModes: {
+    mixed: "Mezclado",
+    forms: "Formas",
+    vocab: "Vocabulario",
+    grammar: "Gramática",
+  },
+  modeDue: (n: number) => plural(n, "pendiente", "pendientes"),
+  modeEmpty: {
+    mixed: "Completa una lección para empezar tu mazo.",
+    forms: "Llegan al completar la lección que las enseña.",
+    vocab: "Llegan al completar una lección.",
+    grammar: "Llega al completar una lección.",
+  },
+  formsCard: "Tarjeta de formas",
+  formsPrompt: "Elige la forma correcta",
+  formsBase: "Forma base",
+  formsFeedback: (pattern: string) => "Regla: " + pattern,
+  consultForms: "Ver la regla y sus tablas",
   reviewPrompt: "Recuerda la lectura y el significado",
   grammarCard: "Tarjeta de gramática",
   grammarPrompt: "Aplica la estructura",

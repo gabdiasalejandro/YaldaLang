@@ -1721,3 +1721,32 @@ ol.route,
     animation: slide-in 0.18s ease-out;
   }
 }
+
+/* ── Flashcards practice modes and forms cards ─────────────────────────── */
+.practice-modes button {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+  flex: 1 1 140px;
+  padding: 8px 14px;
+  text-align: left;
+}
+.practice-modes small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.forms-base {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.forms-base small {
+  color: var(--muted);
+}
+.forms-base strong {
+  font-size: 1.3rem;
+}
+.practice-modes button:disabled {
+  opacity: 0.55;
+}

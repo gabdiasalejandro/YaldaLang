@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { languagePack } from "@yalda/shared/languages";
-import type { Chapter, CompiledLanguage, Grammar, StoryIndex, Word } from "@yalda/shared/content";
-import { isGrammarCard, lessonCardIds, normalizeCardId, type CourseLesson, type LegacyInventory } from "@yalda/engine";
+import type { Chapter, CompiledLanguage, FormRule, Grammar, StoryIndex, Word } from "@yalda/shared/content";
+import { isWordCard, lessonCardIds, normalizeCardId, type CourseLesson, type LegacyInventory } from "@yalda/engine";
 
 /**
  * Compiled content for the web app (docs/arquitectura-remake.md §3.8): every language and every
@@ -54,15 +54,16 @@ export function resolveSelection(saved: Partial<Selection> | undefined, choices:
   return found ? { language: found.language, story: found.story } : defaultSelection;
 }
 
-/** The course of a lesson as the engine sees it: its cards and its story appearances. */
+/** The course of a lesson as the engine sees it: its cards, its forms and its story appearances. */
 function courseLesson(lesson: Chapter["lessons"][number]): CourseLesson {
   const exposures: Record<string, number> = {};
   for (const line of lesson.scene.lines) {
     if (!("tokens" in line)) continue;
     for (const token of line.tokens) exposures[token.lemmaId] = (exposures[token.lemmaId] ?? 0) + 1;
   }
-  // One earning path: words and grammar, exactly as `completeLesson` records them.
-  return { id: lesson.id, cards: lessonCardIds(lesson.prep), exposures };
+  // One earning path: words and grammar, exactly as `completeLesson` records them. Forms are
+  // derived by the engine from what the course declares, never from the event snapshot.
+  return { id: lesson.id, cards: lessonCardIds(lesson.prep), forms: lesson.prep.forms, exposures };
 }
 
 /**
@@ -78,19 +79,21 @@ export function studyContent({ language, story }: Selection, index: StoryIndex =
     .flatMap(chapter => chapter.lessons.map(courseLesson));
   const words = new Map<string, Word>(compiled.words.map(word => [word.id, word]));
   const grammar = new Map<string, Grammar>(compiled.grammar.map(point => [point.id, point]));
+  const forms = new Map<string, FormRule>((compiled.forms ?? []).map(rule => [rule.id, rule]));
   const legacy = inventories.get(language);
   // Words that can ever be cards; drills ignore the rest (particles, names) when picking.
   const cardWords = new Set([
     ...course.flatMap(lesson => lesson.cards),
     ...[legacy?.pilotLessons, legacy?.chapters, legacy?.deferred]
       .flatMap(lists => Object.values(lists ?? {}).flat()).map(normalizeCardId),
-  ].filter(id => !isGrammarCard(id)));
+  ].filter(isWordCard));
   return {
     pack: languagePack(language),
     language: compiled,
     chapters,
     words,
     grammar,
+    forms,
     course,
     legacy,
     cardWords,

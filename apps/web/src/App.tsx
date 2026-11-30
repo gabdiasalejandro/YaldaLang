@@ -1,17 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { chapterMode, deriveProgress, isGrammarCard, loadBookmark, loadEvents, type Event } from "@yalda/engine";
+import { chapterMode, deriveProgress, isWordCard, loadBookmark, loadEvents, practiceModes, type Event, type PracticeMode } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
 import type { Chapter, Word } from "@yalda/shared/content";
 import { AudioButton } from "./AudioButton";
 import { ChapterPlayer, type RecordEvent } from "./ChapterPlayer";
 import { availableSelections, resolveSelection, stories, studyContent, type Selection, type StudyContent } from "./course";
 import { Diagnostic } from "./Diagnostic";
+import { deckWordIds, modeSummaries, reviewQueue } from "./deck";
 import { chapterSteps, lessonStart, resumeStep } from "./flow";
 import { Glyph, glyphs } from "./Icon";
 import { Path } from "./Path";
 import { ReadingAidProvider, ReadingText, ReadingWord, wordToken } from "./ReadingText";
 import { Review } from "./Review";
-import { loadSelection, saveSelection } from "./settings";
+import { loadPracticeMode, loadSelection, savePracticeMode, saveSelection } from "./settings";
 import * as sfx from "./sfx";
 import "./styles.css";
 
@@ -21,8 +22,6 @@ const mainPages = [
   { page: "deck", icon: glyphs.cards, label: m.cards },
   { page: "settings", icon: glyphs.gear, label: m.settings },
 ] as const;
-/** Cards per extra-practice round once nothing is due. */
-const practiceRound = 10;
 const choices = availableSelections();
 
 function WordDetail({ word, notes: Notes, close }: { word: Word; notes: StudyContent["pack"]["WordNotes"]; close: () => void }) {
@@ -78,12 +77,18 @@ export default function App() {
   const [chapter, setChapter] = useState<{ chapter: Chapter; step: number }>();
   const [round, setRound] = useState<string[]>([]);
   const [reviewed, setReviewed] = useState(0);
+  // The Flashcards mode is remembered on the device; a round keeps the mode it started in.
+  const [practiceMode, setPracticeMode] = useState<PracticeMode>("mixed");
+  const [roundMode, setRoundMode] = useState<PracticeMode>("mixed");
   const home = screen === "home" || screen === "deck" || screen === "settings";
 
   // The saved study selection loads once; a failure keeps the default.
   useEffect(() => {
     loadSelection()
       .then(saved => setSelection(resolveSelection(saved, choices)))
+      .catch(() => undefined);
+    loadPracticeMode()
+      .then(saved => saved && setPracticeMode(saved))
       .catch(() => undefined);
   }, []);
   useEffect(() => {
@@ -119,11 +124,16 @@ export default function App() {
   const progress = progressOf(events, study);
   const completed = new Set(progress.completed);
   const modes = new Map(study.chapters.map(item => [item.id, chapterMode(item, progress)] as const));
-  const hasCard = (id: string) => study.words.has(id) || study.grammar.has(id);
-  const deckWords = progress.unlocked.flatMap(id => (isGrammarCard(id) ? [] : study.words.get(id) ?? []));
+  const hasCard = (id: string) => study.words.has(id) || study.grammar.has(id) || study.forms.has(id);
+  const deckWords = deckWordIds(progress.unlocked).flatMap(id => study.words.get(id) ?? []);
   const deckGrammar = progress.grammar.flatMap(id => study.grammar.get(id) ?? []);
-  const deckSize = deckWords.length + deckGrammar.length;
+  const deckForms = progress.forms.flatMap(id => study.forms.get(id) ?? []);
+  const deckSize = deckWords.length + deckGrammar.length + deckForms.length;
   const due = progress.due.filter(hasCard);
+  const practice = progress.practice.filter(hasCard);
+  const summaries = modeSummaries(progress.unlocked.filter(hasCard), due);
+  // A remembered mode without cards (e.g. after switching language) falls back to the whole deck.
+  const mode = summaries[practiceMode].cards ? practiceMode : "mixed";
   const story = stories.find(entry => entry.id === selection.story);
 
   const record: RecordEvent = useCallback(async (write) => {
@@ -152,12 +162,18 @@ export default function App() {
     setChapter({ chapter: next, step });
     go("chapter");
   }
-  const startReview = () => {
-    const queue = due.length ? due : progress.practice.filter(hasCard).slice(0, practiceRound);
+  /** "Mi mazo" and chapters review the whole deck; Flashcards reviews the chosen mode. */
+  const startReview = (inMode: PracticeMode = "mixed") => {
+    const queue = reviewQueue(due, practice, inMode);
     if (!queue.length) return;
     setRound(queue);
+    setRoundMode(inMode);
     go("review");
   };
+  function chooseMode(next: PracticeMode) {
+    setPracticeMode(next);
+    savePracticeMode(next).catch(() => setError(true));
+  }
   function finishReview(count: number) {
     setReviewed(count);
     sfx.complete();
@@ -170,7 +186,7 @@ export default function App() {
   }
   const reviewContext = {
     earned: new Set(deckWords.map(word => word.id)),
-    due: new Set(due.filter(id => !isGrammarCard(id))),
+    due: new Set(due.filter(isWordCard)),
     reps: (id: string) => progress.cards[id]?.reps ?? 0,
   };
   const reviewButton = (
@@ -221,7 +237,7 @@ export default function App() {
                         </span>
                         <h2>{m.deck}</h2>
                         <strong>{m.pending(due.length)}</strong>
-                        <p>{deckSize ? m.learned(deckWords.length, deckGrammar.length) : m.cardsAfterSession}</p>
+                        <p>{deckSize ? m.learned(deckWords.length, deckGrammar.length, deckForms.length) : m.cardsAfterSession}</p>
                         {reviewButton}
                       </div>
                       <div className="diagnostic-panel">
@@ -241,9 +257,34 @@ export default function App() {
                   <h1 className="page-title">{m.deck}</h1>
                   <section className="panel">
                     <label>{m.cards}</label>
-                    <h2>{m.pending(due.length)}</h2>
-                    <p>{!deckSize ? m.cardsAfterSession : due.length ? m.reviewInfo : m.caughtUp}</p>
-                    {reviewButton}
+                    <h2>{m.pending(summaries[mode].due)}</h2>
+                    <p>{!deckSize ? m.cardsAfterSession : summaries[mode].due ? m.reviewInfo : m.caughtUp}</p>
+                    <h3>{m.practiceModeLabel}</h3>
+                    <div className="options practice-modes">
+                      {practiceModes.map(option => {
+                        const summary = summaries[option];
+                        return (
+                          <button
+                            key={option}
+                            data-mode={option}
+                            aria-pressed={option === mode}
+                            disabled={!ready || !summary.cards}
+                            onClick={() => chooseMode(option)}
+                          >
+                            <strong>{m.practiceModes[option]}</strong>
+                            <small>{summary.cards ? m.modeDue(summary.due) : m.modeEmpty[option]}</small>
+                          </button>
+                        );
+                      })}
+                    </div>
+                    <button
+                      className="amber-button"
+                      disabled={!ready || !summaries[mode].cards}
+                      onClick={() => startReview(mode)}
+                    >
+                      {summaries[mode].due || !summaries[mode].cards ? m.review : m.practiceMore}
+                      <Glyph icon={glyphs.arrow} />
+                    </button>
                   </section>
                   {!!deckWords.length && (
                     <>
@@ -266,6 +307,19 @@ export default function App() {
                           <li key={point.id}>
                             <strong>{point.title.es}</strong>
                             <small lang={study.pack.htmlLang}>{point.pattern}</small>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  )}
+                  {!!deckForms.length && (
+                    <>
+                      <h2 className="section-title">{m.deckForms}</h2>
+                      <ul className="grammar-list">
+                        {deckForms.map(rule => (
+                          <li key={rule.id}>
+                            <strong>{rule.title.es}</strong>
+                            <small lang={study.pack.htmlLang}>{rule.pattern}</small>
                           </li>
                         ))}
                       </ul>
@@ -334,7 +388,7 @@ export default function App() {
             startStep={chapter.step}
             record={record}
             onExit={leave}
-            onReview={startReview}
+            onReview={() => startReview()}
           />
         ) : (
           <main className="player">
@@ -378,7 +432,7 @@ export default function App() {
                   {m.back}
                   <Glyph icon={glyphs.arrow} />
                 </button>
-                <button className="ghost-button" onClick={() => startReview()}>
+                <button className="ghost-button" onClick={() => startReview(roundMode)}>
                   {m.practiceMore}
                 </button>
               </section>

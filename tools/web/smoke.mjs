@@ -1,7 +1,8 @@
 /**
  * Offline walkthrough of the built app (`pnpm build`, `pnpm preview`, then `pnpm test:offline`).
  * Path → Tokyo chapter 1 (recap, every lesson's prep → scene → questions, closing, evaluation)
- * → deck with earned words and grammar → a grammar review → switch to the fantasy story → the
+ * → deck with earned words and grammar → a grammar review → a Flashcards round in one practice
+ * mode, remembered after a reload → switch to the fantasy story → the
  * German and Russian fantasy chapters, whose words are shown with spaces between them.
  * Answers come from the compiled chapters, so the walk is deterministic. Set SHOTS=<dir> to
  * save screenshots of each stage.
@@ -25,6 +26,9 @@ const exercises = new Map([
   ...language.grammar.flatMap((point) => [...(point.conceptChecks ?? []), ...(point.drills ?? [])]),
   ...tokyo.lessons.flatMap((lesson) => lesson.questions),
   ...tokyo.closing.evaluation,
+  // Forms cards show each example as a cloze whose id is `<rule id>#<example index>`.
+  ...(language.forms ?? []).flatMap((rule) => rule.examples.map((example, i) =>
+    ({ id: `${rule.id}#${i}`, kind: "cloze", options: example.options, answer: example.answer }))),
 ].map((exercise) => [exercise.id, exercise]));
 
 let failurePage;
@@ -246,6 +250,10 @@ try {
       assert.equal(await reviewEvents(), before + 1, "consulting does not record extra reviews");
       await button("Continuar", section).click();
       grammarReviews++;
+    } else if (await page.getByText("Tarjeta de formas").count()) {
+      const step = await page.locator(".review-step").innerText();
+      await button("Continuar", await answer()).click();
+      await page.waitForFunction((before) => document.querySelector(".review-step")?.textContent !== before, step);
     } else {
       const step = await page.locator(".review-step").innerText();
       await button("Mostrar respuesta").click();
@@ -255,6 +263,36 @@ try {
   }
   assert.equal(grammarReviews, 1, "a grammar card was reviewed through its drill");
   await button("Volver al camino", page.locator(".player-header")).click();
+
+  // Flashcards practises one mode (forms first when the deck has them) and remembers it.
+  await button("Flashcards").click();
+  const modes = page.locator(".practice-modes button");
+  await modes.first().waitFor();
+  assert.equal(await modes.count(), 4, "four practice modes");
+  const modeLabels = { forms: "Tarjeta de formas", grammar: "Tarjeta de gramática", vocab: "Recuerda la lectura y el significado" };
+  let chosen;
+  for (const mode of ["forms", "grammar", "vocab"]) {
+    if (await page.locator(`.practice-modes button[data-mode="${mode}"]:enabled`).count()) {
+      chosen = mode;
+      break;
+    }
+  }
+  if (chosen) {
+    const modeButton = page.locator(`.practice-modes button[data-mode="${chosen}"]`);
+    await modeButton.click();
+    assert.equal(await modeButton.getAttribute("aria-pressed"), "true", "the chosen mode is selected");
+    await snap("practice-modes");
+    await page.reload();
+    await button("Flashcards").click();
+    await page.locator(`.practice-modes button[data-mode="${chosen}"][aria-pressed="true"]`).waitFor();
+    await page.locator(".panel .amber-button").click();
+    await page.locator(".review-step").waitFor();
+    await page.getByText(modeLabels[chosen]).first().waitFor();
+    await button("Volver al camino", page.locator(".player-header")).click();
+    await button("Flashcards").click();
+    await page.locator('.practice-modes button[data-mode="mixed"]').click();
+    await button("Camino").click();
+  }
 
   // Switching story keeps the deck and opens the other story's chapter.
   await button("Ajustes").click();
@@ -314,7 +352,7 @@ try {
   }
 
   assert.deepEqual(errors, []);
-  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review, fantasy c01 and spaced de/ru words.");
+  console.log("Offline walkthrough passed: Tokyo c01 end to end, deck, grammar review, practice mode, fantasy c01 and spaced de/ru words.");
 } catch (error) {
   if (shots && failurePage) await failurePage.screenshot({ path: `${shots}/failure.png` }).catch(() => undefined);
   throw error;
