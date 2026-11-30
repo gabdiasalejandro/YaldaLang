@@ -183,7 +183,8 @@ Todos los nombres funcionan en los tres idiomas y se escriben así:
   señor oscuro. **Propuesta:** solo existe en leyendas y canciones al inicio.
 - **Adramor.** Deja signos por todo el continente; una secta busca revivirlo y lo consigue.
 - **El señor oscuro.** Distinto del demonio. Mueve hilos desde las sombras y lleva una armadura con
-  sellos que lo hace casi invulnerable. Iliá y su equipo lo derrotaron y lo sellaron. Fuerzas de otro
+  sellos que lo hace casi invulnerable. Es el rey del otro continente. Iliá y su equipo lo derrotaron
+  y lo sellaron. Fuerzas de otro
   continente quieren recuperar algo para quitarle el sello. Cómo se le vence se descubre en la
   batalla final.
 - **Villanos menores:** se inventan conforme avance la trama.
@@ -233,7 +234,7 @@ para que la historia crezca con el idioma.
 | **I. Al servicio del rey** | A1 | El grupo se forma en Zarjana bajo Vasilisa. Un caso largo de Tanya: el molino helado, del que escapa un par de veces. Bajo la rueda aparece el primer signo de Adramor. Esa noche, Vasilisa cuenta la leyenda de Iliá (§8b). |
 | **II. La secta** | A2 | El grupo descubre la secta. Aljoscha recibe un amuleto. |
 | **III. El renacer** | A2–B1 | La secta revive a Adramor. Vasilisa muere conteniendo a la secta para que el grupo pueda enfrentar al demonio; un miembro fuerte de la secta escapa de ella. Tanya ayuda al grupo a detenerlo. |
-| **IV. La armada** | B1 | Introduce al señor oscuro. Una gran armada de otro continente ataca: quieren recuperar algo para quitar el sello del señor oscuro, al que Iliá derrotó con un equipo mucho más fuerte que el actual. Tanya roba el amuleto gemelo y no participa en la guerra. Aljoscha usa el suyo contra el villano del arco, lo rompe (pierde 6–7 años) y frena la invasión, lo que evita el resurgimiento del rey. |
+| **IV. La armada** | B1 | Introduce al señor oscuro. Una gran armada de otro continente ataca: quieren recuperar algo para quitar el sello del señor oscuro, al que Iliá derrotó con un equipo mucho más fuerte que el actual. Tanya roba el amuleto gemelo y no participa en la guerra. Aljoscha usa el suyo contra el villano del arco, lo rompe (pierde 6–7 años) y frena la invasión, lo que evita el resurgimiento del señor oscuro, su rey. |
 | **V. Entrenamiento** | B1–B2 | El grupo se prepara por si vuelven las fuerzas del otro continente. Ocurre una catástrofe natural y Tanya ayuda un poco. Mientras tanto, un grupo de élite roba lo que necesita para traer de vuelta al señor oscuro. Unos 8–9 años después del inicio de la trama. |
 | **VI. El señor oscuro** | B2 | Final contra el señor oscuro y su grupo de élite, entre los que está el miembro fuerte de la secta que escapó de la capitana. Se descubre cómo vencerlo. Tanya usa el amuleto robado y crea un demonio reducido con la esencia que recolectó, y lo lanza contra el señor oscuro. Probablemente mueran varios personajes. |
 
@@ -402,8 +403,8 @@ la espada. Termina con Vasilisa: «Eso dicen.» y Aljoscha mirando el fuego.
   con sellos mágicos que nadie ha podido deshacer. Su papel en la trama sigue abierto.
 - **Q6.** ¿Cómo se vence al señor oscuro y quiénes mueren en la batalla final? (El usuario lo dejó
   para la batalla final; se decide antes de escribir el acto VI.)
-- **Q7.** ¿El señor oscuro tiene relación con el rey, con la corte de magos o con los reyes de los
-  amuletos?
+- **Q7 (en parte resuelta, 2026-11-29).** El señor oscuro es el rey del otro continente. Sigue
+  abierto si tiene relación con Berendéi, con la corte de magos o con los reyes de los amuletos.
 - **Q9.** ¿Qué buscan recuperar las fuerzas del otro continente y qué roba el grupo de élite en el
   acto V? ¿Quién es el villano del acto IV?
 - **Q8.** ¿Cómo se notan en Aljoscha los 6–7 años perdidos: envejece a la vista o solo los pierde?
