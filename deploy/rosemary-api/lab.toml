@@ -1,0 +1,8 @@
+name = "lang-api"
+zone = "lab"
+kind = "api"
+
+[run]
+image = "lang-api:0.1.0"
+port = 8080
+health = "/health"

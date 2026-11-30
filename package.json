@@ -7,6 +7,7 @@
     "audio": "python tools/tts/generate.py",
     "content": "node --import tsx tools/content/build.ts",
     "dev": "pnpm content && vite --config vite.config.ts",
+    "dev:api": "DATABASE_PATH=generated/api/dev.sqlite WEB_ORIGINS=http://localhost:5173 COOKIE_SECURE=false CLIENT_IP_HEADER= node --watch apps/api/src/server.ts",
     "typecheck": "pnpm content && tsc --noEmit",
     "lint": "eslint .",
     "test": "pnpm content && vitest run",

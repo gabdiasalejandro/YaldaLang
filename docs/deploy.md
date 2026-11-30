@@ -64,3 +64,86 @@ curl -fsS "$sitio/sw.js" | cmp - "$paquete/dist/sw.js"
 La portada debe devolver `Content-Type: image/webp`. Abre el sitio por HTTPS y
 espera a que el service worker controle la página. Desactiva la red y recarga
 para comprobar que siguen disponibles el camino, las viñetas y el audio.
+
+## API de cuentas y sincronización
+
+La API (`apps/api`) se publica como proyecto Docker `lang-api` en la zona
+`lab`, es decir, en `lang-api.yaldapika.com`. Es un único contenedor de Node 26
+que guarda cuentas, sesiones y eventos en un archivo SQLite
+(`/data/lang.sqlite`). El manifiesto está en `deploy/rosemary-api/lab.toml`.
+La web lee la URL de la API de `VITE_API_URL` al compilar.
+
+### Variables
+
+| Variable | Valor por defecto | Uso |
+|---|---|---|
+| `DATABASE_PATH` | `/data/lang.sqlite` | Archivo SQLite; el directorio se crea si falta. |
+| `WEB_ORIGINS` | `https://lang.yaldapika.com,https://prueba.yaldapika.com` | Orígenes exactos, separados por comas y sin comodines, que pueden llamar a la API con cookies. Cualquier otro origen no recibe cabeceras CORS y sus `POST` responden 403. |
+| `PORT` | `8080` | Puerto interno del contenedor. |
+| `COOKIE_SECURE` | `true` | `false` solo en desarrollo local por http. |
+| `CLIENT_IP_HEADER` | `cf-connecting-ip` | Cabecera con la IP real del cliente para limitar intentos de inicio de sesión. Vacía usa la dirección del socket. |
+
+Para desarrollo, `pnpm dev:api` usa `WEB_ORIGINS=http://localhost:5173`, una
+base en `generated/api/dev.sqlite` y cookies sin `Secure`. Para que el
+servidor de Vite de la web la use, `VITE_API_URL=http://localhost:8080`.
+
+### Configurar el host (una sola vez)
+
+Lo hace un admin en el VPS, según la guía Docker de Rosemary
+(`docs/docker.md` en su repositorio). En `host.toml`:
+
+```toml
+[docker.ports]
+lang-api = 18082   # un puerto de loopback libre
+
+[docker.data_dirs]
+lang-api = "/srv/lab/data/lang-api"
+```
+
+El directorio de datos debe existir antes del primer despliegue, sin enlaces
+simbólicos, con modo `0700` y como propietario el usuario `node` de la imagen
+(uid y gid `1000`): `install -d -m 0700 -o 1000 -g 1000 /srv/lab/data/lang-api`.
+Añade en Caddy el sitio `lang-api.yaldapika.com` con `reverse_proxy` hacia ese
+puerto, como en la guía. El límite de memoria por defecto (256 MiB) basta.
+
+### Construir y publicar la imagen
+
+La imagen se construye desde la raíz del repositorio. Node 26 ejecuta el
+TypeScript directamente, así que no hay paso de compilación: la primera etapa
+instala solo las dependencias de producción de `@yalda/api` y `@yalda/shared`
+con el lockfile congelado (necesita red para descargarlas) y la imagen final
+corre como el usuario `node`. No se sube a ningún registro: se lleva al VPS con
+`docker save` y `docker load`.
+
+```sh
+version=0.1.0   # el mismo valor que `image` en deploy/rosemary-api/lab.toml
+pnpm exec vitest run apps/api
+docker build -f apps/api/Dockerfile -t "lang-api:$version" .
+paquete=$(mktemp -d)
+cp deploy/rosemary-api/lab.toml "$paquete/lab.toml"
+docker save "lang-api:$version" | gzip | ssh hetzner-codex 'gunzip | docker load'
+destino=$(ssh hetzner-codex 'mktemp -d /var/tmp/rosemary-lang-api.XXXXXX')
+tar -C "$paquete" -czf - lab.toml | ssh hetzner-codex "tar -xzf - -C '$destino'"
+ssh hetzner-codex "sudo -n /usr/local/bin/lab deploy '$destino' --json"
+ssh hetzner-codex 'sudo -n /usr/local/bin/lab logs lang-api --source runtime --tail 20'
+curl -fsS https://lang-api.yaldapika.com/health
+```
+
+`docker load` debe correr en el motor Docker que usa `labd`. Cada versión nueva
+lleva una etiqueta nueva en la imagen y en `lab.toml`. Con datos persistentes,
+Rosemary para la versión activa antes de arrancar la nueva, así que la API
+queda interrumpida unos segundos durante el despliegue.
+
+### Respaldar la base de datos
+
+La base vive en `/srv/lab/data/lang-api/lang.sqlite` en el host (`/data` dentro
+del contenedor), en modo WAL, con sus archivos `-wal` y `-shm`. Para una copia
+consistente sin parar la API, usa la copia en línea de SQLite desde el host:
+
+```sh
+ssh hetzner-codex 'sudo sqlite3 /srv/lab/data/lang-api/lang.sqlite ".backup /var/backups/lang-api-$(date +%F).sqlite"'
+```
+
+Haz y comprueba una copia antes de desplegar una versión que añada una
+migración (`apps/api/src/db.ts`). Para restaurar, para el proyecto, sustituye
+`lang.sqlite` por la copia, borra los `-wal` y `-shm` y vuelve a desplegar.

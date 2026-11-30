@@ -134,15 +134,19 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 | Frontend | React + Vite, PWA **(Vite propuesta)** |
 | Almacenamiento local | IndexedDB (propuesta: Dexie) |
 | API | Hono |
-| Base de datos | PostgreSQL + Drizzle ORM |
-| Auth | Better Auth, **username + password**; correo opcional más adelante |
+| Base de datos | SQLite con `node:sqlite` de Node 26, sin ORM (un archivo en `/data` del contenedor) |
+| Auth | Propia y mínima: **username + password** con scrypt (`node:crypto`) y cookie de sesión; correo opcional más adelante |
 | Validación / tipos compartidos | Zod |
 | Tests | Vitest **(propuesta)** |
 | Herramientas de contenido | Python (tokenización japonesa, pipeline de TTS) **(propuesta)** |
 | TTS | Piper (familia), detrás de un adaptador por idioma (§9) |
-| Desarrollo | Docker Compose (api + postgres) |
+| Desarrollo | `pnpm dev:api` (Node directo) y una imagen Docker para Rosemary |
 
 El backend tiene que ser **pequeño**. No hay que invertir en él más allá de lo descrito en §7.
+
+**Cambio (2026-11-30):** SQLite y auth propia en lugar de PostgreSQL, Drizzle y Better Auth. La API
+corre en un solo contenedor de Rosemary con un volumen persistente y tiene pocos usuarios; un archivo
+SQLite y unas tablas propias bastan, sin otro servicio ni dependencias nativas.
 
 ---
 
@@ -234,16 +238,23 @@ Responsabilidades, y nada más por ahora:
 2. Sincronizar eventos: `POST /sync` sube eventos y devuelve los nuevos desde un cursor.
 3. Ajustes del usuario (`GET/PUT /settings`).
 
-Tablas (propuesta): las de Better Auth (`user`, `session`, `account`) más:
-- `event` — `id uuid PK` (del cliente), `user_id`, `type`, `payload jsonb`, `occurred_at`,
-  `device_id`, `server_seq bigserial` (el cursor de sync).
-- `user_settings` — `user_id PK`, `settings jsonb`.
+Implementado en `apps/api` (Hono sobre Node 26, SQLite con `node:sqlite`). Endpoints:
+`POST /auth/register`, `POST /auth/login`, `POST /auth/logout`, `GET /auth/me`, `POST /sync` y
+`GET /health`. El contrato vive en `packages/shared/src/sync.ts`. Tablas (migraciones por
+`PRAGMA user_version` en `apps/api/src/db.ts`):
+- `user` — `id`, `username` único, `password_hash` (`scrypt$N$r$p$sal$hash`, sal de 16 bytes).
+- `session` — `token_hash` (SHA-256 del token de 32 bytes), `user_id`, `expires_at` (180 días,
+  se extiende al usarse).
+- `event` — `server_seq` autoincremental (el cursor de sync), `id` único (UUID del cliente),
+  `user_id`, `type`, `payload` (JSON), `occurred_at`, `device_id`. Un `id` existente nunca se
+  sobrescribe, sea de la misma cuenta o de otra.
+- `user_settings` — pendiente, junto con `GET/PUT /settings`.
 
 La racha y el estado de las tarjetas se derivan de los eventos; no se guardan como estado aparte
 salvo como caché.
 
-**Preparado para hacerse comercial, sin implementarlo:** la API no guarda estado, la persistencia
-es Postgres y la monetización entraría después como una tabla de suscripciones. No metas lógica de
+**Preparado para hacerse comercial, sin implementarlo:** la API no guarda estado salvo su archivo
+SQLite (migrable a Postgres si hiciera falta) y la monetización entraría después como una tabla de suscripciones. No metas lógica de
 pagos ni planes en el MVP.
 
 ---
@@ -320,10 +331,9 @@ pagos ni planes en el MVP.
 ```
 .
 ├── AGENTS.md
-├── docker-compose.yml
 ├── apps/
 │   ├── web/              # React PWA
-│   └── api/              # Hono + Drizzle + Better Auth
+│   └── api/              # Hono + SQLite (node:sqlite) + auth propia
 ├── packages/
 │   ├── engine/           # motor agnóstico de idioma (SRS, lecciones, sync, ayudas de lectura)
 │   ├── shared/           # esquemas Zod y tipos compartidos web/api
@@ -365,10 +375,11 @@ caches de Python y de build.
 - Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
 - `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Falla si falta audio; mientras se escribe contenido nuevo se puede ejecutar a mano con `--allow-missing-audio` antes de `pnpm audio`. `pnpm test` compila el contenido antes de las pruebas, porque algunas leen `generated/`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
-- Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest solo busca en `packages/` y `tools/`).
+- Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest busca en `packages/`, `tools/` y `apps/api/`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards, abre la historia de fantasía y lee una leyenda desde la biblioteca. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
-- La PWA se publica como sitio estático con Rosemary en `lang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
+- `pnpm dev:api` inicia la API en `http://localhost:8080` con una base en `generated/api/dev.sqlite`, cookies sin `Secure` y CORS para `http://localhost:5173`. Sus pruebas viven en `apps/api/test/` y usan un SQLite temporal por prueba. Variables en `.env.example`.
+- La PWA se publica como sitio estático con Rosemary en `lang.yaldapika.com` y la API como proyecto Docker `lang-api`. Ver [despliegue](docs/deploy.md).
 
 ## 12. Decisiones pendientes
 
