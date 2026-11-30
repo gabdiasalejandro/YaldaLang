@@ -81,7 +81,14 @@ La web lee la URL de la API de `VITE_API_URL` al compilar.
 | `WEB_ORIGINS` | `https://lang.yaldapika.com,https://prueba.yaldapika.com` | Orígenes exactos, separados por comas y sin comodines, que pueden llamar a la API con cookies. Cualquier otro origen no recibe cabeceras CORS y sus `POST` responden 403. |
 | `PORT` | `8080` | Puerto interno del contenedor. |
 | `COOKIE_SECURE` | `true` | `false` solo en desarrollo local por http. |
-| `CLIENT_IP_HEADER` | `cf-connecting-ip` | Cabecera con la IP real del cliente para limitar intentos de inicio de sesión. Vacía usa la dirección del socket. |
+| `CLIENT_IP_HEADER` | `cf-connecting-ip` | Cabecera con la IP real del cliente para limitar intentos de inicio de sesión. Solo se acepta si contiene una IP válida; si no, se usa la dirección del socket. No la dejes vacía detrás de Caddy: el socket sería la puerta de enlace de Docker y todos compartirían un mismo límite. |
+
+**Condición de seguridad.** El límite por IP solo es fiable si nadie puede llegar al origen sin
+pasar por Cloudflare, porque cualquiera que lo alcance directamente puede escribir una IP falsa en
+`cf-connecting-ip`. Antes de publicar la API, comprueba que el cortafuegos del VPS solo acepta
+tráfico de los rangos de Cloudflare en los puertos 80 y 443. Si no es así, el límite por usuario
+sigue funcionando, pero el límite por IP se puede esquivar. El limitador guarda como máximo 50 000
+claves, así que la memoria queda acotada en cualquier caso.
 
 Para desarrollo, `pnpm dev:api` usa `WEB_ORIGINS=http://localhost:5173`, una
 base en `generated/api/dev.sqlite` y cookies sin `Secure`. Para que el

@@ -7,10 +7,17 @@ export class RateLimiter {
   private nextSweep = 0
   private readonly limit: number
   private readonly windowMs: number
+  private readonly maxKeys: number
 
-  constructor(limit: number, windowMs: number) {
+  /** `maxKeys` bounds memory: past it, the oldest windows are dropped first. */
+  constructor(limit: number, windowMs: number, maxKeys = 50_000) {
     this.limit = limit
     this.windowMs = windowMs
+    this.maxKeys = maxKeys
+  }
+
+  get size(): number {
+    return this.windows.size
   }
 
   /** Counts one attempt for every key; false when any of them is over the limit. */
@@ -21,7 +28,10 @@ export class RateLimiter {
       let window = this.windows.get(key)
       if (!window || now - window.start >= this.windowMs) {
         window = { start: now, count: 0 }
+        this.windows.delete(key)
         this.windows.set(key, window)
+        // Maps keep insertion order, so the first keys are the oldest windows.
+        while (this.windows.size > this.maxKeys) this.windows.delete(this.windows.keys().next().value!)
       }
       window.count++
       if (window.count > this.limit) allowed = false

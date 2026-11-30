@@ -5,6 +5,7 @@ import { randomUUID } from 'node:crypto'
 import { afterEach, describe, expect, it } from 'vitest'
 import type { SyncEvent, SyncResponse } from '@yalda/shared/sync'
 import { createApp, type AppOptions } from '../src/app.ts'
+import { RateLimiter } from '../src/rateLimit.ts'
 import { openDatabase } from '../src/db.ts'
 
 const webOrigin = 'https://lang.example.test'
@@ -215,6 +216,32 @@ describe('auth', () => {
     clock.now += 60_001
     const later = await send('POST', '/auth/register', { ip, body: { username: 'fresh_user', password: 'secret-pass' } })
     expect(later.status).toBe(201)
+  })
+
+  it('ignores a client IP header that is not an IP, so spoofed values share one bucket', async () => {
+    const { send } = setup({ rateLimit: { limit: 3, windowMs: 60_000 } })
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const response = await send('POST', '/auth/login', { ip: `spoof-${attempt}`, body: { username: `user_${attempt}`, password: 'secret-pass' } })
+      expect(response.status).toBe(401)
+    }
+    const limited = await send('POST', '/auth/login', { ip: 'x'.repeat(8000), body: { username: 'other_user', password: 'secret-pass' } })
+    expect(limited.status).toBe(429)
+  })
+
+  it('keeps the rate limiter bounded however many keys it sees', () => {
+    const limiter = new RateLimiter(10, 60_000, 3)
+    for (let key = 0; key < 50; key++) limiter.hit([`ip:${key}`], 0)
+    expect(limiter.size).toBeLessThanOrEqual(3)
+  })
+
+  it('only reads bodies whose media type is exactly application/json', async () => {
+    const { app } = setup()
+    const response = await app.request('/auth/register', {
+      method: 'POST',
+      headers: { 'content-type': 'text/plain; x=application/json', 'cf-connecting-ip': '198.51.100.9' },
+      body: JSON.stringify({ username: 'plain_text', password: 'secret-pass' }),
+    })
+    expect(response.status).toBe(400)
   })
 
   it('rejects bodies over the size limit', async () => {

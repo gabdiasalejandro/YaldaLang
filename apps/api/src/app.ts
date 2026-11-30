@@ -1,3 +1,4 @@
+import { isIP } from 'node:net'
 import { createHash, randomBytes } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
 import { Hono, type Context } from 'hono'
@@ -117,8 +118,10 @@ export function createApp(options: AppOptions): Hono<Env> {
   }
 
   function clientIp(c: Context): string {
-    const header = options.clientIpHeader ? c.req.header(options.clientIpHeader) : undefined
-    if (header) return header.trim()
+    // Only a well-formed IP is trusted: anything else (spoofed or garbage) falls back to the
+    // socket address, so it can neither split the per-IP limit nor grow the limiter.
+    const header = options.clientIpHeader ? c.req.header(options.clientIpHeader)?.trim() : undefined
+    if (header && isIP(header)) return header
     try {
       return getConnInfo(c).remote.address ?? 'unknown'
     } catch {
@@ -127,7 +130,8 @@ export function createApp(options: AppOptions): Hono<Env> {
   }
 
   async function readJson(c: Context): Promise<unknown> {
-    if (!c.req.header('content-type')?.toLowerCase().includes('application/json')) return undefined
+    const mediaType = c.req.header('content-type')?.split(';')[0]?.trim().toLowerCase()
+    if (mediaType !== 'application/json') return undefined
     try {
       return await c.req.json()
     } catch {
