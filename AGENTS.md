@@ -112,6 +112,8 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 - Variantes de tarjeta (propuesta): reconocimiento (ja → es), lectura (kanji → kana) y
   audio → significado. La producción (es → ja) queda para después del MVP.
 - Tienen que sentirse ágiles y divertidas: microanimaciones, combos por aciertos seguidos y sesiones cortas.
+- «Mi mazo» repasa todo mezclado. La sección Flashcards permite elegir el modo: mezclado, formas,
+  vocabulario o ejercicios de gramática (ver el roadmap, §5).
 
 ---
 
@@ -139,7 +141,9 @@ El backend tiene que ser **pequeño**. No hay que invertir en él más allá de 
 ## 5. Arquitectura del cliente
 
 ### 5.1 Local-first
-- Todo funciona en el dispositivo y sin conexión: lecciones, ejercicios y flashcards.
+- Todo funciona en el dispositivo y sin conexión: lecciones, ejercicios y flashcards. Con la carga
+  diferida (planificada), lo garantizado sin conexión es lo ya abierto más lo siguiente del camino,
+  además del mazo.
 - El progreso se guarda en IndexedDB y se sincroniza con la API cuando hay red.
 - El contenido (lecciones, vocabulario, audio) son **archivos estáticos** generados en el build.
   No pasan por la API.
@@ -405,6 +409,9 @@ caches de Python y de build.
 - Primer hito léxico: completar los pendientes de la lista editorial de 314 lemas; después
   avanzar hacia los 1.000 más frecuentes del corpus. Los conteos y presupuestos se actualizan
   sobre el contenido del remake; no se heredan sus porcentajes del piloto legacy.
+- **Segunda ronda (2026-11-29):** modos de práctica en Flashcards → fantasía en ja y de → primer
+  relato de lore (la leyenda de Iliá, adelantado a la ampliación de Tokio) → carga diferida sin
+  servidor. El ruso queda en pausa con su capítulo 1. Detalle en el roadmap, §1.1.
 - Meta de planificación para Tokio a 50 capítulos: aproximadamente 600–700 lemas y 100–130
   puntos gramaticales del inventario local, reforzando huecos de N5/N4 e introduciendo un tramo
   amplio de N3. Requiere auditar y repartir el temario; no equivale a un nivel JLPT acreditado.

@@ -137,3 +137,9 @@ usan solo la base de los 90.
 - Cada personaje suma expresiones solo cuando una escena las pide; la lista de cada capítulo
   reutiliza primero las existentes.
 - El mapa de L3 puede volver como fondo en capítulos posteriores.
+
+## 9. Imágenes del primer relato de lore (pendiente)
+
+La lista se completa cuando el texto de la leyenda de Iliá esté escrito (roadmap, §7.2). Hará
+falta, como mínimo, la ilustración de la lectura y la portada del relato en la mini biblioteca.
+Vasilisa narra, así que se reutilizan sus retratos.

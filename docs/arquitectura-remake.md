@@ -386,11 +386,12 @@ bloques didácticos y las tarjetas de formas siguientes todavía no forman parte
 | Legacy, contenido por historia/idioma y paquetes ja/de/ru | Implementado | IDs estables, validación, ayudas de lectura y audio por idioma |
 | Motor y web de gramática | Implementado | FSRS, drills, diagnóstico, modo lectura y reproductor |
 | Tokio 1–18 y fantasía inicial ja/de/ru | Implementado | Tokio recorre las 75 unidades locales N5/N4; esto no acredita un nivel JLPT |
-| Bloques de explicación y tablas | **Siguiente entrega** | Preparación y consulta después de responder; compatibilidad con párrafos actuales |
-| Filtros de vocabulario/gramática | Planificado | Filtrar colas sin duplicar progreso |
+| Bloques de explicación y tablas | Implementado | Preparación y consulta después de responder; compatibilidad con párrafos actuales |
+| Modos de práctica en Flashcards | **Siguiente entrega** | Mezclado, formas, vocabulario y gramática sin duplicar progreso; «Mi mazo» sigue mezclado |
 | Tarjetas de formas | Planificado | Identidad, requisitos e inflexión por paquete de idioma; no cambiar IDs existentes |
-| Tokio 19–40/50 | Planificado | Ampliar temario y biblia antes de escribir; nivel final pendiente |
-| Relatos de lore | Posterior a la ampliación de Tokio | Expansión léxica y pruebas de transferencia diferenciadas |
+| Fantasía ja/de y primer relato de lore | Planificado | Nodo especial y mini biblioteca; el ruso queda en pausa |
+| Carga diferida | Planificado | Contenido por historia e idioma; sin conexión, lo abierto más lo siguiente |
+| Tokio 19–40/50 | Planificado | Integrar relatos y ampliar temario y biblia antes de escribir; nivel final pendiente |
 
 Arte pendiente:
 - Tokio: `docs/imagenes-pendientes.md`.

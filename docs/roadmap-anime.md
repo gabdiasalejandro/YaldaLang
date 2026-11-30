@@ -14,10 +14,23 @@ prioridades de producto y producción; los contratos que ya funcionan están en
 - **Vocabulario:** completar primero los lemas pendientes de la lista editorial de 314 y después
   avanzar hacia los 1.000 más frecuentes del corpus. No se exige alcanzar los 1.000 en Tokio.
 - **Tokio continúa hasta unos 40–50 capítulos totales**, introduciendo más gramática y vocabulario.
-  El capítulo 18 cierra un arco, no toda la historia del producto. Los relatos de lore se producen
-  después de esa ampliación, no sustituyen ahora a los capítulos 19 en adelante.
+  El capítulo 18 cierra un arco, no toda la historia del producto. Los relatos de lore no
+  sustituyen a los capítulos 19 en adelante.
 - Ningún hito de contenido se presenta como nivel JLPT acreditado ni como comprensión demostrada
   de anime. Los porcentajes del corpus siguen siendo herramientas editoriales internas.
+
+### 1.1 Segunda ronda (2026-11-29)
+
+- **Orden de trabajo:** práctica por categorías en Flashcards → capítulos de fantasía en ja y de →
+  primer relato de lore → carga diferida del contenido. Después, probablemente, una pequeña
+  remodelación de Tokio para integrar relatos en lo ya producido (alcance por definir).
+- **Flashcards no lleva un filtro de cola:** «Mi mazo» sigue repasando todo mezclado y la sección
+  Flashcards permite elegir qué practicar (§5).
+- **El ruso queda en pausa.** Conserva el capítulo 1 de fantasía y sigue disponible en la app;
+  los capítulos nuevos, el lore y las formas se producen por ahora en japonés y alemán.
+- **El primer relato de lore se adelanta** a la ampliación de Tokio para probar la función (§7).
+- **Sin servidor de contenido por ahora:** el crecimiento del paquete se resuelve con carga
+  diferida en el cliente (§3).
 
 ## 2. Línea base actual
 
@@ -44,15 +57,29 @@ pertenecen al piloto anterior y no se trasladan al remake.
 | Fase | Entrega | Estado y dependencia |
 |---|---|---|
 | 1 | Explicaciones por bloques y tablas consultables | **Implementada: fantasía (21 puntos en ja/de/ru) y Tokio 1–18 (75 puntos)** |
-| 2 | Filtros de repaso: todo, vocabulario y gramática | Planificada después de la fase 1 |
-| 3 | Datos y repaso independiente de formas en ja/de/ru | Planificada; requiere definir granularidad e introducciones |
-| 4 | Ampliar temario y planificar Tokio 19–40/50 con presupuesto léxico | Planificada; antes de escribir el capítulo 19 |
-| 5 | Producir los nuevos arcos y completar primero la lista editorial | Planificada; entregas pequeñas y validadas |
-| 6 | Relatos de lore para expansión léxica y pruebas de transferencia | Después de la ampliación de Tokio |
+| 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Siguiente**; el modo Formas depende de la fase 3 |
+| 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | Se diseña con la fase 2; requiere las decisiones de §5 |
+| 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | Después de las fases 2–3 |
+| 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | Después de la fase 4 (§7) |
+| 6 | Carga diferida del contenido y caché por capítulo | Después de la fase 5 |
+| 7 | Tokio: integrar relatos en lo producido, ampliar temario y planificar 19–40/50 | Alcance por definir; antes de escribir el capítulo 19 |
+| 8 | Producir los nuevos arcos de Tokio y completar primero la lista editorial | Entregas pequeñas y validadas |
+| 9 | Pruebas de transferencia | Después del primer relato |
 
 Los cambios de interfaz y contratos de las fases 1–3 se hacen con las comprobaciones del repo,
 sin cambiar los IDs existentes ni perder eventos o estados FSRS. Los capítulos ya producidos
 siguen reproducibles durante la transición.
+
+**Carga diferida (fase 6).** Hoy todo el contenido compilado entra en el JS inicial (2 MB, unos
+340 KB comprimidos) y el service worker descarga los 53 MB del sitio al instalarse, 38 de ellos de
+audio. No hace falta un servidor: el contenido se carga por historia e idioma, y sin conexión queda
+garantizado lo ya abierto más lo siguiente del camino. Al instalar solo se descargan la app y lo
+necesario para el mazo. Un servidor solo haría falta si el contenido cambiara sin desplegar.
+
+**Problema pendiente: ejercicios de ordenar.** A veces no se entiende qué frase hay que formar,
+porque dos o más órdenes son gramaticalmente correctos. Se corrige antes de producir más
+contenido: el ejercicio acepta todos los órdenes válidos que declare el contenido o el enunciado
+fija uno solo, y el validador lo comprueba.
 
 ## 4. Primera entrega: tablas y explicaciones didácticas
 
@@ -129,11 +156,22 @@ paradigmas completos, un temario A1 ampliado de ruso/alemán y capítulos nuevos
 
 ## 5. Separar vocabulario, gramática y formas
 
-### Fase 2: categorías visibles
+### Fase 2: modos de práctica en Flashcards
 
-Vocabulario y gramática ya tienen identidades y progreso separados. Añadir filtros y conteos de
-pendientes por categoría, incluyendo «Todo». La elección filtra la cola; no duplica tarjetas,
-reinicia estabilidad ni altera los eventos anteriores. «Practicar más» respeta el filtro.
+No es un filtro de la cola. «Mi mazo», en la pantalla de inicio, sigue repasando todo mezclado,
+como hasta ahora. La sección Flashcards permite elegir qué practicar:
+
+| Modo | Qué practica |
+|---|---|
+| Mezclado | Todas las categorías, igual que «Mi mazo» |
+| Formas | Conjugaciones, declinaciones y demás inflexiones (fase 3) |
+| Vocabulario | Solo las tarjetas de vocabulario |
+| Gramática | Los ejercicios de las tarjetas de gramática |
+
+Cada modo muestra sus pendientes. Ningún modo duplica tarjetas, reinicia estabilidad ni altera los
+eventos anteriores: un repaso hecho en un modo cuenta igual en «Mi mazo». «Practicar más» trabaja
+dentro del modo elegido. **Propuesta:** el último modo elegido se recuerda en el dispositivo.
+El modo Formas necesita las decisiones de la fase 3.
 
 ### Fase 3: formas
 
@@ -206,12 +244,34 @@ formato anterior. Antes de publicar métricas de episodios para la ampliación s
 al contenido compilado del remake y fijar una nueva línea base. No es necesario acceder a los
 PDF para el cruce de los CSV ya derivados con el inventario de vocabulario.
 
-## 7. Lore y comprensión después de Tokio
+## 7. Lore y comprensión
 
-Los relatos de lore llegan después de ampliar Tokio a 40–50 capítulos. Pueden introducir
-vocabulario sin gramática nueva, preparado antes de la lectura, y usar las tres categorías de
-repaso. La comprensión se puede observar durante toda la producción: no se aplazan hasta ese
-momento las pruebas con alumnos ni las evaluaciones de los capítulos.
+El primer relato de lore se produce en fantasía antes de ampliar Tokio, para probar la función
+(decisión del 2026-11-29). Los relatos introducen vocabulario sin gramática nueva, preparado antes
+de la lectura, y usan las tres categorías de repaso. La comprensión se puede observar durante toda
+la producción: no se aplazan las pruebas con alumnos ni las evaluaciones de los capítulos.
+
+### 7.1 Formato
+
+- **Nodo especial** en el camino, con su propia etiqueta, entre dos capítulos.
+- **Mini biblioteca** de la historia: lista todos sus relatos, sin bloquear ninguno, con la
+  etiqueta «Leído» o «Recomendado después del cap. N». Se pueden releer.
+- Preparación de las palabras nuevas, lectura en prosa con ilustración y audio, y preguntas de
+  comprensión con reintento.
+- Al completar la lectura, sus palabras entran al mazo, como al completar una lección.
+
+### 7.2 Primer relato: la leyenda de Iliá
+
+- Vasilisa se la cuenta al grupo, con su voz. Se narra **en pasado**.
+- Solo en japonés y alemán.
+- Cuenta la espada que deshacía cualquier hechizo al primer contacto y su final: la espada
+  desapareció; se cree que está en una tumba protegida con sellos mágicos que nadie ha podido
+  deshacer (biblia de fantasía, Q5).
+- Los capítulos de fantasía se planifican hacia atrás desde la gramática mínima que el relato
+  necesita. **Sin prisa:** el relato tiene que entenderse bien con la gramática estudiada. El
+  inventario de gramática por capítulo se fija antes de escribir el capítulo 2.
+
+### 7.3 Pruebas de transferencia (después del primer relato)
 
 **Propuesta de evaluación a pilotar:** distinguir relatos para aprender de pruebas de transferencia.
 Las pruebas usan escenas inéditas con vocabulario y gramática ya estudiados. Registrar primer

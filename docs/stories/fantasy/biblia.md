@@ -1,8 +1,10 @@
 # Biblia de la historia de fantasía
 
 Historia 2 de YaldaLang. Se cuenta en alemán, ruso y japonés con la misma trama, y más adelante
-será la historia principal de alemán y ruso. Por ahora solo se produce el capítulo 1 (ver
-`docs/direccion-remake.md` §8.2 y §9). El arte está en [arte.md](arte.md) y las reglas de
+será la historia principal de alemán y ruso. Ya existe el capítulo 1 (ver
+`docs/direccion-remake.md` §8.2 y §9). Desde el 2026-11-29, los capítulos
+nuevos y el primer relato de lore se producen solo en japonés y alemán; el ruso queda en pausa
+con su capítulo 1. El arte está en [arte.md](arte.md) y las reglas de
 escritura en [la guía de historias](../../guia-historias.md).
 
 **Cómo leer este documento.** Lo que no lleva marca es **decisión del usuario** y no se cambia sin
@@ -192,7 +194,9 @@ Dan una **fuerza física extrema a cambio de años de vida**. Aljoscha recibe un
 en la batalla final.
 
 ### 4.2 La espada de Iliá
-Deshacía cualquier hechizo al primer contacto.
+Deshacía cualquier hechizo al primer contacto. Desapareció; se cree que está en una tumba
+protegida con sellos mágicos que nadie ha podido deshacer. Su leyenda es el primer relato de lore,
+contado por Vasilisa (ver el roadmap, §7.2).
 
 ### 4.3 Los signos del demonio
 Adramor deja signos por todo el continente. **Propuesta:** son marcas quemadas con una forma
@@ -318,7 +322,8 @@ japonés, por ejemplo).
 - **Q2.** ¿A quién protege Tanya?
 - **Q3.** ¿Quién narra «Antes, en…» después de la muerte de Vasilisa?
 - **Q4.** ¿Quién le da el amuleto a Aljoscha y dónde estaba el otro antes de que Tanya lo robara?
-- **Q5.** ¿Qué pasó con la espada de Iliá? ¿Tiene un papel en la trama?
+- **Q5 (resuelta, 2026-11-29).** La espada desapareció; se cree que está en una tumba protegida
+  con sellos mágicos que nadie ha podido deshacer. Su papel en la trama sigue abierto.
 - **Q6.** ¿Cómo se vence al señor oscuro y quiénes mueren en la batalla final? (El usuario lo dejó
   para la batalla final; se decide antes de escribir el acto IV.)
 - **Q7.** ¿El señor oscuro tiene relación con el rey, con la corte de magos o con los reyes de los
