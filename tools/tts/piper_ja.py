@@ -63,6 +63,10 @@ MIN_PAUSE_SECONDS = 0.06
 MAX_FILLER_SECONDS = 0.6
 FADE_SECONDS = 0.015
 SYNTHESIS_ATTEMPTS = 4
+# One-mora words (particles: わ。, が。) always run into the filler. Texts this short, without
+# their final punctuation, are synthesized without the filler as a last resort and only lose
+# their trailing silence.
+MAX_UNFILLED_CHARACTERS = 2
 # Tokens OpenJTalk misreads, spoken from their stored kana reading instead. Kana is not used
 # everywhere because OpenJTalk reads kana は as the particle わ (はいって → わいって).
 KANA_READINGS = {
@@ -92,6 +96,15 @@ def cut_before_filler(samples, sample_rate):
         if silent * 0.01 >= MIN_PAUSE_SECONDS and (end - pause_start - silent) * 0.01 <= MAX_FILLER_SECONDS:
             return pause_start * window
         silent = 0
+    return None
+
+
+def trim_trailing_silence(samples, sample_rate):
+    """Samples up to the end of the last window with speech; None if there is no speech."""
+    window = sample_rate // 100
+    for end in range(len(samples), 0, -window):
+        if max(map(abs, samples[max(end - window, 0):end])) >= SILENCE_LEVEL:
+            return samples[:end]
     return None
 
 
@@ -152,7 +165,7 @@ class JapanesePiper:
         )
         return text if text.endswith(("。", "？", "！", "?", "!")) else text + "。"
 
-    def synthesize(self, text, parameters, source):
+    def synthesize(self, text, parameters, source, filler=END_FILLER):
         subprocess.run(
             [
                 self.binary, "--quiet",
@@ -166,7 +179,7 @@ class JapanesePiper:
                 "--sentence_silence", str(parameters["sentence_silence"]),
                 "--output_file", str(source),
             ],
-            input=text + END_FILLER + "\n",
+            input=text + filler + "\n",
             text=True,
             encoding="utf-8",
             env=self.env,
@@ -193,6 +206,11 @@ class JapanesePiper:
                 cut = cut_before_filler(samples, model_rate)
                 if cut is not None:
                     return samples[:cut], model_rate
+        if len(text.rstrip("。？！?!…")) <= MAX_UNFILLED_CHARACTERS:
+            samples, model_rate = self.synthesize(text, parameters, source, filler="")
+            trimmed = trim_trailing_silence(samples, model_rate)
+            if trimmed is not None:
+                return trimmed, model_rate
         raise ValueError("No se encontró la pausa antes del relleno")
 
     def generate(self, text, parameters, destination):

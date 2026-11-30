@@ -222,8 +222,8 @@ lecciones, con el ID del relato.
 - La gramática que se introduce en una lección pertenece a su unidad o a una unidad anterior.
 - Las traducciones están completas para los idiomas de interfaz habilitados (hoy solo `es`).
 - Hay audio para cada línea en el idioma que se estudia (`<story>/<lang>/<lineId>`) y para cada
-  tarjeta de palabra (`<lang>/word/<slug>`; durante la transición también vale la clave antigua
-  `word-<slug>`). Las narraciones en el idioma de la interfaz no llevan audio.
+  palabra de una preparación, sea tarjeta o no (`<lang>/word/<slug>`; durante la transición también
+  vale la clave antigua `word-<slug>`). Las narraciones en el idioma de la interfaz no llevan audio.
 - La puntuación y los datos extra los define el paquete de idioma.
 - Los identificadores siguen §3.1: el capítulo `NN.json` debe tener el ID `<story>-<lang>-cNN` y sus
   lecciones `…-l1`, `…-l2`… Las líneas no se repiten dentro de una historia × idioma.
@@ -238,14 +238,15 @@ lecciones, con el ID del relato.
   sabida en ese punto es un error (`Lema reintroducido`), `cards` ⊂ `vocab` y los nombres propios
   siguen las reglas de las lecciones. Sus palabras **no** cuentan como sabidas para los capítulos
   siguientes, porque el relato se puede saltar. Sus líneas comparten la unicidad de IDs de la historia,
-  su audio (`<story>/<lang>/<lineId>`) y el de sus tarjetas se exige como en las escenas, y su portada
+  su audio (`<story>/<lang>/<lineId>`) y el de las palabras de su preparación se exige como en las escenas, y su portada
   y sus viñetas se validan como las demás imágenes.
 - Formas: cada ejemplo y cada ejemplo de tabla de una regla cumple i+1 en la lección que la declara;
   el token del hueco es `options[answer]` y las opciones no se repiten; la regla existe, se declara
   una sola vez por historia × idioma y su `grammar` ya se introdujo. Una regla que ninguna lección
   declara es un aviso, no un error.
 
-**Audio.** `pnpm content` exige el audio de cada línea en el idioma estudiado y de cada tarjeta. La
+**Audio.** `pnpm content` exige el audio de cada línea en el idioma estudiado y de cada palabra de
+`prep.vocab` (capítulos y relatos), porque la preparación muestra una tarjeta por cada una. La
 bandera `--allow-missing-audio` convierte la falta en un aviso; solo se usa a mano mientras se escribe
 contenido nuevo, antes de ejecutar `pnpm audio`. Sin `generated/audio/manifest.json` el build compila
 sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni audio.
@@ -431,8 +432,13 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 ## 8. Audio
 
 `tools/tts/generate.py` lleva un registro `{ja, de, ru}` de adaptadores Piper y nombra las claves con
-el idioma (`<story>/<lang>/<lineId>`, `<lang>/word/<slug>`). Las voces y sus licencias se anotan en
-`tools/tts/VOICES.md`.
+el idioma (`<story>/<lang>/<lineId>`, `<lang>/word/<slug>`; los helpers `lineAudioKey` y
+`wordAudioKey` de `packages/shared/src/ids.ts`). Genera un audio de palabra por cada palabra de
+cualquier `prep.vocab` de capítulos y relatos, no solo de las tarjetas, y la lee desde su `reading`.
+El adaptador de cada idioma puede añadir lo que muestra su ayuda de lectura: en alemán, los
+sustantivos (con `extra.gender`) se sintetizan con su artículo («der Freund», «die Mühle», «das Rad»),
+como la pista de género. El nombre del archivo es un hash del texto, la voz y los parámetros, así que
+un texto nuevo se regenera solo. Las voces y sus licencias se anotan en `tools/tts/VOICES.md`.
 
 ## 9. Roadmap
 

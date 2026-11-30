@@ -61,6 +61,19 @@ VOICE_PROFILES = {
 # espeak-ng honours, so lines are spoken from the reading instead of the surface.
 SPOKEN_FIELD = {"de": None, "ru": "reading"}
 
+# German nouns are spoken with their definite article ("der Freund"), the same cue as the
+# gender reading aid (packages/lang-de). Only vocabulary entries carry `extra.gender`; line
+# tokens never do, so lines are spoken as written.
+GERMAN_ARTICLES = {"m": "der", "f": "die", "n": "das"}
+
+
+def german_word(token, field):
+    article = GERMAN_ARTICLES.get((token.get("extra") or {}).get("gender"))
+    return f"{article} {token[field]}" if article else token[field]
+
+
+SPOKEN_WORD = {"de": german_word, "ru": lambda token, field: token[field]}
+
 
 def file_hash(path):
     with path.open("rb") as source:
@@ -115,7 +128,8 @@ class EspeakPiper:
 
     def text(self, tokens, field="surface"):
         field = SPOKEN_FIELD[self.language] or field
-        text = join_tokens(token[field] for token in tokens)
+        spoken = SPOKEN_WORD[self.language]
+        text = join_tokens(spoken(token, field) for token in tokens)
         return text if text.endswith(FINAL_PUNCTUATION) else text + "."
 
     def generate(self, text, parameters, destination):

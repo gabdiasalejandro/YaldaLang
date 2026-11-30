@@ -10,6 +10,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import generate  # noqa: E402
 from piper_espeak import VOICE_PROFILES, EspeakPiper, join_tokens  # noqa: E402
+import piper_ja  # noqa: E402
+from array import array  # noqa: E402
 
 
 def token(surface, reading=None, lemma="x"):
@@ -120,6 +122,40 @@ class WalkerTest(unittest.TestCase):
         self.assertEqual(clips["fable/de/lore01-1"], "de-male-1")
         self.assertEqual(clips["de/word/held"], "narrator")
 
+    def test_prep_vocab_words_without_cards_get_audio(self):
+        chapter = self.root / "content/stories/fable/de/chapters/01.json"
+        data = json.loads(chapter.read_text(encoding="utf-8"))
+        data["lessons"][0]["prep"]["vocab"] = ["haus", "hallo"]
+        write(chapter, data)
+        write(self.root / "content/stories/fable/de/lore/01.json", {
+            "id": "fable-de-lore01", "prep": {"vocab": ["ich"], "cards": []}, "sections": [],
+        })
+        write(self.root / "content/languages/de/vocab/core.json", [
+            {"id": "haus", "surface": "Haus", "reading": "Haus", "extra": {"gender": "n"}},
+            {"id": "hallo", "surface": "hallo", "reading": "hallo"},
+            {"id": "ich", "surface": "ich", "reading": "ich"},
+        ])
+        clips = {clip.key: clip for clip in generate.collect(self.root / "content", ["de"])}
+        self.assertEqual(sorted(key for key in clips if "/word/" in key), ["de/word/hallo", "de/word/haus", "de/word/ich"])
+        self.assertEqual(clips["de/word/hallo"].voice, "narrator")
+        self.assertEqual(clips["de/word/hallo"].field, "reading")
+
+    def test_unknown_prep_word_fails(self):
+        chapter = self.root / "content/stories/fable/de/chapters/01.json"
+        data = json.loads(chapter.read_text(encoding="utf-8"))
+        data["lessons"][0]["prep"]["vocab"].append("fehlt")
+        write(chapter, data)
+        with self.assertRaisesRegex(ValueError, "fehlt"):
+            generate.collect(self.root / "content", ["de"])
+
+    def test_card_and_line_audio_keep_their_text(self):
+        output = self.root / "audio"
+        adapters = {"ja": FakeAdapter, "de": FakeAdapter, "ru": FakeAdapter}
+        manifest = generate.generate(self.root / "content", output, ["de", "ru"], adapters)
+        self.assertEqual(manifest["de/word/haus"], generate.clip_filename("Haus", "narrator", {"voice": "narrator"}))
+        self.assertEqual(manifest["fable/ru/c1-l1-1"],
+                         generate.clip_filename("Замок", "ru-female-1", {"voice": "ru-female-1"}))
+
     def test_language_filter(self):
         keys = [clip.key for clip in generate.collect(self.root / "content", ["ru"])]
         self.assertEqual(sorted(keys), ["fable/ru/c1-l1-1", "ru/word/zamok"])
@@ -181,6 +217,20 @@ class EspeakTextTest(unittest.TestCase):
         adapter = EspeakPiper(Path("."), "de")
         self.assertEqual(adapter.text([token("Haus"), token("?")], "surface"), "Haus?")
 
+    def test_german_noun_word_is_spoken_with_its_article(self):
+        adapter = EspeakPiper(Path("."), "de")
+        for gender, article in (("m", "der"), ("f", "die"), ("n", "das")):
+            word = {"id": "x", "surface": "Rad", "reading": "Rad", "extra": {"gender": gender}}
+            self.assertEqual(adapter.text([word], "reading"), f"{article} Rad.")
+        self.assertEqual(adapter.text([{"id": "hallo", "surface": "hallo", "reading": "hallo"}], "reading"), "hallo.")
+
+    def test_line_tokens_get_no_article(self):
+        adapter = EspeakPiper(Path("."), "de")
+        self.assertEqual(adapter.text([token("Der"), token("Freund"), token(".")], "surface"), "Der Freund.")
+        russian = EspeakPiper(Path("."), "ru")
+        self.assertEqual(russian.text([{"surface": "замок", "reading": "за́мок", "extra": {"gender": "m"}}], "reading"),
+                         "за́мок.")
+
     def test_profile_overrides_base_settings(self):
         with tempfile.TemporaryDirectory() as directory:
             voices = Path(directory)
@@ -229,6 +279,48 @@ class EspeakTextTest(unittest.TestCase):
     def test_unknown_profile_fails(self):
         with self.assertRaisesRegex(ValueError, "ru-male-9"):
             EspeakPiper(Path("."), "ru").parameters("ru-male-9")
+
+
+class JapaneseShortWordTest(unittest.TestCase):
+    RATE = 1000
+
+    def adapter(self, joins_filler):
+        """A JapanesePiper whose synthesis joins the filler to `joins_filler` texts (no pause)."""
+        adapter = piper_ja.JapanesePiper(Path("."))
+        calls = []
+        speech, pause = [3000] * 200, [0] * 200
+
+        def synthesize(text, parameters, source, filler=piper_ja.END_FILLER):
+            calls.append((text, filler))
+            if not filler:
+                return array("h", speech + pause), self.RATE
+            if text.startswith(joins_filler):
+                return array("h", speech + speech), self.RATE
+            return array("h", speech + pause + speech[:100]), self.RATE
+
+        adapter.synthesize = synthesize
+        return adapter, calls
+
+    def test_one_mora_word_falls_back_to_no_filler(self):
+        adapter, calls = self.adapter(joins_filler="わ")
+        samples, rate = adapter.synthesize_trimmed("わ。", {}, Path("unused.wav"))
+        self.assertEqual(calls[-1], ("わ。", ""))
+        self.assertTrue(all(filler for _, filler in calls[:-1]))
+        self.assertEqual(rate, self.RATE)
+        self.assertGreaterEqual(len(samples), 200)
+        self.assertLess(len(samples), 400)  # Trailing silence trimmed.
+
+    def test_ordinary_word_keeps_the_filler_path(self):
+        adapter, calls = self.adapter(joins_filler="わ")
+        samples, _ = adapter.synthesize_trimmed("なかま。", {}, Path("unused.wav"))
+        self.assertEqual(calls, [("なかま。", piper_ja.END_FILLER)])
+        self.assertEqual(len(samples), 200)
+
+    def test_long_text_without_pause_still_fails(self):
+        adapter, calls = self.adapter(joins_filler="なかま")
+        with self.assertRaisesRegex(ValueError, "pausa antes del relleno"):
+            adapter.synthesize_trimmed("なかま。", {}, Path("unused.wav"))
+        self.assertTrue(all(filler for _, filler in calls))
 
 
 if __name__ == "__main__":

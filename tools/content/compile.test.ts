@@ -204,6 +204,17 @@ describe('story compilation (story × language)', () => {
     expect(warnings).toContain('ja/word/nakama')
     expect(warnings.some(key => key.includes('c01-l1-arrive'))).toBe(false)
   })
+
+  it('fails on missing audio of a prep word that is not a card', () => {
+    const language = catalog()
+    expect(lesson(storySource()).prep.cards).not.toContain('wa')
+    const noParticle = (key: string) => ['ja/word/wa', 'word-wa'].includes(key) ? undefined : audio(key)
+    expect(() => compileStory(storySource(), language, noParticle)).toThrow('Falta audio para ja/word/wa')
+    expect(compileStory(storySource(), language, noParticle, { allowMissingAudio: true }).warnings).toEqual(['ja/word/wa'])
+    const prep = compileStory(storySource(), language, audio).chapters[0]!.lessons[0]!.prep
+    expect(prep.vocab).toContain('ja:w:wa')
+    expect(language.compiled.words.find(word => word.id === 'ja:w:wa')!.audio).toBe('/audio/ja/word/wa.wav')
+  })
 })
 
 

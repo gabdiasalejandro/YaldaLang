@@ -13,6 +13,13 @@ export const lessonId = (chapter: string, number: number) => `${chapter}-l${numb
 export const loreId = (story: string, language: string, number: number) =>
   `${story}-${language}-lore${String(number).padStart(2, '0')}`
 
+/**
+ * Keys of the audio manifest written by tools/tts/generate.py: a clip per word of any lesson or
+ * lore prep (`<lang>/word/<slug>`) and per story line (`<story>/<lang>/<lineId>`).
+ */
+export const wordAudioKey = (language: string, slug: string) => `${language}/word/${slug}`
+export const lineAudioKey = (story: string, language: string, line: string) => `${story}/${language}/${line}`
+
 export interface CardRef { language: string; kind: 'word' | 'grammar' | 'forms'; slug: string }
 
 /** Splits a namespaced card id; `undefined` for anything else. */

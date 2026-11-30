@@ -4,7 +4,7 @@ Layout (docs/arquitectura-remake.md §2):
   content/stories/<story>/characters.json        voices[lang] -> voice profile id
   content/stories/<story>/<lang>/chapters/*.json  recap, scene lines, closing prose
   content/stories/<story>/<lang>/lore/*.json      lore section lines and lore cards
-  content/languages/<lang>/vocab/*.json           words; a clip per card word
+  content/languages/<lang>/vocab/*.json           words; a clip per prep word (`prep.vocab`)
 
 Manifest keys: `<story>/<lang>/<lineId>` and `<lang>/word/<slug>`.
 Legacy content (content/languages/<lang>/legacy/) gets no audio.
@@ -124,17 +124,18 @@ def story_clips(content_root, languages):
                                    line["tokens"], "surface")
 
 
-def card_slugs(content_root, language):
+def prep_slugs(content_root, language):
+    """Every word a chapter lesson or lore prep shows (`prep.vocab`, which includes its cards)."""
     slugs = {}
     stories = content_root / "stories"
     if not stories.is_dir():
         return slugs
-    for path in sorted(stories.glob(f"*/{language}/chapters/*.json")):
-        for lesson in read_json(path).get("lessons", []):
-            for slug in (lesson.get("prep") or {}).get("cards", []):
-                slugs.setdefault(slug, path)
-    for path in sorted(stories.glob(f"*/{language}/lore/*.json")):
-        for slug in (read_json(path).get("prep") or {}).get("cards", []):
+    preps = [(path, lesson.get("prep")) for path in sorted(stories.glob(f"*/{language}/chapters/*.json"))
+             for lesson in read_json(path).get("lessons", [])]
+    preps += [(path, read_json(path).get("prep")) for path in sorted(stories.glob(f"*/{language}/lore/*.json"))]
+    for path, prep in preps:
+        prep = prep or {}
+        for slug in [*prep.get("vocab", []), *prep.get("cards", [])]:
             slugs.setdefault(slug, path)
     return slugs
 
@@ -143,10 +144,11 @@ def word_clips(content_root, languages):
     for language in languages:
         vocab = content_root / "languages" / language / "vocab"
         words = {word["id"]: word for word in records(vocab)} if vocab.is_dir() else {}
-        for slug, path in card_slugs(content_root, language).items():
+        for slug, path in prep_slugs(content_root, language).items():
             if slug not in words:
-                raise ValueError(f"{path}: la tarjeta {slug} no está en el vocabulario de {language}")
+                raise ValueError(f"{path}: la palabra {slug} no está en el vocabulario de {language}")
             # Isolated kanji are ambiguous (人: ひと/じん/にん), so words are read from the reading.
+            # The whole entry is passed, so an adapter can add what its reading aid shows (de: article).
             yield Clip(f"{language}/word/{slug}", language, NARRATOR, [words[slug]], "reading")
 
 

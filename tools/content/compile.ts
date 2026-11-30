@@ -4,7 +4,7 @@ import {
   type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type FormRule,
   type Grammar, type Line, type Lore, type LoreSource, type Sentence, type Story, type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
-import { formsId, loreId } from '../../packages/shared/src/ids'
+import { formsId, lineAudioKey, loreId, wordAudioKey } from '../../packages/shared/src/ids'
 import type { LanguagePack } from '../../packages/shared/src/languagePack'
 
 /**
@@ -135,7 +135,7 @@ export function compileLanguage(source: LanguageSource, pack: Pack, audio: Audio
   const compiledWords: Word[] = [...words.values()].map(word => {
     const extra = enrich ? enrich(word) : word.extra
     if (extra !== undefined) pack.wordExtra.parse(extra)
-    const sound = audio(`${language.id}/word/${word.id}`) ?? audio(`word-${word.id}`)
+    const sound = audio(wordAudioKey(language.id, word.id)) ?? audio(`word-${word.id}`)
     return {
       ...word,
       id: wordId(language.id, word.id),
@@ -285,13 +285,17 @@ export function compileStory(
     if (isInterfaceLine(line)) return { ...line, speakerName, portrait }
     checkSentence(line, line.id)
     if (!character.voices[lang]) throw new Error(`Personaje sin voz en ${lang}: ${character.id}`)
-    const key = `${story.id}/${lang}/${line.id}`
+    const key = lineAudioKey(story.id, lang, line.id)
     const sound = audio(key)
     if (!sound) missingAudio(key)
     return { ...namespaceSentence(line, lang), ...lineFields(line), speakerName, portrait, ...(sound ? { audio: sound } : {}) }
   }
 
-  /** Adds a prep's words to the known set and checks its cards; `where` is appended to the reintroduction error. */
+  /**
+   * Adds a prep's words to the known set and checks its cards; `where` is appended to the
+   * reintroduction error. Every prep word, card or not, needs its word audio: the prep shows a
+   * card for each one.
+   */
   function introduceVocab(prep: { vocab: string[]; cards: string[] }, where: string) {
     for (const id of prep.vocab) {
       if (requireValue(catalog.words, id, 'Lema desconocido').kind === 'name') throw new Error(`Nombre propio en el vocabulario: ${id}`)
@@ -302,7 +306,9 @@ export function compileStory(
     for (const id of prep.cards) {
       if (isName(id)) throw new Error(`Nombre propio como tarjeta: ${id}`)
       if (!prep.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
-      const key = `${lang}/word/${id}`
+    }
+    for (const id of prep.vocab) {
+      const key = wordAudioKey(lang, id)
       if (!audio(key) && !audio(`word-${id}`)) missingAudio(key)
     }
   }

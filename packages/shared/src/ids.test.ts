@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formsId, grammarId, parseCardId, wordId } from './ids'
+import { formsId, grammarId, lineAudioKey, parseCardId, wordAudioKey, wordId } from './ids'
 
 describe('card ids', () => {
   it('builds and parses forms ids as <lang>:f:<slug>', () => {
@@ -12,5 +12,12 @@ describe('card ids', () => {
     expect(parseCardId(grammarId('de', 'sein'))).toEqual({ language: 'de', kind: 'grammar', slug: 'sein' })
     expect(parseCardId('nakama')).toBeUndefined()
     expect(parseCardId('ja:x:nakama')).toBeUndefined()
+  })
+})
+
+describe('audio manifest keys', () => {
+  it('keeps the word and line key formats of tools/tts/generate.py', () => {
+    expect(wordAudioKey('ja', 'watashi')).toBe('ja/word/watashi')
+    expect(lineAudioKey('tokyo', 'ja', 'c01-l1-ren')).toBe('tokyo/ja/c01-l1-ren')
   })
 })
