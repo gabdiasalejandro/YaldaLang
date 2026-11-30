@@ -106,6 +106,7 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
 - Solo contienen lo que el usuario ya vio en lecciones.
 - Cada tarjeta de vocabulario incluye **1–2 oraciones de ejemplo construidas solo con lo ya
   estudiado** y la mini-ficha de kanji.
+- Los ejercicios de completar y ordenar muestran la traducción de la oración bajo el enunciado.
 - Las tarjetas de gramática muestran un ejercicio (`drill`) con palabras ya ganadas y se califican
   solas: acierto = *Bien*, fallo = *Otra vez*. Tras responder, se puede desplegar la explicación
   y sus tablas; consultarlas no registra otro repaso.
@@ -361,7 +362,7 @@ caches de Python y de build.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
 - `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Falla si falta audio; mientras se escribe contenido nuevo se puede ejecutar a mano con `--allow-missing-audio` antes de `pnpm audio`. `pnpm test` compila el contenido antes de las pruebas, porque algunas leen `generated/`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
 - Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest solo busca en `packages/` y `tools/`).
-- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática y abre la historia de fantasía. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
+- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards y abre la historia de fantasía. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
 - La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
 
@@ -397,8 +398,8 @@ caches de Python y de build.
 
 - El [roadmap vigente](docs/roadmap-anime.md) es la referencia de prioridades. Tokio se amplía
   a unos **40–50 capítulos totales**, con más gramática y vocabulario. Los capítulos 1–18 cierran
-  un arco; el inventario y reparto de la ampliación siguen pendientes. Los relatos
-  de lore vienen después de esa ampliación.
+  un arco; el inventario y reparto de la ampliación siguen pendientes. El primer relato de lore
+  se adelanta en fantasía (ver la segunda ronda, abajo).
 - La primera entrega es soporte de explicaciones didácticas con tablas en preparación y al
   consultar la respuesta de las tarjetas de gramática. Las tablas no adelantan contenido de
   unidades posteriores ni revelan la respuesta antes del drill. Implementado: bloques tipados
@@ -406,9 +407,9 @@ caches de Python y de build.
 - En las fichas de Tokio se priorizan ejemplos: una idea clave, notas cortas y una tabla de
   contraste, con 4–5 ejemplos distintos por punto entre tabla y ejemplos. Evitar repetir teoría
   en párrafo, lista y notas; las tablas también respetan i+1 en fantasía.
-- El roadmap separa vocabulario, gramática y formas (conjugaciones/declinaciones). Los filtros
-  y el tercer tipo de tarjeta son fases posteriores; sus contratos aún no están implementados.
-  Las reglas de inflexión siguen perteneciendo a los paquetes de idioma.
+- El roadmap separa vocabulario, gramática y formas (conjugaciones/declinaciones). Los modos de
+  práctica y las tarjetas de formas están implementados (contratos en `docs/arquitectura-remake.md`
+  §3.3 y §5.4.1). Las reglas de inflexión se escriben como contenido de cada idioma.
 - Primer hito léxico: completar los pendientes de la lista editorial de 314 lemas; después
   avanzar hacia los 1.000 más frecuentes del corpus. Los conteos y presupuestos se actualizan
   sobre el contenido del remake; no se heredan sus porcentajes del piloto legacy.

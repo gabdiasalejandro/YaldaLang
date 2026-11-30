@@ -57,9 +57,9 @@ pertenecen al piloto anterior y no se trasladan al remake.
 | Fase | Entrega | Estado y dependencia |
 |---|---|---|
 | 1 | Explicaciones por bloques y tablas consultables | **Implementada: fantasía (21 puntos en ja/de/ru) y Tokio 1–18 (75 puntos)** |
-| 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Siguiente**; el modo Formas depende de la fase 3 |
-| 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | Decidida (§5); se entrega con la fase 2 |
-| 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | Después de las fases 2–3 |
+| 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Implementada** |
+| 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | **Implementada**: 25 reglas ja y 3 de |
+| 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | **Siguiente** |
 | 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | Después de la fase 4 (§7) |
 | 6 | Carga diferida del contenido y caché por capítulo | Después de la fase 5 |
 | 7 | Tokio: integrar relatos en lo producido, ampliar temario y planificar 19–40/50 | Alcance por definir; antes de escribir el capítulo 19 |
@@ -76,10 +76,11 @@ audio. No hace falta un servidor: el contenido se carga por historia e idioma, y
 garantizado lo ya abierto más lo siguiente del camino. Al instalar solo se descargan la app y lo
 necesario para el mazo. Un servidor solo haría falta si el contenido cambiara sin desplegar.
 
-**Problema pendiente: ejercicios de ordenar.** A veces no se entiende qué frase hay que formar,
-porque dos o más órdenes son gramaticalmente correctos. Se corrige antes de producir más
-contenido: el ejercicio acepta todos los órdenes válidos que declare el contenido o el enunciado
-fija uno solo, y el validador lo comprueba.
+**Ejercicios de ordenar y completar.** A veces no se entendía qué frase había que formar, porque
+dos o más órdenes son gramaticalmente correctos. La causa era que la traducción, que fija la
+respuesta, nunca se mostraba. Desde el 2026-11-29, la web la muestra bajo el enunciado en los
+ejercicios de ordenar y completar. **Pendiente:** si aun con la traducción quedan oraciones con
+varios órdenes naturales, el contenido podrá declarar órdenes alternativos.
 
 ## 4. Primera entrega: tablas y explicaciones didácticas
 

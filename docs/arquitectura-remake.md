@@ -58,7 +58,8 @@ Regla para encontrar cosas: **lo del idioma va en `languages/<lang>`, lo de la h
 
 - Palabra: `<lang>:w:<slug>`. Ejemplo: `ja:w:nakama`.
 - Gramática: `<lang>:g:<slug>`. Ejemplo: `ja:g:te-iru`.
-- Tarjeta = ID de la palabra o de la gramática. **El ID de una tarjeta no cambia nunca.**
+- Formas: `<lang>:f:<slug>`. Ejemplo: `ja:f:past-g1`.
+- Tarjeta = ID de la palabra, de la gramática o de la regla de formas. **El ID de una tarjeta no cambia nunca.**
 - Capítulo: `<story>-<lang>-c<NN>`. Ejemplo: `tokyo-ja-c01`.
 - Lección: `<capítulo>-l<N>`. Ejemplo: `tokyo-ja-c01-l2`.
 - Dentro de los archivos de contenido, los slugs se escriben **sin prefijo**. El compilador agrega el
@@ -125,6 +126,23 @@ cloze  = { kind: 'cloze', sentence, blank: índiceDeToken, options: text[≥2], 
 build  = { kind: 'build', sentence, distractors: slug[] }
 ```
 
+En `cloze` y `build`, la web muestra la traducción de la oración bajo el enunciado: es lo que fija
+una sola respuesta cuando hay varios órdenes, registros o tiempos correctos. `choice` no la muestra,
+porque puede preguntar justo por el significado.
+
+**Formas** (`content/languages/<lang>/forms/*.json`, roadmap §5):
+
+```ts
+formRule = {
+  id: slug, title: localized, kind: 'rule' | 'irregular',
+  grammar: slug,                           // punto que enseña la forma
+  pattern: text, explanationBlocks: explanationBlock[≥1],
+  examples: formExample[1..3],             // rotan en cada repaso
+}
+formExample = { sentence, blank: índiceDeToken, base: text, options: text[3..4], answer }
+```
+
+Una lección declara las reglas que introduce en `prep.forms` (slugs, por defecto `[]`).
 ### 3.4 Palabra
 
 ```ts
@@ -197,6 +215,10 @@ El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estud
   aceptan. Un archivo que aún no existe es un aviso, no un error.
 - Cada token, `grammarId` y distractor de las preguntas de concepto y de los drills también cumple i+1
   en la lección que introduce el punto.
+- Formas: cada ejemplo y cada ejemplo de tabla de una regla cumple i+1 en la lección que la declara;
+  el token del hueco es `options[answer]` y las opciones no se repiten; la regla existe, se declara
+  una sola vez por historia × idioma y su `grammar` ya se introdujo. Una regla que ninguna lección
+  declara es un aviso, no un error.
 
 **Audio.** `pnpm content` exige el audio de cada línea en el idioma estudiado y de cada tarjeta. La
 bandera `--allow-missing-audio` convierte la falta en un aviso; solo se usa a mano mientras se escribe
@@ -210,7 +232,7 @@ sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni 
 
 | Ruta | Contenido |
 |---|---|
-| `generated/content/<lang>/language.json` | `{ language, syllabus, grammar, words }` con IDs con prefijo; cada palabra lleva su `extra` del paquete y su audio si existe |
+| `generated/content/<lang>/language.json` | `{ language, syllabus, grammar, forms, words }` con IDs con prefijo; cada palabra lleva su `extra` del paquete y su audio si existe |
 | `generated/content/<lang>/legacy-inventory.json` | inventario legacy (§5.3), solo si existe `content/languages/<lang>/legacy/` |
 | `generated/stories/index.json` | historias declaradas (`story.json`) |
 | `generated/stories/<story>/<lang>/chapters.json` | capítulos compilados: tokens con `lemmaId` y `grammarIds` con prefijo, líneas con `speakerName`, `portrait` y `audio` |
@@ -314,6 +336,17 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 - Cada fallo en `evaluation-answered` cuenta como un repaso *Again* de las tarjetas implicadas.
   **Nunca se bloquea el avance.**
 
+### 5.4.1 Tarjetas de formas y modos de práctica
+
+- Se derivan del curso: cada lección completada desbloquea las formas que su `prep.forms` declara
+  hoy, aunque el evento `lesson-completed` guarde otra lista. Las palabras y la gramática siguen
+  saliendo de esa lista; no se acreditan hacia atrás.
+- El repaso muestra un ejemplo que rota con `reps` (`pickFormExample`) y se califica como un drill.
+  Cada repaso califica solo su tarjeta.
+- `filterByMode(ids, mode)` separa `mixed`, `forms`, `vocab` y `grammar` sin alterar el orden. «Mi
+  mazo» usa siempre `mixed`; la sección Flashcards guarda el modo elegido en el dispositivo
+  (`settings:practice-mode`).
+
 ### 5.5 Diagnóstico y modo lectura
 
 - `diagnostic-completed` siembra cada gramática conocida como repasada con *Easy*.
@@ -387,8 +420,8 @@ bloques didácticos y las tarjetas de formas siguientes todavía no forman parte
 | Motor y web de gramática | Implementado | FSRS, drills, diagnóstico, modo lectura y reproductor |
 | Tokio 1–18 y fantasía inicial ja/de/ru | Implementado | Tokio recorre las 75 unidades locales N5/N4; esto no acredita un nivel JLPT |
 | Bloques de explicación y tablas | Implementado | Preparación y consulta después de responder; compatibilidad con párrafos actuales |
-| Modos de práctica en Flashcards | **Siguiente entrega** | Mezclado, formas, vocabulario y gramática sin duplicar progreso; «Mi mazo» sigue mezclado |
-| Tarjetas de formas | Planificado | Identidad, requisitos e inflexión por paquete de idioma; no cambiar IDs existentes |
+| Modos de práctica en Flashcards | Implementado | Mezclado, formas, vocabulario y gramática sin duplicar progreso; «Mi mazo» sigue mezclado |
+| Tarjetas de formas | Implementado | 25 reglas ja (Tokio 1–18) y 3 de (fantasía c01); derivadas del curso |
 | Fantasía ja/de y primer relato de lore | Planificado | Nodo especial y mini biblioteca; el ruso queda en pausa |
 | Carga diferida | Planificado | Contenido por historia e idioma; sin conexión, lo abierto más lo siguiente |
 | Tokio 19–40/50 | Planificado | Integrar relatos y ampliar temario y biblia antes de escribir; nivel final pendiente |

@@ -52,11 +52,11 @@ docs/roadmap-anime.md §5. Branch: `feat/remake-v2`. Delivery: ask-on-risk. Runn
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
 | T0 | S3, S4 | inline (shared contract types) | done (typecheck red until T1) | — |
-| T1 | S2, S4, S8 | delegated, parallel with T2 (disjoint: tools/content) | done: 12 RED→GREEN, 47 tests pass, `pnpm content` ok | uncommitted (with T2) |
-| T2 | S3, S5, S1 (engine queue by mode), S7 | delegated, parallel with T1 (disjoint: packages/engine) | pending | — |
-| T3 | S9 | delegated after T1, parallel with T4 (content/) | in progress | — |
-| T4 | S1, S6, S10 | delegated after T2, parallel with T3 (apps/web, i18n, tools/web) | pending | — |
-| T5 | all | independent verifier (Risk item 1: derivation over persisted events) + `pnpm test:offline` | pending | — |
+| T1 | S2, S4, S8 | delegated, parallel with T2 (disjoint: tools/content) | done: 12 RED→GREEN, 47 tests pass, `pnpm content` ok | be7447c |
+| T2 | S3, S5, S1 (engine queue by mode), S7 | delegated, parallel with T1 (disjoint: packages/engine) | done: 9 RED→GREEN; verifier PASS S1/S3/S5/S6/S7, no blockers | a636871, 147fe04 |
+| T3 | S9 | delegated after T1, parallel with T4 (content/) | done: 25 ja + 3 de rules, `pnpm content` 0 warnings | see L10 |
+| T4 | S1, S6, S10 | delegated after T2, parallel with T3 (apps/web, i18n, tools/web) | done: RED→GREEN 24 web tests; forms UI not yet run on real data | see L9 |
+| T5 | all | `pnpm check` ok; `pnpm test:offline` passes; forms probe in the real app | done | see L10 |
 
 Route evidence: T1/T2 and T3/T4 are pairs of independent units with disjoint edit surfaces, each
 several files and 100+ lines, launched together (Writer trigger a).
@@ -81,3 +81,26 @@ several files and 100+ lines, launched together (Writer trigger a).
   empty), validates S8 with Spanish messages; an undeclared rule is a build warning
   (`undeclaredForms`). Forms examples get no audio, like grammar examples. Not checked: example
   `grammarIds` include the rule grammar.
+- **L7 (T2):** engine API: `CourseLesson.forms`, `progress.forms`, `isFormsCard`, `isWordCard`,
+  `PracticeMode`, `practiceModes`, `filterByMode`, `pickFormExample`; forms answers reuse
+  `drillRating`. Parent added the `@yalda/shared` workspace dependency to the engine (lockfile +3
+  lines) instead of a cross-package relative import. RDD is off (global). Risk: item 1 (derivation
+  over persisted events) → independent verifier launched on a636871 with baseline ea89643.
+- **L8 (verify T2):** independent verifier, baseline ea89643 vs a636871: 600 seeded histories per
+  scenario, 0 differences in pre-existing fields; S3/S5/S7 and engine S1/S6 pass; no blockers.
+  Advisories accepted: circular import and the `@yalda/shared` dependency went against
+  grammar.ts's design note → 147fe04 reverts the dependency and uses structural regexes (API
+  unchanged, 49 engine/shared tests pass). Forms ids sort after words/grammar in `unlocked`.
+- **L9 (T4):** `apps/web/src/deck.ts` (`reviewQueue`, `modeSummaries`, `deckWordIds`), mode stored
+  under `settings:practice-mode`, `FormsCard` maps a FormExample to a cloze `Exercise`
+  (`<ruleId>#<index>`), "Practicar más" on the done screen keeps the round's mode, smoke step for
+  modes. Risk: item 6 until T3 content exists → T5 runs `pnpm test:offline` with forms.
+- **L10 (T3/T5):** content: 25 ja rules (Tokyo c02–c18) and 3 de rules (fantasy c01), 21 word
+  forms registered. In-browser probe (3 lessons completed with empty snapshots) showed 5 due forms
+  cards: retroactive derivation works. Found that cloze/build never showed the sentence
+  translation, so answers were ambiguous (also the root of the user's "ordenar" complaint) → web
+  now shows it under the prompt for cloze/build (RED→GREEN `exerciseTarget`). Walkthrough race:
+  reload before the async mode save → smoke waits for IndexedDB. `pnpm check` and
+  `pnpm test:offline` pass. Docs updated (AGENTS, arquitectura §3.1/§3.3/§3.7/§3.8/§5.4.1, roadmap).
+  Open: alternative orders for build if translation is not enough; ja options include forms taught
+  later (not validated for i+1).
