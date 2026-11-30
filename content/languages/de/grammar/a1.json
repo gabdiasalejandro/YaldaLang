@@ -1995,7 +1995,7 @@
       {
         "kind": "usage",
         "text": {
-          "es": "Aus también indica el material: Die Mühle ist aus Eis, «el molino es de hielo»."
+          "es": "Aus también dice de qué está hecho algo. En el relato se usa como exageración: Die Mühle ist aus Eis, «el molino es puro hielo»."
         }
       },
       {
@@ -3476,7 +3476,7 @@
       {
         "kind": "usage",
         "text": {
-          "es": "Muchos sustantivos de persona terminados en -in son femeninos: die Heilerin, die Kapitänin."
+          "es": "Los sustantivos de persona terminados en -in son femeninos: die Heilerin, die Kapitänin."
         }
       },
       {
@@ -3521,7 +3521,7 @@
           }
         ],
         "translation": {
-          "es": "El molino es de hielo."
+          "es": "El molino es puro hielo."
         },
         "grammarIds": [
           "artikel",
@@ -3679,7 +3679,7 @@
             }
           ],
           "translation": {
-            "es": "El molino es de hielo."
+            "es": "El molino es puro hielo."
           },
           "grammarIds": [
             "artikel",
@@ -3876,7 +3876,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "El molino es de hielo."
+                  "es": "El molino es puro hielo."
                 },
                 "grammarIds": [
                   "artikel",
@@ -7707,7 +7707,7 @@
           }
         ],
         "translation": {
-          "es": "Ayer Tanya estuvo aquí."
+          "es": "Ayer estuvo Tanya aquí."
         },
         "grammarIds": [
           "war-hatte"
@@ -7832,7 +7832,7 @@
             }
           ],
           "translation": {
-            "es": "Ayer Tanya estuvo aquí."
+            "es": "Ayer estuvo Tanya aquí."
           },
           "grammarIds": [
             "war-hatte"
@@ -8839,19 +8839,14 @@
                     "lemmaId": "muehle"
                   },
                   {
-                    "surface": "ist",
-                    "reading": "ist",
-                    "lemmaId": "sein"
+                    "surface": "arbeitet",
+                    "reading": "arbeitet",
+                    "lemmaId": "arbeiten"
                   },
                   {
-                    "surface": "aus",
-                    "reading": "aus",
-                    "lemmaId": "aus"
-                  },
-                  {
-                    "surface": "Eis",
-                    "reading": "Eis",
-                    "lemmaId": "eis"
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
                   },
                   {
                     "surface": ".",
@@ -8860,11 +8855,12 @@
                   }
                 ],
                 "translation": {
-                  "es": "La aldea es pobre porque el molino es de hielo."
+                  "es": "La aldea es pobre porque el molino no funciona."
                 },
                 "grammarIds": [
                   "adjektive",
-                  "denn"
+                  "denn",
+                  "nicht"
                 ]
               }
             }

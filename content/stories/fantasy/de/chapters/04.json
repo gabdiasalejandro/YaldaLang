@@ -909,9 +909,14 @@
                 "lemmaId": "preis"
               },
               {
-                "surface": "klein",
-                "reading": "klein",
-                "lemmaId": "klein"
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
               },
               {
                 "surface": ".",
@@ -920,10 +925,11 @@
               }
             ],
             "translation": {
-              "es": "Hoy el precio es pequeño."
+              "es": "Hoy el precio no es alto."
             },
             "grammarIds": [
-              "adjektive"
+              "adjektive",
+              "nicht"
             ],
             "expression": "smirk"
           },
@@ -1968,9 +1974,14 @@
               "lemmaId": "preis"
             },
             {
-              "surface": "klein",
-              "reading": "klein",
-              "lemmaId": "klein"
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "hoch",
+              "reading": "hoch",
+              "lemmaId": "hoch"
             },
             {
               "surface": ".",
@@ -1979,10 +1990,11 @@
             }
           ],
           "translation": {
-            "es": "Pero hoy el precio es pequeño."
+            "es": "Pero hoy el precio no es alto."
           },
           "grammarIds": [
-            "adjektive"
+            "adjektive",
+            "nicht"
           ]
         }
       ],
@@ -2081,19 +2093,14 @@
               "lemmaId": "rad"
             },
             {
-              "surface": "ist",
-              "reading": "ist",
-              "lemmaId": "sein"
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
             },
             {
-              "surface": "nicht",
-              "reading": "nicht",
-              "lemmaId": "nicht"
-            },
-            {
-              "surface": "aus",
-              "reading": "aus",
-              "lemmaId": "aus"
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
             },
             {
               "surface": "Eis",
@@ -2107,11 +2114,12 @@
             }
           ],
           "translation": {
-            "es": "La rueda ya no es de hielo."
+            "es": "La rueda ya no tiene hielo."
           },
           "grammarIds": [
             "artikel",
-            "nicht"
+            "haben",
+            "ein-kein"
           ]
         },
         {
@@ -2130,6 +2138,11 @@
               "surface": "ist",
               "reading": "ist",
               "lemmaId": "sein"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "das"
             },
             {
               "surface": "hier",

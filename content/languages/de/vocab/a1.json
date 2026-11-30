@@ -719,13 +719,13 @@
       {
         "tokens": [
           {
-            "surface": "Ich",
-            "reading": "Ich",
-            "lemmaId": "ich"
+            "surface": "Er",
+            "reading": "Er",
+            "lemmaId": "er"
           },
           {
-            "surface": "bin",
-            "reading": "bin",
+            "surface": "ist",
+            "reading": "ist",
             "lemmaId": "sein"
           },
           {
@@ -734,9 +734,9 @@
             "lemmaId": "ein"
           },
           {
-            "surface": "Schild",
-            "reading": "Schild",
-            "lemmaId": "schild"
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
           },
           {
             "surface": ".",
@@ -745,7 +745,7 @@
           }
         ],
         "translation": {
-          "es": "Soy un escudo."
+          "es": "Es un caballero."
         },
         "grammarIds": [
           "sein",
@@ -885,42 +885,6 @@
           "es": "¡Un escudo!"
         },
         "grammarIds": [
-          "ein-kein"
-        ]
-      },
-      {
-        "tokens": [
-          {
-            "surface": "Ich",
-            "reading": "Ich",
-            "lemmaId": "ich"
-          },
-          {
-            "surface": "bin",
-            "reading": "bin",
-            "lemmaId": "sein"
-          },
-          {
-            "surface": "ein",
-            "reading": "ein",
-            "lemmaId": "ein"
-          },
-          {
-            "surface": "Schild",
-            "reading": "Schild",
-            "lemmaId": "schild"
-          },
-          {
-            "surface": ".",
-            "reading": ".",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Soy un escudo."
-        },
-        "grammarIds": [
-          "sein",
           "ein-kein"
         ]
       }
@@ -1227,7 +1191,7 @@
     "surface": "sie",
     "reading": "sie",
     "meaning": {
-      "es": "ella"
+      "es": "ella; ellos, ellas"
     },
     "forms": [
       {
@@ -2562,7 +2526,7 @@
           }
         ],
         "translation": {
-          "es": "El molino es de hielo."
+          "es": "El molino es puro hielo."
         },
         "grammarIds": [
           "artikel"
@@ -2848,7 +2812,7 @@
           }
         ],
         "translation": {
-          "es": "El molino es de hielo."
+          "es": "El molino es puro hielo."
         },
         "grammarIds": [
           "artikel"
@@ -3437,7 +3401,7 @@
           }
         ],
         "translation": {
-          "es": "La rueda es de hielo."
+          "es": "La rueda es puro hielo."
         },
         "grammarIds": [
           "artikel",
@@ -4978,9 +4942,14 @@
       {
         "tokens": [
           {
-            "surface": "Tanja",
-            "reading": "Tanja",
-            "lemmaId": "tanya"
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Mantel",
+            "reading": "Mantel",
+            "lemmaId": "mantel"
           },
           {
             "surface": "ist",
@@ -4999,7 +4968,7 @@
           }
         ],
         "translation": {
-          "es": "Tanya es cara."
+          "es": "El abrigo es caro."
         },
         "grammarIds": [
           "adjektive"
@@ -5346,7 +5315,7 @@
           }
         ],
         "translation": {
-          "es": "Ayer Tanya estuvo aquí."
+          "es": "Ayer estuvo Tanya aquí."
         },
         "grammarIds": [
           "war-hatte"
