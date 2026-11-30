@@ -120,7 +120,11 @@ arquitectura separa la historia del idioma. Más adelante será la historia prin
   ocultan una reliquia robada a un reino vecino que la vuelve intangible unos segundos. Esconde
   muchos más objetos poderosos y todo lo hace por amor, para proteger a una persona. Cuando el
   demonio se libera, ayuda al grupo a detenerlo. En la batalla final crea una versión reducida del
-  demonio con la esencia que recolectó y la usa contra el señor oscuro.
+  demonio con la esencia que recolectó y la usa contra el señor oscuro. Tiene un aire vampírico y
+  espectral, con estética emo. Sus hechizos brillan en morado. Vasilisa se burla de sus tarifas
+  y de su atuendo, que atribuye a sus ganas de llamar la atención. Durante varios capítulos,
+  el grupo comparte la impresión de la capitana de que Tanya es escurridiza e inofensiva. Ver la
+  [guía de arte](stories/fantasy/arte.md).
 - Los villanos menores se inventan conforme avance la trama.
 
 ## 9. Módulos de alemán y ruso (mini)

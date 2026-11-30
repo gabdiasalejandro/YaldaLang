@@ -132,6 +132,11 @@ Todos los nombres funcionan en los tres idiomas y se escriben así:
   escenas cuando hace falta una regla (ver §6).
 - **Propuesta: personalidad.** Seca, irónica y paciente. No da discursos: pone una prueba y explica
   después. Cuenta las leyendas del héroe como si no se las creyera del todo.
+- Vasilisa suele burlarse de Tanya con la misma seriedad con que da una orden. Le toma el pelo
+  por su atuendo poco convencional y por convertir cada hechizo en una ocasión para cobrar.
+  Dice que Tanya se viste así para llamar la atención. A ojos de la capitana, es escurridiza
+  e inofensiva. Durante varios capítulos, el grupo y el lector comparten esa impresión.
+  Tanya a veces le sigue el juego y le ofrece un descuento con toda solemnidad.
 - **Propuesta: cómo se muestra su fuerza.** Desarma a Aljoscha sin desenvainar; nunca alza la voz;
   admite lo que no sabe de magia y lo dice delante de Volker.
 - *Visual:* unos 45 años, trenza gris, cicatriz que cruza la ceja izquierda, cota de malla bajo una
@@ -161,8 +166,14 @@ Todos los nombres funcionan en los tres idiomas y se escriben así:
   - **Propuesta:** la reliquia de los aretes fue robada en Akitsu.
   - **Propuesta: personalidad.** Encantadora, perezosa, regatea por todo, nunca hace daño grave a
     nadie. Habla como si todo le aburriera.
-  - *Visual:* unos 30 años, ojos entornados y sonrisa de lado, pañuelo bordado sobre el pelo cobrizo,
-    abrigo con ribete de piel, aretes de plata en forma de media luna.
+  - **Diseño visual decidido.** Bruja joven de unos 30 años, de aire vampírico y espectral, con
+    estética emo. Piel de marfil frío, ojos entornados con sombra ahumada y delineado negro, y
+    sonrisa de lado con labial negro mate. Lleva el pelo negro y ondulado, con dos mechones
+    blancos como parte del peinado, y la cabeza descubierta. Viste un abrigo amplio color carbón,
+    con ribete de pelo oscuro en el cuello y los puños, abierto sobre un vestido largo negro.
+    Lleva guantes negros y aretes de plata en forma de media luna.
+    Sus hechizos y los rastros que dejan brillan en morado, del amatista al lila.
+    Ver la [guía de arte](arte.md).
 - **Berendéi.** Rey al que los héroes sirven al principio. Tiene una corte de magos. **Propuesta:**
   anciano, prudente, confía demasiado en su corte.
 - **Iliá.** El héroe más fuerte que ha existido del lado de los buenos. Su espada deshacía cualquier
@@ -256,9 +267,10 @@ capítulos, con palabras clave en el idioma estudiado, y pasan al idioma estudia
 permita el temario. Ver Q1.
 
 ### 8.1 Gancho (apertura en frío)
-Viñeta grande, de noche, sin texto: una rueda de molino cubierta de hielo en una aldea dormida.
-En el tejado, una mujer de espaldas cuyos aretes brillan. Vasilisa (narración): «Esa noche, en una
-aldea de Zarjana, el agua dejó de moverse.» Corte a la mañana en la capital.
+Viñeta grande, de noche, sin texto. Se ve un brillo morado bajo el hielo que cubre la rueda de
+un molino en una aldea dormida. En el tejado, una silueta espectral de espaldas deja entrever
+un arete de plata. Vasilisa (narración): «Esa noche, en una aldea de Zarjana, el agua dejó de
+moverse.» Corte a la mañana en la capital.
 
 ### 8.2 Lecciones
 
@@ -280,8 +292,12 @@ L3: ¿De dónde es Tsuru? L4: ¿Quién escribe la carta?
 **Intención:** Vasilisa escribe en su diario la presentación del grupo antes de partir. Solo frases
 de la gramática del capítulo, en tercera persona por nombre: «Este es Aljoscha. Es caballero. Es de
 Zarjana. Esta es Brunhild. Es de Rhenmark. Su escudo es grande…» (el adjetivo solo si el temario lo
-admite). Termina en la aldea: el molino es hielo; en el tejado hay una mujer; Aljoscha pregunta
-«¿Quién es?» y la mujer sonríe.
+admite). Termina en la aldea. En la viñeta de cierre, el hielo del molino aún brilla en morado.
+Hay una mujer en el tejado. Aljoscha pregunta «¿Quién es?» y la mujer sonríe.
+
+En la misión del molino, Vasilisa deja ver por primera vez esa costumbre en la narración.
+Después de explicar cómo trabaja Tanya, dice que ese atuendo es para que la miren. La describe
+como escurridiza e inofensiva y remata con un seco «Es cara».
 
 **Evaluación:** relacionar a cada personaje con su papel y su reino; responder quién escribió la
 carta y qué le pasa al molino; reconocer la pregunta «¿de dónde eres?» en una línea nueva.
