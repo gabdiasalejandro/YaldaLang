@@ -59,7 +59,8 @@ function fakeApi(serverEvents: Event[] = [], { page = 2, account = 'ren' } = {})
     requests.push({ path, init, body })
     if (path === '/auth/login' || path === '/auth/register') return json(200, { username: body.username })
     if (path === '/auth/me') return json(200, { username: account })
-    if (path === '/auth/logout') return json(200, {})
+    // The API answers sign-out with 204 and no body.
+    if (path === '/auth/logout') return new Response(null, { status: 204 })
     if (path === '/sync') {
       const request = body as SyncRequest
       for (const item of request.events) {

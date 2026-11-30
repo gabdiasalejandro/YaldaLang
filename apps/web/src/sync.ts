@@ -104,6 +104,8 @@ export function createAccountClient(
     } catch {
       return { ok: false, error: "network" };
     }
+    // 204 No Content (sign-out) is a success without a body.
+    if (response.status === 204) return { ok: true, body: undefined as T };
     const parsed: unknown = await response.json().catch(() => undefined);
     if (response.ok) return parsed === undefined ? { ok: false, error: "server" } : { ok: true, body: parsed as T };
     const code = (parsed as { error?: unknown } | undefined)?.error;

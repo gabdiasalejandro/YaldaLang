@@ -42,7 +42,8 @@ describe('event sync storage', () => {
     const history = await reviewCard('ja:w:first', 3)
     const reviewed = history.find(event => event.type === 'card-reviewed')!
 
-    expect((await pendingEvents()).map(event => event.id)).toEqual([completed!.id, reviewed.id])
+    // Events written in the same millisecond are ordered by id, so compare them as a set.
+    expect((await pendingEvents()).map(event => event.id).sort()).toEqual([completed!.id, reviewed.id].sort())
     await markSynced([completed!.id])
     expect((await pendingEvents()).map(event => event.id)).toEqual([reviewed.id])
 
