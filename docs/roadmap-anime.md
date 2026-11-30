@@ -59,10 +59,10 @@ pertenecen al piloto anterior y no se trasladan al remake.
 | 1 | Explicaciones por bloques y tablas consultables | **Implementada: fantasía (21 puntos en ja/de/ru) y Tokio 1–18 (75 puntos)** |
 | 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Implementada** |
 | 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | **Implementada**: 25 reglas ja y 3 de |
-| 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | **Siguiente** |
+| 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | **Implementada**: capítulos 2–5 |
 | 4b | Remodelación visual de Flashcards: hoy se ve todo volcado; organizar modos, conteos y listas | Pendiente (pedido del 2026-11-29) |
-| 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | Después de la fase 4 (§7) |
-| 6 | Carga diferida del contenido y caché por capítulo | Después de la fase 5 |
+| 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | **Implementada** (§7) |
+| 6 | Carga diferida del contenido y caché por capítulo | **Siguiente** |
 | 7 | Tokio: integrar relatos en lo producido, ampliar temario y planificar 19–40/50 | Alcance por definir; antes de escribir el capítulo 19 |
 | 8 | Producir los nuevos arcos de Tokio y completar primero la lista editorial | Entregas pequeñas y validadas |
 | 9 | Pruebas de transferencia | Después del primer relato |

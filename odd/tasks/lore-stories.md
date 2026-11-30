@@ -29,13 +29,24 @@ Objective: implement lore stories (roadmap §7.1) and the first one, Iliá's leg
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T0 | S5 | inline: `loreSchema`, `Lore`, `loreId` in packages/shared | done | — |
-| T1 | S5, S7 (compiler part) | delegated, parallel with T2 (tools/content) | in progress | — |
-| T2 | S1–S4 | delegated, parallel with T1 (apps/web, i18n, tools/web) | in progress | — |
-| T3 | S6 | delegated after T1 (content/stories/fantasy/*/lore, vocab) | pending | — |
-| T4 | all | audio, `pnpm check`, `pnpm test:offline`, docs | pending | — |
+| T0 | S5 | inline: `loreSchema`, `Lore`, `loreId` in packages/shared | done | e97f3fd |
+| T1 | S5, S7 (compiler part) | delegated, parallel with T2 (tools/content) | done: 10 RED→GREEN, 58 tests | e97f3fd |
+| T2 | S1–S4 | delegated, parallel with T1 (apps/web, i18n, tools/web) | done: 8 RED→GREEN; not yet run in a browser | 0bdab0c |
+| T3 | S6 | delegated after T1 (content/stories/fantasy/*/lore, vocab) | done | 456b5ec |
+| T4 | all | audio, `pnpm check`, `pnpm test:offline`, docs | done | see L4 |
 
 ## Log
 
 - **L1 (2026-11-29, user):** "agregar más capítulos a fantasía hasta que sea posible hacer la primera
   mini-historia de lore para probar esa función tmb"; format answers quoted in S1, S2, S4; "vas".
+- **L2 (T1):** lore compiled after all chapters against per-chapter snapshots of known sets; lore.json
+  always written (`[]` when none); line ids unique across the story (use `loreNN-…`).
+- **L3 (T2):** `lore.ts` helpers, `LorePlayer`, `Library`, Leyenda node after the chapter's closing
+  node, Biblioteca button only when the story has lore; course places lore after its chapter. Reading
+  shows section panels (not the cover); lore prep is not skippable. Smoke step skips without lore.
+- **L4 (T3/T4):** legend in ja/de (4 sections, 17 lines; superlatives and 誰も+neg simplified).
+  `pnpm audio` skipped lore → generate.py now collects lore lines and cards (RED→GREEN test).
+  Browser walkthrough found a crash on entering the reading: an expression-bodied `useEffect`
+  returned scrollIntoView's promise (newer Chromium), which React called as cleanup → block bodies
+  in LorePlayer and ChapterPlayer. `pnpm check` (160 tests) and `pnpm test:offline` (now reads a legend)
+  pass; screenshots reviewed. Iliá is Ilja in German (biblia).

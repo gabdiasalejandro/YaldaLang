@@ -87,6 +87,10 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
   con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
   suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
   se registra, un fallo nunca bloquea y el resumen dice qué gramática repasar.
+- **Relatos de lore:** un nodo «Leyenda» aparece en el camino después del capítulo que recomienda, y
+  una «Biblioteca» lista todos los relatos de la historia («Leído» o «Recomendado después del cap. N»;
+  nada se bloquea). El lector muestra preparación de palabras, lectura por secciones con viñeta, audio
+  y traducción, y preguntas con reintento; completarlas suma sus palabras al mazo.
 - En **modo lectura** la preparación aparece plegada y se puede saltar.
 - El capítulo guarda la posición y se retoma donde se dejó; tocar una lección del camino empieza
   en esa lección.
@@ -362,7 +366,7 @@ caches de Python y de build.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
 - `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Falla si falta audio; mientras se escribe contenido nuevo se puede ejecutar a mano con `--allow-missing-audio` antes de `pnpm audio`. `pnpm test` compila el contenido antes de las pruebas, porque algunas leen `generated/`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
 - Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest solo busca en `packages/` y `tools/`).
-- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards y abre la historia de fantasía. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
+- Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards, abre la historia de fantasía y lee una leyenda desde la biblioteca. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
 - La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
 
