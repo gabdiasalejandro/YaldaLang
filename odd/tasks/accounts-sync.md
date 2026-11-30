@@ -38,9 +38,9 @@ Objective: optional username/password accounts that sync progress events across 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
 | T0 | S2, S4 | inline: packages/shared/src/sync.ts contract | done | c21f9b8 |
-| T1 | S2–S4, S6, S7 (API part) | delegated, parallel with T2 (apps/api, deploy/) | in progress | — |
+| T1 | S2–S4, S6, S7 (API part) | delegated, parallel with T2 (apps/api, deploy/) | done: 26 RED→GREEN + 3, docker build ok | 7799fd9 |
 | T2 | S1, S4, S5 (client) | delegated, parallel with T1 (packages/engine, apps/web, i18n, tools/web) | done: RED→GREEN, 119 tests | c21f9b8 |
-| T3 | S6 | independent verifier (Risk item 2: auth) | pending | — |
+| T3 | S6 | independent verifier (Risk item 2: auth) | in progress | — |
 | T4 | S7 | end-to-end check, docs, deploy (needs user authorization for the VPS) | pending | — |
 
 ## Log
@@ -57,3 +57,8 @@ Objective: optional username/password accounts that sync progress events across 
   401 → signed out; sign-out refuses (`unsynced`) when the final sync fails; bookmarks/settings kept
   on sign-out; deriveProgress ignores unknown event types. To reconcile with T1: client expects JSON
   from logout (T1 spec says 204), dev port 8787 guessed.
+- **L4 (T1 + parent):** API on node:sqlite + Hono; 204 on logout reconciled in the client (e4165fe,
+  RED→GREEN); flaky same-millisecond ordering in an engine test fixed. Local two-device e2e passed
+  (sign up on A uploads local progress, sign in on B imports it, wrong password message, sign out
+  clears B). `pnpm check` 206 tests. Blocked by permission settings: root `.env.example` and
+  `apps/web/.env.example` (port 8787 → should be 8080) — left to the user.
