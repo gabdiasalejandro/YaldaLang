@@ -1,0 +1,2562 @@
+{
+  "id": "fantasy-ja-c08",
+  "title": {
+    "es": "El pueblo de la niebla"
+  },
+  "cover": "/stories/fantasy/covers/ch08.webp",
+  "recap": [
+    {
+      "id": "c08-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "霧",
+          "reading": "きり",
+          "lemmaId": "kiri"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "港",
+          "reading": "みなと",
+          "lemmaId": "minato"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "船",
+          "reading": "ふね",
+          "lemmaId": "fune"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "来た",
+          "reading": "きた",
+          "lemmaId": "kuru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El barco llegó a un puerto de niebla."
+      },
+      "grammarIds": [
+        "possession",
+        "destination-ni",
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c08-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "つる",
+          "reading": "つる",
+          "lemmaId": "tsuru"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "山",
+          "reading": "やま",
+          "lemmaId": "yama"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "村",
+          "reading": "むら",
+          "lemmaId": "mura"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "行った",
+          "reading": "いった",
+          "lemmaId": "iku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tsuru fue a la aldea de la montaña."
+      },
+      "grammarIds": [
+        "possession",
+        "destination-ni",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c08-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tsuru nos guio por la montaña sin una sola duda, como quien vuelve a casa. Nadie le preguntó por qué conocía el camino. Debimos hacerlo."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c08-l1",
+      "unit": "n5-24",
+      "title": {
+        "es": "El sello partido"
+      },
+      "prep": {
+        "grammar": [
+          "position"
+        ],
+        "vocab": [
+          "mae",
+          "naka",
+          "torii",
+          "ishi",
+          "wareru",
+          "mono"
+        ],
+        "cards": [
+          "mae",
+          "naka",
+          "torii",
+          "ishi",
+          "wareru",
+          "mono"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l1-shrine-seal.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-shrine.webp",
+        "lines": [
+          {
+            "id": "c08-l1-fog",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En Akitsu la niebla no se levanta: se queda. Subimos al pueblo por terrazas de arroz y, más arriba, por una escalera de piedra cubierta de musgo."
+            }
+          },
+          {
+            "id": "c08-l1-shrine",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "神社",
+                "reading": "じんじゃ",
+                "lemmaId": "jinja"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es el santuario de la aldea."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c08-l1-mark",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "鳥居",
+                "reading": "とりい",
+                "lemmaId": "torii"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "前",
+                "reading": "まえ",
+                "lemmaId": "mae"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Delante del torii hay una marca!"
+            },
+            "grammarIds": [
+              "position",
+              "existence"
+            ]
+          },
+          {
+            "id": "c08-l1-circle",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El círculo roto de siete puntas, quemado en la piedra, delante del arco rojo. Igual que bajo el río de Mikula."
+            }
+          },
+          {
+            "id": "c08-l1-inside",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "神社",
+                "reading": "じんじゃ",
+                "lemmaId": "jinja"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "中",
+                "reading": "なか",
+                "lemmaId": "naka"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "石",
+                "reading": "いし",
+                "lemmaId": "ishi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dentro del santuario hay una piedra."
+            },
+            "grammarIds": [
+              "position",
+              "existence"
+            ]
+          },
+          {
+            "id": "c08-l1-broke",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "石",
+                "reading": "いし",
+                "lemmaId": "ishi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "割れた",
+                "reading": "われた",
+                "lemmaId": "wareru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La piedra se ha partido."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c08-l1-seal",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "石",
+                "reading": "いし",
+                "lemmaId": "ishi"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es la piedra de un sello."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c08-l1-came",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "割れた",
+                "reading": "われた",
+                "lemmaId": "wareru"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "中",
+                "reading": "なか",
+                "lemmaId": "naka"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "出た",
+                "reading": "でた",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Como el sello se rompió, ¿salió lo que había dentro?"
+            },
+            "grammarIds": [
+              "reason-kara",
+              "subject-ga",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l1-yes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "出た",
+                "reading": "でた",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Salió."
+            },
+            "grammarIds": [
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c08-l1-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Un sello roto deja escapar lo que contenía. Siempre. Por eso nadie rompe uno por curiosidad. Y este no se había roto solo: alguien lo había partido a golpes."
+            }
+          },
+          {
+            "id": "c08-l1-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "中",
+                "reading": "なか",
+                "lemmaId": "naka"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "いた",
+                "reading": "いた",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué había dentro?"
+            },
+            "grammarIds": [
+              "position",
+              "existence",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l1-dunno",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "今",
+                "reading": "いま",
+                "lemmaId": "ima"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "いない",
+                "reading": "いない",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo sé. Pero ahora no está aquí."
+            },
+            "grammarIds": [
+              "verb-negative",
+              "location"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l1-q-mark",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde está la marca?"
+          },
+          "lineId": "c08-l1-mark",
+          "options": [
+            {
+              "es": "Delante del torii."
+            },
+            {
+              "es": "Dentro del río."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "鳥居の前に: «delante del torii»."
+          }
+        },
+        {
+          "id": "c08-l1-q-broke",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le ha pasado a la piedra del sello?"
+          },
+          "lineId": "c08-l1-broke",
+          "options": [
+            {
+              "es": "Se ha partido."
+            },
+            {
+              "es": "Ha desaparecido."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "割れた: «se partió»."
+          }
+        },
+        {
+          "id": "c08-l1-q-naka",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "神社",
+                "reading": "じんじゃ",
+                "lemmaId": "jinja"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "中",
+                "reading": "なか",
+                "lemmaId": "naka"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "石",
+                "reading": "いし",
+                "lemmaId": "ishi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dentro del santuario hay una piedra."
+            },
+            "grammarIds": [
+              "position",
+              "existence"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "中",
+            "前"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "中: dentro; 前: delante."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c08-l2",
+      "unit": "n5-25",
+      "title": {
+        "es": "El puente"
+      },
+      "prep": {
+        "grammar": [
+          "rough-speech"
+        ],
+        "vocab": [
+          "omae",
+          "yatsu",
+          "oi",
+          "sonna",
+          "warui",
+          "yowai",
+          "katana"
+        ],
+        "cards": [
+          "omae",
+          "yatsu",
+          "oi",
+          "sonna",
+          "warui",
+          "yowai",
+          "katana"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l2-bridge-duel.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-wooden-bridge.webp",
+        "lines": [
+          {
+            "id": "c08-l2-bridge",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El único camino al otro lado del barranco era un puente de madera. En medio, apoyado en la barandilla, nos esperaba un chico de nuestra edad. Espada de Akitsu, mirada aburrida. Y en la guarda, grabado, un círculo roto con siete puntas."
+            }
+          },
+          {
+            "id": "c08-l2-oi",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "おい",
+                "reading": "おい",
+                "lemmaId": "oi"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eh, tú."
+            },
+            "grammarIds": [
+              "rough-speech"
+            ]
+          },
+          {
+            "id": "c08-l2-me",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Yo?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-you",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tú."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c08-l2-katana",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "刀",
+                "reading": "かたな",
+                "lemmaId": "katana"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Esa espada! ¡Tiene la marca!"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "existence"
+            ]
+          },
+          {
+            "id": "c08-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Raikō."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c08-l2-choose",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "戦う",
+                "reading": "たたかう",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Te vuelves o peleas?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "戦う",
+                "reading": "たたかう",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Peleo!"
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c08-l2-fast",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Fue rápido. Demasiado. Aljoscha atacó dos veces y las dos veces cortó aire. Raikō ni siquiera desenvainó del todo: un golpe con la vaina en la muñeca, otro en las costillas, y Aljoscha estaba en el suelo del puente."
+            }
+          },
+          {
+            "id": "c08-l2-still",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "text": {
+              "es": "Brunhild me miró. Volker me miró. Yo no me moví."
+            }
+          },
+          {
+            "id": "c08-l2-weak",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "弱い",
+                "reading": "よわい",
+                "lemmaId": "yowai"
+              },
+              {
+                "surface": "奴",
+                "reading": "やつ",
+                "lemmaId": "yatsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eres un debilucho."
+            },
+            "grammarIds": [
+              "rough-speech",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c08-l2-dislike",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "そんな",
+                "reading": "そんな",
+                "lemmaId": "sonna"
+              },
+              {
+                "surface": "奴",
+                "reading": "やつ",
+                "lemmaId": "yatsu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "嫌い",
+                "reading": "きらい",
+                "lemmaId": "kirai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No soporto a los tipos así."
+            },
+            "grammarIds": [
+              "rough-speech",
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c08-l2-sign",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es esa marca?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-nope",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "弱い",
+                "reading": "よわい",
+                "lemmaId": "yowai"
+              },
+              {
+                "surface": "奴",
+                "reading": "やつ",
+                "lemmaId": "yatsu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un debilucho no lo entendería."
+            },
+            "grammarIds": [
+              "rough-speech",
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c08-l2-gone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Se fue por el otro lado del puente, sin prisa, silbando."
+            }
+          },
+          {
+            "id": "c08-l2-why",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "戦いません",
+                "reading": "たたかいません",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿usted no lucha?"
+            },
+            "grammarIds": [
+              "verb-negative",
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l2-now",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "今",
+                "reading": "いま",
+                "lemmaId": "ima"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "戦わない",
+                "reading": "たたかわない",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ahora no."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l2-q-weak",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le dice Raikō a Aljoscha?"
+          },
+          "lineId": "c08-l2-weak",
+          "options": [
+            {
+              "es": "Que es un debilucho."
+            },
+            {
+              "es": "Que es fuerte."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "弱い奴: «un tipo débil». 奴 es despectivo."
+          }
+        },
+        {
+          "id": "c08-l2-q-katana",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Volker en la espada de Raikō?"
+          },
+          "lineId": "c08-l2-katana",
+          "options": [
+            {
+              "es": "La marca."
+            },
+            {
+              "es": "Un nombre."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "印がある: «tiene la marca»."
+          }
+        },
+        {
+          "id": "c08-l2-q-omae",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Raikō."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "弱い",
+                "reading": "よわい",
+                "lemmaId": "yowai"
+              },
+              {
+                "surface": "奴",
+                "reading": "やつ",
+                "lemmaId": "yatsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eres un debilucho."
+            },
+            "grammarIds": [
+              "rough-speech",
+              "adjectives"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "お前",
+            "僕"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "お前: «tú», brusco. Se reconoce, no se usa con cualquiera."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c08-l3",
+      "unit": "n5-28",
+      "title": {
+        "es": "La cara del anciano"
+      },
+      "prep": {
+        "grammar": [
+          "become"
+        ],
+        "vocab": [
+          "naru",
+          "tsuyoi",
+          "mina",
+          "chourou",
+          "sora",
+          "akai",
+          "shiroi"
+        ],
+        "cards": [
+          "naru",
+          "tsuyoi",
+          "mina",
+          "chourou",
+          "sora",
+          "akai",
+          "shiroi"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l3-elder-face.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c08-l3-dusk",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al atardecer, el anciano del pueblo nos recibió en la plaza, con té y con prisa. Aljoscha llevaba la muñeca vendada y no hablaba."
+            }
+          },
+          {
+            "id": "c08-l3-notok",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La aldea no está bien."
+            },
+            "grammarIds": [
+              "negation"
+            ]
+          },
+          {
+            "id": "c08-l3-night",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por la noche, a la gente le cambia la cara."
+            },
+            "grammarIds": [
+              "time-ni",
+              "possession",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c08-l3-afraid",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "怖い",
+                "reading": "こわい",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Todos le tienen miedo a la noche."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c08-l3-red",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "空",
+                "reading": "そら",
+                "lemmaId": "sora"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "赤く",
+                "reading": "あかく",
+                "lemmaId": "akai"
+              },
+              {
+                "surface": "なった",
+                "reading": "なった",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El cielo se puso rojo."
+            },
+            "grammarIds": [
+              "become",
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c08-l3-home",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "なる",
+                "reading": "なる",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Se hace de noche. Me voy a casa."
+            },
+            "grammarIds": [
+              "become",
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c08-l3-blink",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Entonces pasó. Durante un instante, lo que dura un parpadeo, la cara del anciano no fue la suya. Fue otra, joven y pálida. Luego volvió."
+            }
+          },
+          {
+            "id": "c08-l3-face",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "変わった",
+                "reading": "かわった",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Le ha cambiado la cara."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c08-l3-eh",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "えっ",
+                "reading": "えっ",
+                "lemmaId": "ett"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Eh?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l3-what",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c08-l3-no",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "いいえ",
+                "reading": "いいえ",
+                "lemmaId": "iie"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Nada."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l3-white",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "白く",
+                "reading": "しろく",
+                "lemmaId": "shiroi"
+              },
+              {
+                "surface": "なった",
+                "reading": "なった",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru se puso blanca."
+            },
+            "grammarIds": [
+              "become",
+              "possession",
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c08-l3-words",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa noche Tsuru no dijo nada más. Yo tampoco. A veces, lo que uno ve necesita una noche entera para convertirse en palabras."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l3-q-face",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Tsuru?"
+          },
+          "lineId": "c08-l3-face",
+          "options": [
+            {
+              "es": "Que al anciano le cambia la cara."
+            },
+            {
+              "es": "Que el cielo se oscurece."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "顔が変わった: «la cara cambió»."
+          }
+        },
+        {
+          "id": "c08-l3-q-akaku",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "空",
+                "reading": "そら",
+                "lemmaId": "sora"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "赤く",
+                "reading": "あかく",
+                "lemmaId": "akai"
+              },
+              {
+                "surface": "なった",
+                "reading": "なった",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El cielo se puso rojo."
+            },
+            "grammarIds": [
+              "become",
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "赤く",
+            "赤い"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con なる, el adjetivo en い pasa a く: 赤い → 赤くなる."
+          }
+        },
+        {
+          "id": "c08-l3-q-night",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa a la gente por la noche?"
+          },
+          "lineId": "c08-l3-night",
+          "options": [
+            {
+              "es": "Les cambia la cara."
+            },
+            {
+              "es": "Se van de la aldea."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "人の顔が変わる."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch08-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "鳥居",
+              "reading": "とりい",
+              "lemmaId": "torii"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "lemmaId": "mae"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あった",
+              "reading": "あった",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Delante del torii había una marca."
+          },
+          "grammarIds": [
+            "position",
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "神社",
+              "reading": "じんじゃ",
+              "lemmaId": "jinja"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "中",
+              "reading": "なか",
+              "lemmaId": "naka"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "石",
+              "reading": "いし",
+              "lemmaId": "ishi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "割れた",
+              "reading": "われた",
+              "lemmaId": "wareru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La piedra de dentro del santuario se partió."
+          },
+          "grammarIds": [
+            "position",
+            "subject-ga",
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "橋",
+              "reading": "はし",
+              "lemmaId": "hashi"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "らいこう",
+              "reading": "らいこう",
+              "lemmaId": "raikou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "刀",
+              "reading": "かたな",
+              "lemmaId": "katana"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使った",
+              "reading": "つかった",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En el puente, Raikō usó su katana."
+          },
+          "grammarIds": [
+            "place-de",
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "弱かった",
+              "reading": "よわかった",
+              "lemmaId": "yowai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha fue débil."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "おい",
+              "reading": "おい",
+              "lemmaId": "oi"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "お前",
+              "reading": "おまえ",
+              "lemmaId": "omae"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "弱い",
+              "reading": "よわい",
+              "lemmaId": "yowai"
+            },
+            {
+              "surface": "奴",
+              "reading": "やつ",
+              "lemmaId": "yatsu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Eh, tú. Eres un debilucho."
+          },
+          "grammarIds": [
+            "rough-speech"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "なった",
+              "reading": "なった",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se hizo de noche."
+          },
+          "grammarIds": [
+            "become",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "長老",
+              "reading": "ちょうろう",
+              "lemmaId": "chourou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "変わった",
+              "reading": "かわった",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Al anciano le cambió la cara."
+          },
+          "grammarIds": [
+            "possession",
+            "subject-ga",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "白かった",
+              "reading": "しろかった",
+              "lemmaId": "shiroi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru estaba pálida."
+          },
+          "grammarIds": [
+            "possession",
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なる",
+              "reading": "なる",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha se hará fuerte."
+          },
+          "grammarIds": [
+            "become"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c08-eval-mae",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde estaba la marca?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "鳥居",
+              "reading": "とりい",
+              "lemmaId": "torii"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "lemmaId": "mae"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あった",
+              "reading": "あった",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Delante del torii había una marca."
+          },
+          "grammarIds": [
+            "position",
+            "existence",
+            "past-verb"
+          ]
+        },
+        "options": [
+          {
+            "es": "Delante del torii."
+          },
+          {
+            "es": "Dentro del santuario."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "前: delante."
+        },
+        "grammarIds": [
+          "position"
+        ]
+      },
+      {
+        "id": "c08-eval-naru",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "なった",
+              "reading": "なった",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Se hizo de noche."
+          },
+          "grammarIds": [
+            "become",
+            "past-verb"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "なった",
+          "あった"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "N + に + なる: «volverse, hacerse»."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      },
+      {
+        "id": "c08-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "お前",
+              "reading": "おまえ",
+              "lemmaId": "omae"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "弱い",
+              "reading": "よわい",
+              "lemmaId": "yowai"
+            },
+            {
+              "surface": "奴",
+              "reading": "やつ",
+              "lemmaId": "yatsu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Eres un debilucho."
+          },
+          "grammarIds": [
+            "rough-speech",
+            "adjectives"
+          ]
+        },
+        "distractors": [
+          "tsuyoi"
+        ],
+        "feedback": {
+          "es": "お前 y 奴 suenan bruscos."
+        },
+        "grammarIds": [
+          "rough-speech"
+        ]
+      },
+      {
+        "id": "c08-eval-face",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dijo Tsuru en la plaza?"
+        },
+        "lineId": "c08-l3-face",
+        "options": [
+          {
+            "es": "Que la cara del anciano cambió."
+          },
+          {
+            "es": "Que tenía frío."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "顔が変わった."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  }
+}

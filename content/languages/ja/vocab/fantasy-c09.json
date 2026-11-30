@@ -1,0 +1,663 @@
+[
+  {
+    "id": "tsumetai",
+    "surface": "冷たい",
+    "reading": "つめたい",
+    "meaning": {
+      "es": "frío (al tacto)"
+    },
+    "forms": [
+      {
+        "surface": "冷たかった",
+        "reading": "つめたかった"
+      },
+      {
+        "surface": "冷たくない",
+        "reading": "つめたくない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "冷たい",
+            "reading": "つめたい",
+            "lemmaId": "tsumetai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El agua está fría."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "川",
+            "reading": "かわ",
+            "lemmaId": "kawa"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "水",
+            "reading": "みず",
+            "lemmaId": "mizu"
+          },
+          {
+            "surface": "より",
+            "reading": "より",
+            "lemmaId": "yori"
+          },
+          {
+            "surface": "冷たい",
+            "reading": "つめたい",
+            "lemmaId": "tsumetai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta agua está más fría que la del río."
+        },
+        "grammarIds": [
+          "comparison"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honmono",
+    "surface": "本物",
+    "reading": "ほんもの",
+    "meaning": {
+      "es": "auténtico; el de verdad"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "これ",
+            "reading": "これ",
+            "lemmaId": "kore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "本物",
+            "reading": "ほんもの",
+            "lemmaId": "honmono"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es auténtico."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dotchi",
+    "surface": "どっち",
+    "reading": "どっち",
+    "meaning": {
+      "es": "cuál (de los dos)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "どっち",
+            "reading": "どっち",
+            "lemmaId": "dotchi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "本物",
+            "reading": "ほんもの",
+            "lemmaId": "honmono"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Cuál es el de verdad?"
+        },
+        "grammarIds": [
+          "subject-ga",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kitsune",
+    "surface": "狐",
+    "reading": "きつね",
+    "meaning": {
+      "es": "zorro"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay un zorro."
+        },
+        "grammarIds": [
+          "existence",
+          "subject-ga"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "山",
+            "reading": "やま",
+            "lemmaId": "yama"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el zorro de la montaña."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "youkai",
+    "surface": "妖怪",
+    "reading": "ようかい",
+    "meaning": {
+      "es": "yōkai, criatura sobrenatural de Akitsu"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "妖怪",
+            "reading": "ようかい",
+            "lemmaId": "youkai"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "怖い",
+            "reading": "こわい",
+            "lemmaId": "kowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Los yōkai dan miedo."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "furui",
+    "surface": "古い",
+    "reading": "ふるい",
+    "meaning": {
+      "es": "viejo, antiguo (cosas y seres)"
+    },
+    "forms": [
+      {
+        "surface": "古く",
+        "reading": "ふるく"
+      },
+      {
+        "surface": "古くない",
+        "reading": "ふるくない"
+      },
+      {
+        "surface": "古かった",
+        "reading": "ふるかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "古い",
+            "reading": "ふるい",
+            "lemmaId": "furui"
+          },
+          {
+            "surface": "神社",
+            "reading": "じんじゃ",
+            "lemmaId": "jinja"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un santuario antiguo."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yasashii",
+    "surface": "優しい",
+    "reading": "やさしい",
+    "meaning": {
+      "es": "amable, bondadoso"
+    },
+    "forms": [
+      {
+        "surface": "優しく",
+        "reading": "やさしく"
+      },
+      {
+        "surface": "優しくない",
+        "reading": "やさしくない"
+      },
+      {
+        "surface": "優しかった",
+        "reading": "やさしかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "つる",
+            "reading": "つる",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "優しい",
+            "reading": "やさしい",
+            "lemmaId": "yasashii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru es amable."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maryoku",
+    "surface": "魔力",
+    "reading": "まりょく",
+    "meaning": {
+      "es": "esencia mágica, poder mágico (lo que deja un hechizo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "魔力",
+            "reading": "まりょく",
+            "lemmaId": "maryoku"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "紫",
+            "reading": "むらさき",
+            "lemmaId": "murasaki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La esencia es morada."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "murasaki",
+    "surface": "紫",
+    "reading": "むらさき",
+    "meaning": {
+      "es": "morado, violeta"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "紫",
+            "reading": "むらさき",
+            "lemmaId": "murasaki"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "霧",
+            "reading": "きり",
+            "lemmaId": "kiri"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una niebla morada."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bin",
+    "surface": "瓶",
+    "reading": "びん",
+    "meaning": {
+      "es": "frasco, botella"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "瓶",
+            "reading": "びん",
+            "lemmaId": "bin"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "持つ",
+            "reading": "もつ",
+            "lemmaId": "motsu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Llevo un frasco."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nokosu",
+    "surface": "残す",
+    "reading": "のこす",
+    "meaning": {
+      "es": "dejar (atrás), dejar rastro"
+    },
+    "forms": [
+      {
+        "surface": "残した",
+        "reading": "のこした"
+      },
+      {
+        "surface": "残さない",
+        "reading": "のこさない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "魔法",
+            "reading": "まほう",
+            "lemmaId": "mahou"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "魔力",
+            "reading": "まりょく",
+            "lemmaId": "maryoku"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "残す",
+            "reading": "のこす",
+            "lemmaId": "nokosu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La magia deja esencia."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "himitsu",
+    "surface": "秘密",
+    "reading": "ひみつ",
+    "meaning": {
+      "es": "secreto"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "それ",
+            "reading": "それ",
+            "lemmaId": "sore"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "秘密",
+            "reading": "ひみつ",
+            "lemmaId": "himitsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eso es un secreto."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2470 @@
+{
+  "id": "fantasy-ja-c07",
+  "title": {
+    "es": "El barco"
+  },
+  "cover": "/stories/fantasy/covers/ch07.webp",
+  "recap": [
+    {
+      "id": "c07-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "三日",
+          "reading": "みっか",
+          "lemmaId": "mikka"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "夜",
+          "reading": "よる",
+          "lemmaId": "yoru"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "印",
+          "reading": "しるし",
+          "lemmaId": "shirushi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "出た",
+          "reading": "でた",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La noche del día tres apareció una marca."
+      },
+      "grammarIds": [
+        "time-ni",
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c07-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "船",
+          "reading": "ふね",
+          "lemmaId": "fune"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "六時",
+          "reading": "ろくじ",
+          "lemmaId": "rokuji"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "出た",
+          "reading": "でた",
+          "lemmaId": "deru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El barco salió a las seis."
+      },
+      "grammarIds": [
+        "time-ni",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c07-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tres días de mar hasta Akitsu. Para algunos de nosotros, demasiados."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c07-l1",
+      "unit": "n5-19",
+      "title": {
+        "es": "En cubierta"
+      },
+      "prep": {
+        "grammar": [
+          "like-dislike"
+        ],
+        "vocab": [
+          "suki",
+          "kirai",
+          "umi",
+          "ocha",
+          "denki",
+          "shashin"
+        ],
+        "cards": [
+          "suki",
+          "kirai",
+          "umi",
+          "ocha",
+          "denki",
+          "shashin"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch07-l1-deck.webp",
+        "background": "/stories/fantasy/backgrounds/port-ship-deck.webp",
+        "lines": [
+          {
+            "id": "c07-l1-grey",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El mar del este es gris y nunca se está quieto. Al segundo día, Brunhild dejó de hablar."
+            }
+          },
+          {
+            "id": "c07-l1-how",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "ブリュンヒルト",
+                "reading": "ブリュンヒルト",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "海",
+                "reading": "うみ",
+                "lemmaId": "umi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どう",
+                "reading": "どう",
+                "lemmaId": "dou"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild, ¿qué tal el mar?"
+            },
+            "grammarIds": [
+              "dou-question"
+            ]
+          },
+          {
+            "id": "c07-l1-sea",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "海",
+                "reading": "うみ",
+                "lemmaId": "umi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "嫌い",
+                "reading": "きらい",
+                "lemmaId": "kirai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me gusta el mar."
+            },
+            "grammarIds": [
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c07-l1-boat",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "嫌い",
+                "reading": "きらい",
+                "lemmaId": "kirai"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tampoco me gustan los barcos."
+            },
+            "grammarIds": [
+              "like-dislike",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c07-l1-teapot",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru, en cambio, había encontrado una tetera en la cocina del barco y no la soltaba."
+            }
+          },
+          {
+            "id": "c07-l1-tea",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "お茶",
+                "reading": "おちゃ",
+                "lemmaId": "ocha"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A mí me gusta el té."
+            },
+            "grammarIds": [
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c07-l1-ask",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker, ¿a ti qué te gusta?"
+            },
+            "grammarIds": [
+              "like-dislike",
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l1-dislike",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "海",
+                "reading": "うみ",
+                "lemmaId": "umi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "嫌い",
+                "reading": "きらい",
+                "lemmaId": "kirai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お茶",
+                "reading": "おちゃ",
+                "lemmaId": "ocha"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "嫌い",
+                "reading": "きらい",
+                "lemmaId": "kirai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me gusta el mar. Ni el té."
+            },
+            "grammarIds": [
+              "like-dislike",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c07-l1-nothing",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me gusta nada."
+            },
+            "grammarIds": [
+              "like-dislike",
+              "negation"
+            ]
+          },
+          {
+            "id": "c07-l1-magic",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A Volker le gusta la magia."
+            },
+            "grammarIds": [
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c07-l1-yes",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "魔法",
+                "reading": "まほう",
+                "lemmaId": "mahou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La magia sí me gusta."
+            },
+            "grammarIds": [
+              "like-dislike"
+            ]
+          },
+          {
+            "id": "c07-l1-smile",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Fue lo único que dijo con una sonrisa en tres días."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c07-l1-q-sea",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué piensa Brunhild del mar?"
+          },
+          "lineId": "c07-l1-sea",
+          "options": [
+            {
+              "es": "No le gusta."
+            },
+            {
+              "es": "Le encanta."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "嫌い: «que disgusta»."
+          }
+        },
+        {
+          "id": "c07-l1-q-tea",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le gusta a Tsuru?"
+          },
+          "lineId": "c07-l1-tea",
+          "options": [
+            {
+              "es": "El té."
+            },
+            {
+              "es": "El mar."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "お茶が好き: «me gusta el té»."
+          }
+        },
+        {
+          "id": "c07-l1-q-ga",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "お茶",
+                "reading": "おちゃ",
+                "lemmaId": "ocha"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "好き",
+                "reading": "すき",
+                "lemmaId": "suki"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A mí me gusta el té."
+            },
+            "grammarIds": [
+              "like-dislike"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "が",
+            "を"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con 好き y 嫌い, lo que gusta lleva が."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c07-l2",
+      "unit": "n5-22",
+      "title": {
+        "es": "Tres monedas"
+      },
+      "prep": {
+        "grammar": [
+          "counters"
+        ],
+        "vocab": [
+          "hitotsu",
+          "futatsu",
+          "hitori",
+          "ore",
+          "futari",
+          "kinka",
+          "sanmai"
+        ],
+        "cards": [
+          "hitotsu",
+          "futatsu",
+          "hitori",
+          "ore",
+          "futari",
+          "kinka",
+          "sanmai"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch07-l2-thief.webp",
+        "background": "/stories/fantasy/backgrounds/port-ship-deck.webp",
+        "lines": [
+          {
+            "id": "c07-l2-count",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "A la mañana siguiente, Volker volcó su bolsa sobre un barril y contó sus monedas de oro. Dos veces."
+            }
+          },
+          {
+            "id": "c07-l2-coins",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "金貨",
+                "reading": "きんか",
+                "lemmaId": "kinka"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "三枚",
+                "reading": "さんまい",
+                "lemmaId": "sanmai"
+              },
+              {
+                "surface": "ない",
+                "reading": "ない",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Me faltan tres monedas de oro!"
+            },
+            "grammarIds": [
+              "counters",
+              "existence",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c07-l2-three",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "三枚",
+                "reading": "さんまい",
+                "lemmaId": "sanmai"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tres?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l2-yesterday",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "あった",
+                "reading": "あった",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Ayer estaban!"
+            },
+            "grammarIds": [
+              "existence",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c07-l2-sword",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "一つ",
+                "reading": "ひとつ",
+                "lemmaId": "hitotsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi espada: una. ¡Todo bien!"
+            },
+            "grammarIds": [
+              "counters",
+              "possession"
+            ]
+          },
+          {
+            "id": "c07-l2-hood",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la cubierta solo había una persona más: una pasajera con capucha, sentada sobre un rollo de cuerda, de espaldas a nosotros."
+            }
+          },
+          {
+            "id": "c07-l2-someone",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí hay alguien."
+            },
+            "grammarIds": [
+              "location",
+              "counters",
+              "existence"
+            ]
+          },
+          {
+            "id": "c07-l2-that",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es esa."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c07-l2-smoke",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild le puso la mano en el hombro. La mano pasó a través de ella, como a través de humo. Un humo morado."
+            }
+          },
+          {
+            "id": "c07-l2-fee",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "金貨",
+                "reading": "きんか",
+                "lemmaId": "kinka"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "三枚",
+                "reading": "さんまい",
+                "lemmaId": "sanmai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "割引",
+                "reading": "わりびき",
+                "lemmaId": "waribiki"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "ない",
+                "reading": "ない",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tres monedas. Sin descuento."
+            },
+            "grammarIds": [
+              "counters",
+              "existence"
+            ]
+          },
+          {
+            "id": "c07-l2-tanya",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Tanya!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c07-l2-hold",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Se rio, se deshizo como niebla y bajó a la bodega atravesando las tablas. Cuando Brunhild abrió la trampilla, abajo solo había barriles."
+            }
+          },
+          {
+            "id": "c07-l2-list",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "魔女",
+                "reading": "まじょ",
+                "lemmaId": "majo"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "金貨",
+                "reading": "きんか",
+                "lemmaId": "kinka"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "三枚",
+                "reading": "さんまい",
+                "lemmaId": "sanmai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Una bruja y tres monedas."
+            },
+            "grammarIds": [
+              "counters"
+            ]
+          },
+          {
+            "id": "c07-l2-good",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Buen barco."
+            },
+            "grammarIds": [
+              "adjectives",
+              "identity"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c07-l2-q-coins",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le falta a Volker?"
+          },
+          "lineId": "c07-l2-coins",
+          "options": [
+            {
+              "es": "Tres monedas de oro."
+            },
+            {
+              "es": "Su escudo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "金貨が三枚ない: «faltan tres monedas»."
+          }
+        },
+        {
+          "id": "c07-l2-q-someone",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién hay en la cubierta?"
+          },
+          "lineId": "c07-l2-someone",
+          "options": [
+            {
+              "es": "Una persona con capucha."
+            },
+            {
+              "es": "Dos marineros."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "あそこに一人いる: «allí hay una persona»."
+          }
+        },
+        {
+          "id": "c07-l2-q-hitori",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "あそこ",
+                "reading": "あそこ",
+                "lemmaId": "asoko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Allí hay alguien."
+            },
+            "grammarIds": [
+              "location",
+              "counters",
+              "existence"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "一人",
+            "一つ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Para personas, 一人; para cosas, 一つ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c07-l3",
+      "unit": "n5-23",
+      "title": {
+        "es": "En la proa"
+      },
+      "prep": {
+        "grammar": [
+          "donna"
+        ],
+        "vocab": [
+          "donna",
+          "kuni",
+          "yama",
+          "kiri",
+          "kodomo",
+          "dareka",
+          "tasukeru"
+        ],
+        "cards": [
+          "donna",
+          "kuni",
+          "yama",
+          "kiri",
+          "kodomo",
+          "dareka",
+          "tasukeru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch07-l3-bow.webp",
+        "background": "/stories/fantasy/backgrounds/port-ship-deck.webp",
+        "lines": [
+          {
+            "id": "c07-l3-bow",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La última noche no había viento. Aljoscha encontró a Tsuru en la proa, con una taza de té entre las manos, mirando la oscuridad."
+            }
+          },
+          {
+            "id": "c07-l3-country",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "国",
+                "reading": "くに",
+                "lemmaId": "kuni"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo es Akitsu?"
+            },
+            "grammarIds": [
+              "donna",
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l3-mountains",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "国",
+                "reading": "くに",
+                "lemmaId": "kuni"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "霧",
+                "reading": "きり",
+                "lemmaId": "kiri"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "国",
+                "reading": "くに",
+                "lemmaId": "kuni"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un país de montañas. Un país de niebla."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c07-l3-which",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué clase de montañas?"
+            },
+            "grammarIds": [
+              "donna",
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l3-high",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "高い",
+                "reading": "たかい",
+                "lemmaId": "takai"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "怖い",
+                "reading": "こわい",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Montañas altas. Montañas que dan miedo."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c07-l3-but",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero buenas montañas."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c07-l3-child",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "子供",
+                "reading": "こども",
+                "lemmaId": "kodomo"
+              },
+              {
+                "surface": "だった",
+                "reading": "だった",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y tú? ¿Cómo eras de niña?"
+            },
+            "grammarIds": [
+              "donna",
+              "past-adjective",
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l3-wait",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru tardó en contestar. Tanto, que Aljoscha pensó que no lo haría."
+            }
+          },
+          {
+            "id": "c07-l3-alone",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "だった",
+                "reading": "だった",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estuve sola en la montaña."
+            },
+            "grammarIds": [
+              "place-de",
+              "past-adjective"
+            ]
+          },
+          {
+            "id": "c07-l3-night",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "だった",
+                "reading": "だった",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "怖かった",
+                "reading": "こわかった",
+                "lemmaId": "kowai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Era de noche. Tenía miedo."
+            },
+            "grammarIds": [
+              "past-adjective"
+            ]
+          },
+          {
+            "id": "c07-l3-helped",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "誰か",
+                "reading": "だれか",
+                "lemmaId": "dareka"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "助けた",
+                "reading": "たすけた",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero alguien me salvó."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "object-wo",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c07-l3-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c07-l3-dunno",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "分からない",
+                "reading": "わからない",
+                "lemmaId": "wakaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No lo sé."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c07-l3-lights",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No lo dijo como quien no lo sabe. Lo dijo como quien no quiere decirlo. Entonces, en la niebla de delante, se encendieron las primeras luces de Akitsu."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c07-l3-q-country",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pregunta Aljoscha a Tsuru primero?"
+          },
+          "lineId": "c07-l3-country",
+          "options": [
+            {
+              "es": "Cómo es Akitsu."
+            },
+            {
+              "es": "Dónde está Akitsu."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "どんな国？: «¿qué clase de país?»."
+          }
+        },
+        {
+          "id": "c07-l3-q-helped",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasó a Tsuru de niña?"
+          },
+          "lineId": "c07-l3-helped",
+          "options": [
+            {
+              "es": "Alguien la salvó en la montaña."
+            },
+            {
+              "es": "Se fue sola de Akitsu."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "誰かが私を助けた: «alguien me salvó»."
+          }
+        },
+        {
+          "id": "c07-l3-q-donna",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "どんな",
+                "reading": "どんな",
+                "lemmaId": "donna"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué clase de montañas?"
+            },
+            "grammarIds": [
+              "donna",
+              "question"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "どんな",
+            "どこ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "どんな + nombre pregunta cómo es algo."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch07-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "海",
+              "reading": "うみ",
+              "lemmaId": "umi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Brunhild no le gusta el mar."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "お茶",
+              "reading": "おちゃ",
+              "lemmaId": "ocha"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "好き",
+              "reading": "すき",
+              "lemmaId": "suki"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Tsuru le gusta el té."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "船",
+              "reading": "ふね",
+              "lemmaId": "fune"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En el barco había una bruja."
+          },
+          "grammarIds": [
+            "counters",
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "フォルカー",
+              "reading": "フォルカー",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "金貨",
+              "reading": "きんか",
+              "lemmaId": "kinka"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "三枚",
+              "reading": "さんまい",
+              "lemmaId": "sanmai"
+            },
+            {
+              "surface": "ない",
+              "reading": "ない",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Volker le faltan tres monedas de oro."
+          },
+          "grammarIds": [
+            "counters",
+            "existence",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "国",
+              "reading": "くに",
+              "lemmaId": "kuni"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cómo es Akitsu?"
+          },
+          "grammarIds": [
+            "donna",
+            "question"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "山",
+              "reading": "やま",
+              "lemmaId": "yama"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "国",
+              "reading": "くに",
+              "lemmaId": "kuni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "霧",
+              "reading": "きり",
+              "lemmaId": "kiri"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "国",
+              "reading": "くに",
+              "lemmaId": "kuni"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Un país de montañas. Un país de niebla."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "子供",
+              "reading": "こども",
+              "lemmaId": "kodomo"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "山",
+              "reading": "やま",
+              "lemmaId": "yama"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "De niña, Tsuru estuvo sola en la montaña."
+          },
+          "grammarIds": [
+            "possession",
+            "place-de",
+            "past-adjective"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "誰か",
+              "reading": "だれか",
+              "lemmaId": "dareka"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助けた",
+              "reading": "たすけた",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Alguien salvó a Tsuru."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "object-wo",
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "霧",
+              "reading": "きり",
+              "lemmaId": "kiri"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "港",
+              "reading": "みなと",
+              "lemmaId": "minato"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Un puerto de niebla."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es Akitsu."
+          },
+          "grammarIds": [
+            "identity"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c07-eval-sea",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ブリュンヒルト",
+              "reading": "ブリュンヒルト",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "海",
+              "reading": "うみ",
+              "lemmaId": "umi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "嫌い",
+              "reading": "きらい",
+              "lemmaId": "kirai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Brunhild no le gusta el mar."
+          },
+          "grammarIds": [
+            "like-dislike"
+          ]
+        },
+        "options": [
+          {
+            "es": "A Brunhild no le gusta el mar."
+          },
+          {
+            "es": "A Brunhild le gusta el mar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "嫌い: «que disgusta»."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      },
+      {
+        "id": "c07-eval-hitori",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "船",
+              "reading": "ふね",
+              "lemmaId": "fune"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "魔女",
+              "reading": "まじょ",
+              "lemmaId": "majo"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En el barco había una bruja."
+          },
+          "grammarIds": [
+            "counters",
+            "existence",
+            "past-verb"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "一人",
+          "一つ"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Una persona: 一人."
+        },
+        "grammarIds": [
+          "counters"
+        ]
+      },
+      {
+        "id": "c07-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "どんな",
+              "reading": "どんな",
+              "lemmaId": "donna"
+            },
+            {
+              "surface": "国",
+              "reading": "くに",
+              "lemmaId": "kuni"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Cómo es Akitsu?"
+          },
+          "grammarIds": [
+            "donna",
+            "question"
+          ]
+        },
+        "distractors": [
+          "yama"
+        ],
+        "feedback": {
+          "es": "どんな va delante del nombre: どんな国."
+        },
+        "grammarIds": [
+          "donna"
+        ]
+      },
+      {
+        "id": "c07-eval-helped",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué cuenta Tsuru en la proa?"
+        },
+        "lineId": "c07-l3-helped",
+        "options": [
+          {
+            "es": "Que alguien la salvó de niña."
+          },
+          {
+            "es": "Que nunca estuvo en la montaña."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "誰かが私を助けた."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  }
+}

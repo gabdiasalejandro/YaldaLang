@@ -1,0 +1,602 @@
+[
+  {
+    "id": "torii",
+    "surface": "鳥居",
+    "reading": "とりい",
+    "meaning": {
+      "es": "torii, el arco rojo de entrada de un santuario"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "鳥居",
+            "reading": "とりい",
+            "lemmaId": "torii"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "前",
+            "reading": "まえ",
+            "lemmaId": "mae"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay alguien delante del torii."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ishi",
+    "surface": "石",
+    "reading": "いし",
+    "meaning": {
+      "es": "piedra"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "神社",
+            "reading": "じんじゃ",
+            "lemmaId": "jinja"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "中",
+            "reading": "なか",
+            "lemmaId": "naka"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "石",
+            "reading": "いし",
+            "lemmaId": "ishi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Dentro del santuario hay una piedra."
+        },
+        "grammarIds": [
+          "position",
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wareru",
+    "surface": "割れる",
+    "reading": "われる",
+    "meaning": {
+      "es": "romperse, partirse"
+    },
+    "forms": [
+      {
+        "surface": "割れた",
+        "reading": "われた"
+      },
+      {
+        "surface": "割れない",
+        "reading": "われない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "石",
+            "reading": "いし",
+            "lemmaId": "ishi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "割れた",
+            "reading": "われた",
+            "lemmaId": "wareru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La piedra se partió."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "封印",
+            "reading": "ふういん",
+            "lemmaId": "fuuin"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "割れる",
+            "reading": "われる",
+            "lemmaId": "wareru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El sello se rompe."
+        },
+        "grammarIds": [
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "raikou",
+    "kind": "name",
+    "surface": "らいこう",
+    "reading": "らいこう",
+    "meaning": {
+      "es": "Raikō (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "らいこう",
+            "reading": "らいこう",
+            "lemmaId": "raikou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es Raikō."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yowai",
+    "surface": "弱い",
+    "reading": "よわい",
+    "meaning": {
+      "es": "débil"
+    },
+    "forms": [
+      {
+        "surface": "弱く",
+        "reading": "よわく"
+      },
+      {
+        "surface": "弱くない",
+        "reading": "よわくない"
+      },
+      {
+        "surface": "弱かった",
+        "reading": "よわかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "お前",
+            "reading": "おまえ",
+            "lemmaId": "omae"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "弱い",
+            "reading": "よわい",
+            "lemmaId": "yowai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eres débil."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "弱い",
+            "reading": "よわい",
+            "lemmaId": "yowai"
+          },
+          {
+            "surface": "奴",
+            "reading": "やつ",
+            "lemmaId": "yatsu"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un tipo débil."
+        },
+        "grammarIds": [
+          "rough-speech",
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "katana",
+    "surface": "刀",
+    "reading": "かたな",
+    "meaning": {
+      "es": "katana, la espada curva de Akitsu"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "刀",
+            "reading": "かたな",
+            "lemmaId": "katana"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "印",
+            "reading": "しるし",
+            "lemmaId": "shirushi"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La katana tiene una marca."
+        },
+        "grammarIds": [
+          "existence",
+          "subject-ga"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chourou",
+    "surface": "長老",
+    "reading": "ちょうろう",
+    "meaning": {
+      "es": "anciano del pueblo (el que lo dirige)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "村",
+            "reading": "むら",
+            "lemmaId": "mura"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "長老",
+            "reading": "ちょうろう",
+            "lemmaId": "chourou"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el anciano de la aldea."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sora",
+    "surface": "空",
+    "reading": "そら",
+    "meaning": {
+      "es": "cielo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "空",
+            "reading": "そら",
+            "lemmaId": "sora"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "赤い",
+            "reading": "あかい",
+            "lemmaId": "akai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El cielo está rojo."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akai",
+    "surface": "赤い",
+    "reading": "あかい",
+    "meaning": {
+      "es": "rojo"
+    },
+    "forms": [
+      {
+        "surface": "赤く",
+        "reading": "あかく"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "鳥居",
+            "reading": "とりい",
+            "lemmaId": "torii"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "赤い",
+            "reading": "あかい",
+            "lemmaId": "akai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El torii es rojo."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "空",
+            "reading": "そら",
+            "lemmaId": "sora"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "赤く",
+            "reading": "あかく",
+            "lemmaId": "akai"
+          },
+          {
+            "surface": "なった",
+            "reading": "なった",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El cielo se puso rojo."
+        },
+        "grammarIds": [
+          "become",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shiroi",
+    "surface": "白い",
+    "reading": "しろい",
+    "meaning": {
+      "es": "blanco"
+    },
+    "forms": [
+      {
+        "surface": "白く",
+        "reading": "しろく"
+      },
+      {
+        "surface": "白かった",
+        "reading": "しろかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "顔",
+            "reading": "かお",
+            "lemmaId": "kao"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "白く",
+            "reading": "しろく",
+            "lemmaId": "shiroi"
+          },
+          {
+            "surface": "なった",
+            "reading": "なった",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Se le puso la cara blanca."
+        },
+        "grammarIds": [
+          "become",
+          "past-verb"
+        ]
+      }
+    ]
+  }
+]

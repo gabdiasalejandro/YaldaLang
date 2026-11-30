@@ -1,0 +1,2650 @@
+{
+  "id": "fantasy-ja-c06",
+  "title": {
+    "es": "La carta de Akitsu"
+  },
+  "cover": "/stories/fantasy/covers/ch06.webp",
+  "recap": [
+    {
+      "id": "c06-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "水車",
+          "reading": "すいしゃ",
+          "lemmaId": "suisha"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "動いた",
+          "reading": "うごいた",
+          "lemmaId": "ugoku"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El molino se movió."
+      },
+      "grammarIds": [
+        "subject-ga",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c06-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "川",
+          "reading": "かわ",
+          "lemmaId": "kawa"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "印",
+          "reading": "しるし",
+          "lemmaId": "shirushi"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "あった",
+          "reading": "あった",
+          "lemmaId": "aru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En el río había una marca."
+      },
+      "grammarIds": [
+        "existence",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c06-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "ターニャ",
+          "reading": "ターニャ",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "の",
+          "reading": "の",
+          "lemmaId": "no"
+        },
+        {
+          "surface": "魔法",
+          "reading": "まほう",
+          "lemmaId": "mahou"
+        },
+        {
+          "surface": "じゃなかった",
+          "reading": "じゃなかった",
+          "lemmaId": "janai"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "No era magia de Tanya."
+      },
+      "grammarIds": [
+        "past-adjective",
+        "possession"
+      ]
+    },
+    {
+      "id": "c06-recap-4",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Esa noche les conté la leyenda de Iliá. A la mañana siguiente volvimos a la capital: una marca así no se le cuenta a un escribano. Se le cuenta al rey."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c06-l1",
+      "unit": "n5-13",
+      "title": {
+        "es": "El rey y la carta"
+      },
+      "prep": {
+        "grammar": [
+          "time-ni"
+        ],
+        "vocab": [
+          "itsu",
+          "hachiji",
+          "juuniji",
+          "ousama",
+          "mikka",
+          "jinja",
+          "deru",
+          "kao",
+          "kawaru"
+        ],
+        "cards": [
+          "itsu",
+          "hachiji",
+          "juuniji",
+          "ousama",
+          "mikka",
+          "jinja",
+          "deru",
+          "kao",
+          "kawaru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l1-throne.webp",
+        "background": "/stories/fantasy/backgrounds/throne-hall.webp",
+        "lines": [
+          {
+            "id": "c06-l1-hall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La sala del trono olía a cera y a nieve. El rey Berendéi escuchó mi informe sin interrumpirme: la rueda, el círculo roto de siete puntas, Tanya marchándose sin cobrar."
+            }
+          },
+          {
+            "id": "c06-l1-mark",
+            "kind": "dialogue",
+            "speaker": "berendei",
+            "tokens": [
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Una marca, ¿eh?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-letter",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "王様",
+                "reading": "おうさま",
+                "lemmaId": "ousama"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "あります",
+                "reading": "あります",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Majestad, hay una carta."
+            },
+            "grammarIds": [
+              "existence",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c06-l1-akitsu",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "手紙",
+                "reading": "てがみ",
+                "lemmaId": "tegami"
+              },
+              {
+                "surface": "です",
+                "reading": "です",
+                "lemmaId": "desu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es una carta de una aldea de Akitsu."
+            },
+            "grammarIds": [
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c06-l1-seal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga de la corte rompió el lacre y leyó en voz alta, despacio, como quien lee una receta."
+            }
+          },
+          {
+            "id": "c06-l1-read",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por la noche, a la gente de la aldea le cambia la cara."
+            },
+            "grammarIds": [
+              "time-ni",
+              "possession",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c06-l1-face",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "変わる",
+                "reading": "かわる",
+                "lemmaId": "kawaru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Le cambia la cara?"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-when",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "いつ",
+                "reading": "いつ",
+                "lemmaId": "itsu"
+              },
+              {
+                "surface": "出た",
+                "reading": "でた",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo apareció la marca?"
+            },
+            "grammarIds": [
+              "time-ni",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-third",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "三日",
+                "reading": "みっか",
+                "lemmaId": "mikka"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "出ました",
+                "reading": "でました",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Apareció la noche del día tres."
+            },
+            "grammarIds": [
+              "time-ni",
+              "possession",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c06-l1-where",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "どこ",
+                "reading": "どこ",
+                "lemmaId": "doko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde?"
+            },
+            "grammarIds": [
+              "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-shrine",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "村",
+                "reading": "むら",
+                "lemmaId": "mura"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "神社",
+                "reading": "じんじゃ",
+                "lemmaId": "jinja"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "En el santuario de la aldea."
+            },
+            "grammarIds": [
+              "possession"
+            ]
+          },
+          {
+            "id": "c06-l1-tsuru",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru no dijo nada. Pero cuando la maga nombró la montaña de la aldea, se le fue el color de la cara."
+            }
+          },
+          {
+            "id": "c06-l1-go",
+            "kind": "dialogue",
+            "speaker": "berendei",
+            "tokens": [
+              {
+                "surface": "ワシリーサ",
+                "reading": "ワシリーサ",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vasilisa, ¿irás a Akitsu?"
+            },
+            "grammarIds": [
+              "destination-ni",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l1-yes",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "行きます",
+                "reading": "いきます",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Iré."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c06-l1-fold",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga dobló la carta antes de que nadie más pudiera verla. Una carta de una aldea perdida en las montañas de Akitsu, en la corte antes que nosotros. No le di más vueltas. Entonces."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l1-q-when",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuándo apareció la marca?"
+          },
+          "lineId": "c06-l1-third",
+          "options": [
+            {
+              "es": "La noche del día tres."
+            },
+            {
+              "es": "A las doce del mediodía."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "三日の夜に: に marca el momento."
+          }
+        },
+        {
+          "id": "c06-l1-q-read",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice la carta que pasa por la noche?"
+          },
+          "lineId": "c06-l1-read",
+          "options": [
+            {
+              "es": "A la gente le cambia la cara."
+            },
+            {
+              "es": "La gente se va de la aldea."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "顔が変わる: «la cara cambia»."
+          }
+        },
+        {
+          "id": "c06-l1-q-ni",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de la maga."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "三日",
+                "reading": "みっか",
+                "lemmaId": "mikka"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "夜",
+                "reading": "よる",
+                "lemmaId": "yoru"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "出ました",
+                "reading": "でました",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Apareció la noche del día tres."
+            },
+            "grammarIds": [
+              "time-ni",
+              "possession",
+              "past-verb"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "に",
+            "を"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Un momento concreto lleva に."
+          }
+        },
+        {
+          "id": "c06-l1-q-itsu",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "いつ",
+                "reading": "いつ",
+                "lemmaId": "itsu"
+              },
+              {
+                "surface": "出た",
+                "reading": "でた",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo apareció la marca?"
+            },
+            "grammarIds": [
+              "time-ni",
+              "past-verb",
+              "question"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "いつ",
+            "どこ"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "いつ pregunta «cuándo» y va sin に."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c06-l2",
+      "unit": "n5-14",
+      "title": {
+        "es": "Del puerto al puerto"
+      },
+      "prep": {
+        "grammar": [
+          "hours-range"
+        ],
+        "vocab": [
+          "made",
+          "fune",
+          "rokuji",
+          "minato",
+          "kippu",
+          "ima",
+          "jikan",
+          "shigoto",
+          "suru"
+        ],
+        "cards": [
+          "made",
+          "fune",
+          "rokuji",
+          "minato",
+          "kippu",
+          "ima",
+          "jikan",
+          "shigoto",
+          "suru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l2-departure.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c06-l2-map",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el patio, Volker había extendido el mapa sobre un barril y hacía cuentas con los dedos."
+            }
+          },
+          {
+            "id": "c06-l2-ship",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "六時",
+                "reading": "ろくじ",
+                "lemmaId": "rokuji"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "出る",
+                "reading": "でる",
+                "lemmaId": "deru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El barco sale a las seis."
+            },
+            "grammarIds": [
+              "time-ni"
+            ]
+          },
+          {
+            "id": "c06-l2-boat",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un barco?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l2-port",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "ザリャーナ",
+                "reading": "ザリャーナ",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "港",
+                "reading": "みなと",
+                "lemmaId": "minato"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "港",
+                "reading": "みなと",
+                "lemmaId": "minato"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "三日",
+                "reading": "みっか",
+                "lemmaId": "mikka"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Del puerto de Zarjana al puerto de Akitsu, tres días."
+            },
+            "grammarIds": [
+              "hours-range",
+              "possession"
+            ]
+          },
+          {
+            "id": "c06-l2-green",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild no dijo nada, pero se puso un poco verde. Volker repartió los pasajes como si fueran premios."
+            }
+          },
+          {
+            "id": "c06-l2-ticket",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "切符",
+                "reading": "きっぷ",
+                "lemmaId": "kippu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es el pasaje."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "identity"
+            ]
+          },
+          {
+            "id": "c06-l2-time",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "六時",
+                "reading": "ろくじ",
+                "lemmaId": "rokuji"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "時間",
+                "reading": "じかん",
+                "lemmaId": "jikan"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hay tiempo hasta las seis!"
+            },
+            "grammarIds": [
+              "hours-range",
+              "existence",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c06-l2-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "戦います",
+                "reading": "たたかいます",
+                "lemmaId": "tatakau"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿luchamos?"
+            },
+            "grammarIds": [
+              "verb-dictionary",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l2-disarm",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "text": {
+              "es": "No desenvainé. Aljoscha atacó; di medio paso a un lado, le tomé la muñeca y su espada acabó en la nieve. Otra vez. Lo hacía cada mañana desde que llegó al cuartel."
+            }
+          },
+          {
+            "id": "c06-l2-work",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "今",
+                "reading": "いま",
+                "lemmaId": "ima"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "仕事",
+                "reading": "しごと",
+                "lemmaId": "shigoto"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "時間",
+                "reading": "じかん",
+                "lemmaId": "jikan"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ahora es hora de trabajar."
+            },
+            "grammarIds": [
+              "identity",
+              "possession"
+            ]
+          },
+          {
+            "id": "c06-l2-training",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "六時",
+                "reading": "ろくじ",
+                "lemmaId": "rokuji"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "八時",
+                "reading": "はちじ",
+                "lemmaId": "hachiji"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "En el barco también: de seis a ocho, espada."
+            },
+            "grammarIds": [
+              "hours-range",
+              "place-de",
+              "additive-mo"
+            ]
+          },
+          {
+            "id": "c06-l2-hai",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "はい",
+                "reading": "はい",
+                "lemmaId": "hai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, capitana."
+            },
+            "grammarIds": []
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l2-q-port",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuánto dura el viaje?"
+          },
+          "lineId": "c06-l2-port",
+          "options": [
+            {
+              "es": "Tres días, de puerto a puerto."
+            },
+            {
+              "es": "Hasta las seis."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "から… まで: «de… a…»."
+          }
+        },
+        {
+          "id": "c06-l2-q-ship",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿A qué hora sale el barco?"
+          },
+          "lineId": "c06-l2-ship",
+          "options": [
+            {
+              "es": "A las seis."
+            },
+            {
+              "es": "A las ocho."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "六時に出る: «sale a las seis»."
+          }
+        },
+        {
+          "id": "c06-l2-q-made",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa lo que dice Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "港",
+                "reading": "みなと",
+                "lemmaId": "minato"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "港",
+                "reading": "みなと",
+                "lemmaId": "minato"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "三日",
+                "reading": "みっか",
+                "lemmaId": "mikka"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "De puerto a puerto, tres días."
+            },
+            "grammarIds": [
+              "hours-range"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "まで",
+            "に"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "まで marca el final: «hasta»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c06-l3",
+      "unit": "n5-16",
+      "title": {
+        "es": "La noche antes"
+      },
+      "prep": {
+        "grammar": [
+          "invitation"
+        ],
+        "vocab": [
+          "taberu",
+          "eki",
+          "issho",
+          "onigiri",
+          "nimotsu",
+          "un"
+        ],
+        "cards": [
+          "taberu",
+          "eki",
+          "issho",
+          "onigiri",
+          "nimotsu",
+          "un"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l3-packing.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c06-l3-night",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa noche el cuartel dormía. Tsuru no. Metía hierbas en el morral, una por una, sin hacer ruido."
+            }
+          },
+          {
+            "id": "c06-l3-bag",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "荷物",
+                "reading": "にもつ",
+                "lemmaId": "nimotsu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, ¿haces el equipaje?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l3-home",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "うん",
+                "reading": "うん",
+                "lemmaId": "un"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "帰る",
+                "reading": "かえる",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Vuelvo a Akitsu."
+            },
+            "grammarIds": [
+              "destination-ni"
+            ]
+          },
+          {
+            "id": "c06-l3-house",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "あきつ",
+                "reading": "あきつ",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tu casa está en Akitsu?"
+            },
+            "grammarIds": [
+              "possession",
+              "existence",
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l3-yes",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí."
+            },
+            "grammarIds": [
+              "existence"
+            ]
+          },
+          {
+            "id": "c06-l3-rice",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No dijo más. Aljoscha esperó. Luego sacó del bolsillo dos bolas de arroz envueltas en un paño: las había robado de la cocina."
+            }
+          },
+          {
+            "id": "c06-l3-onigiri",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "おにぎり",
+                "reading": "おにぎり",
+                "lemmaId": "onigiri"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "食べない",
+                "reading": "たべない",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Nos comemos un onigiri?"
+            },
+            "grammarIds": [
+              "invitation"
+            ]
+          },
+          {
+            "id": "c06-l3-eat",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "食べる",
+                "reading": "たべる",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vale."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
+          },
+          {
+            "id": "c06-l3-floor",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Comieron sentados en el suelo, entre mapas enrollados. Fuera nevaba."
+            }
+          },
+          {
+            "id": "c06-l3-together",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "一緒",
+                "reading": "いっしょ",
+                "lemmaId": "issho"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行きましょう",
+                "reading": "いきましょう",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, vamos juntos."
+            },
+            "grammarIds": [
+              "invitation"
+            ]
+          },
+          {
+            "id": "c06-l3-issho",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "一緒",
+                "reading": "いっしょ",
+                "lemmaId": "issho"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Juntos?"
+            },
+            "grammarIds": [
+              "question"
+            ]
+          },
+          {
+            "id": "c06-l3-sure",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "一緒",
+                "reading": "いっしょ",
+                "lemmaId": "issho"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Juntos."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c06-l3-smile",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru sonrió a medias, como quien agradece algo que todavía no puede contar."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l3-q-onigiri",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le propone Aljoscha a Tsuru primero?"
+          },
+          "lineId": "c06-l3-onigiri",
+          "options": [
+            {
+              "es": "Comer un onigiri."
+            },
+            {
+              "es": "Ir a la estación."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "食べない？: una pregunta negativa que invita."
+          }
+        },
+        {
+          "id": "c06-l3-q-home",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Adónde vuelve Tsuru?"
+          },
+          "lineId": "c06-l3-home",
+          "options": [
+            {
+              "es": "A Akitsu."
+            },
+            {
+              "es": "Al molino."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "あきつに帰る: «vuelvo a Akitsu»."
+          }
+        },
+        {
+          "id": "c06-l3-q-mashou",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la invitación de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "一緒",
+                "reading": "いっしょ",
+                "lemmaId": "issho"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "行きましょう",
+                "reading": "いきましょう",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vamos juntos."
+            },
+            "grammarIds": [
+              "invitation"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "行きましょう",
+            "行きました"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "ましょう propone hacer algo juntos."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch06-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "三日",
+              "reading": "みっか",
+              "lemmaId": "mikka"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "出た",
+              "reading": "でた",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La noche del día tres apareció una marca en una aldea de Akitsu."
+          },
+          "grammarIds": [
+            "time-ni",
+            "possession",
+            "subject-ga",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "村",
+              "reading": "むら",
+              "lemmaId": "mura"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "顔",
+              "reading": "かお",
+              "lemmaId": "kao"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "変わる",
+              "reading": "かわる",
+              "lemmaId": "kawaru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por la noche, a la gente de la aldea le cambia la cara."
+          },
+          "grammarIds": [
+            "time-ni",
+            "possession",
+            "subject-ga"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "船",
+              "reading": "ふね",
+              "lemmaId": "fune"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "六時",
+              "reading": "ろくじ",
+              "lemmaId": "rokuji"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "出る",
+              "reading": "でる",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco sale a las seis."
+          },
+          "grammarIds": [
+            "time-ni"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "港",
+              "reading": "みなと",
+              "lemmaId": "minato"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "港",
+              "reading": "みなと",
+              "lemmaId": "minato"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "三日",
+              "reading": "みっか",
+              "lemmaId": "mikka"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "De puerto a puerto, tres días."
+          },
+          "grammarIds": [
+            "hours-range"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "一緒",
+              "reading": "いっしょ",
+              "lemmaId": "issho"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行きましょう",
+              "reading": "いきましょう",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vamos juntos."
+          },
+          "grammarIds": [
+            "invitation"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "その",
+              "reading": "その",
+              "lemmaId": "sono"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "屋根",
+              "reading": "やね",
+              "lemmaId": "yane"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esa noche, Tanya está en un tejado."
+          },
+          "grammarIds": [
+            "demonstratives",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "印",
+              "reading": "しるし",
+              "lemmaId": "shirushi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見る",
+              "reading": "みる",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya mira la marca."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "切符",
+              "reading": "きっぷ",
+              "lemmaId": "kippu"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya también lleva un pasaje."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "六時",
+              "reading": "ろくじ",
+              "lemmaId": "rokuji"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "船",
+              "reading": "ふね",
+              "lemmaId": "fune"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "切符",
+              "reading": "きっぷ",
+              "lemmaId": "kippu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un pasaje del barco de las seis."
+          },
+          "grammarIds": [
+            "possession",
+            "identity"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "あきつ",
+              "reading": "あきつ",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行く",
+              "reading": "いく",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya también va a Akitsu."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "destination-ni"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c06-eval-ship",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "船",
+              "reading": "ふね",
+              "lemmaId": "fune"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "六時",
+              "reading": "ろくじ",
+              "lemmaId": "rokuji"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "出る",
+              "reading": "でる",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco sale a las seis."
+          },
+          "grammarIds": [
+            "time-ni"
+          ]
+        },
+        "options": [
+          {
+            "es": "El barco sale a las seis."
+          },
+          {
+            "es": "El barco llega a las seis."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "六時に出る: «sale a las seis»."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      },
+      {
+        "id": "c06-eval-kara",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "六時",
+              "reading": "ろくじ",
+              "lemmaId": "rokuji"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "八時",
+              "reading": "はちじ",
+              "lemmaId": "hachiji"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "De seis a ocho, espada."
+          },
+          "grammarIds": [
+            "hours-range"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "から",
+          "まで"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "から marca el inicio y まで, el final."
+        },
+        "grammarIds": [
+          "hours-range"
+        ]
+      },
+      {
+        "id": "c06-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "一緒",
+              "reading": "いっしょ",
+              "lemmaId": "issho"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行きましょう",
+              "reading": "いきましょう",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vamos juntos."
+          },
+          "grammarIds": [
+            "invitation"
+          ]
+        },
+        "distractors": [
+          "taberu"
+        ],
+        "feedback": {
+          "es": "ましょう: «hagámoslo»."
+        },
+        "grammarIds": [
+          "invitation"
+        ]
+      },
+      {
+        "id": "c06-eval-when",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta Vasilisa en la sala del trono?"
+        },
+        "lineId": "c06-l1-when",
+        "options": [
+          {
+            "es": "Cuándo apareció la marca."
+          },
+          {
+            "es": "Dónde está Tanya."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "いつ出た？: «¿cuándo apareció?»."
+        },
+        "grammarIds": [
+          "time-ni"
+        ]
+      },
+      {
+        "id": "c06-eval-tanya",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué descubrimos al final?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "切符",
+              "reading": "きっぷ",
+              "lemmaId": "kippu"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "持つ",
+              "reading": "もつ",
+              "lemmaId": "motsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya también lleva un pasaje."
+          },
+          "grammarIds": [
+            "additive-mo",
+            "object-wo"
+          ]
+        },
+        "options": [
+          {
+            "es": "Que Tanya también lleva un pasaje."
+          },
+          {
+            "es": "Que Tanya vende pasajes."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "ターニャも切符を持つ."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "object-wo"
+        ]
+      }
+    ]
+  }
+}
