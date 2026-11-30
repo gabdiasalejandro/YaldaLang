@@ -1,0 +1,901 @@
+{
+  "id": "fantasy-ja-lore01",
+  "title": {
+    "es": "La leyenda de Iliá"
+  },
+  "cover": "/stories/fantasy/lore/iliya-cover.webp",
+  "after": 5,
+  "prep": {
+    "vocab": [
+      "eiyuu",
+      "tsuyoi",
+      "machi",
+      "kieru",
+      "suru",
+      "minna",
+      "haka",
+      "sou",
+      "iu"
+    ],
+    "cards": [
+      "eiyuu",
+      "tsuyoi",
+      "machi",
+      "kieru",
+      "suru",
+      "minna",
+      "haka",
+      "sou",
+      "iu"
+    ]
+  },
+  "sections": [
+    {
+      "lines": [
+        {
+          "id": "lore01-hero",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "英雄",
+              "reading": "えいゆう",
+              "lemmaId": "eiyuu"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Iliá era un héroe."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        {
+          "id": "lore01-strong",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "強かった",
+              "reading": "つよかった",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "人",
+              "reading": "ひと",
+              "lemmaId": "hito"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Era fuerte. Y era buena persona."
+          },
+          "grammarIds": [
+            "adjectives",
+            "past-adjective"
+          ]
+        }
+      ]
+    },
+    {
+      "panel": "/stories/fantasy/lore/iliya-01.webp",
+      "lines": [
+        {
+          "id": "lore01-sword",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "すごかった",
+              "reading": "すごかった",
+              "lemmaId": "sugoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Su espada también era increíble."
+          },
+          "grammarIds": [
+            "possession",
+            "additive-mo",
+            "past-adjective"
+          ]
+        },
+        {
+          "id": "lore01-cut",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "切った",
+              "reading": "きった",
+              "lemmaId": "kiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "消えた",
+              "reading": "きえた",
+              "lemmaId": "kieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La espada cortaba la magia. Y la magia desaparecía."
+          },
+          "grammarIds": [
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-city",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "町",
+              "reading": "まち",
+              "lemmaId": "machi"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "すごい",
+              "reading": "すごい",
+              "lemmaId": "sugoi"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あった",
+              "reading": "あった",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sobre una ciudad había un sello enorme."
+          },
+          "grammarIds": [
+            "existence",
+            "adjectives",
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-seal-cut",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "切った",
+              "reading": "きった",
+              "lemmaId": "kiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Iliá cortó el sello."
+          },
+          "grammarIds": [
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-seal-gone",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "消えた",
+              "reading": "きえた",
+              "lemmaId": "kieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Y el sello desapareció."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "id": "lore01-enemy",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "強い",
+              "reading": "つよい",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いた",
+              "reading": "いた",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Había un enemigo fuerte."
+          },
+          "grammarIds": [
+            "adjectives",
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-friends",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "みんな",
+              "reading": "みんな",
+              "lemmaId": "minna"
+            },
+            {
+              "surface": "強かった",
+              "reading": "つよかった",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Los compañeros de Iliá también eran todos fuertes."
+          },
+          "grammarIds": [
+            "possession",
+            "additive-mo",
+            "past-adjective"
+          ]
+        },
+        {
+          "id": "lore01-fought",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "みんな",
+              "reading": "みんな",
+              "lemmaId": "minna"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "戦った",
+              "reading": "たたかった",
+              "lemmaId": "tatakau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Todos lucharon."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-sealed",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "イリヤ",
+              "reading": "イリヤ",
+              "lemmaId": "iliya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "敵",
+              "reading": "てき",
+              "lemmaId": "teki"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "した",
+              "reading": "した",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Iliá selló al enemigo."
+          },
+          "grammarIds": [
+            "object-wo",
+            "past-verb"
+          ]
+        }
+      ]
+    },
+    {
+      "panel": "/stories/fantasy/lore/iliya-02.webp",
+      "lines": [
+        {
+          "id": "lore01-vanished",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "消えた",
+              "reading": "きえた",
+              "lemmaId": "kieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero la espada desapareció."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-tomb",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "墓",
+              "reading": "はか",
+              "lemmaId": "haka"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "剣",
+              "reading": "けん",
+              "lemmaId": "ken"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "lemmaId": "soko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay una tumba. La espada está ahí."
+          },
+          "grammarIds": [
+            "existence",
+            "location"
+          ]
+        },
+        {
+          "id": "lore01-seals",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "墓",
+              "reading": "はか",
+              "lemmaId": "haka"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ある",
+              "reading": "ある",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "封印",
+              "reading": "ふういん",
+              "lemmaId": "fuuin"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "消えなかった",
+              "reading": "きえなかった",
+              "lemmaId": "kieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La tumba tiene sellos. Y los sellos no desaparecieron."
+          },
+          "grammarIds": [
+            "existence",
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-unseen",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "私",
+              "reading": "わたし",
+              "lemmaId": "watashi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "見なかった",
+              "reading": "みなかった",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no lo vi."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "id": "lore01-say",
+          "kind": "narration",
+          "speaker": "vasilisa",
+          "tokens": [
+            {
+              "surface": "みんな",
+              "reading": "みんな",
+              "lemmaId": "minna"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "そう",
+              "reading": "そう",
+              "lemmaId": "sou"
+            },
+            {
+              "surface": "言う",
+              "reading": "いう",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Eso dicen."
+          },
+          "grammarIds": [
+            "verb-dictionary"
+          ]
+        },
+        {
+          "id": "lore01-wow",
+          "kind": "dialogue",
+          "speaker": "aljoscha",
+          "tokens": [
+            {
+              "surface": "すごい",
+              "reading": "すごい",
+              "lemmaId": "sugoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Increíble."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "lore01-q-who",
+      "kind": "choice",
+      "prompt": {
+        "es": "¿Quién era Iliá?"
+      },
+      "lineId": "lore01-hero",
+      "options": [
+        {
+          "es": "Un héroe fuerte."
+        },
+        {
+          "es": "Un enemigo fuerte."
+        },
+        {
+          "es": "Un compañero de Aljoscha."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "イリヤは英雄だった: «Iliá era un héroe»."
+      }
+    },
+    {
+      "id": "lore01-q-sword",
+      "kind": "choice",
+      "prompt": {
+        "es": "¿Qué pasaba cuando la espada cortaba la magia?"
+      },
+      "lineId": "lore01-cut",
+      "options": [
+        {
+          "es": "La magia desaparecía."
+        },
+        {
+          "es": "La espada se rompía."
+        },
+        {
+          "es": "La magia se hacía más fuerte."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "魔法は消えた: «la magia desapareció»."
+      }
+    },
+    {
+      "id": "lore01-q-enemy",
+      "kind": "choice",
+      "prompt": {
+        "es": "¿Qué hizo Iliá con el enemigo?"
+      },
+      "lineId": "lore01-sealed",
+      "options": [
+        {
+          "es": "Lo selló."
+        },
+        {
+          "es": "Le dio su espada."
+        },
+        {
+          "es": "Escapó de él."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "敵を封印した: «selló al enemigo»."
+      }
+    },
+    {
+      "id": "lore01-q-where",
+      "kind": "choice",
+      "prompt": {
+        "es": "Según la leyenda, ¿dónde está la espada ahora?"
+      },
+      "lineId": "lore01-tomb",
+      "options": [
+        {
+          "es": "En una tumba con sellos."
+        },
+        {
+          "es": "En la ciudad del sello."
+        },
+        {
+          "es": "Con Vasilisa."
+        }
+      ],
+      "answer": 0,
+      "feedback": {
+        "es": "墓がある。剣はそこにある: «hay una tumba; la espada está ahí»."
+      }
+    }
+  ]
+}

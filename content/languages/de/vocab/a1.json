@@ -682,6 +682,10 @@
         "reading": "Ein"
       },
       {
+        "surface": "Eine",
+        "reading": "Eine"
+      },
+      {
         "surface": "einen",
         "reading": "einen"
       }
@@ -6464,5 +6468,590 @@
       "gender": "n",
       "plural": "Zeichen"
     }
+  },
+  {
+    "id": "ilja",
+    "kind": "name",
+    "surface": "Ilja",
+    "reading": "Ilja",
+    "meaning": {
+      "es": "Iliá (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ilja",
+            "reading": "Ilja",
+            "lemmaId": "ilja"
+          },
+          {
+            "surface": "war",
+            "reading": "war",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Held",
+            "reading": "Held",
+            "lemmaId": "held"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Iliá era un héroe."
+        },
+        "grammarIds": [
+          "war-hatte"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gut",
+    "surface": "gut",
+    "reading": "gut",
+    "meaning": {
+      "es": "bueno; bien"
+    },
+    "forms": [
+      {
+        "surface": "Gut",
+        "reading": "Gut"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Brot",
+            "reading": "Brot",
+            "lemmaId": "brot"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "gut",
+            "reading": "gut",
+            "lemmaId": "gut"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El pan es bueno."
+        },
+        "grammarIds": [
+          "artikel",
+          "adjektive"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": "war",
+            "reading": "war",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "gut",
+            "reading": "gut",
+            "lemmaId": "gut"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El caballero era bueno."
+        },
+        "grammarIds": [
+          "artikel",
+          "war-hatte"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alle",
+    "surface": "alle",
+    "reading": "alle",
+    "meaning": {
+      "es": "todos"
+    },
+    "forms": [
+      {
+        "surface": "Alle",
+        "reading": "Alle"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Alle",
+            "reading": "Alle",
+            "lemmaId": "alle"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos están aquí."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Schwert",
+            "reading": "Schwert",
+            "lemmaId": "schwert"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "alle",
+            "reading": "alle",
+            "lemmaId": "alle"
+          },
+          {
+            "surface": "Zauber",
+            "reading": "Zauber",
+            "lemmaId": "zauber"
+          },
+          {
+            "surface": "gebrochen",
+            "reading": "gebrochen",
+            "lemmaId": "brechen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La espada rompió todos los hechizos."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sofort",
+    "surface": "sofort",
+    "reading": "sofort",
+    "meaning": {
+      "es": "enseguida, al instante"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "kommen",
+            "reading": "kommen",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "sofort",
+            "reading": "sofort",
+            "lemmaId": "sofort"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Venimos enseguida."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "sofort",
+            "reading": "sofort",
+            "lemmaId": "sofort"
+          },
+          {
+            "surface": "verschwunden",
+            "reading": "verschwunden",
+            "lemmaId": "verschwinden"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo desapareció al instante."
+        },
+        "grammarIds": [
+          "perfekt-sein"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "versiegeln",
+    "surface": "versiegeln",
+    "reading": "versiegeln",
+    "meaning": {
+      "es": "sellar (con magia)"
+    },
+    "forms": [
+      {
+        "surface": "versiegle",
+        "reading": "versiegle"
+      },
+      {
+        "surface": "versiegelst",
+        "reading": "versiegelst"
+      },
+      {
+        "surface": "versiegelt",
+        "reading": "versiegelt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "versiegeln",
+            "reading": "versiegeln",
+            "lemmaId": "versiegeln"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Grab",
+            "reading": "Grab",
+            "lemmaId": "grab"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Sellamos la tumba."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "akkusativ"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Brücke",
+            "reading": "Brücke",
+            "lemmaId": "bruecke"
+          },
+          {
+            "surface": "versiegelt",
+            "reading": "versiegelt",
+            "lemmaId": "versiegeln"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker selló el puente."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "niemand",
+    "surface": "niemand",
+    "reading": "niemand",
+    "meaning": {
+      "es": "nadie"
+    },
+    "forms": [
+      {
+        "surface": "Niemand",
+        "reading": "Niemand"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Niemand",
+            "reading": "Niemand",
+            "lemmaId": "niemand"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No hay nadie aquí."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Niemand",
+            "reading": "Niemand",
+            "lemmaId": "niemand"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Zeichen",
+            "reading": "Zeichen",
+            "lemmaId": "zeichen"
+          },
+          {
+            "surface": "gesehen",
+            "reading": "gesehen",
+            "lemmaId": "sehen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Nadie ha visto el signo."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sagen",
+    "surface": "sagen",
+    "reading": "sagen",
+    "meaning": {
+      "es": "decir"
+    },
+    "forms": [
+      {
+        "surface": "sage",
+        "reading": "sage"
+      },
+      {
+        "surface": "sagst",
+        "reading": "sagst"
+      },
+      {
+        "surface": "sagt",
+        "reading": "sagt"
+      },
+      {
+        "surface": "gesagt",
+        "reading": "gesagt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Was",
+            "reading": "Was",
+            "lemmaId": "was"
+          },
+          {
+            "surface": "sagst",
+            "reading": "sagst",
+            "lemmaId": "sagen"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué dices?"
+        },
+        "grammarIds": [
+          "fragen",
+          "verben-praesens"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Mikula",
+            "reading": "Mikula",
+            "lemmaId": "mikula"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "gesagt",
+            "reading": "gesagt",
+            "lemmaId": "sagen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Eso lo dijo Mikula."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ]
   }
 ]

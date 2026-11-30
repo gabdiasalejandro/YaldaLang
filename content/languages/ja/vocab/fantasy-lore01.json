@@ -1,0 +1,396 @@
+[
+  {
+    "id": "eiyuu",
+    "surface": "英雄",
+    "reading": "えいゆう",
+    "meaning": {
+      "es": "héroe"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "イリヤ",
+            "reading": "イリヤ",
+            "lemmaId": "iliya"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "英雄",
+            "reading": "えいゆう",
+            "lemmaId": "eiyuu"
+          },
+          {
+            "surface": "だった",
+            "reading": "だった",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Iliá era un héroe."
+        },
+        "grammarIds": [
+          "past-adjective"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "英雄",
+            "reading": "えいゆう",
+            "lemmaId": "eiyuu"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "強い",
+            "reading": "つよい",
+            "lemmaId": "tsuyoi"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Los héroes son fuertes."
+        },
+        "grammarIds": [
+          "adjectives"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "machi",
+    "surface": "町",
+    "reading": "まち",
+    "meaning": {
+      "es": "ciudad, pueblo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "町",
+            "reading": "まち",
+            "lemmaId": "machi"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "いる",
+            "reading": "いる",
+            "lemmaId": "iru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "En la ciudad hay gente."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あの",
+            "reading": "あの",
+            "lemmaId": "ano"
+          },
+          {
+            "surface": "町",
+            "reading": "まち",
+            "lemmaId": "machi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Aquella ciudad está bien?"
+        },
+        "grammarIds": [
+          "demonstratives",
+          "adjectives",
+          "question"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kieru",
+    "surface": "消える",
+    "reading": "きえる",
+    "meaning": {
+      "es": "desaparecer, apagarse"
+    },
+    "forms": [
+      {
+        "surface": "消えない",
+        "reading": "きえない"
+      },
+      {
+        "surface": "消えた",
+        "reading": "きえた"
+      },
+      {
+        "surface": "消えなかった",
+        "reading": "きえなかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "氷",
+            "reading": "こおり",
+            "lemmaId": "koori"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "消えた",
+            "reading": "きえた",
+            "lemmaId": "kieru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo desapareció."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "past-verb"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "魔法",
+            "reading": "まほう",
+            "lemmaId": "mahou"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "消えない",
+            "reading": "きえない",
+            "lemmaId": "kieru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La magia no desaparece."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haka",
+    "surface": "墓",
+    "reading": "はか",
+    "meaning": {
+      "es": "tumba"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "墓",
+            "reading": "はか",
+            "lemmaId": "haka"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay una tumba."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "あれ",
+            "reading": "あれ",
+            "lemmaId": "are"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "墓",
+            "reading": "はか",
+            "lemmaId": "haka"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aquello es una tumba."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minna",
+    "surface": "みんな",
+    "reading": "みんな",
+    "meaning": {
+      "es": "todos, todo el mundo"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "みんな",
+            "reading": "みんな",
+            "lemmaId": "minna"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "大丈夫",
+            "reading": "だいじょうぶ",
+            "lemmaId": "daijoubu"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Estáis todos bien?"
+        },
+        "grammarIds": [
+          "adjectives",
+          "question"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "みんな",
+            "reading": "みんな",
+            "lemmaId": "minna"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "行った",
+            "reading": "いった",
+            "lemmaId": "iku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Todos se fueron."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  }
+]

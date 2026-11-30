@@ -150,7 +150,7 @@ Todos los nombres funcionan en los tres idiomas y se escriben así:
 |---|---|---|
 | **Tanya** | Bruja, villana recurrente | Nombre fijado por el usuario. |
 | **Berendéi** | Rey de Zarjana, con corte de magos | El zar Berendéi de los cuentos rusos. |
-| **Iliá** | Héroe legendario | Iliá Múromets, el bogatyr más fuerte de las bylinas. |
+| **Iliá** | Héroe legendario | Iliá Múromets, el bogatyr más fuerte de las bylinas. Se escribe イリヤ en japonés e Ilja en alemán. |
 | **Adramor** | El demonio del continente | Inventado al estilo de los demonios de *El paraíso perdido* (mezcla sonora de *Adramelech* y *Moloch*). |
 | **El señor oscuro** | Villano final | **Propuesta:** «Hagen», por Hagen de Tronje, quien mueve los hilos en el *Cantar de los nibelungos*. El nombre se revela tarde. |
 
