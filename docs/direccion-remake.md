@@ -113,8 +113,12 @@ arquitectura separa la historia del idioma. Más adelante será la historia prin
     batalla final. Probablemente mueran varios personajes.
   - **Dos amuletos** de unos reyes antiguos que conquistaron el mundo gracias a ellos y murieron
     jóvenes. Dan una fuerza física extrema a cambio de años de vida. El protagonista recibe uno y
-    lo pierde, junto con 6–7 años de vida, en una batalla importante; en esa batalla Tanya roba
-    el otro, que usará en la batalla final.
+    lo rompe contra el villano de la invasión de otro continente, perdiendo 6–7 años de vida;
+    durante esa guerra Tanya roba el gemelo y no participa en ella. Lo usará en la batalla final.
+  - **Arcos tras el demonio (2026-11-29):** una armada de otro continente busca recuperar algo para
+    quitar el sello del señor oscuro, al que Iliá derrotó con un equipo más fuerte; después, un arco
+    de entrenamiento con una catástrofe natural mientras un grupo de élite roba lo necesario para
+    traerlo; y el final contra el señor oscuro y ese grupo. Detalle en la biblia de fantasía, §5.
 - **Tanya (bruja, villana recurrente):** no le gusta trabajar. Congela molinos, frena cosechas o
   amarga la cerveza y luego cobra por deshacer el hechizo. Es escurridiza: unos aretes disfrazados
   ocultan una reliquia robada a un reino vecino que la vuelve intangible unos segundos. Esconde
