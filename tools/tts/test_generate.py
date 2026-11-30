@@ -182,6 +182,12 @@ class EspeakTextTest(unittest.TestCase):
         self.assertEqual(profiles["de-female-3"]["model"], profiles["de-female-2"]["model"])
         self.assertGreater(profiles["de-female-3"]["pitch_ratio"], profiles["de-female-2"]["pitch_ratio"])
 
+    def test_mikula_profile_is_another_man(self):
+        profiles = VOICE_PROFILES["de"]
+        male_models = {profiles[voice]["model"] for voice in ("de-male-1", "de-male-2")}
+        self.assertNotIn(profiles["de-male-3"]["model"], male_models)
+        self.assertLess(profiles["de-male-3"]["pitch_ratio"], 1)
+
     def test_pitch_ratio_lowers_playback_rate(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

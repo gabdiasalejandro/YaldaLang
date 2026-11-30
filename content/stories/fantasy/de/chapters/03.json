@@ -1,0 +1,2321 @@
+{
+  "id": "fantasy-de-c03",
+  "title": {
+    "es": "La trampa"
+  },
+  "cover": "/stories/fantasy/covers/ch03.webp",
+  "recap": [
+    {
+      "id": "c03-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tanya no deshace el hielo gratis, y Mikula, el molinero, no tiene dinero."
+      }
+    },
+    {
+      "id": "c03-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Aljoscha intentó atraparla en el tejado. Su espada la atravesó como si fuera humo: algo en sus aretes la vuelve intangible."
+      }
+    },
+    {
+      "id": "c03-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Tanja",
+          "reading": "Tanja",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "wartet",
+          "reading": "wartet",
+          "lemmaId": "warten"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "Wir",
+          "reading": "Wir",
+          "lemmaId": "wir"
+        },
+        {
+          "surface": "warten",
+          "reading": "warten",
+          "lemmaId": "warten"
+        },
+        {
+          "surface": "auch",
+          "reading": "auch",
+          "lemmaId": "auch"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tanya espera. Nosotros también esperamos."
+      },
+      "grammarIds": [
+        "verben-praesens",
+        "auch"
+      ]
+    },
+    {
+      "id": "c03-recap-4",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Volker no aguantó más de un día esperando. Esa noche, en la taberna, tenía un plan."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c03-l1",
+      "unit": "a1-09",
+      "title": {
+        "es": "El plan"
+      },
+      "prep": {
+        "grammar": [
+          "nicht"
+        ],
+        "vocab": [
+          "nicht",
+          "hier"
+        ],
+        "cards": [
+          "nicht",
+          "hier"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l1-plan.webp",
+        "lines": [
+          {
+            "id": "c03-l1-tavern",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En la taberna de la aldea, Volker no dejaba de dar golpecitos en la mesa."
+            }
+          },
+          {
+            "id": "c03-l1-not-here",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wo",
+                "reading": "Wo",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde está Tanya? No está aquí."
+            },
+            "grammarIds": [
+              "fragen",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-not-come",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "kommt",
+                "reading": "kommt",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "wartet",
+                "reading": "wartet",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya no viene. Espera."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-pouch",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker dejó sobre la mesa una bolsa de cuero. Dentro sonaban monedas: lo poco que había juntado la aldea."
+            }
+          },
+          {
+            "id": "c03-l1-money",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Hier",
+                "reading": "Hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "kommt",
+                "reading": "kommt",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí hay dinero. Y Tanya viene."
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c03-l1-not-yours",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ese no es tu dinero."
+            },
+            "grammarIds": [
+              "das-ist",
+              "possessiv",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-not-mine",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "mein",
+                "reading": "mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No es mi dinero."
+            },
+            "grammarIds": [
+              "das-ist",
+              "possessiv",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-brunhild",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "warte",
+                "reading": "warte",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "kämpfe",
+                "reading": "kämpfe",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo no espero. Yo lucho."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-vasilisa",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "warten",
+                "reading": "warten",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No esperamos aquí."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l1-bridge",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esperaríamos en el puente del río, de noche, con la bolsa a la vista. Un cebo honrado para una bruja que no lo es."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l1-q-plan",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué propone Volker?"
+          },
+          "lineId": "c03-l1-money",
+          "options": [
+            {
+              "es": "Usar dinero como cebo."
+            },
+            {
+              "es": "Luchar con Tanya en el tejado."
+            },
+            {
+              "es": "Escribir al rey."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Hier ist Geld. Und Tanja kommt: «aquí hay dinero, y Tanya viene»."
+          }
+        },
+        {
+          "id": "c03-l1-q-whose",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Es de Volker el dinero?"
+          },
+          "lineId": "c03-l1-not-mine",
+          "options": [
+            {
+              "es": "No."
+            },
+            {
+              "es": "Sí."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Das ist nicht mein Geld: «no es mi dinero»."
+          }
+        },
+        {
+          "id": "c03-l1-q-kommt",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "kommt",
+                "reading": "kommt",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya no viene."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "nicht"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "nicht",
+            "kein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Nicht niega el verbo."
+          }
+        },
+        {
+          "id": "c03-l1-q-dein",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ese no es tu dinero."
+            },
+            "grammarIds": [
+              "das-ist",
+              "possessiv",
+              "nicht"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "nicht",
+            "kein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ante dein va nicht, no kein."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c03-l2",
+      "unit": "a1-10",
+      "title": {
+        "es": "De noche, en el río"
+      },
+      "prep": {
+        "grammar": [
+          "akkusativ"
+        ],
+        "vocab": [
+          "sehen",
+          "finden",
+          "fluss",
+          "bruecke",
+          "beutel"
+        ],
+        "cards": [
+          "sehen",
+          "finden",
+          "fluss",
+          "bruecke",
+          "beutel"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l2-bridge.webp",
+        "background": "/stories/fantasy/backgrounds/river-bridge-night.webp",
+        "lines": [
+          {
+            "id": "c03-l2-night",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al caer la noche dejamos la bolsa en medio del puente. Brunhild se agachó detrás de su escudo, junto al puente. Tsuru esperaba entre los abedules."
+            }
+          },
+          {
+            "id": "c03-l2-see",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Siehst",
+                "reading": "Siehst",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Ves la bolsa?"
+            },
+            "grammarIds": [
+              "fragen",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c03-l2-list",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sehe",
+                "reading": "sehe",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sehe",
+                "reading": "sehe",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fluss",
+                "reading": "Fluss",
+                "lemmaId": "fluss"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sehe",
+                "reading": "sehe",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Veo la bolsa. Veo el río. No veo ninguna bruja."
+            },
+            "grammarIds": [
+              "akkusativ",
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c03-l2-quiet",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild le tapó la boca con la mano, sin mirarlo."
+            }
+          },
+          {
+            "id": "c03-l2-tsuru",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Brunhild",
+                "reading": "Brunhild",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": "sieht",
+                "reading": "sieht",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Brücke",
+                "reading": "Brücke",
+                "lemmaId": "bruecke"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sehe",
+                "reading": "sehe",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fluss",
+                "reading": "Fluss",
+                "lemmaId": "fluss"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Brunhild vigila el puente. Yo vigilo el río."
+            },
+            "grammarIds": [
+              "artikel",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c03-l2-plan",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "findet",
+                "reading": "findet",
+                "lemmaId": "finden"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "finden",
+                "reading": "finden",
+                "lemmaId": "finden"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya encuentra la bolsa. Y nosotros encontramos a Tanya."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c03-l2-hours",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Pasó una hora. Luego otra. El río crujía bajo el hielo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l2-q-see",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Aljoscha?"
+          },
+          "lineId": "c03-l2-list",
+          "options": [
+            {
+              "es": "La bolsa y el río, pero ninguna bruja."
+            },
+            {
+              "es": "A Tanya en el puente."
+            },
+            {
+              "es": "El molino."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich sehe keine Hexe: «no veo ninguna bruja»."
+          }
+        },
+        {
+          "id": "c03-l2-q-plan",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuál es el plan de Vasilisa?"
+          },
+          "lineId": "c03-l2-plan",
+          "options": [
+            {
+              "es": "Tanya encuentra la bolsa y ellos encuentran a Tanya."
+            },
+            {
+              "es": "Esconder la bolsa en el río."
+            },
+            {
+              "es": "Volver a la capital."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tanja findet den Beutel. Und wir finden Tanja."
+          }
+        },
+        {
+          "id": "c03-l2-q-den",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sehe",
+                "reading": "sehe",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Veo la bolsa."
+            },
+            "grammarIds": [
+              "akkusativ"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "den",
+            "der"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Beutel es masculino y es el objeto: der → den."
+          }
+        },
+        {
+          "id": "c03-l2-q-findet",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "findet",
+                "reading": "findet",
+                "lemmaId": "finden"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya encuentra la bolsa."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "akkusativ"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "findet",
+            "finden"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con Tanya (sie) el verbo termina en -et."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c03-l3",
+      "unit": "a1-11",
+      "title": {
+        "es": "Segunda huida"
+      },
+      "prep": {
+        "grammar": [
+          "es-gibt"
+        ],
+        "vocab": [
+          "es",
+          "geben",
+          "siegel",
+          "brot",
+          "aber"
+        ],
+        "cards": [
+          "siegel",
+          "brot",
+          "aber"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch03-l3-seal.webp",
+        "background": "/stories/fantasy/backgrounds/river-bridge-night.webp",
+        "lines": [
+          {
+            "id": "c03-l3-steps",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "A medianoche se oyeron pasos ligeros sobre la madera. Tanya caminó hasta el centro del puente y recogió la bolsa sin mirar a nadie."
+            }
+          },
+          {
+            "id": "c03-l3-pouch",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Una bolsa! Y hay dinero."
+            },
+            "grammarIds": [
+              "ein-kein",
+              "es-gibt"
+            ]
+          },
+          {
+            "id": "c03-l3-cage",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker cerró la mano. Alrededor de Tanya brotaron escudos hexagonales de luz azul, una jaula entera."
+            }
+          },
+          {
+            "id": "c03-l3-seal",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hay un sello!"
+            },
+            "grammarIds": [
+              "es-gibt"
+            ]
+          },
+          {
+            "id": "c03-l3-walk",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya sonrió. Sus aretes brillaron, y salió de la jaula atravesando los escudos como si fueran niebla. Se reía."
+            }
+          },
+          {
+            "id": "c03-l3-not-here",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "aber",
+                "reading": "aber",
+                "lemmaId": "aber"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay un sello, pero yo no estoy aquí."
+            },
+            "grammarIds": [
+              "es-gibt",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c03-l3-where",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wo",
+                "reading": "Wo",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde está la bolsa?"
+            },
+            "grammarIds": [
+              "fragen",
+              "artikel"
+            ]
+          },
+          {
+            "id": "c03-l3-gone",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "keinen",
+                "reading": "keinen",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ya no hay bolsa."
+            },
+            "grammarIds": [
+              "es-gibt",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c03-l3-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volker cayó de rodillas, sin aliento. Esa es otra regla: sostener un sello cansa como correr, y cuanto más grande es, menos dura. Por eso sus escudos son pequeños."
+            }
+          },
+          {
+            "id": "c03-l3-dry",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "haben",
+                "reading": "haben",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya tiene el dinero. Y nosotros tenemos un sello."
+            },
+            "grammarIds": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c03-l3-q-volker",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hace Volker cuando Tanya toma la bolsa?"
+          },
+          "lineId": "c03-l3-seal",
+          "options": [
+            {
+              "es": "La encierra en un sello de escudos."
+            },
+            {
+              "es": "Le da más dinero."
+            },
+            {
+              "es": "Huye al bosque."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Es gibt ein Siegel!: «¡hay un sello!»."
+          }
+        },
+        {
+          "id": "c03-l3-q-pouch",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Brunhild al final?"
+          },
+          "lineId": "c03-l3-gone",
+          "options": [
+            {
+              "es": "Que ya no hay bolsa."
+            },
+            {
+              "es": "Que hay un sello."
+            },
+            {
+              "es": "Que Tanya está aquí."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Es gibt keinen Beutel: «ya no hay bolsa»."
+          }
+        },
+        {
+          "id": "c03-l3-q-gibt",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hay un sello!"
+            },
+            "grammarIds": [
+              "es-gibt"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "gibt",
+            "hat"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "«Hay» se dice es gibt."
+          }
+        },
+        {
+          "id": "c03-l3-q-keinen",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Brunhild."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "keinen",
+                "reading": "keinen",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Beutel",
+                "reading": "Beutel",
+                "lemmaId": "beutel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ya no hay bolsa."
+            },
+            "grammarIds": [
+              "es-gibt",
+              "akkusativ"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "keinen",
+            "kein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Después de es gibt va acusativo: Beutel es masculino, keinen."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": "und",
+              "reading": "und",
+              "lemmaId": "und"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay un río y un puente."
+          },
+          "grammarIds": [
+            "es-gibt",
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "warten",
+              "reading": "warten",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperamos aquí."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "sieht",
+              "reading": "sieht",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha vigila el río."
+          },
+          "grammarIds": [
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "sieht",
+              "reading": "sieht",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild vigila el puente."
+          },
+          "grammarIds": [
+            "artikel",
+            "akkusativ"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya llega."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "findet",
+              "reading": "findet",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Encuentra la bolsa."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "macht",
+              "reading": "macht",
+              "lemmaId": "machen"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker hace un sello."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero Tanya no está aquí."
+          },
+          "grammarIds": [
+            "nicht"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "keinen",
+              "reading": "keinen",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ya no hay bolsa."
+          },
+          "grammarIds": [
+            "es-gibt",
+            "akkusativ"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya tiene el dinero."
+          },
+          "grammarIds": [
+            "haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Nosotros no tenemos dinero."
+          },
+          "grammarIds": [
+            "haben",
+            "ein-kein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Und",
+              "reading": "Und",
+              "lemmaId": "und"
+            },
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Y Mikula?"
+          },
+          "grammarIds": []
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mikula no espera."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "nicht"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c03-eval-den",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "sieht",
+              "reading": "sieht",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha vigila el río."
+          },
+          "grammarIds": [
+            "akkusativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "den",
+          "der"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fluss es masculino y es el objeto: den Fluss."
+        },
+        "grammarIds": [
+          "akkusativ"
+        ]
+      },
+      {
+        "id": "c03-eval-gibt",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "keinen",
+              "reading": "keinen",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ya no hay bolsa."
+          },
+          "grammarIds": [
+            "es-gibt",
+            "akkusativ"
+          ]
+        },
+        "options": [
+          {
+            "es": "Ya no hay bolsa."
+          },
+          {
+            "es": "Hay una bolsa."
+          },
+          {
+            "es": "La bolsa es de Tanya."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Es gibt keinen Beutel: «no hay ninguna bolsa»."
+        },
+        "grammarIds": [
+          "es-gibt"
+        ]
+      },
+      {
+        "id": "c03-eval-nicht",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mikula no espera."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "nicht"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "nicht",
+          "kein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Nicht niega el verbo."
+        },
+        "grammarIds": [
+          "nicht"
+        ]
+      },
+      {
+        "id": "c03-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "warten",
+              "reading": "warten",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperamos aquí."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        "distractors": [
+          "nicht"
+        ],
+        "feedback": {
+          "es": "Wir + warten + hier."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      },
+      {
+        "id": "c03-eval-escape",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo sale Tanya del sello de Volker?"
+        },
+        "lineId": "c03-l3-not-here",
+        "options": [
+          {
+            "es": "Lo atraviesa."
+          },
+          {
+            "es": "Lo rompe con una espada."
+          },
+          {
+            "es": "Paga a Volker."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Sus aretes brillan y atraviesa los escudos: ich bin nicht hier."
+        },
+        "grammarIds": [
+          "es-gibt"
+        ]
+      }
+    ]
+  }
+}

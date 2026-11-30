@@ -2673,6 +2673,14 @@
       {
         "surface": "schreibt",
         "reading": "schreibt"
+      },
+      {
+        "surface": "schreibst",
+        "reading": "schreibst"
+      },
+      {
+        "surface": "geschrieben",
+        "reading": "geschrieben"
       }
     ],
     "examples": [
@@ -3075,6 +3083,10 @@
       {
         "surface": "meine",
         "reading": "meine"
+      },
+      {
+        "surface": "Mein",
+        "reading": "Mein"
       }
     ],
     "examples": [
@@ -3243,6 +3255,10 @@
       {
         "surface": "hatten",
         "reading": "hatten"
+      },
+      {
+        "surface": "Hat",
+        "reading": "Hat"
       }
     ],
     "examples": [
@@ -3622,6 +3638,10 @@
       {
         "surface": "gearbeitet",
         "reading": "gearbeitet"
+      },
+      {
+        "surface": "Arbeitet",
+        "reading": "Arbeitet"
       }
     ],
     "examples": [
@@ -4014,6 +4034,10 @@
       {
         "surface": "gesehen",
         "reading": "gesehen"
+      },
+      {
+        "surface": "Siehst",
+        "reading": "Siehst"
       }
     ],
     "examples": [
@@ -4696,6 +4720,12 @@
           "es-gibt"
         ]
       }
+    ],
+    "forms": [
+      {
+        "surface": "Aber",
+        "reading": "Aber"
+      }
     ]
   },
   {
@@ -4878,6 +4908,12 @@
         "grammarIds": [
           "adjektive"
         ]
+      }
+    ],
+    "forms": [
+      {
+        "surface": "Stark",
+        "reading": "Stark"
       }
     ]
   },
@@ -5254,6 +5290,12 @@
         "grammarIds": [
           "adjektive"
         ]
+      }
+    ],
+    "forms": [
+      {
+        "surface": "Sehr",
+        "reading": "Sehr"
       }
     ]
   },
@@ -6141,6 +6183,286 @@
     "extra": {
       "gender": "n",
       "plural": "Feuer"
+    }
+  },
+  {
+    "id": "mikula",
+    "kind": "name",
+    "surface": "Mikula",
+    "reading": "Mikula",
+    "meaning": {
+      "es": "Mikula (nombre de hombre)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Mikula",
+            "reading": "Mikula",
+            "lemmaId": "mikula"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Müller",
+            "reading": "Müller",
+            "lemmaId": "mueller"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mikula es el molinero."
+        },
+        "grammarIds": [
+          "sein",
+          "artikel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wo",
+    "surface": "wo",
+    "reading": "wo",
+    "meaning": {
+      "es": "dónde"
+    },
+    "forms": [
+      {
+        "surface": "Wo",
+        "reading": "Wo"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wo",
+            "reading": "Wo",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está la bruja?"
+        },
+        "grammarIds": [
+          "fragen",
+          "artikel"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wo",
+            "reading": "Wo",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "mein",
+            "reading": "mein",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Rad",
+            "reading": "Rad",
+            "lemmaId": "rad"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está mi rueda?"
+        },
+        "grammarIds": [
+          "fragen",
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da",
+    "surface": "da",
+    "reading": "da",
+    "meaning": {
+      "es": "ahí, allí"
+    },
+    "forms": [
+      {
+        "surface": "Da",
+        "reading": "Da"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Die",
+            "reading": "Die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "da",
+            "reading": "da",
+            "lemmaId": "da"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja está ahí."
+        },
+        "grammarIds": [
+          "artikel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zeichen",
+    "surface": "Zeichen",
+    "reading": "Zeichen",
+    "meaning": {
+      "es": "signo, señal"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Zeichen",
+            "reading": "Zeichen",
+            "lemmaId": "zeichen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esto es un signo."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "Zeichen",
+            "reading": "Zeichen",
+            "lemmaId": "zeichen"
+          },
+          {
+            "surface": "versteckt",
+            "reading": "versteckt",
+            "lemmaId": "verstecken"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo escondió el signo."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "n",
+      "plural": "Zeichen"
     }
   }
 ]

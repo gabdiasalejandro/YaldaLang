@@ -1,0 +1,2408 @@
+{
+  "id": "fantasy-de-c04",
+  "title": {
+    "es": "La tarifa"
+  },
+  "cover": "/stories/fantasy/covers/ch04.webp",
+  "recap": [
+    {
+      "id": "c04-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Volker preparó una trampa: una bolsa con el dinero de la aldea, en medio del puente."
+      }
+    },
+    {
+      "id": "c04-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Tanja",
+          "reading": "Tanja",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": "hat",
+          "reading": "hat",
+          "lemmaId": "haben"
+        },
+        {
+          "surface": "den",
+          "reading": "den",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Beutel",
+          "reading": "Beutel",
+          "lemmaId": "beutel"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tanya tiene la bolsa."
+      },
+      "grammarIds": [
+        "haben",
+        "akkusativ"
+      ]
+    },
+    {
+      "id": "c04-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Es",
+          "reading": "Es",
+          "lemmaId": "es"
+        },
+        {
+          "surface": "gibt",
+          "reading": "gibt",
+          "lemmaId": "geben"
+        },
+        {
+          "surface": "kein",
+          "reading": "kein",
+          "lemmaId": "kein"
+        },
+        {
+          "surface": "Geld",
+          "reading": "Geld",
+          "lemmaId": "geld"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Ya no hay dinero."
+      },
+      "grammarIds": [
+        "es-gibt",
+        "ein-kein"
+      ]
+    },
+    {
+      "id": "c04-recap-4",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Sus escudos no la detuvieron. Ahora la aldea no puede pagar, y el molino sigue helado."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c04-l1",
+      "unit": "a1-12",
+      "title": {
+        "es": "La plaza"
+      },
+      "prep": {
+        "grammar": [
+          "adjektive"
+        ],
+        "vocab": [
+          "gross",
+          "klein",
+          "alt",
+          "stark",
+          "hoch",
+          "teuer",
+          "arm",
+          "wichtig",
+          "preis",
+          "mantel",
+          "sehr"
+        ],
+        "cards": [
+          "gross",
+          "klein",
+          "alt",
+          "stark",
+          "hoch",
+          "teuer",
+          "arm",
+          "wichtig",
+          "preis",
+          "mantel",
+          "sehr"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l1-square.webp",
+        "background": "/stories/fantasy/backgrounds/village-square.webp",
+        "lines": [
+          {
+            "id": "c04-l1-square",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al día siguiente reunimos a la aldea en la plaza. Cada familia trajo lo que tenía: pan, sacos de grano y unas pocas monedas sobre un paño."
+            }
+          },
+          {
+            "id": "c04-l1-poor",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "arm",
+                "reading": "arm",
+                "lemmaId": "arm"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La aldea es pobre."
+            },
+            "grammarIds": [
+              "artikel",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l1-bread",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "Brot",
+                "reading": "Brot",
+                "lemmaId": "brot"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "aber",
+                "reading": "aber",
+                "lemmaId": "aber"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "kein",
+                "reading": "kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hay pan, pero no hay dinero."
+            },
+            "grammarIds": [
+              "es-gibt"
+            ]
+          },
+          {
+            "id": "c04-l1-price",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es alto el precio?"
+            },
+            "grammarIds": [
+              "fragen",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l1-very",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Sehr",
+                "reading": "Sehr",
+                "lemmaId": "sehr"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "teuer",
+                "reading": "teuer",
+                "lemmaId": "teuer"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Muy alto. Tanya es cara."
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l1-strong",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "sind",
+                "reading": "sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "stark",
+                "reading": "stark",
+                "lemmaId": "stark"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Somos fuertes!"
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l1-brunhild",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Stark",
+                "reading": "Stark",
+                "lemmaId": "stark"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Aber",
+                "reading": "Aber",
+                "lemmaId": "aber"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Fuertes? Sí. Pero Tanya no está aquí."
+            },
+            "grammarIds": [
+              "adjektive",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c04-l1-mill",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "alt",
+                "reading": "alt",
+                "lemmaId": "alt"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "aber",
+                "reading": "aber",
+                "lemmaId": "aber"
+              },
+              {
+                "surface": "sie",
+                "reading": "sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "wichtig",
+                "reading": "wichtig",
+                "lemmaId": "wichtig"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El molino es viejo, pero es importante."
+            },
+            "grammarIds": [
+              "artikel",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l1-flour",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Sin molino no hay harina, y sin harina el invierno es muy largo. Lo sabía cualquiera en esa plaza."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l1-q-bread",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué tiene la aldea?"
+          },
+          "lineId": "c04-l1-bread",
+          "options": [
+            {
+              "es": "Pan, pero no dinero."
+            },
+            {
+              "es": "Dinero, pero no pan."
+            },
+            {
+              "es": "Mucho dinero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Es gibt Brot, aber es gibt kein Geld."
+          }
+        },
+        {
+          "id": "c04-l1-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo es el molino, según Mikula?"
+          },
+          "lineId": "c04-l1-mill",
+          "options": [
+            {
+              "es": "Viejo, pero importante."
+            },
+            {
+              "es": "Nuevo y pequeño."
+            },
+            {
+              "es": "Caro y fuerte."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Die Mühle ist alt, aber sie ist wichtig."
+          }
+        },
+        {
+          "id": "c04-l1-q-arm",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "arm",
+                "reading": "arm",
+                "lemmaId": "arm"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La aldea es pobre."
+            },
+            "grammarIds": [
+              "artikel",
+              "adjektive"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "arm",
+            "stark"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Arm significa «pobre»."
+          }
+        },
+        {
+          "id": "c04-l1-q-hoch",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Es alto el precio?"
+            },
+            "grammarIds": [
+              "fragen",
+              "adjektive"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "hoch",
+            "klein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Hoch significa «alto»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c04-l2",
+      "unit": "a1-13",
+      "title": {
+        "es": "La negociación"
+      },
+      "prep": {
+        "grammar": [
+          "war-hatte"
+        ],
+        "vocab": [
+          "gestern",
+          "heute"
+        ],
+        "cards": [
+          "gestern",
+          "heute"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l2-haggle.webp",
+        "background": "/stories/fantasy/backgrounds/village-square.webp",
+        "lines": [
+          {
+            "id": "c04-l2-barrel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya apareció en la plaza a mediodía, como si la hubieran invitado, y se sentó sobre un barril."
+            }
+          },
+          {
+            "id": "c04-l2-hello",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Hallo",
+                "reading": "Hallo",
+                "lemmaId": "hallo"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hola, aldea."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c04-l2-price",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Dein",
+                "reading": "Dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tu precio es alto, Tanya."
+            },
+            "grammarIds": [
+              "possessiv",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l2-coat",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Mantel",
+                "reading": "Mantel",
+                "lemmaId": "mantel"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "sehr",
+                "reading": "sehr",
+                "lemmaId": "sehr"
+              },
+              {
+                "surface": "teuer",
+                "reading": "teuer",
+                "lemmaId": "teuer"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Y tu abrigo es muy caro."
+            },
+            "grammarIds": [
+              "possessiv",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l2-look",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La miré de arriba abajo. Ese atuendo no es para el frío: es para que la miren."
+            }
+          },
+          {
+            "id": "c04-l2-yesterday",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Gestern",
+                "reading": "Gestern",
+                "lemmaId": "gestern"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ayer el precio era alto."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l2-today",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Heute",
+                "reading": "Heute",
+                "lemmaId": "heute"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "klein",
+                "reading": "klein",
+                "lemmaId": "klein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hoy el precio es pequeño."
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c04-l2-solemn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Lo dijo con la solemnidad de una reina que concede una gracia. Le seguí el juego con la misma cara."
+            }
+          },
+          {
+            "id": "c04-l2-had",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Gestern",
+                "reading": "Gestern",
+                "lemmaId": "gestern"
+              },
+              {
+                "surface": "hatten",
+                "reading": "hatten",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Ayer teníamos dinero!"
+            },
+            "grammarIds": [
+              "war-hatte"
+            ]
+          },
+          {
+            "id": "c04-l2-yes",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Gestern",
+                "reading": "Gestern",
+                "lemmaId": "gestern"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Ayer."
+            },
+            "grammarIds": []
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l2-q-price",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Tanya del precio?"
+          },
+          "lineId": "c04-l2-today",
+          "options": [
+            {
+              "es": "Que ayer era alto y hoy es pequeño."
+            },
+            {
+              "es": "Que hoy es más alto."
+            },
+            {
+              "es": "Que no cobra nada."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Gestern war der Preis hoch. Heute ist der Preis klein."
+          }
+        },
+        {
+          "id": "c04-l2-q-coat",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De qué se burla Vasilisa?"
+          },
+          "lineId": "c04-l2-coat",
+          "options": [
+            {
+              "es": "Del abrigo caro de Tanya."
+            },
+            {
+              "es": "De la espada de Aljoscha."
+            },
+            {
+              "es": "Del molino."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Dein Mantel ist sehr teuer: «tu abrigo es muy caro»."
+          }
+        },
+        {
+          "id": "c04-l2-q-hatten",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Gestern",
+                "reading": "Gestern",
+                "lemmaId": "gestern"
+              },
+              {
+                "surface": "hatten",
+                "reading": "hatten",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Ayer teníamos dinero!"
+            },
+            "grammarIds": [
+              "war-hatte"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "hatten",
+            "haben"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Gestern: el pasado de haben con wir es hatten."
+          }
+        },
+        {
+          "id": "c04-l2-q-war",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Gestern",
+                "reading": "Gestern",
+                "lemmaId": "gestern"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Preis",
+                "reading": "Preis",
+                "lemmaId": "preis"
+              },
+              {
+                "surface": "hoch",
+                "reading": "hoch",
+                "lemmaId": "hoch"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ayer el precio era alto."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "adjektive"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "war",
+            "ist"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Gestern: el pasado de ist es war."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c04-l3",
+      "unit": "a1-14",
+      "title": {
+        "es": "El trato"
+      },
+      "prep": {
+        "grammar": [
+          "denn"
+        ],
+        "vocab": [
+          "denn",
+          "warum"
+        ],
+        "cards": [
+          "denn",
+          "warum"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch04-l3-deal.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c04-l3-count",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Mikula contó las monedas otra vez. No salían más."
+            }
+          },
+          {
+            "id": "c04-l3-why",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Warum",
+                "reading": "Warum",
+                "lemmaId": "warum"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Por qué pagamos?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c04-l3-because",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "denn",
+                "reading": "denn",
+                "lemmaId": "denn"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "wichtig",
+                "reading": "wichtig",
+                "lemmaId": "wichtig"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pagamos, porque el molino es importante."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "denn"
+            ]
+          },
+          {
+            "id": "c04-l3-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Warum",
+                "reading": "Warum",
+                "lemmaId": "warum"
+              },
+              {
+                "surface": "kämpfen",
+                "reading": "kämpfen",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Por qué no luchamos?"
+            },
+            "grammarIds": [
+              "fragen",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c04-l3-sword",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "kämpfen",
+                "reading": "kämpfen",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "denn",
+                "reading": "denn",
+                "lemmaId": "denn"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "findet",
+                "reading": "findet",
+                "lemmaId": "finden"
+              },
+              {
+                "surface": "sie",
+                "reading": "sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No luchamos, porque tu espada no la encuentra."
+            },
+            "grammarIds": [
+              "nicht",
+              "denn",
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c04-l3-coins",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Mikula dejó las monedas sobre el barril. Tanya las contó con un solo dedo, sin quitarse el guante."
+            }
+          },
+          {
+            "id": "c04-l3-work",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Heute",
+                "reading": "Heute",
+                "lemmaId": "heute"
+              },
+              {
+                "surface": "arbeite",
+                "reading": "arbeite",
+                "lemmaId": "arbeiten"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "denn",
+                "reading": "denn",
+                "lemmaId": "denn"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hoy trabajo, porque el dinero está aquí."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "denn"
+            ]
+          },
+          {
+            "id": "c04-l3-gesture",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Movió los dedos. Un brillo morado corrió sobre la rueda, y el hielo crujió de arriba abajo."
+            }
+          },
+          {
+            "id": "c04-l3-wheel",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "expression": "relieved",
+            "tokens": [
+              {
+                "surface": "Mein",
+                "reading": "Mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Rad",
+                "reading": "Rad",
+                "lemmaId": "rad"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Mi rueda!"
+            },
+            "grammarIds": [
+              "possessiv"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c04-l3-q-why",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué paga la aldea?"
+          },
+          "lineId": "c04-l3-because",
+          "options": [
+            {
+              "es": "Porque el molino es importante."
+            },
+            {
+              "es": "Porque Tanya es su amiga."
+            },
+            {
+              "es": "Porque tiene mucho dinero."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Denn die Mühle ist wichtig: «porque el molino es importante»."
+          }
+        },
+        {
+          "id": "c04-l3-q-fight",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Por qué no luchan con Tanya, según Vasilisa?"
+          },
+          "lineId": "c04-l3-sword",
+          "options": [
+            {
+              "es": "Porque la espada no la encuentra."
+            },
+            {
+              "es": "Porque Tanya es fuerte."
+            },
+            {
+              "es": "Porque no hay espada."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Dein Schwert findet sie nicht: «tu espada no la encuentra»."
+          }
+        },
+        {
+          "id": "c04-l3-q-denn",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "denn",
+                "reading": "denn",
+                "lemmaId": "denn"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "wichtig",
+                "reading": "wichtig",
+                "lemmaId": "wichtig"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pagamos, porque el molino es importante."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "denn"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "denn",
+            "auch"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Denn da el motivo: «porque»."
+          }
+        },
+        {
+          "id": "c04-l3-q-warum",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Warum",
+                "reading": "Warum",
+                "lemmaId": "warum"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Por qué pagamos?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Warum",
+            "Woher"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Warum pregunta el motivo: «¿por qué?»."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "arm",
+              "reading": "arm",
+              "lemmaId": "arm"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La aldea es pobre."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "Brot",
+              "reading": "Brot",
+              "lemmaId": "brot"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "aber",
+              "reading": "aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay pan, pero no hay dinero."
+          },
+          "grammarIds": [
+            "es-gibt"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Preis",
+              "reading": "Preis",
+              "lemmaId": "preis"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hoch",
+              "reading": "hoch",
+              "lemmaId": "hoch"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El precio es alto."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Gestern",
+              "reading": "Gestern",
+              "lemmaId": "gestern"
+            },
+            {
+              "surface": "hatte",
+              "reading": "hatte",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Tanya tenía una bolsa."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Heute",
+              "reading": "Heute",
+              "lemmaId": "heute"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy tiene el dinero."
+          },
+          "grammarIds": [
+            "haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mantel",
+              "reading": "Mantel",
+              "lemmaId": "mantel"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "sehr",
+              "reading": "sehr",
+              "lemmaId": "sehr"
+            },
+            {
+              "surface": "teuer",
+              "reading": "teuer",
+              "lemmaId": "teuer"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El abrigo es muy caro."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "heute",
+              "reading": "heute",
+              "lemmaId": "heute"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Preis",
+              "reading": "Preis",
+              "lemmaId": "preis"
+            },
+            {
+              "surface": "klein",
+              "reading": "klein",
+              "lemmaId": "klein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero hoy el precio es pequeño."
+          },
+          "grammarIds": [
+            "adjektive"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "bezahlen",
+              "reading": "bezahlen",
+              "lemmaId": "bezahlen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "denn",
+              "reading": "denn",
+              "lemmaId": "denn"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "wichtig",
+              "reading": "wichtig",
+              "lemmaId": "wichtig"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pagamos, porque el molino es importante."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "denn"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "arbeitet",
+              "reading": "arbeitet",
+              "lemmaId": "arbeiten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya trabaja."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Rad",
+              "reading": "Rad",
+              "lemmaId": "rad"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La rueda ya no es de hielo."
+          },
+          "grammarIds": [
+            "artikel",
+            "nicht"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "was",
+              "reading": "was",
+              "lemmaId": "was"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero ¿qué hay aquí?"
+          },
+          "grammarIds": [
+            "fragen"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c04-eval-when",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuándo tenía Tanya la bolsa?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Gestern",
+              "reading": "Gestern",
+              "lemmaId": "gestern"
+            },
+            {
+              "surface": "hatte",
+              "reading": "hatte",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Tanya tenía una bolsa."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "akkusativ"
+          ]
+        },
+        "options": [
+          {
+            "es": "Ayer."
+          },
+          {
+            "es": "Hoy."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Gestern: «ayer»."
+        },
+        "grammarIds": [
+          "war-hatte"
+        ]
+      },
+      {
+        "id": "c04-eval-teuer",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mantel",
+              "reading": "Mantel",
+              "lemmaId": "mantel"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "sehr",
+              "reading": "sehr",
+              "lemmaId": "sehr"
+            },
+            {
+              "surface": "teuer",
+              "reading": "teuer",
+              "lemmaId": "teuer"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El abrigo es muy caro."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "teuer",
+          "arm"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Teuer significa «caro»."
+        },
+        "grammarIds": [
+          "adjektive"
+        ]
+      },
+      {
+        "id": "c04-eval-hatte",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Gestern",
+              "reading": "Gestern",
+              "lemmaId": "gestern"
+            },
+            {
+              "surface": "hatte",
+              "reading": "hatte",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Tanya tenía una bolsa."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "akkusativ"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "hatte",
+          "hat"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Gestern pide el pasado: hatte."
+        },
+        "grammarIds": [
+          "war-hatte"
+        ]
+      },
+      {
+        "id": "c04-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "wichtig",
+              "reading": "wichtig",
+              "lemmaId": "wichtig"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino es importante."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        "distractors": [
+          "klein"
+        ],
+        "feedback": {
+          "es": "Sustantivo + ist + adjetivo, sin terminación."
+        },
+        "grammarIds": [
+          "adjektive"
+        ]
+      },
+      {
+        "id": "c04-eval-deal",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hace Tanya cuando le pagan?"
+        },
+        "lineId": "c04-l3-work",
+        "options": [
+          {
+            "es": "Trabaja: deshace el hielo."
+          },
+          {
+            "es": "Se va sin hacer nada."
+          },
+          {
+            "es": "Sube el precio."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Heute arbeite ich, denn das Geld ist hier."
+        },
+        "grammarIds": [
+          "denn"
+        ]
+      }
+    ]
+  }
+}

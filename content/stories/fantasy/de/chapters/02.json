@@ -1,0 +1,2435 @@
+{
+  "id": "fantasy-de-c02",
+  "title": {
+    "es": "La bruja del tejado"
+  },
+  "cover": "/stories/fantasy/covers/ch02.webp",
+  "recap": [
+    {
+      "id": "c02-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tanya, la bruja de Zarjana, congeló el molino de una aldea del norte. El molinero le escribió al rey."
+      }
+    },
+    {
+      "id": "c02-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "El rey nos mandó a nosotros: un caballero, un escudo, un mago, una sanadora y yo."
+      }
+    },
+    {
+      "id": "c02-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tres días de nieve después, llegamos a la aldea. La rueda seguía helada."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c02-l1",
+      "unit": "a1-06",
+      "title": {
+        "es": "En el molino"
+      },
+      "prep": {
+        "grammar": [
+          "possessiv"
+        ],
+        "vocab": [
+          "mein",
+          "dein",
+          "dorf",
+          "rad",
+          "wo",
+          "da"
+        ],
+        "cards": [
+          "mein",
+          "dorf",
+          "rad",
+          "wo"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l1-mill.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l1-arrive",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Nos esperaba en la puerta del molino un hombre ancho, con harina hasta en las cejas. Miraba el río como quien mira a un deudor."
+            }
+          },
+          {
+            "id": "c02-l1-miller",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Mikula",
+                "reading": "Mikula",
+                "lemmaId": "mikula"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Müller",
+                "reading": "Müller",
+                "lemmaId": "mueller"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Mikula. Soy el molinero."
+            },
+            "grammarIds": [
+              "sein",
+              "artikel"
+            ]
+          },
+          {
+            "id": "c02-l1-village",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "mein",
+                "reading": "mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "meine",
+                "reading": "meine",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esta es mi aldea. Y este es mi molino."
+            },
+            "grammarIds": [
+              "das-ist",
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c02-l1-wheel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La rueda estaba metida en un bloque de hielo, con carámbanos largos como lanzas. Debajo, el río no se movía. Tsuru se quitó un guante y tocó el hielo."
+            }
+          },
+          {
+            "id": "c02-l1-your-wheel",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Rad",
+                "reading": "Rad",
+                "lemmaId": "rad"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Esta es tu rueda?"
+            },
+            "grammarIds": [
+              "fragen",
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c02-l1-ice",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Mein",
+                "reading": "Mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Rad",
+                "reading": "Rad",
+                "lemmaId": "rad"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Eis",
+                "reading": "Eis",
+                "lemmaId": "eis"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Mi rueda es puro hielo."
+            },
+            "grammarIds": [
+              "possessiv",
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c02-l1-where",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wo",
+                "reading": "wo",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Y dónde está la bruja?"
+            },
+            "grammarIds": [
+              "fragen",
+              "artikel"
+            ]
+          },
+          {
+            "id": "c02-l1-there",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Da",
+                "reading": "Da",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Ahí!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c02-l1-roof",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Mikula señaló hacia arriba. En el borde del tejado, sentada como en un banco del parque, una mujer de abrigo carbón nos miraba. Bostezó."
+            }
+          },
+          {
+            "id": "c02-l1-is-she",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Esa es la bruja?"
+            },
+            "grammarIds": [
+              "fragen",
+              "artikel"
+            ]
+          },
+          {
+            "id": "c02-l1-tanya",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Es Tanya."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l1-q-mill",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De quién es el molino?"
+          },
+          "lineId": "c02-l1-village",
+          "options": [
+            {
+              "es": "De Mikula."
+            },
+            {
+              "es": "De Tanya."
+            },
+            {
+              "es": "De Vasilisa."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Mikula dice: das ist meine Mühle, «este es mi molino»."
+          }
+        },
+        {
+          "id": "c02-l1-q-where",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde está la bruja?"
+          },
+          "lineId": "c02-l1-there",
+          "options": [
+            {
+              "es": "En el tejado del molino."
+            },
+            {
+              "es": "En el río."
+            },
+            {
+              "es": "En la capital."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Mikula dice «Da!» y señala el tejado."
+          }
+        },
+        {
+          "id": "c02-l1-q-meine",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "meine",
+                "reading": "meine",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Mühle",
+                "reading": "Mühle",
+                "lemmaId": "muehle"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Este es mi molino."
+            },
+            "grammarIds": [
+              "das-ist",
+              "possessiv"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "meine",
+            "mein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Mühle es femenino (die Mühle): meine Mühle."
+          }
+        },
+        {
+          "id": "c02-l1-q-dein",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Rad",
+                "reading": "Rad",
+                "lemmaId": "rad"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Esta es tu rueda?"
+            },
+            "grammarIds": [
+              "fragen",
+              "possessiv"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "dein",
+            "deine"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Rad es neutro (das Rad): dein Rad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c02-l2",
+      "unit": "a1-07",
+      "title": {
+        "es": "Tanya habla"
+      },
+      "prep": {
+        "grammar": [
+          "haben"
+        ],
+        "vocab": [
+          "haben",
+          "geld"
+        ],
+        "cards": [
+          "haben",
+          "geld"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l2-roof.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l2-look",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tanya nos miró desde el tejado como quien mira llover. Tenía la mano extendida, con la palma hacia arriba."
+            }
+          },
+          {
+            "id": "c02-l2-hello",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Hallo",
+                "reading": "Hallo",
+                "lemmaId": "hallo"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Müller",
+                "reading": "Müller",
+                "lemmaId": "mueller"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hola, molinero."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c02-l2-money",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Hast",
+                "reading": "Hast",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tienes dinero?"
+            },
+            "grammarIds": [
+              "fragen",
+              "haben"
+            ]
+          },
+          {
+            "id": "c02-l2-no-money",
+            "kind": "dialogue",
+            "speaker": "mikula",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "kein",
+                "reading": "kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. No tengo dinero."
+            },
+            "grammarIds": [
+              "haben",
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c02-l2-no-magic",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Kein",
+                "reading": "Kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sin dinero, no hay magia."
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c02-l2-business",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Así trabaja Tanya: congela algo que hace falta, espera y cobra por deshacerlo. Gratis no hace nada."
+            }
+          },
+          {
+            "id": "c02-l2-knight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Hexe",
+                "reading": "Hexe",
+                "lemmaId": "hexe"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Ritter",
+                "reading": "Ritter",
+                "lemmaId": "ritter"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Bruja! ¡Soy caballero!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c02-l2-knight-money",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Ritter",
+                "reading": "Ritter",
+                "lemmaId": "ritter"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Hast",
+                "reading": "Hast",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ritter",
+                "reading": "Ritter",
+                "lemmaId": "ritter"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un caballero. ¿Tienes dinero, caballero?"
+            },
+            "grammarIds": [
+              "fragen",
+              "haben"
+            ]
+          },
+          {
+            "id": "c02-l2-knight-no",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c02-l2-also-no",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "kein",
+                "reading": "kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Él tampoco tiene dinero."
+            },
+            "grammarIds": [
+              "haben",
+              "auch",
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c02-l2-magic",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "haben",
+                "reading": "haben",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Nosotros también tenemos magia!"
+            },
+            "grammarIds": [
+              "haben",
+              "auch"
+            ]
+          },
+          {
+            "id": "c02-l2-grip",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Aljoscha apretó el puño de la espada. Le dije que no. No me escuchó."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l2-q-want",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué quiere Tanya?"
+          },
+          "lineId": "c02-l2-money",
+          "options": [
+            {
+              "es": "Dinero."
+            },
+            {
+              "es": "Un molino."
+            },
+            {
+              "es": "Una espada."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tanya pregunta: Hast du Geld?, «¿tienes dinero?»."
+          }
+        },
+        {
+          "id": "c02-l2-q-mikula",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Tiene dinero Mikula?"
+          },
+          "lineId": "c02-l2-no-money",
+          "options": [
+            {
+              "es": "No."
+            },
+            {
+              "es": "Sí, mucho."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich habe kein Geld: «no tengo dinero»."
+          }
+        },
+        {
+          "id": "c02-l2-q-hast",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Hast",
+                "reading": "Hast",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tienes dinero?"
+            },
+            "grammarIds": [
+              "fragen",
+              "haben"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Hast",
+            "Hat"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con du va hast."
+          }
+        },
+        {
+          "id": "c02-l2-q-habe",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Mikula."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "kein",
+                "reading": "kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Geld",
+                "reading": "Geld",
+                "lemmaId": "geld"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No tengo dinero."
+            },
+            "grammarIds": [
+              "haben",
+              "ein-kein"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "habe",
+            "hat"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich va habe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c02-l3",
+      "unit": "a1-08",
+      "title": {
+        "es": "Primera huida"
+      },
+      "prep": {
+        "grammar": [
+          "verben-praesens"
+        ],
+        "vocab": [
+          "machen",
+          "arbeiten",
+          "kaempfen",
+          "bezahlen",
+          "warten",
+          "schwert"
+        ],
+        "cards": [
+          "machen",
+          "arbeiten",
+          "kaempfen",
+          "bezahlen",
+          "warten",
+          "schwert"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch02-l3-escape.webp",
+        "background": "/stories/fantasy/backgrounds/village-mill.webp",
+        "lines": [
+          {
+            "id": "c02-l3-climb",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Aljoscha no esperó a nadie. Trepó por la rueda helada y saltó al tejado con la espada en alto."
+            }
+          },
+          {
+            "id": "c02-l3-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "kämpfe",
+                "reading": "kämpfe",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo lucho!"
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c02-l3-wait",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "kämpfst",
+                "reading": "kämpfst",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "warte",
+                "reading": "warte",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Luchas? Yo espero."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c02-l3-through",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Los aretes de Tanya brillaron. La espada la atravesó como si fuera humo, y ella ni se movió."
+            }
+          },
+          {
+            "id": "c02-l3-sword",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Mein",
+                "reading": "Mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Mi espada!"
+            },
+            "grammarIds": [
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c02-l3-magic",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Eso es magia!"
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
+            "id": "c02-l3-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "macht",
+                "reading": "macht",
+                "lemmaId": "machen"
+              },
+              {
+                "surface": "sie",
+                "reading": "sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué hace?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c02-l3-deal",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "tokens": [
+              {
+                "surface": "Müller",
+                "reading": "Müller",
+                "lemmaId": "mueller"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bezahlst",
+                "reading": "bezahlst",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "mache",
+                "reading": "mache",
+                "lemmaId": "machen"
+              },
+              {
+                "surface": "Magie",
+                "reading": "Magie",
+                "lemmaId": "magie"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Molinero: tú pagas y yo hago magia."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c02-l3-gone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Y ya no estaba en el tejado. Solo quedaron unas chispas lila en el aire."
+            }
+          },
+          {
+            "id": "c02-l3-where",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wo",
+                "reading": "Wo",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "sie",
+                "reading": "sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde está?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c02-l3-rule",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "kämpft",
+                "reading": "kämpft",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "wartet",
+                "reading": "wartet",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tanya lucha? No. Tanya espera, y nosotros pagamos."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c02-l3-cheap",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No es peligrosa. Es cara."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c02-l3-q-sword",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa a la espada de Aljoscha?"
+          },
+          "lineId": "c02-l3-through",
+          "options": [
+            {
+              "es": "Atraviesa a Tanya sin tocarla."
+            },
+            {
+              "es": "Rompe el hielo de la rueda."
+            },
+            {
+              "es": "Se queda en el tejado."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Los aretes de Tanya brillan y la espada la atraviesa."
+          }
+        },
+        {
+          "id": "c02-l3-q-tanya",
+          "kind": "choice",
+          "prompt": {
+            "es": "Según Vasilisa, ¿qué hace Tanya?"
+          },
+          "lineId": "c02-l3-rule",
+          "options": [
+            {
+              "es": "Espera a que le paguen."
+            },
+            {
+              "es": "Lucha con Aljoscha."
+            },
+            {
+              "es": "Trabaja gratis."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Tanja wartet, und wir bezahlen: «Tanya espera, y nosotros pagamos»."
+          }
+        },
+        {
+          "id": "c02-l3-q-kaempfe",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "kämpfe",
+                "reading": "kämpfe",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo lucho!"
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "kämpfe",
+            "kämpfst"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich, el verbo termina en -e."
+          }
+        },
+        {
+          "id": "c02-l3-q-bezahlen",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "wartet",
+                "reading": "wartet",
+                "lemmaId": "warten"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "bezahlen",
+                "reading": "bezahlen",
+                "lemmaId": "bezahlen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tanya espera, y nosotros pagamos."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          "blank": 5,
+          "options": [
+            "bezahlen",
+            "bezahlt"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con wir, el verbo termina en -en."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es la aldea."
+          },
+          "grammarIds": [
+            "das-ist",
+            "artikel"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es el molino."
+          },
+          "grammarIds": [
+            "das-ist",
+            "artikel"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Rad",
+              "reading": "Rad",
+              "lemmaId": "rad"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La rueda es de hielo."
+          },
+          "grammarIds": [
+            "artikel",
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Müller",
+              "reading": "Müller",
+              "lemmaId": "mueller"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mikula es el molinero."
+          },
+          "grammarIds": [
+            "sein",
+            "artikel"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No tiene dinero."
+          },
+          "grammarIds": [
+            "haben",
+            "ein-kein"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya es la bruja."
+          },
+          "grammarIds": [
+            "artikel"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Magie",
+              "reading": "Magie",
+              "lemmaId": "magie"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ella tiene magia."
+          },
+          "grammarIds": [
+            "haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Arbeitet",
+              "reading": "Arbeitet",
+              "lemmaId": "arbeiten"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Trabaja?"
+          },
+          "grammarIds": [
+            "fragen",
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Nein",
+              "reading": "Nein",
+              "lemmaId": "nein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No. Espera."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Schwert",
+              "reading": "Schwert",
+              "lemmaId": "schwert"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha tiene una espada."
+          },
+          "grammarIds": [
+            "haben",
+            "ein-kein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "kämpft",
+              "reading": "kämpft",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Él lucha."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Wo",
+              "reading": "Wo",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Dónde está Tanya?"
+          },
+          "grammarIds": [
+            "fragen"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "warten",
+              "reading": "warten",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esperamos."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Und",
+              "reading": "Und",
+              "lemmaId": "und"
+            },
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "bezahlt",
+              "reading": "bezahlt",
+              "lemmaId": "bezahlen"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Y Mikula paga?"
+          },
+          "grammarIds": [
+            "fragen",
+            "verben-praesens"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c02-eval-money",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Mikula",
+              "reading": "Mikula",
+              "lemmaId": "mikula"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mikula no tiene dinero."
+          },
+          "grammarIds": [
+            "haben",
+            "ein-kein"
+          ]
+        },
+        "options": [
+          {
+            "es": "Mikula no tiene dinero."
+          },
+          {
+            "es": "Mikula tiene dinero."
+          },
+          {
+            "es": "Mikula paga a Tanya."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Hat kein Geld: «no tiene dinero»."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      },
+      {
+        "id": "c02-eval-mein",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "mein",
+              "reading": "mein",
+              "lemmaId": "mein"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es mi aldea."
+          },
+          "grammarIds": [
+            "das-ist",
+            "possessiv"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "mein",
+          "meine"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dorf es neutro (das Dorf): mein Dorf."
+        },
+        "grammarIds": [
+          "possessiv"
+        ]
+      },
+      {
+        "id": "c02-eval-wartet",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya espera."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "wartet",
+          "warte"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con Tanya (sie) el verbo termina en -t."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      },
+      {
+        "id": "c02-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Schwert",
+              "reading": "Schwert",
+              "lemmaId": "schwert"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tengo una espada."
+          },
+          "grammarIds": [
+            "haben",
+            "ein-kein"
+          ]
+        },
+        "distractors": [
+          "kein"
+        ],
+        "feedback": {
+          "es": "Ich + habe + ein + sustantivo."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      },
+      {
+        "id": "c02-eval-why",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué Tanya no deshace el hielo?"
+        },
+        "lineId": "c02-l2-no-magic",
+        "options": [
+          {
+            "es": "Porque nadie le paga."
+          },
+          {
+            "es": "Porque no sabe hacerlo."
+          },
+          {
+            "es": "Porque Aljoscha la vence."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Kein Geld, keine Magie: «sin dinero, no hay magia»."
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      }
+    ]
+  }
+}

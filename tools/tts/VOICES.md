@@ -120,6 +120,7 @@ app gratis. Si algún día hace falta una voz comercial, se sustituirán (por ej
 | `de-female-1` | Brunhild, Tsuru | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 7.4 % | 170 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `de-female-2` | Wassilissa | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `de-female-3` | Tanja | `de_DE-kerstin-medium` | `length_scale` 1.3, `noise_scale` 0.333, `pitch_ratio` 1.1 | 12.5 % (una ronda, ver abajo) | 182 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-male-3` | Mikula | `de_DE-karlsson-low` | `length_scale` 1.06, `pitch_ratio` 0.92 | pendiente (criba: 10.3 % sin ajustes) | ≈110 Hz (estimado) | M-AILABS tipo BSD; afinado desde `en_US-ryan` (CC BY-NC-SA 4.0) | Sí, con atribución y misma licencia | No |
 | `narrator` (de) | Palabras sueltas y prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
 | `ru-male-1` | Volker | `ru_RU-ruslan-medium` | `length_scale` 1.06, `noise_scale` 0.333, `pitch_ratio` 0.92 | 13.3 % | 118 Hz | CC BY-NC-SA 4.0 (base lessac, no comercial) | Sí, con atribución y misma licencia | No |
 | `ru-male-2` | Aljoscha | `ru_RU-denis-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 14.3 % | 158 Hz | CC0 | Sí | Sí |
@@ -142,6 +143,13 @@ unos 15 Hz por encima de Brunhild y Tsuru. Se midió en una sola ronda con el m�
 líneas del capítulo 1 (una de cada dos) y `medium`: 12.5 %, frente al 25.0 % de `de-female-2` en la misma
 ronda. Las dos cifras solo se comparan entre sí; falta repetir la medición en varias rondas, como en la
 tabla de abajo. Las F0 de esa ronda fueron 182 Hz (Tanja), 150 Hz (Wassilissa) y 165 Hz (`de-female-1`).
+
+Mikula (`de-male-3`, 2026-11-29) es el molinero de los capítulos 2–5. Necesitaba un hombre distinto de
+Aljoscha y Volker, que ya usan Thorsten, así que se usa Karlsson (ya instalado, sin descargas nuevas): en
+la criba de abajo fue el hombre más inteligible después de Thorsten (10.3 %, 120 Hz). Se baja un poco el
+tono (`pitch_ratio` 0.92) para que suene mayor y más ancho, con un ritmo efectivo de 1.15. Se comprobó solo
+que sintetiza un clip; la medición de WER y F0 con las líneas de Mikula está pendiente. Por la base
+`en_US-ryan` (CC BY-NC-SA 4.0) sirve para una app gratuita, pero una publicación comercial exige sustituirla.
 
 ### Inteligibilidad medida con reconocimiento de voz (2026-11-29)
 
@@ -279,9 +287,10 @@ Licencias según la ficha de cada modelo en
   licencia «Unknown». Además, se afinó desde `en_US-lessac`, cuyo corpus (Blizzard 2013) solo
   permite uso no comercial. Es la única voz femenina rusa disponible.
 - Una publicación comercial exige sustituir Ruslan e Irina (por ejemplo, con ElevenLabs).
+- `de_DE-karlsson-low` (`de-male-3`, Mikula): M-AILABS, licencia tipo BSD que permite uso comercial,
+  pero afinado desde `en_US-ryan`, CC BY-NC-SA 4.0, así que no permite uso comercial.
 - Probadas y no usadas por inteligibilidad (licencias admitidas para una app gratuita):
-  `de_DE-karlsson-low` (M-AILABS, licencia tipo BSD que permite uso comercial, pero afinado desde
-  `en_US-ryan`, CC BY-NC-SA 4.0), `de_DE-pavoque-low` (CC BY-NC-SA 4.0), `de_DE-eva_k-x_low` y
+  `de_DE-pavoque-low` (CC BY-NC-SA 4.0), `de_DE-eva_k-x_low` y
   `de_DE-ramona-low` (M-AILABS, tipo BSD, entrenadas desde cero) y `de_DE-mls-medium` (CC BY 4.0,
   ininteligible, ver arriba). `de_DE-kerstin-low` (afinado desde `en_US-ryan`) no se probó.
 
@@ -292,7 +301,7 @@ uv venv --python 3.13 ~/.local/share/piper-tts/venv
 uv pip install --python ~/.local/share/piper-tts/venv/bin/python piper-tts==1.8.0
 cd ~/.local/share/piper-tts
 venv/bin/python -m piper.download_voices --download-dir voices \
-  de_DE-thorsten-medium de_DE-thorsten_emotional-medium de_DE-kerstin-medium ru_RU-ruslan-medium ru_RU-denis-medium ru_RU-irina-medium
+  de_DE-thorsten-medium de_DE-thorsten_emotional-medium de_DE-kerstin-medium de_DE-karlsson-low ru_RU-ruslan-medium ru_RU-denis-medium ru_RU-irina-medium
 ```
 
 Sin `PIPER_TTS` el adaptador usa `~/.local/share/piper-tts/venv/bin/piper`, y sin

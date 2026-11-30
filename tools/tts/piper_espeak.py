@@ -36,6 +36,10 @@ VOICE_PROFILES = {
         # Kerstin raised and drawled: Tanja sounds higher and lazier than Wassilissa (de-female-2).
         "de-female-3": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.3,
                         "noise_scale": 0.333, "pitch_ratio": 1.1},
+        # Karlsson is another man than Thorsten (Aljoscha, Volker); lowered a little so Mikula sounds
+        # older and broader. Effective pace length_scale / pitch_ratio ≈ 1.15.
+        "de-male-3": {"model": "de_DE-karlsson-low", "speaker": 0, "length_scale": 1.06,
+                      "pitch_ratio": 0.92},
         "narrator": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.25},
     },
     "ru": {
