@@ -182,6 +182,42 @@ export const es = {
   storyLabel: "Historia",
   selected: "Seleccionado",
 
+  // Optional account and sync
+  account: "Cuenta",
+  signIn: "Iniciar sesión",
+  signUp: "Crear cuenta",
+  accountInfo:
+    "Con una cuenta tu progreso se sincroniza entre dispositivos. Sin cuenta, todo sigue funcionando en este dispositivo.",
+  username: "Usuario",
+  password: "Contraseña",
+  usernameHint: "De 3 a 32 caracteres: letras minúsculas, números o _.",
+  passwordHint: "Al menos 8 caracteres.",
+  signedInAs: (username: string) => "Sesión iniciada como " + username,
+  syncStatus: {
+    idle: "Sin sincronizar",
+    syncing: "Sincronizando…",
+    synced: "Sincronizado",
+    offline: "Sin conexión",
+    error: "Error al sincronizar",
+  },
+  syncNow: "Sincronizar ahora",
+  signOut: "Cerrar sesión",
+  signOutConfirm:
+    "Al cerrar sesión se borra el progreso de este dispositivo. Sigue guardado en tu cuenta y vuelve al iniciar sesión.",
+  signOutConfirmAction: "Cerrar sesión y borrar",
+  cancel: "Cancelar",
+  closeAccount: "Cerrar",
+  accountErrors: {
+    invalid: "Revisa el usuario y la contraseña.",
+    taken: "Ese usuario ya existe.",
+    credentials: "Usuario o contraseña incorrectos.",
+    unauthorized: "Tu sesión terminó. Vuelve a iniciar sesión.",
+    "rate-limited": "Demasiados intentos. Espera un momento y vuelve a probar.",
+    network: "Sin conexión con el servidor. Inténtalo más tarde.",
+    server: "El servidor no respondió como se esperaba. Inténtalo más tarde.",
+    unsynced: "No se pudo sincronizar tu progreso, así que no se borró nada. Inténtalo con conexión.",
+  },
+
   // Words, audio and errors
   word: "Ficha de palabra",
   close: "Cerrar ficha",

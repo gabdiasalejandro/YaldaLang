@@ -1,6 +1,7 @@
 import { createEmptyCard, fsrs, type Card } from 'ts-fsrs'
 import { isFormsCard } from './forms'
 import { isGrammarCard } from './grammar'
+import { compareEvents, openDatabase, requestResult, transactionComplete } from './database'
 
 export type Rating = 1 | 2 | 3 | 4
 
@@ -54,7 +55,6 @@ const normalizeAll = (ids: readonly string[]) => ids.map(normalizeCardId)
 const normalizeLists = (lists: Readonly<Record<string, readonly string[]>> = {}) =>
   new Map(Object.entries(lists).map(([lessonId, ids]) => [lessonId, normalizeAll(ids)]))
 
-const databaseName = 'yaldalang-progress'
 const scheduler = fsrs({ enable_fuzz: false })
 export const defaultMasteryStabilityDays = 7
 /** Score (0-100) from which a word counts as mastered and its reading aid hides. */
@@ -64,34 +64,6 @@ const cardPoints = 60
 /** Points earned from story appearances in completed sessions, reached at `storyExposures`. */
 const storyPoints = 40
 const storyExposures = 8
-
-function requestResult<T>(request: IDBRequest<T>): Promise<T> {
-  return new Promise((resolve, reject) => {
-    request.onsuccess = () => resolve(request.result)
-    request.onerror = () => reject(request.error)
-  })
-}
-
-async function openDatabase(): Promise<IDBDatabase> {
-  const request = indexedDB.open(databaseName, 1)
-  request.onupgradeneeded = () => {
-    request.result.createObjectStore('events', { keyPath: 'id' })
-    request.result.createObjectStore('metadata')
-  }
-  return requestResult(request)
-}
-
-function transactionComplete(transaction: IDBTransaction): Promise<void> {
-  return new Promise((resolve, reject) => {
-    transaction.oncomplete = () => resolve()
-    transaction.onabort = () => reject(transaction.error ?? new Error('Progress transaction aborted'))
-  })
-}
-
-function compareEvents(first: Event, second: Event): number {
-  return Date.parse(first.occurredAt) - Date.parse(second.occurredAt) ||
-    first.id.localeCompare(second.id)
-}
 
 export async function loadEvents(): Promise<Event[]> {
   const database = await openDatabase()
@@ -309,7 +281,8 @@ export function deriveProgress(
       continue
     }
 
-    review(normalizeCardId(event.payload.cardId), event.payload.rating, occurredAt)
+    // Synced events may come from a newer version with types this one does not know yet.
+    if (event.type === 'card-reviewed') review(normalizeCardId(event.payload.cardId), event.payload.rating, occurredAt)
   }
 
   const completed = lessons.filter((lesson) => completedLessons.has(lesson.id)).map((lesson) => lesson.id)
@@ -364,3 +337,4 @@ export function deriveProgress(
 export * from './readingAid'
 export * from './grammar'
 export * from './forms'
+export * from './sync'

@@ -1855,3 +1855,98 @@ ol.route,
 .library-cover.art-placeholder {
   padding: 6px;
 }
+
+/* Optional account: header button and dialog */
+.account-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  font-size: 0.82rem;
+  color: var(--cyan);
+}
+.account-button[data-status] {
+  color: var(--paper);
+}
+.account-button small {
+  font-size: 0.7rem;
+}
+.sync-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  flex: none;
+}
+[data-status="synced"] > .sync-dot {
+  background: #6cc287;
+}
+[data-status="syncing"] > .sync-dot {
+  background: var(--cyan);
+}
+[data-status="offline"] > .sync-dot {
+  background: var(--amber);
+}
+[data-status="error"] > .sync-dot {
+  background: #e0605a;
+}
+.account-dialog > p,
+.account-dialog .account-modes {
+  margin: 12px 0;
+}
+.account-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.account-name {
+  color: var(--paper);
+  font-weight: 750;
+}
+.account-form,
+.account-actions,
+.account-confirm {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.account-form label {
+  display: grid;
+  gap: 6px;
+}
+.account-form input {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--deep);
+  color: var(--paper);
+  font: inherit;
+  font-size: 1rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.account-form input[aria-invalid="true"] {
+  border-color: #e0605a;
+}
+.account-form small {
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+}
+.account-error {
+  margin-top: 12px;
+  color: #f0a29e;
+}
+@media (max-width: 680px) {
+  .header-right {
+    gap: 8px;
+  }
+  .account-button small {
+    display: none;
+  }
+}

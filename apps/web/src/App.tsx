@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { chapterMode, deriveProgress, isWordCard, loadBookmark, loadEvents, practiceModes, type Event, type PracticeMode } from "@yalda/engine";
 import { es as m } from "@yalda/i18n";
 import type { Chapter, Lore, Word } from "@yalda/shared/content";
+import { AccountButton, AccountDialog, accountClient } from "./Account";
 import { AudioButton } from "./AudioButton";
 import { ChapterPlayer, type RecordEvent } from "./ChapterPlayer";
 import { availableSelections, resolveSelection, stories, studyContent, type Selection, type StudyContent } from "./course";
@@ -84,6 +85,7 @@ export default function App() {
   const [roundMode, setRoundMode] = useState<PracticeMode>("mixed");
   // An open lore story returns to where it was opened: the path or the library.
   const [lore, setLore] = useState<{ lore: Lore; from: "home" | "library" }>();
+  const [accountOpen, setAccountOpen] = useState(false);
   const home = screen === "home" || screen === "deck" || screen === "settings" || screen === "library";
 
   // The saved study selection loads once; a failure keeps the default.
@@ -123,6 +125,16 @@ export default function App() {
       document.removeEventListener("visibilitychange", refreshVisible);
     };
   }, [home, retry]);
+  // Events another device synced, or a sign out that cleared this one, refresh progress like a recorded event.
+  const reloadEvents = useCallback(() => {
+    loadEvents()
+      .then((result) => {
+        setEvents(result);
+        setError(false);
+      })
+      .catch(() => setError(true));
+  }, []);
+  useEffect(() => accountClient?.start({ onImported: reloadEvents }), [reloadEvents]);
 
   const study = useMemo(() => studyContent(selection), [selection]);
   const progress = progressOf(events, study);
@@ -144,6 +156,7 @@ export default function App() {
     try {
       setEvents(await write);
       setError(false);
+      accountClient?.scheduleSync();
       return true;
     } catch {
       setError(true);
@@ -224,6 +237,7 @@ export default function App() {
                     <Glyph icon={glyphs.flame} />
                     {m.streak(progress.streak)}
                   </strong>
+                  {accountClient && <AccountButton client={accountClient} onOpen={() => setAccountOpen(true)} />}
                 </div>
               </div>
             </header>
@@ -478,6 +492,9 @@ export default function App() {
             {m.storage}
             {!ready && <button onClick={() => setRetry(retry + 1)}>{m.retry}</button>}
           </div>
+        )}
+        {accountClient && accountOpen && (
+          <AccountDialog client={accountClient} close={() => setAccountOpen(false)} onSignedOut={reloadEvents} />
         )}
         {wordDetail && <WordDetail word={wordDetail} notes={study.pack.WordNotes} close={() => setWordDetail(null)} />}
       </div>
