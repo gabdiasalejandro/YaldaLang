@@ -728,5 +728,2034 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "id": "moegen",
+    "title": {
+      "es": "mögen: mag, magst, mögen"
+    },
+    "kind": "irregular",
+    "grammar": "moegen-gern",
+    "pattern": "ich mag · du magst · er/sie mag · wir mögen",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Mögen cambia la vocal en singular: ich mag, du magst, er/sie mag. Ich y er/sie no llevan terminación."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de mögen"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich mag"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du magst"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er mag · sie mag"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir mögen"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "mag",
+              "reading": "mag",
+              "lemmaId": "moegen"
+            },
+            {
+              "surface": "Tee",
+              "reading": "Tee",
+              "lemmaId": "tee"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Tsuru le gusta el té."
+          },
+          "grammarIds": [
+            "moegen-gern"
+          ]
+        },
+        "blank": 1,
+        "base": "mögen",
+        "options": [
+          "mag",
+          "magst",
+          "mögen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Magst",
+              "reading": "Magst",
+              "lemmaId": "moegen"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Meer",
+              "reading": "Meer",
+              "lemmaId": "meer"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Te gusta el mar?"
+          },
+          "grammarIds": [
+            "fragen",
+            "moegen-gern"
+          ]
+        },
+        "blank": 0,
+        "base": "mögen",
+        "options": [
+          "Magst",
+          "Mag",
+          "Mögen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "mögen",
+              "reading": "mögen",
+              "lemmaId": "moegen"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Nos gusta la aldea."
+          },
+          "grammarIds": [
+            "moegen-gern"
+          ]
+        },
+        "blank": 1,
+        "base": "mögen",
+        "options": [
+          "mögen",
+          "mag",
+          "magst"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "plural",
+    "title": {
+      "es": "El plural: -n, -e, -er"
+    },
+    "kind": "rule",
+    "grammar": "plural-zahlen",
+    "pattern": "Münze → Münzen · Freund → Freunde · Schwert → Schwerter · Dorf → Dörfer",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El plural se aprende con cada sustantivo. Muchos femeninos en -e añaden -n; muchos masculinos, -e; muchos neutros, -er, a veces con Umlaut."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Algunos plurales"
+        },
+        "columns": [
+          {
+            "es": "Singular"
+          },
+          {
+            "es": "Plural"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Münze"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Münzen"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "der Freund"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Freunde"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Schwert"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Schwerter"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Dorf"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Dörfer"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "zehn",
+              "reading": "zehn",
+              "lemmaId": "zehn"
+            },
+            {
+              "surface": "Münzen",
+              "reading": "Münzen",
+              "lemmaId": "muenze"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tengo diez monedas."
+          },
+          "grammarIds": [
+            "plural-zahlen"
+          ]
+        },
+        "blank": 3,
+        "base": "Münze",
+        "options": [
+          "Münzen",
+          "Münze",
+          "Münzer"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "zwei",
+              "reading": "zwei",
+              "lemmaId": "zwei"
+            },
+            {
+              "surface": "Schwerter",
+              "reading": "Schwerter",
+              "lemmaId": "schwert"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tenemos dos espadas."
+          },
+          "grammarIds": [
+            "plural-zahlen"
+          ]
+        },
+        "blank": 3,
+        "base": "Schwert",
+        "options": [
+          "Schwerter",
+          "Schwerte",
+          "Schwert"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "vier",
+              "reading": "vier",
+              "lemmaId": "vier"
+            },
+            {
+              "surface": "Dörfer",
+              "reading": "Dörfer",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay cuatro aldeas."
+          },
+          "grammarIds": [
+            "es-gibt",
+            "plural-zahlen"
+          ]
+        },
+        "blank": 3,
+        "base": "Dorf",
+        "options": [
+          "Dörfer",
+          "Dorfe",
+          "Dorf"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "dativ-ort",
+    "title": {
+      "es": "Dónde: dem, der, im"
+    },
+    "kind": "rule",
+    "grammar": "wo-dativ",
+    "pattern": "der/das → dem · die → der · in dem → im",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Después de in, vor, hinter y auf, para decir dónde: dem con masculinos y neutros, der con femeninos."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Artículo en dativo"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Nominativo"
+          },
+          {
+            "es": "Dónde"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "der Schrein"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "hinter dem Schrein"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Tor"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "vor dem Tor"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Brücke"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "auf der Brücke"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Zeichen",
+              "reading": "Zeichen",
+              "lemmaId": "zeichen"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "vor",
+              "reading": "vor",
+              "lemmaId": "vor"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Tor",
+              "reading": "Tor",
+              "lemmaId": "tor"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La señal está delante de la puerta."
+          },
+          "grammarIds": [
+            "wo-dativ"
+          ]
+        },
+        "blank": 4,
+        "base": "das",
+        "options": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "auf",
+              "reading": "auf",
+              "lemmaId": "auf"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker está en el puente."
+          },
+          "grammarIds": [
+            "wo-dativ"
+          ]
+        },
+        "blank": 3,
+        "base": "die",
+        "options": [
+          "der",
+          "dem",
+          "die"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hinter",
+              "reading": "hinter",
+              "lemmaId": "hinter"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schrein",
+              "reading": "Schrein",
+              "lemmaId": "schrein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya está detrás del santuario."
+          },
+          "grammarIds": [
+            "wo-dativ"
+          ]
+        },
+        "blank": 3,
+        "base": "der",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "imperativ-du",
+    "title": {
+      "es": "Imperativo con du: Komm! Warte!"
+    },
+    "kind": "rule",
+    "grammar": "imperativ-du",
+    "pattern": "du kommst → Komm! · du wartest → Warte!",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Quita du y la terminación -st. Si la raíz acaba en -t o -d, añade -e."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Formación"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Orden"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "kommen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "Komm!"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "gehen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "Geh!"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "warten"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "Warte!"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Komm",
+              "reading": "Komm",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "her",
+              "reading": "her",
+              "lemmaId": "her"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Ven aquí!"
+          },
+          "grammarIds": [
+            "imperativ-du"
+          ]
+        },
+        "blank": 0,
+        "base": "kommen",
+        "options": [
+          "Komm",
+          "Kommst",
+          "Kommen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Warte",
+              "reading": "Warte",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Espera aquí!"
+          },
+          "grammarIds": [
+            "imperativ-du"
+          ]
+        },
+        "blank": 0,
+        "base": "warten",
+        "options": [
+          "Warte",
+          "Wartest",
+          "Warten"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Geh",
+              "reading": "Geh",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "weg",
+              "reading": "weg",
+              "lemmaId": "weg"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vete!"
+          },
+          "grammarIds": [
+            "imperativ-du"
+          ]
+        },
+        "blank": 0,
+        "base": "gehen",
+        "options": [
+          "Geh",
+          "Gehst",
+          "Gehen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "werden",
+    "title": {
+      "es": "werden: werde, wirst, wird"
+    },
+    "kind": "irregular",
+    "grammar": "werden",
+    "pattern": "ich werde · du wirst · er/sie/es wird · wir werden",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Werden es irregular con du y er/sie/es: wirst, wird."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de werden"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich werde"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du wirst"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie / es"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er wird · es wird"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir werden"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "wird",
+              "reading": "wird",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Oscurece."
+          },
+          "grammarIds": [
+            "werden"
+          ]
+        },
+        "blank": 1,
+        "base": "werden",
+        "options": [
+          "wird",
+          "wirst",
+          "werde"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "werde",
+              "reading": "werde",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": "Ritterin",
+              "reading": "Ritterin",
+              "lemmaId": "ritterin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy a ser caballera."
+          },
+          "grammarIds": [
+            "werden"
+          ]
+        },
+        "blank": 1,
+        "base": "werden",
+        "options": [
+          "werde",
+          "wird",
+          "werden"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Du",
+              "reading": "Du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "wirst",
+              "reading": "wirst",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": "stark",
+              "reading": "stark",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Te vuelves fuerte."
+          },
+          "grammarIds": [
+            "werden"
+          ]
+        },
+        "blank": 1,
+        "base": "werden",
+        "options": [
+          "wirst",
+          "wird",
+          "werde"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "moechten",
+    "title": {
+      "es": "möchten: möchte, möchtest"
+    },
+    "kind": "irregular",
+    "grammar": "moechten",
+    "pattern": "ich möchte · du möchtest · er/sie möchte · wir möchten",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Ich y er/sie: möchte, sin -t. Du: möchtest. Wir: möchten."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Formas de möchten"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich möchte"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du möchtest"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er möchte · sie möchte"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir möchten"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Möchtest",
+              "reading": "Möchtest",
+              "lemmaId": "moechten"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "Tee",
+              "reading": "Tee",
+              "lemmaId": "tee"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quieres té?"
+          },
+          "grammarIds": [
+            "fragen",
+            "moechten"
+          ]
+        },
+        "blank": 0,
+        "base": "möchten",
+        "options": [
+          "Möchtest",
+          "Möchte",
+          "Möchten"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "möchte",
+              "reading": "möchte",
+              "lemmaId": "moechten"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Essenz",
+              "reading": "Essenz",
+              "lemmaId": "essenz"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya quiere la esencia."
+          },
+          "grammarIds": [
+            "moechten"
+          ]
+        },
+        "blank": 1,
+        "base": "möchten",
+        "options": [
+          "möchte",
+          "möchtest",
+          "möchten"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "möchten",
+              "reading": "möchten",
+              "lemmaId": "moechten"
+            },
+            {
+              "surface": "zwei",
+              "reading": "zwei",
+              "lemmaId": "zwei"
+            },
+            {
+              "surface": "Brote",
+              "reading": "Brote",
+              "lemmaId": "brot"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quisiéramos dos panes."
+          },
+          "grammarIds": [
+            "moechten"
+          ]
+        },
+        "blank": 1,
+        "base": "möchten",
+        "options": [
+          "möchten",
+          "möchte",
+          "möchtest"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "wollen",
+    "title": {
+      "es": "wollen: will, willst, wollen"
+    },
+    "kind": "irregular",
+    "grammar": "wollen",
+    "pattern": "ich will · du willst · er/sie will · wir wollen",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En singular la vocal cambia a i: ich will, du willst, er will. Wir: wollen."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de wollen"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich will"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du willst"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er will · sie will"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir wollen"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "will",
+              "reading": "will",
+              "lemmaId": "wollen"
+            },
+            {
+              "surface": "kämpfen",
+              "reading": "kämpfen",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero luchar."
+          },
+          "grammarIds": [
+            "wollen"
+          ]
+        },
+        "blank": 1,
+        "base": "wollen",
+        "options": [
+          "will",
+          "willst",
+          "wollen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Willst",
+              "reading": "Willst",
+              "lemmaId": "wollen"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "allein",
+              "reading": "allein",
+              "lemmaId": "allein"
+            },
+            {
+              "surface": "trainieren",
+              "reading": "trainieren",
+              "lemmaId": "trainieren"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quieres entrenar solo?"
+          },
+          "grammarIds": [
+            "fragen",
+            "wollen"
+          ]
+        },
+        "blank": 0,
+        "base": "wollen",
+        "options": [
+          "Willst",
+          "Will",
+          "Wollen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "wollen",
+              "reading": "wollen",
+              "lemmaId": "wollen"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": "finden",
+              "reading": "finden",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Queremos encontrar el sello."
+          },
+          "grammarIds": [
+            "wollen"
+          ]
+        },
+        "blank": 1,
+        "base": "wollen",
+        "options": [
+          "wollen",
+          "will",
+          "willst"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "koennen",
+    "title": {
+      "es": "können: kann, kannst, können"
+    },
+    "kind": "irregular",
+    "grammar": "koennen-bitte",
+    "pattern": "ich kann · du kannst · er/sie kann · wir können",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En singular la vocal cambia a a: ich kann, du kannst, er kann. Ich y er/sie no llevan terminación."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de können"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich kann"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du kannst"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er kann · sie kann"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir können"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Kannst",
+              "reading": "Kannst",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "mir",
+              "reading": "mir",
+              "lemmaId": "mir"
+            },
+            {
+              "surface": "helfen",
+              "reading": "helfen",
+              "lemmaId": "helfen"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Puedes ayudarme?"
+          },
+          "grammarIds": [
+            "koennen-bitte"
+          ]
+        },
+        "blank": 0,
+        "base": "können",
+        "options": [
+          "Kannst",
+          "Kann",
+          "Können"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "kann",
+              "reading": "kann",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "dir",
+              "reading": "dir",
+              "lemmaId": "dir"
+            },
+            {
+              "surface": "helfen",
+              "reading": "helfen",
+              "lemmaId": "helfen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Puedo ayudarte."
+          },
+          "grammarIds": [
+            "koennen-bitte"
+          ]
+        },
+        "blank": 1,
+        "base": "können",
+        "options": [
+          "kann",
+          "kannst",
+          "können"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Können",
+              "reading": "Können",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie-formal"
+            },
+            {
+              "surface": "mir",
+              "reading": "mir",
+              "lemmaId": "mir"
+            },
+            {
+              "surface": "bitte",
+              "reading": "bitte",
+              "lemmaId": "bitte"
+            },
+            {
+              "surface": "helfen",
+              "reading": "helfen",
+              "lemmaId": "helfen"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Puede ayudarme, por favor?"
+          },
+          "grammarIds": [
+            "koennen-bitte",
+            "bitte-imperativ"
+          ]
+        },
+        "blank": 0,
+        "base": "können",
+        "options": [
+          "Können",
+          "Kann",
+          "Kannst"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "duerfen",
+    "title": {
+      "es": "dürfen: darf, darfst, dürfen"
+    },
+    "kind": "irregular",
+    "grammar": "duerfen",
+    "pattern": "ich darf · du darfst · er/sie darf · wir dürfen",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En singular la vocal cambia a a: ich darf, du darfst, er darf. Wir: dürfen."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de dürfen"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich darf"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du darfst"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er darf · sie darf"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir dürfen"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Darf",
+              "reading": "Darf",
+              "lemmaId": "duerfen"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "etwas",
+              "reading": "etwas",
+              "lemmaId": "etwas"
+            },
+            {
+              "surface": "fragen",
+              "reading": "fragen",
+              "lemmaId": "fragen"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Puedo preguntar algo?"
+          },
+          "grammarIds": [
+            "duerfen"
+          ]
+        },
+        "blank": 0,
+        "base": "dürfen",
+        "options": [
+          "Darf",
+          "Darfst",
+          "Dürfen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ja",
+              "reading": "Ja",
+              "lemmaId": "ja"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "darfst",
+              "reading": "darfst",
+              "lemmaId": "duerfen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sí, puedes."
+          },
+          "grammarIds": [
+            "duerfen"
+          ]
+        },
+        "blank": 3,
+        "base": "dürfen",
+        "options": [
+          "darfst",
+          "darf",
+          "dürfen"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Dürfen",
+              "reading": "Dürfen",
+              "lemmaId": "duerfen"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "warten",
+              "reading": "warten",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Podemos esperar aquí?"
+          },
+          "grammarIds": [
+            "duerfen"
+          ]
+        },
+        "blank": 0,
+        "base": "dürfen",
+        "options": [
+          "Dürfen",
+          "Darf",
+          "Darfst"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]

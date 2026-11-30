@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "komparativ",
+    "title": {
+      "es": "Comparativo: -er"
+    },
+    "kind": "rule",
+    "grammar": "komparativ",
+    "pattern": "stark → stärker · alt → älter · klein → kleiner",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Se añade -er. Muchos adjetivos cortos con a, o o u ponen Umlaut."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Comparativos"
+        },
+        "columns": [
+          {
+            "es": "Adjetivo"
+          },
+          {
+            "es": "Comparativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "klein"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "kleiner"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "stark"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "stärker"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "groß"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "größer"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "hoch"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "höher"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "stärker",
+              "reading": "stärker",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō es más fuerte que Aljoscha."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 2,
+        "base": "stark",
+        "options": [
+          "stärker",
+          "starker",
+          "stark"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schiff",
+              "reading": "Schiff",
+              "lemmaId": "schiff"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "größer",
+              "reading": "größer",
+              "lemmaId": "gross"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco es más grande que el puente."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 3,
+        "base": "groß",
+        "options": [
+          "größer",
+          "großer",
+          "groß"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "älter",
+              "reading": "älter",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es más viejo que la aldea."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 3,
+        "base": "alt",
+        "options": [
+          "älter",
+          "alter",
+          "alt"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "superlativ",
+    "title": {
+      "es": "Superlativo: am … -sten"
+    },
+    "kind": "rule",
+    "grammar": "superlativ",
+    "pattern": "stark → am stärksten · alt → am ältesten · gut → am besten",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Am + adjetivo + -sten, con el mismo Umlaut que el comparativo. Tras -t o -d: -esten."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Superlativos"
+        },
+        "columns": [
+          {
+            "es": "Adjetivo"
+          },
+          {
+            "es": "Superlativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "stark"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am stärksten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "alt"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am ältesten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "nett"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am nettesten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "gut"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am besten"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "stärksten",
+              "reading": "stärksten",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild es la más fuerte."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 3,
+        "base": "stark",
+        "options": [
+          "stärksten",
+          "stärker",
+          "stark"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "ältesten",
+              "reading": "ältesten",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el más viejo."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 4,
+        "base": "alt",
+        "options": [
+          "ältesten",
+          "älter",
+          "altesten"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "nettesten",
+              "reading": "nettesten",
+              "lemmaId": "nett"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es el más amable."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 3,
+        "base": "nett",
+        "options": [
+          "nettesten",
+          "netter",
+          "nettsten"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "relativpronomen",
+    "title": {
+      "es": "Relativo sujeto: der, die, das"
+    },
+    "kind": "rule",
+    "grammar": "relativsatz",
+    "pattern": "der Mann, der … · die Frau, die … · das Dorf, das …",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El relativo sujeto repite el artículo del sustantivo: der, die o das."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Relativo por género"
+        },
+        "columns": [
+          {
+            "es": "Sustantivo"
+          },
+          {
+            "es": "Relativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "der Mann"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "der Mann, der …"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Frau"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Frau, die …"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Dorf"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Dorf, das …"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Frau",
+              "reading": "Frau",
+              "lemmaId": "frau"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "da",
+              "reading": "da",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La mujer que espera allí es Tanya."
+          },
+          "grammarIds": [
+            "relativsatz"
+          ]
+        },
+        "blank": 3,
+        "base": "die Frau",
+        "options": [
+          "die",
+          "der",
+          "das"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mann",
+              "reading": "Mann",
+              "lemmaId": "mann"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": "gebrochen",
+              "reading": "gebrochen",
+              "lemmaId": "brechen"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō es el hombre que rompió el sello."
+          },
+          "grammarIds": [
+            "relativsatz",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 5,
+        "base": "der Mann",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "suchen",
+              "reading": "suchen",
+              "lemmaId": "suchen"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "im",
+              "reading": "im",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Nebel",
+              "reading": "Nebel",
+              "lemmaId": "nebel"
+            },
+            {
+              "surface": "liegt",
+              "reading": "liegt",
+              "lemmaId": "liegen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Buscamos una aldea que está en la niebla."
+          },
+          "grammarIds": [
+            "relativsatz",
+            "wo-dativ"
+          ]
+        },
+        "blank": 5,
+        "base": "das Dorf",
+        "options": [
+          "das",
+          "der",
+          "die"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "konnte",
+    "title": {
+      "es": "Pasado de können: konnte"
+    },
+    "kind": "irregular",
+    "grammar": "konnte",
+    "pattern": "ich konnte · du konntest · er/sie konnte · wir konnten",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El pasado de können pierde el Umlaut: konnte. Ich y er/sie, sin terminación."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Präteritum de können"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich konnte"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du konntest"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er konnte · sie konnte"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir konnten"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "konnte",
+              "reading": "konnte",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "gewinnen",
+              "reading": "gewinnen",
+              "lemmaId": "gewinnen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pude ganar."
+          },
+          "grammarIds": [
+            "konnte",
+            "nicht"
+          ]
+        },
+        "blank": 1,
+        "base": "können",
+        "options": [
+          "konnte",
+          "kann",
+          "könnte"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "konntest",
+              "reading": "konntest",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "schützen",
+              "reading": "schützen",
+              "lemmaId": "schuetzen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero pudiste protegerlos."
+          },
+          "grammarIds": [
+            "konnte"
+          ]
+        },
+        "blank": 2,
+        "base": "können",
+        "options": [
+          "konntest",
+          "konnte",
+          "kannst"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "konnten",
+              "reading": "konnten",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "finden",
+              "reading": "finden",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pudimos encontrar a Tanya."
+          },
+          "grammarIds": [
+            "konnte",
+            "nicht"
+          ]
+        },
+        "blank": 1,
+        "base": "können",
+        "options": [
+          "konnten",
+          "können",
+          "konnte"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]

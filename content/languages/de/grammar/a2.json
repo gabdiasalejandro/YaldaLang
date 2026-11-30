@@ -1,0 +1,6289 @@
+[
+  {
+    "id": "komparativ",
+    "level": "A2",
+    "title": {
+      "es": "Comparar: stärker als"
+    },
+    "pattern": "adjetivo + -er (+ als …)",
+    "explanation": {
+      "es": "Para comparar se añade -er al adjetivo, y als («que») va delante de lo comparado: Raiko ist stärker als Aljoscha. Muchos adjetivos cortos ponen Umlaut: alt → älter, kalt → kälter, groß → größer. Hoch es irregular: höher."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "No se usa «mehr» con estos adjetivos: stärker, nunca mehr stark."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Teuer pierde una e: teurer."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Al comparar, «que» es als: stärker als Aljoscha."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Schiff",
+            "reading": "Schiff",
+            "lemmaId": "schiff"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "größer",
+            "reading": "größer",
+            "lemmaId": "gross"
+          },
+          {
+            "surface": "als",
+            "reading": "als",
+            "lemmaId": "als"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Brücke",
+            "reading": "Brücke",
+            "lemmaId": "bruecke"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El barco es más grande que el puente."
+        },
+        "grammarIds": [
+          "komparativ"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ist",
+            "reading": "Ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Tee",
+            "reading": "Tee",
+            "lemmaId": "tee"
+          },
+          {
+            "surface": "teurer",
+            "reading": "teurer",
+            "lemmaId": "teuer"
+          },
+          {
+            "surface": "als",
+            "reading": "als",
+            "lemmaId": "als"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Brot",
+            "reading": "Brot",
+            "lemmaId": "brot"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es el té más caro que el pan?"
+        },
+        "grammarIds": [
+          "fragen",
+          "komparativ"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "komparativ-als",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué palabra va delante de lo comparado?"
+        },
+        "options": [
+          {
+            "es": "als"
+          },
+          {
+            "es": "wie"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con -er, «que» es als."
+        }
+      },
+      {
+        "id": "komparativ-form",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «más fuerte»?"
+        },
+        "options": [
+          {
+            "es": "stärker"
+          },
+          {
+            "es": "mehr stark"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Se añade -er (y aquí Umlaut): stärker."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "komparativ-drill-staerker",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "stärker",
+              "reading": "stärker",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō es más fuerte que Aljoscha."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "stärker",
+          "stark"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para comparar: stärker."
+        }
+      },
+      {
+        "id": "komparativ-drill-als",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schiff",
+              "reading": "Schiff",
+              "lemmaId": "schiff"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "größer",
+              "reading": "größer",
+              "lemmaId": "gross"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco es más grande que el puente."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "als",
+          "wie"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con -er, als."
+        }
+      },
+      {
+        "id": "komparativ-drill-aelter",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "älter",
+              "reading": "älter",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es más viejo que la aldea."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "älter",
+          "alt"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Alt pone Umlaut: älter."
+        }
+      },
+      {
+        "id": "komparativ-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "kleiner",
+              "reading": "kleiner",
+              "lemmaId": "klein"
+            },
+            {
+              "surface": "als",
+              "reading": "als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "Zarjana",
+              "reading": "Zarjana",
+              "lemmaId": "zarjana"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Akitsu es más pequeño que Zarjana."
+          },
+          "grammarIds": [
+            "komparativ"
+          ]
+        },
+        "distractors": [
+          "gross"
+        ],
+        "feedback": {
+          "es": "Adjetivo con -er y als delante de lo comparado."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "-er en el adjetivo y als delante de lo comparado."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Adjetivo y comparativo"
+        },
+        "columns": [
+          {
+            "es": "Adjetivo"
+          },
+          {
+            "es": "Comparativo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "stark"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "stärker"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Raiko",
+                    "reading": "Raiko",
+                    "lemmaId": "raiko"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "stärker",
+                    "reading": "stärker",
+                    "lemmaId": "stark"
+                  },
+                  {
+                    "surface": "als",
+                    "reading": "als",
+                    "lemmaId": "als"
+                  },
+                  {
+                    "surface": "Aljoscha",
+                    "reading": "Aljoscha",
+                    "lemmaId": "aljoscha"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Raikō es más fuerte que Aljoscha."
+                },
+                "grammarIds": [
+                  "komparativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "kalt"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "kälter"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Hand",
+                    "reading": "Hand",
+                    "lemmaId": "hand"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "kälter",
+                    "reading": "kälter",
+                    "lemmaId": "kalt"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La mano está más fría."
+                },
+                "grammarIds": [
+                  "komparativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "alt"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "älter"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "älter",
+                    "reading": "älter",
+                    "lemmaId": "alt"
+                  },
+                  {
+                    "surface": "als",
+                    "reading": "als",
+                    "lemmaId": "als"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El zorro es más viejo que la aldea."
+                },
+                "grammarIds": [
+                  "komparativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "klein"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "kleiner"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Akitsu",
+                    "reading": "Akitsu",
+                    "lemmaId": "akitsu"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "kleiner",
+                    "reading": "kleiner",
+                    "lemmaId": "klein"
+                  },
+                  {
+                    "surface": "als",
+                    "reading": "als",
+                    "lemmaId": "als"
+                  },
+                  {
+                    "surface": "Zarjana",
+                    "reading": "Zarjana",
+                    "lemmaId": "zarjana"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Akitsu es más pequeño que Zarjana."
+                },
+                "grammarIds": [
+                  "komparativ"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superlativ",
+    "level": "A2",
+    "title": {
+      "es": "Decir quién es el más…: am stärksten"
+    },
+    "pattern": "am + adjetivo + -sten · der/die/das + adjetivo + -ste + sustantivo",
+    "explanation": {
+      "es": "El superlativo dice quién es «el más …». Después de sein se usa am … -sten: Brunhild ist am stärksten. Delante de un sustantivo, der/die/das … -ste: der älteste Geist. Los cambios del comparativo se mantienen (alt → älter → am ältesten), y tras -t o -d se añade -e-: am ältesten, am nettesten (pero groß → am größten). Gut es irregular: gut, besser, am besten."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Gut, besser, am besten: como «bueno, mejor, el mejor»."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Delante del sustantivo, en nominativo termina en -e: der älteste Geist, die stärkste Ritterin."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Am … -sten también va con verbos: Wer kämpft am besten?"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "älteste",
+            "reading": "älteste",
+            "lemmaId": "alt"
+          },
+          {
+            "surface": "Geist",
+            "reading": "Geist",
+            "lemmaId": "geist"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El zorro es el espíritu más viejo."
+        },
+        "grammarIds": [
+          "superlativ"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Er",
+            "reading": "Er",
+            "lemmaId": "er"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "am",
+            "reading": "am",
+            "lemmaId": "am"
+          },
+          {
+            "surface": "nettesten",
+            "reading": "nettesten",
+            "lemmaId": "nett"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es el más amable."
+        },
+        "grammarIds": [
+          "superlativ"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wer",
+            "reading": "Wer",
+            "lemmaId": "wer"
+          },
+          {
+            "surface": "kämpft",
+            "reading": "kämpft",
+            "lemmaId": "kaempfen"
+          },
+          {
+            "surface": "am",
+            "reading": "am",
+            "lemmaId": "am"
+          },
+          {
+            "surface": "besten",
+            "reading": "besten",
+            "lemmaId": "gut"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién lucha mejor?"
+        },
+        "grammarIds": [
+          "fragen",
+          "superlativ"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "superlativ-am",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «Brunhild es la más fuerte»?"
+        },
+        "options": [
+          {
+            "es": "Brunhild ist am stärksten."
+          },
+          {
+            "es": "Brunhild ist am stärker."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Después de sein: am … -sten."
+        }
+      },
+      {
+        "id": "superlativ-gut",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cuál es el superlativo de gut?"
+        },
+        "options": [
+          {
+            "es": "am besten"
+          },
+          {
+            "es": "am gutesten"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Gut es irregular: besser, am besten."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "superlativ-drill-staerksten",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "stärksten",
+              "reading": "stärksten",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild es la más fuerte."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "stärksten",
+          "stärker"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El más fuerte: am stärksten."
+        }
+      },
+      {
+        "id": "superlativ-drill-am",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "ältesten",
+              "reading": "ältesten",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el más viejo."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "am",
+          "als"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El superlativo lleva am."
+        }
+      },
+      {
+        "id": "superlativ-drill-aelteste",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "älteste",
+              "reading": "älteste",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "Geist",
+              "reading": "Geist",
+              "lemmaId": "geist"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el espíritu más viejo."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "älteste",
+          "ältesten"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con der y el sustantivo: der älteste Geist."
+        }
+      },
+      {
+        "id": "superlativ-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wer",
+              "reading": "Wer",
+              "lemmaId": "wer"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "stärksten",
+              "reading": "stärksten",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Quién es el más fuerte?"
+          },
+          "grammarIds": [
+            "fragen",
+            "superlativ"
+          ]
+        },
+        "distractors": [
+          "als"
+        ],
+        "feedback": {
+          "es": "Am stärksten: «el más fuerte»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "am … -sten después de sein; der/die/das … -ste delante del sustantivo."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Tres grados"
+        },
+        "columns": [
+          {
+            "es": "Adjetivo"
+          },
+          {
+            "es": "Comparativo"
+          },
+          {
+            "es": "Superlativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "alt"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "älter"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am ältesten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "stark"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "stärker"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am stärksten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "groß"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "größer"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am größten"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "gut"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "besser"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "am besten"
+              }
+            }
+          ]
+        ]
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Dos usos"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Después de sein: am … -sten"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "am",
+                    "reading": "am",
+                    "lemmaId": "am"
+                  },
+                  {
+                    "surface": "ältesten",
+                    "reading": "ältesten",
+                    "lemmaId": "alt"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El zorro es el más viejo."
+                },
+                "grammarIds": [
+                  "superlativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pregunta"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wer",
+                    "reading": "Wer",
+                    "lemmaId": "wer"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "am",
+                    "reading": "am",
+                    "lemmaId": "am"
+                  },
+                  {
+                    "surface": "stärksten",
+                    "reading": "stärksten",
+                    "lemmaId": "stark"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Quién es el más fuerte?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "superlativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Delante del sustantivo: der … -ste"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "älteste",
+                    "reading": "älteste",
+                    "lemmaId": "alt"
+                  },
+                  {
+                    "surface": "Geist",
+                    "reading": "Geist",
+                    "lemmaId": "geist"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El zorro es el espíritu más viejo."
+                },
+                "grammarIds": [
+                  "superlativ"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relativsatz",
+    "level": "A2",
+    "title": {
+      "es": "Describir con una frase: der Mann, der …"
+    },
+    "pattern": "sustantivo , der/die/das … verbo conjugado al final ,",
+    "explanation": {
+      "es": "Una oración de relativo describe un sustantivo con una frase entera: der Mann, der das Siegel gebrochen hat («el hombre que rompió el sello»). El relativo (der, die, das) toma el género del sustantivo; aquí es el sujeto de su frase, así que va en nominativo. El verbo conjugado va al final y la oración va entre comas."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Con Perfekt, el auxiliar va al final del todo: …, der das Siegel gebrochen hat."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Delante del relativo siempre hay coma, y otra al terminar si la frase sigue."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Aquí el relativo es el sujeto; cuando es el objeto (den, die, das) se verá más adelante."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "gerettet",
+            "reading": "gerettet",
+            "lemmaId": "retten"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": "böse",
+            "reading": "böse",
+            "lemmaId": "boese"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El zorro que salvó a Tsuru no es malo."
+        },
+        "grammarIds": [
+          "relativsatz",
+          "perfekt-haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wo",
+            "reading": "Wo",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Mann",
+            "reading": "Mann",
+            "lemmaId": "mann"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": "gekämpft",
+            "reading": "gekämpft",
+            "lemmaId": "kaempfen"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Dónde está el hombre que luchó aquí?"
+        },
+        "grammarIds": [
+          "relativsatz",
+          "perfekt-haben"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "relativsatz-verb",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde va el verbo conjugado en la oración de relativo?"
+        },
+        "options": [
+          {
+            "es": "Al final."
+          },
+          {
+            "es": "En segundo lugar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "…, der das Siegel gebrochen hat."
+        }
+      },
+      {
+        "id": "relativsatz-gender",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué relativo va con «das Dorf»?"
+        },
+        "options": [
+          {
+            "es": "das"
+          },
+          {
+            "es": "der"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dorf es neutro: das Dorf, das …"
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "relativsatz-drill-die",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Frau",
+              "reading": "Frau",
+              "lemmaId": "frau"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "da",
+              "reading": "da",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "wartet",
+              "reading": "wartet",
+              "lemmaId": "warten"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La mujer que espera allí es Tanya."
+          },
+          "grammarIds": [
+            "relativsatz"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "die",
+          "der"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Frau es femenino: die Frau, die …"
+        }
+      },
+      {
+        "id": "relativsatz-drill-der",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mann",
+              "reading": "Mann",
+              "lemmaId": "mann"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": "gebrochen",
+              "reading": "gebrochen",
+              "lemmaId": "brechen"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō es el hombre que rompió el sello."
+          },
+          "grammarIds": [
+            "relativsatz",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "der",
+          "die"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Mann es masculino: der Mann, der …"
+        }
+      },
+      {
+        "id": "relativsatz-drill-das",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "suchen",
+              "reading": "suchen",
+              "lemmaId": "suchen"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "im",
+              "reading": "im",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Nebel",
+              "reading": "Nebel",
+              "lemmaId": "nebel"
+            },
+            {
+              "surface": "liegt",
+              "reading": "liegt",
+              "lemmaId": "liegen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Buscamos una aldea que está en la niebla."
+          },
+          "grammarIds": [
+            "relativsatz",
+            "wo-dativ"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "das",
+          "der"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dorf es neutro: ein Dorf, das …"
+        }
+      },
+      {
+        "id": "relativsatz-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wo",
+              "reading": "Wo",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mann",
+              "reading": "Mann",
+              "lemmaId": "mann"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "gekämpft",
+              "reading": "gekämpft",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Dónde está el hombre que luchó aquí?"
+          },
+          "grammarIds": [
+            "relativsatz",
+            "perfekt-haben"
+          ]
+        },
+        "distractors": [
+          "frau"
+        ],
+        "feedback": {
+          "es": "Gekämpft hat va al final de la oración de relativo."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Der, die o das según el género del sustantivo; el verbo conjugado, al final."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Un relativo por género"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino: der"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Raiko",
+                    "reading": "Raiko",
+                    "lemmaId": "raiko"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Mann",
+                    "reading": "Mann",
+                    "lemmaId": "mann"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Siegel",
+                    "reading": "Siegel",
+                    "lemmaId": "siegel"
+                  },
+                  {
+                    "surface": "gebrochen",
+                    "reading": "gebrochen",
+                    "lemmaId": "brechen"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Raikō es el hombre que rompió el sello."
+                },
+                "grammarIds": [
+                  "relativsatz",
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino: die"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Frau",
+                    "reading": "Frau",
+                    "lemmaId": "frau"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "die",
+                    "reading": "die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "da",
+                    "reading": "da",
+                    "lemmaId": "da"
+                  },
+                  {
+                    "surface": "wartet",
+                    "reading": "wartet",
+                    "lemmaId": "warten"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "Tanja",
+                    "reading": "Tanja",
+                    "lemmaId": "tanya"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La mujer que espera allí es Tanya."
+                },
+                "grammarIds": [
+                  "relativsatz"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro: das"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "suchen",
+                    "reading": "suchen",
+                    "lemmaId": "suchen"
+                  },
+                  {
+                    "surface": "ein",
+                    "reading": "ein",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "im",
+                    "reading": "im",
+                    "lemmaId": "in"
+                  },
+                  {
+                    "surface": "Nebel",
+                    "reading": "Nebel",
+                    "lemmaId": "nebel"
+                  },
+                  {
+                    "surface": "liegt",
+                    "reading": "liegt",
+                    "lemmaId": "liegen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Buscamos una aldea que está en la niebla."
+                },
+                "grammarIds": [
+                  "relativsatz",
+                  "wo-dativ"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dass-meinung",
+    "level": "A2",
+    "title": {
+      "es": "Opinar: Ich glaube, dass …"
+    },
+    "pattern": "Ich glaube / Ich finde , dass … verbo al final",
+    "explanation": {
+      "es": "Para dar tu opinión: Ich glaube, dass … («creo que…») o Ich finde, dass … («me parece que…»). Dass abre una oración subordinada: el verbo conjugado va al final. Sin dass, la segunda frase conserva el orden normal: Ich glaube, der Fuchs ist nicht böse."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Aquí finden no es «encontrar», sino «opinar»: Ich finde, dass …"
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Si hay un modal, va al final del todo: …, dass die Schilde helfen können."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Delante de dass siempre hay coma."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "glaubt",
+            "reading": "glaubt",
+            "lemmaId": "glauben"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "dass",
+            "reading": "dass",
+            "lemmaId": "dass"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Schilde",
+            "reading": "Schilde",
+            "lemmaId": "schild"
+          },
+          {
+            "surface": "helfen",
+            "reading": "helfen",
+            "lemmaId": "helfen"
+          },
+          {
+            "surface": "können",
+            "reading": "können",
+            "lemmaId": "koennen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker cree que los escudos pueden ayudar."
+        },
+        "grammarIds": [
+          "dass-meinung",
+          "koennen-bitte"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "finde",
+            "reading": "finde",
+            "lemmaId": "finden"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "dass",
+            "reading": "dass",
+            "lemmaId": "dass"
+          },
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "sehr",
+            "reading": "sehr",
+            "lemmaId": "sehr"
+          },
+          {
+            "surface": "stark",
+            "reading": "stark",
+            "lemmaId": "stark"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me parece que Aljoscha es muy fuerte."
+        },
+        "grammarIds": [
+          "dass-meinung"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Glaubst",
+            "reading": "Glaubst",
+            "lemmaId": "glauben"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "dass",
+            "reading": "dass",
+            "lemmaId": "dass"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Crees que el zorro está aquí?"
+        },
+        "grammarIds": [
+          "dass-meinung"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "dass-meinung-verb",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde va el verbo después de dass?"
+        },
+        "options": [
+          {
+            "es": "Al final."
+          },
+          {
+            "es": "En segundo lugar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "…, dass der Fuchs nicht böse ist."
+        }
+      },
+      {
+        "id": "dass-meinung-without",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Está bien «Ich glaube, der Fuchs ist nicht böse»?"
+        },
+        "options": [
+          {
+            "es": "Sí: sin dass, orden normal."
+          },
+          {
+            "es": "No: siempre hace falta dass."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Sin dass, la segunda frase va como siempre."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "dass-meinung-drill-dass",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "glaube",
+              "reading": "glaube",
+              "lemmaId": "glauben"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "böse",
+              "reading": "böse",
+              "lemmaId": "boese"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Creo que el zorro no es malo."
+          },
+          "grammarIds": [
+            "dass-meinung"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "dass",
+          "denn"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para opinar: Ich glaube, dass …"
+        }
+      },
+      {
+        "id": "dass-meinung-drill-glaubst",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Glaubst",
+              "reading": "Glaubst",
+              "lemmaId": "glauben"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Crees que el zorro está aquí?"
+          },
+          "grammarIds": [
+            "dass-meinung"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Glaubst",
+          "Glaube"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con du: glaubst."
+        }
+      },
+      {
+        "id": "dass-meinung-drill-finde",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "finde",
+              "reading": "finde",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "sehr",
+              "reading": "sehr",
+              "lemmaId": "sehr"
+            },
+            {
+              "surface": "stark",
+              "reading": "stark",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Me parece que Aljoscha es muy fuerte."
+          },
+          "grammarIds": [
+            "dass-meinung"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "finde",
+          "findest"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich: finde."
+        }
+      },
+      {
+        "id": "dass-meinung-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "glaube",
+              "reading": "glaube",
+              "lemmaId": "glauben"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "böse",
+              "reading": "böse",
+              "lemmaId": "boese"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Creo que el zorro no es malo."
+          },
+          "grammarIds": [
+            "dass-meinung"
+          ]
+        },
+        "distractors": [
+          "denn"
+        ],
+        "feedback": {
+          "es": "Después de dass, el verbo al final: … nicht böse ist."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Con dass, el verbo al final; sin dass, el orden de siempre."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Con y sin dass"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Frase normal"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "böse",
+                    "reading": "böse",
+                    "lemmaId": "boese"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El zorro no es malo."
+                },
+                "grammarIds": [
+                  "adjektive",
+                  "nicht"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con dass"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "glaube",
+                    "reading": "glaube",
+                    "lemmaId": "glauben"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "dass",
+                    "reading": "dass",
+                    "lemmaId": "dass"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "böse",
+                    "reading": "böse",
+                    "lemmaId": "boese"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Creo que el zorro no es malo."
+                },
+                "grammarIds": [
+                  "dass-meinung"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Sin dass"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "glaube",
+                    "reading": "glaube",
+                    "lemmaId": "glauben"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "böse",
+                    "reading": "böse",
+                    "lemmaId": "boese"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Creo que el zorro no es malo."
+                },
+                "grammarIds": [
+                  "dass-meinung"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sagen-dass",
+    "level": "A2",
+    "title": {
+      "es": "Contar lo que dijo alguien: Er sagt, dass …"
+    },
+    "pattern": "X sagt: „…“ · X sagt / hat gesagt, dass … verbo al final",
+    "explanation": {
+      "es": "Para repetir lo que dijo alguien hay dos maneras. Con sus palabras exactas, entre comillas alemanas: Tsuru sagt: „Der Fuchs ist nicht böse.“ O contado con dass y el verbo al final: Der Fuchs hat gesagt, dass Tanja hier war. Al contarlo cambian las personas: el «yo» de la cita pasa a er o sie."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Las comillas alemanas abren abajo y cierran arriba: „…“."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Al hablar basta con el indicativo; en las noticias se usa otra forma (Konjunktiv I), que se verá más adelante."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Stehlen («robar») es irregular: er stiehlt, er hat gestohlen."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Was",
+            "reading": "Was",
+            "lemmaId": "was"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "gesagt",
+            "reading": "gesagt",
+            "lemmaId": "sagen"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué dijo el zorro?"
+        },
+        "grammarIds": [
+          "fragen",
+          "perfekt-haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Er",
+            "reading": "Er",
+            "lemmaId": "er"
+          },
+          {
+            "surface": "sagt",
+            "reading": "sagt",
+            "lemmaId": "sagen"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "dass",
+            "reading": "dass",
+            "lemmaId": "dass"
+          },
+          {
+            "surface": "die",
+            "reading": "die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "etwas",
+            "reading": "etwas",
+            "lemmaId": "etwas"
+          },
+          {
+            "surface": "gestohlen",
+            "reading": "gestohlen",
+            "lemmaId": "stehlen"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Dice que la bruja robó algo."
+        },
+        "grammarIds": [
+          "sagen-dass",
+          "perfekt-haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Raiko",
+            "reading": "Raiko",
+            "lemmaId": "raiko"
+          },
+          {
+            "surface": "sagt",
+            "reading": "sagt",
+            "lemmaId": "sagen"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "dass",
+            "reading": "dass",
+            "lemmaId": "dass"
+          },
+          {
+            "surface": "er",
+            "reading": "er",
+            "lemmaId": "er"
+          },
+          {
+            "surface": "stärker",
+            "reading": "stärker",
+            "lemmaId": "stark"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Raikō dice que es más fuerte."
+        },
+        "grammarIds": [
+          "sagen-dass",
+          "komparativ"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "sagen-dass-quote",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se escribe una cita literal en alemán?"
+        },
+        "options": [
+          {
+            "es": "Tsuru sagt: „…“"
+          },
+          {
+            "es": "Tsuru sagt, dass: …"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dos puntos y comillas alemanas."
+        }
+      },
+      {
+        "id": "sagen-dass-person",
+        "kind": "choice",
+        "prompt": {
+          "es": "Raiko dice: «Ich bin stärker». ¿Cómo lo cuentas?"
+        },
+        "options": [
+          {
+            "es": "Raiko sagt, dass er stärker ist."
+          },
+          {
+            "es": "Raiko sagt, dass ich stärker bin."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Al contarlo, ich pasa a er."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "sagen-dass-drill-hat",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "sagt",
+              "reading": "sagt",
+              "lemmaId": "sagen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "etwas",
+              "reading": "etwas",
+              "lemmaId": "etwas"
+            },
+            {
+              "surface": "gestohlen",
+              "reading": "gestohlen",
+              "lemmaId": "stehlen"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Dice que la bruja robó algo."
+          },
+          "grammarIds": [
+            "sagen-dass",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 8,
+        "options": [
+          "hat",
+          "ist"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Stehlen forma el Perfekt con haben, y hat va al final."
+        }
+      },
+      {
+        "id": "sagen-dass-drill-gesagt",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Was",
+              "reading": "Was",
+              "lemmaId": "was"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "gesagt",
+              "reading": "gesagt",
+              "lemmaId": "sagen"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué dijo el zorro?"
+          },
+          "grammarIds": [
+            "fragen",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "gesagt",
+          "sagt"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Perfekt: hat … gesagt."
+        }
+      },
+      {
+        "id": "sagen-dass-drill-dass",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "sagt",
+              "reading": "sagt",
+              "lemmaId": "sagen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "er",
+              "reading": "er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "stärker",
+              "reading": "stärker",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō dice que es más fuerte."
+          },
+          "grammarIds": [
+            "sagen-dass",
+            "komparativ"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "dass",
+          "denn"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Para contar lo que dijo: sagt, dass …"
+        }
+      },
+      {
+        "id": "sagen-dass-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "gesagt",
+              "reading": "gesagt",
+              "lemmaId": "sagen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dass",
+              "reading": "dass",
+              "lemmaId": "dass"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro dijo que Tanya estuvo aquí."
+          },
+          "grammarIds": [
+            "sagen-dass",
+            "war-hatte"
+          ]
+        },
+        "distractors": [
+          "denn"
+        ],
+        "feedback": {
+          "es": "Después de dass, el verbo al final: … hier war."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Cita literal con „…“; relato con dass y el verbo al final."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Cita o relato"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cita literal"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Tsuru",
+                    "reading": "Tsuru",
+                    "lemmaId": "tsuru"
+                  },
+                  {
+                    "surface": "sagt",
+                    "reading": "sagt",
+                    "lemmaId": "sagen"
+                  },
+                  {
+                    "surface": ":",
+                    "reading": ":",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "„",
+                    "reading": "„",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "böse",
+                    "reading": "böse",
+                    "lemmaId": "boese"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "“",
+                    "reading": "“",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Tsuru dice: «El zorro no es malo»."
+                },
+                "grammarIds": [
+                  "sagen-dass"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Relato con dass"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Tsuru",
+                    "reading": "Tsuru",
+                    "lemmaId": "tsuru"
+                  },
+                  {
+                    "surface": "sagt",
+                    "reading": "sagt",
+                    "lemmaId": "sagen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "dass",
+                    "reading": "dass",
+                    "lemmaId": "dass"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "böse",
+                    "reading": "böse",
+                    "lemmaId": "boese"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Tsuru dice que el zorro no es malo."
+                },
+                "grammarIds": [
+                  "sagen-dass"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "En pasado"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "gesagt",
+                    "reading": "gesagt",
+                    "lemmaId": "sagen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "dass",
+                    "reading": "dass",
+                    "lemmaId": "dass"
+                  },
+                  {
+                    "surface": "Tanja",
+                    "reading": "Tanja",
+                    "lemmaId": "tanya"
+                  },
+                  {
+                    "surface": "hier",
+                    "reading": "hier",
+                    "lemmaId": "hier"
+                  },
+                  {
+                    "surface": "war",
+                    "reading": "war",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El zorro dijo que Tanya estuvo aquí."
+                },
+                "grammarIds": [
+                  "sagen-dass",
+                  "war-hatte"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wenn-als",
+    "level": "A2",
+    "title": {
+      "es": "Decir cuándo pasa algo: wenn y als"
+    },
+    "pattern": "wenn / als … verbo al final , verbo + sujeto …",
+    "explanation": {
+      "es": "Als se usa para algo que pasó una sola vez en el pasado: Als Tsuru klein war, hat der Fuchs sie gerettet. Wenn se usa para el presente, el futuro y lo que se repite: Wenn es dunkel wird, kommt der Fuchs. Las dos llevan el verbo al final. Si la frase empieza con ellas, la otra parte empieza por el verbo."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Wann es la pregunta («¿cuándo?»); wenn y als responden."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Als también es «que» al comparar (stärker als), pero aquí significa «cuando»."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Tras la subordinada, el verbo principal va primero: Wenn …, kommt der Fuchs."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Als",
+            "reading": "Als",
+            "lemmaId": "als"
+          },
+          {
+            "surface": "wir",
+            "reading": "wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "in",
+            "reading": "in",
+            "lemmaId": "in"
+          },
+          {
+            "surface": "Akitsu",
+            "reading": "Akitsu",
+            "lemmaId": "akitsu"
+          },
+          {
+            "surface": "waren",
+            "reading": "waren",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "war",
+            "reading": "war",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "es",
+            "reading": "es",
+            "lemmaId": "es"
+          },
+          {
+            "surface": "kalt",
+            "reading": "kalt",
+            "lemmaId": "kalt"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando estábamos en Akitsu, hacía frío."
+        },
+        "grammarIds": [
+          "wenn-als",
+          "war-hatte"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wenn",
+            "reading": "Wenn",
+            "lemmaId": "wenn"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Nebel",
+            "reading": "Nebel",
+            "lemmaId": "nebel"
+          },
+          {
+            "surface": "kommt",
+            "reading": "kommt",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Raiko",
+            "reading": "Raiko",
+            "lemmaId": "raiko"
+          },
+          {
+            "surface": "da",
+            "reading": "da",
+            "lemmaId": "da"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Cuando llega la niebla, Raikō está allí."
+        },
+        "grammarIds": [
+          "wenn-als"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "wenn-als-which",
+        "kind": "choice",
+        "prompt": {
+          "es": "«Cuando Tsuru era pequeña» pasó una vez en el pasado. ¿Qué palabra va?"
+        },
+        "options": [
+          {
+            "es": "als"
+          },
+          {
+            "es": "wenn"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Una vez en el pasado: als."
+        }
+      },
+      {
+        "id": "wenn-als-wann",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué palabra pregunta «¿cuándo?»?"
+        },
+        "options": [
+          {
+            "es": "wann"
+          },
+          {
+            "es": "wenn"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Wann pregunta; wenn responde."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "wenn-als-drill-als",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Als",
+              "reading": "Als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "klein",
+              "reading": "klein",
+              "lemmaId": "klein"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "gerettet",
+              "reading": "gerettet",
+              "lemmaId": "retten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando Tsuru era pequeña, el zorro la salvó."
+          },
+          "grammarIds": [
+            "wenn-als",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Als",
+          "Wenn"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Una vez en el pasado: als."
+        }
+      },
+      {
+        "id": "wenn-als-drill-wenn",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wenn",
+              "reading": "Wenn",
+              "lemmaId": "wenn"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": "wird",
+              "reading": "wird",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando oscurezca, vendrá el zorro."
+          },
+          "grammarIds": [
+            "wenn-als",
+            "werden"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Wenn",
+          "Als"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "En el futuro: wenn."
+        }
+      },
+      {
+        "id": "wenn-als-drill-habe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wenn",
+              "reading": "Wenn",
+              "lemmaId": "wenn"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "Angst",
+              "reading": "Angst",
+              "lemmaId": "angst"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "trinke",
+              "reading": "trinke",
+              "lemmaId": "trinken"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "Tee",
+              "reading": "Tee",
+              "lemmaId": "tee"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando tengo miedo, bebo té."
+          },
+          "grammarIds": [
+            "wenn-als"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "habe",
+          "hat"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich: habe, al final de la subordinada."
+        }
+      },
+      {
+        "id": "wenn-als-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Als",
+              "reading": "Als",
+              "lemmaId": "als"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "in",
+              "reading": "in",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": "waren",
+              "reading": "waren",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "kalt",
+              "reading": "kalt",
+              "lemmaId": "kalt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando estábamos en Akitsu, hacía frío."
+          },
+          "grammarIds": [
+            "wenn-als",
+            "war-hatte"
+          ]
+        },
+        "distractors": [
+          "wenn"
+        ],
+        "feedback": {
+          "es": "Als …, y después el verbo: war es kalt."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Una vez en el pasado → als; ahora, después o siempre → wenn."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "wenn o als"
+        },
+        "columns": [
+          {
+            "es": "Cuándo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Una vez, en el pasado: als"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Als",
+                    "reading": "Als",
+                    "lemmaId": "als"
+                  },
+                  {
+                    "surface": "Tsuru",
+                    "reading": "Tsuru",
+                    "lemmaId": "tsuru"
+                  },
+                  {
+                    "surface": "klein",
+                    "reading": "klein",
+                    "lemmaId": "klein"
+                  },
+                  {
+                    "surface": "war",
+                    "reading": "war",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "sie",
+                    "reading": "sie",
+                    "lemmaId": "sie"
+                  },
+                  {
+                    "surface": "gerettet",
+                    "reading": "gerettet",
+                    "lemmaId": "retten"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Cuando Tsuru era pequeña, el zorro la salvó."
+                },
+                "grammarIds": [
+                  "wenn-als",
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Siempre que pasa: wenn"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wenn",
+                    "reading": "Wenn",
+                    "lemmaId": "wenn"
+                  },
+                  {
+                    "surface": "ich",
+                    "reading": "ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "Angst",
+                    "reading": "Angst",
+                    "lemmaId": "angst"
+                  },
+                  {
+                    "surface": "habe",
+                    "reading": "habe",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "trinke",
+                    "reading": "trinke",
+                    "lemmaId": "trinken"
+                  },
+                  {
+                    "surface": "ich",
+                    "reading": "ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "Tee",
+                    "reading": "Tee",
+                    "lemmaId": "tee"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Cuando tengo miedo, bebo té."
+                },
+                "grammarIds": [
+                  "wenn-als"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Ahora o después: wenn"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wenn",
+                    "reading": "Wenn",
+                    "lemmaId": "wenn"
+                  },
+                  {
+                    "surface": "es",
+                    "reading": "es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "dunkel",
+                    "reading": "dunkel",
+                    "lemmaId": "dunkel"
+                  },
+                  {
+                    "surface": "wird",
+                    "reading": "wird",
+                    "lemmaId": "werden"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "kommt",
+                    "reading": "kommt",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Cuando oscurezca, vendrá el zorro."
+                },
+                "grammarIds": [
+                  "wenn-als",
+                  "werden"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wenn-bedingung",
+    "level": "A2",
+    "title": {
+      "es": "Poner una condición: wenn … und sobald …"
+    },
+    "pattern": "Wenn … verbo al final , (dann) verbo … · Sobald … , verbo …",
+    "explanation": {
+      "es": "Wenn también significa «si» para poner una condición: Wenn das Siegel bricht, ist der Fuchs frei. La frase principal empieza por el verbo, o por dann («entonces») y luego el verbo. Sobald («en cuanto») dice que algo pasa justo después: Sobald Aljoscha das sieht, hilft er Tsuru."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Dann es opcional: Wenn Raiko kommt, (dann) kämpfen wir."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "También con imperativo: Wenn du Angst hast, bleib hier!"
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Wenn y sobald llevan el verbo al final, como dass."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Wenn",
+            "reading": "Wenn",
+            "lemmaId": "wenn"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "Angst",
+            "reading": "Angst",
+            "lemmaId": "angst"
+          },
+          {
+            "surface": "hast",
+            "reading": "hast",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "bleib",
+            "reading": "bleib",
+            "lemmaId": "bleiben"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Si tienes miedo, quédate aquí."
+        },
+        "grammarIds": [
+          "wenn-bedingung",
+          "imperativ-du"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wenn",
+            "reading": "Wenn",
+            "lemmaId": "wenn"
+          },
+          {
+            "surface": "wir",
+            "reading": "wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "zusammen",
+            "reading": "zusammen",
+            "lemmaId": "zusammen"
+          },
+          {
+            "surface": "kämpfen",
+            "reading": "kämpfen",
+            "lemmaId": "kaempfen"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "gewinnen",
+            "reading": "gewinnen",
+            "lemmaId": "gewinnen"
+          },
+          {
+            "surface": "wir",
+            "reading": "wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Si luchamos juntos, ganamos."
+        },
+        "grammarIds": [
+          "wenn-bedingung"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "wenn-bedingung-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa wenn en «Wenn das Siegel bricht, …»?"
+        },
+        "options": [
+          {
+            "es": "si"
+          },
+          {
+            "es": "aunque"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Pone una condición: «si»."
+        }
+      },
+      {
+        "id": "wenn-bedingung-sobald",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa sobald?"
+        },
+        "options": [
+          {
+            "es": "en cuanto"
+          },
+          {
+            "es": "aunque"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Sobald: justo después de que pase algo."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "wenn-bedingung-drill-wenn",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wenn",
+              "reading": "Wenn",
+              "lemmaId": "wenn"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "Angst",
+              "reading": "Angst",
+              "lemmaId": "angst"
+            },
+            {
+              "surface": "hast",
+              "reading": "hast",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "bleib",
+              "reading": "bleib",
+              "lemmaId": "bleiben"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si tienes miedo, quédate aquí."
+          },
+          "grammarIds": [
+            "wenn-bedingung",
+            "imperativ-du"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Wenn",
+          "Als"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Una condición: wenn."
+        }
+      },
+      {
+        "id": "wenn-bedingung-drill-sobald",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Sobald",
+              "reading": "Sobald",
+              "lemmaId": "sobald"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "sieht",
+              "reading": "sieht",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "hilft",
+              "reading": "hilft",
+              "lemmaId": "helfen"
+            },
+            {
+              "surface": "er",
+              "reading": "er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En cuanto Aljoscha lo ve, ayuda a Tsuru."
+          },
+          "grammarIds": [
+            "wenn-bedingung"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Sobald",
+          "Denn"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "«En cuanto» es sobald."
+        }
+      },
+      {
+        "id": "wenn-bedingung-drill-dann",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wenn",
+              "reading": "Wenn",
+              "lemmaId": "wenn"
+            },
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "dann",
+              "reading": "dann",
+              "lemmaId": "dann"
+            },
+            {
+              "surface": "kämpfen",
+              "reading": "kämpfen",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si viene Raikō, entonces luchamos."
+          },
+          "grammarIds": [
+            "wenn-bedingung"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "dann",
+          "denn"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "«Entonces» es dann."
+        }
+      },
+      {
+        "id": "wenn-bedingung-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wenn",
+              "reading": "Wenn",
+              "lemmaId": "wenn"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": "bricht",
+              "reading": "bricht",
+              "lemmaId": "brechen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "frei",
+              "reading": "frei",
+              "lemmaId": "frei"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si el sello se rompe, el zorro queda libre."
+          },
+          "grammarIds": [
+            "wenn-bedingung"
+          ]
+        },
+        "distractors": [
+          "denn"
+        ],
+        "feedback": {
+          "es": "Wenn … bricht, y después el verbo: ist der Fuchs frei."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Wenn = «si» cuando pones una condición; sobald = «en cuanto»."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Condición y resultado"
+        },
+        "columns": [
+          {
+            "es": "Tipo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Condición: wenn"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wenn",
+                    "reading": "Wenn",
+                    "lemmaId": "wenn"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Siegel",
+                    "reading": "Siegel",
+                    "lemmaId": "siegel"
+                  },
+                  {
+                    "surface": "bricht",
+                    "reading": "bricht",
+                    "lemmaId": "brechen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fuchs",
+                    "reading": "Fuchs",
+                    "lemmaId": "fuchs"
+                  },
+                  {
+                    "surface": "frei",
+                    "reading": "frei",
+                    "lemmaId": "frei"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Si el sello se rompe, el zorro queda libre."
+                },
+                "grammarIds": [
+                  "wenn-bedingung"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con dann"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wenn",
+                    "reading": "Wenn",
+                    "lemmaId": "wenn"
+                  },
+                  {
+                    "surface": "Raiko",
+                    "reading": "Raiko",
+                    "lemmaId": "raiko"
+                  },
+                  {
+                    "surface": "kommt",
+                    "reading": "kommt",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "dann",
+                    "reading": "dann",
+                    "lemmaId": "dann"
+                  },
+                  {
+                    "surface": "kämpfen",
+                    "reading": "kämpfen",
+                    "lemmaId": "kaempfen"
+                  },
+                  {
+                    "surface": "wir",
+                    "reading": "wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Si viene Raikō, entonces luchamos."
+                },
+                "grammarIds": [
+                  "wenn-bedingung"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "En cuanto: sobald"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Sobald",
+                    "reading": "Sobald",
+                    "lemmaId": "sobald"
+                  },
+                  {
+                    "surface": "Aljoscha",
+                    "reading": "Aljoscha",
+                    "lemmaId": "aljoscha"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "sieht",
+                    "reading": "sieht",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "hilft",
+                    "reading": "hilft",
+                    "lemmaId": "helfen"
+                  },
+                  {
+                    "surface": "er",
+                    "reading": "er",
+                    "lemmaId": "er"
+                  },
+                  {
+                    "surface": "Tsuru",
+                    "reading": "Tsuru",
+                    "lemmaId": "tsuru"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "En cuanto Aljoscha lo ve, ayuda a Tsuru."
+                },
+                "grammarIds": [
+                  "wenn-bedingung"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obwohl",
+    "level": "A2",
+    "title": {
+      "es": "Decir «aunque»: obwohl"
+    },
+    "pattern": "obwohl … verbo al final , verbo + sujeto …",
+    "explanation": {
+      "es": "Obwohl («aunque») presenta algo que debería impedir lo que pasa, pero no lo impide: Obwohl es dunkel ist, gehe ich. Como dass y wenn, lleva el verbo al final. Lo mismo se puede decir con aber y dos frases normales: Es ist dunkel, aber ich gehe."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Si la frase empieza con obwohl, la principal empieza por el verbo: Obwohl …, versiegle ich ihn."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Ihn es el acusativo de er: Ich versiegle ihn («lo sello»)."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Versiegeln pierde una e con ich: ich versiegle."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Obwohl",
+            "reading": "Obwohl",
+            "lemmaId": "obwohl"
+          },
+          {
+            "surface": "der",
+            "reading": "der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "mich",
+            "reading": "mich",
+            "lemmaId": "mich"
+          },
+          {
+            "surface": "gerettet",
+            "reading": "gerettet",
+            "lemmaId": "retten"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "versiegle",
+            "reading": "versiegle",
+            "lemmaId": "versiegeln"
+          },
+          {
+            "surface": "ich",
+            "reading": "ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "ihn",
+            "reading": "ihn",
+            "lemmaId": "ihn"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque el zorro me salvó, lo voy a sellar."
+        },
+        "grammarIds": [
+          "obwohl",
+          "perfekt-haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Obwohl",
+            "reading": "Obwohl",
+            "lemmaId": "obwohl"
+          },
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "müde",
+            "reading": "müde",
+            "lemmaId": "muede"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "trainiert",
+            "reading": "trainiert",
+            "lemmaId": "trainieren"
+          },
+          {
+            "surface": "er",
+            "reading": "er",
+            "lemmaId": "er"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aunque Aljoscha está cansado, entrena."
+        },
+        "grammarIds": [
+          "obwohl"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "obwohl-verb",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde va el verbo después de obwohl?"
+        },
+        "options": [
+          {
+            "es": "Al final."
+          },
+          {
+            "es": "En segundo lugar."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Obwohl es dunkel ist."
+        }
+      },
+      {
+        "id": "obwohl-aber",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué frase dice lo mismo que «Obwohl es dunkel ist, gehe ich»?"
+        },
+        "options": [
+          {
+            "es": "Es ist dunkel, aber ich gehe."
+          },
+          {
+            "es": "Es ist dunkel, denn ich gehe."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Aber expresa el mismo contraste."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "obwohl-drill-obwohl",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "gehe",
+              "reading": "gehe",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "obwohl",
+              "reading": "obwohl",
+              "lemmaId": "obwohl"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Voy aunque está oscuro."
+          },
+          "grammarIds": [
+            "obwohl"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "obwohl",
+          "aber"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "«Aunque», con el verbo al final: obwohl."
+        }
+      },
+      {
+        "id": "obwohl-drill-gehe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Obwohl",
+              "reading": "Obwohl",
+              "lemmaId": "obwohl"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "gehe",
+              "reading": "gehe",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque está oscuro, voy."
+          },
+          "grammarIds": [
+            "obwohl"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "gehe",
+          "geht"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich: gehe, justo después de la coma."
+        }
+      },
+      {
+        "id": "obwohl-drill-ihn",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Obwohl",
+              "reading": "Obwohl",
+              "lemmaId": "obwohl"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "mich",
+              "reading": "mich",
+              "lemmaId": "mich"
+            },
+            {
+              "surface": "gerettet",
+              "reading": "gerettet",
+              "lemmaId": "retten"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "versiegle",
+              "reading": "versiegle",
+              "lemmaId": "versiegeln"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "ihn",
+              "reading": "ihn",
+              "lemmaId": "ihn"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque el zorro me salvó, lo voy a sellar."
+          },
+          "grammarIds": [
+            "obwohl",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 9,
+        "options": [
+          "ihn",
+          "er"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Objeto directo: ihn."
+        }
+      },
+      {
+        "id": "obwohl-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Obwohl",
+              "reading": "Obwohl",
+              "lemmaId": "obwohl"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "müde",
+              "reading": "müde",
+              "lemmaId": "muede"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "trainiert",
+              "reading": "trainiert",
+              "lemmaId": "trainieren"
+            },
+            {
+              "surface": "er",
+              "reading": "er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aunque Aljoscha está cansado, entrena."
+          },
+          "grammarIds": [
+            "obwohl"
+          ]
+        },
+        "distractors": [
+          "aber"
+        ],
+        "feedback": {
+          "es": "Obwohl … ist, y después el verbo: trainiert er."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Obwohl + verbo al final; aber dice lo mismo sin cambiar el orden."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "aber u obwohl"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con aber"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Es",
+                    "reading": "Es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "dunkel",
+                    "reading": "dunkel",
+                    "lemmaId": "dunkel"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "aber",
+                    "reading": "aber",
+                    "lemmaId": "aber"
+                  },
+                  {
+                    "surface": "ich",
+                    "reading": "ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "gehe",
+                    "reading": "gehe",
+                    "lemmaId": "gehen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Está oscuro, pero voy."
+                },
+                "grammarIds": [
+                  "adjektive"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con obwohl"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "gehe",
+                    "reading": "gehe",
+                    "lemmaId": "gehen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "obwohl",
+                    "reading": "obwohl",
+                    "lemmaId": "obwohl"
+                  },
+                  {
+                    "surface": "es",
+                    "reading": "es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "dunkel",
+                    "reading": "dunkel",
+                    "lemmaId": "dunkel"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Voy aunque está oscuro."
+                },
+                "grammarIds": [
+                  "obwohl"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Obwohl al principio"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Obwohl",
+                    "reading": "Obwohl",
+                    "lemmaId": "obwohl"
+                  },
+                  {
+                    "surface": "es",
+                    "reading": "es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "dunkel",
+                    "reading": "dunkel",
+                    "lemmaId": "dunkel"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "gehe",
+                    "reading": "gehe",
+                    "lemmaId": "gehen"
+                  },
+                  {
+                    "surface": "ich",
+                    "reading": "ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Aunque está oscuro, voy."
+                },
+                "grammarIds": [
+                  "obwohl"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "konnte",
+    "level": "A2",
+    "title": {
+      "es": "Decir lo que pudiste hacer: konnte"
+    },
+    "pattern": "konnte (2.º lugar) … infinitivo (al final)",
+    "explanation": {
+      "es": "Para hablar del pasado con können se usa casi siempre el Präteritum: ich konnte, du konntest, er/sie konnte, wir konnten. Igual que en presente, el infinitivo va al final: Ich konnte nicht gewinnen («no pude ganar»). Con können, esta forma es más normal que el Perfekt."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Konnte no lleva Umlaut: können → konnte."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Ich y er/sie: konnte, sin -t."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Schützen («proteger») lleva acusativo: Du konntest sie schützen."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "konnte",
+            "reading": "konnte",
+            "lemmaId": "koennen"
+          },
+          {
+            "surface": "den",
+            "reading": "den",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "versiegeln",
+            "reading": "versiegeln",
+            "lemmaId": "versiegeln"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru pudo sellar al zorro."
+        },
+        "grammarIds": [
+          "konnte"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "konnten",
+            "reading": "konnten",
+            "lemmaId": "koennen"
+          },
+          {
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": "finden",
+            "reading": "finden",
+            "lemmaId": "finden"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No pudimos encontrar a Tanya."
+        },
+        "grammarIds": [
+          "konnte",
+          "nicht"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Konntest",
+            "reading": "Konntest",
+            "lemmaId": "koennen"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "sehen",
+            "reading": "sehen",
+            "lemmaId": "sehen"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Pudiste verlo?"
+        },
+        "grammarIds": [
+          "fragen",
+          "konnte"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "konnte-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «no pude ganar»?"
+        },
+        "options": [
+          {
+            "es": "Ich konnte nicht gewinnen."
+          },
+          {
+            "es": "Ich kann nicht gewonnen."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Pasado de können: konnte + infinitivo."
+        }
+      },
+      {
+        "id": "konnte-umlaut",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Lleva Umlaut el pasado de können?"
+        },
+        "options": [
+          {
+            "es": "No: konnte."
+          },
+          {
+            "es": "Sí: könnte."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Könnte es otra forma; el pasado es konnte."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "konnte-drill-konnte",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "konnte",
+              "reading": "konnte",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "gewinnen",
+              "reading": "gewinnen",
+              "lemmaId": "gewinnen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pude ganar."
+          },
+          "grammarIds": [
+            "konnte",
+            "nicht"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "konnte",
+          "kann"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "En pasado: konnte."
+        }
+      },
+      {
+        "id": "konnte-drill-konntest",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "konntest",
+              "reading": "konntest",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "sie",
+              "reading": "sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "schützen",
+              "reading": "schützen",
+              "lemmaId": "schuetzen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero pudiste protegerlos."
+          },
+          "grammarIds": [
+            "konnte"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "konntest",
+          "konnte"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con du: konntest."
+        }
+      },
+      {
+        "id": "konnte-drill-konnten",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "konnten",
+              "reading": "konnten",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "finden",
+              "reading": "finden",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No pudimos encontrar a Tanya."
+          },
+          "grammarIds": [
+            "konnte",
+            "nicht"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "konnten",
+          "konnte"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con wir: konnten."
+        }
+      },
+      {
+        "id": "konnte-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "konnte",
+              "reading": "konnte",
+              "lemmaId": "koennen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "versiegeln",
+              "reading": "versiegeln",
+              "lemmaId": "versiegeln"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru pudo sellar al zorro."
+          },
+          "grammarIds": [
+            "konnte"
+          ]
+        },
+        "distractors": [
+          "wollen"
+        ],
+        "feedback": {
+          "es": "Konnte en segundo lugar y versiegeln al final."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Kann → konnte: el pasado de können, sin Umlaut."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente y pasado"
+        },
+        "columns": [
+          {
+            "es": "Tiempo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente: kann"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "kann",
+                    "reading": "kann",
+                    "lemmaId": "koennen"
+                  },
+                  {
+                    "surface": "gewinnen",
+                    "reading": "gewinnen",
+                    "lemmaId": "gewinnen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Puedo ganar."
+                },
+                "grammarIds": [
+                  "koennen-bitte"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado: konnte"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "konnte",
+                    "reading": "konnte",
+                    "lemmaId": "koennen"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "gewinnen",
+                    "reading": "gewinnen",
+                    "lemmaId": "gewinnen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No pude ganar."
+                },
+                "grammarIds": [
+                  "konnte",
+                  "nicht"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado con du: konntest"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Aber",
+                    "reading": "Aber",
+                    "lemmaId": "aber"
+                  },
+                  {
+                    "surface": "du",
+                    "reading": "du",
+                    "lemmaId": "du"
+                  },
+                  {
+                    "surface": "konntest",
+                    "reading": "konntest",
+                    "lemmaId": "koennen"
+                  },
+                  {
+                    "surface": "sie",
+                    "reading": "sie",
+                    "lemmaId": "sie"
+                  },
+                  {
+                    "surface": "schützen",
+                    "reading": "schützen",
+                    "lemmaId": "schuetzen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Pero pudiste protegerlos."
+                },
+                "grammarIds": [
+                  "konnte"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]
