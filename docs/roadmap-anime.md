@@ -60,6 +60,7 @@ pertenecen al piloto anterior y no se trasladan al remake.
 | 2 | Modos de práctica en Flashcards: mezclado, formas, vocabulario y gramática | **Implementada** |
 | 3 | Datos y repaso independiente de formas en ja/de (ru en pausa) | **Implementada**: 25 reglas ja y 3 de |
 | 4 | Fantasía ja/de: capítulos según la gramática mínima del primer relato | **Siguiente** |
+| 4b | Remodelación visual de Flashcards: hoy se ve todo volcado; organizar modos, conteos y listas | Pendiente (pedido del 2026-11-29) |
 | 5 | Primer relato de lore: la leyenda de Iliá, con nodo y biblioteca | Después de la fase 4 (§7) |
 | 6 | Carga diferida del contenido y caché por capítulo | Después de la fase 5 |
 | 7 | Tokio: integrar relatos en lo producido, ampliar temario y planificar 19–40/50 | Alcance por definir; antes de escribir el capítulo 19 |
