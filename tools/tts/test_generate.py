@@ -9,7 +9,7 @@ import wave
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import generate  # noqa: E402
-from piper_espeak import EspeakPiper, join_tokens  # noqa: E402
+from piper_espeak import VOICE_PROFILES, EspeakPiper, join_tokens  # noqa: E402
 
 
 def token(surface, reading=None, lemma="x"):
@@ -176,6 +176,11 @@ class EspeakTextTest(unittest.TestCase):
                 parameters = EspeakPiper(Path("."), "de").parameters("de-female-2")
         self.assertEqual(parameters["noise_scale"], 0.333)
         self.assertEqual(parameters["pitch_ratio"], 0.9)
+
+    def test_tanja_profile_is_higher_than_wassilissa(self):
+        profiles = VOICE_PROFILES["de"]
+        self.assertEqual(profiles["de-female-3"]["model"], profiles["de-female-2"]["model"])
+        self.assertGreater(profiles["de-female-3"]["pitch_ratio"], profiles["de-female-2"]["pitch_ratio"])
 
     def test_pitch_ratio_lowers_playback_rate(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -118,7 +118,8 @@ app gratis. Si algún día hace falta una voz comercial, se sustituirán (por ej
 | `de-male-1` | Aljoscha | `de_DE-thorsten-medium` | `length_scale` 1.15 | 1.5 % | 113 Hz | CC0 | Sí | Sí |
 | `de-male-2` | Volker | `de_DE-thorsten_emotional-medium`, hablante 0 («amused») | `length_scale` 0.98, `pitch_ratio` 0.85 | 8.0 % | 132 Hz | CC0 | Sí | Sí |
 | `de-female-1` | Brunhild, Tsuru | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 7.4 % | 170 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
-| `de-female-2` | Wassilissa, Tanja | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-2` | Wassilissa | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-3` | Tanja | `de_DE-kerstin-medium` | `length_scale` 1.3, `noise_scale` 0.333, `pitch_ratio` 1.1 | 12.5 % (una ronda, ver abajo) | 182 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `narrator` (de) | Palabras sueltas y prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
 | `ru-male-1` | Volker | `ru_RU-ruslan-medium` | `length_scale` 1.06, `noise_scale` 0.333, `pitch_ratio` 0.92 | 13.3 % | 118 Hz | CC BY-NC-SA 4.0 (base lessac, no comercial) | Sí, con atribución y misma licencia | No |
 | `ru-male-2` | Aljoscha | `ru_RU-denis-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 14.3 % | 158 Hz | CC0 | Sí | Sí |
@@ -133,6 +134,14 @@ sube el tono y acelera el clip, por eso `ru-female-2` alarga `length_scale`. En 
 Thorsten con el tono bajado: el hablante «amused» de `thorsten_emotional` tiene otra entonación y, con el
 tono bajado, queda entre Aljoscha y las voces femeninas. Las voces femeninas alemanas no cambian: las
 alternativas son menos inteligibles (abajo).
+
+Tanja (`de-female-3`, 2026-11-29) deja de compartir `de-female-2` con Wassilissa. Usa la misma Kerstin
+(no se descargó ningún modelo nuevo), con el tono subido (`pitch_ratio` 1.1) y un ritmo lento, como si
+todo le aburriera (`length_scale` 1.3, ritmo efectivo 1.18). Queda unos 30 Hz por encima de Wassilissa y
+unos 15 Hz por encima de Brunhild y Tsuru. Se midió en una sola ronda con el método de abajo, sobre 20
+líneas del capítulo 1 (una de cada dos) y `medium`: 12.5 %, frente al 25.0 % de `de-female-2` en la misma
+ronda. Las dos cifras solo se comparan entre sí; falta repetir la medición en varias rondas, como en la
+tabla de abajo. Las F0 de esa ronda fueron 182 Hz (Tanja), 150 Hz (Wassilissa) y 165 Hz (`de-female-1`).
 
 ### Inteligibilidad medida con reconocimiento de voz (2026-11-29)
 

@@ -3983,42 +3983,6 @@
       {
         "tokens": [
           {
-            "surface": "Das",
-            "reading": "Das",
-            "lemmaId": "das"
-          },
-          {
-            "surface": "ist",
-            "reading": "ist",
-            "lemmaId": "sein"
-          },
-          {
-            "surface": "mein",
-            "reading": "mein",
-            "lemmaId": "mein"
-          },
-          {
-            "surface": "Schild",
-            "reading": "Schild",
-            "lemmaId": "schild"
-          },
-          {
-            "surface": ".",
-            "reading": ".",
-            "lemmaId": "punct"
-          }
-        ],
-        "translation": {
-          "es": "Este es mi escudo."
-        },
-        "grammarIds": [
-          "das-ist",
-          "possessiv"
-        ]
-      },
-      {
-        "tokens": [
-          {
             "surface": "Ist",
             "reading": "Ist",
             "lemmaId": "sein"
@@ -4051,6 +4015,42 @@
           "fragen",
           "possessiv"
         ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ist",
+            "reading": "Ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "deine",
+            "reading": "deine",
+            "lemmaId": "dein"
+          },
+          {
+            "surface": "Magie",
+            "reading": "Magie",
+            "lemmaId": "magie"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Es esta tu magia?"
+        },
+        "grammarIds": [
+          "fragen",
+          "possessiv"
+        ]
       }
     ],
     "conceptChecks": [
@@ -4072,6 +4072,351 @@
         "feedback": {
           "es": "Como eine: meine con femeninos."
         }
+      },
+      {
+        "id": "possessiv-dein",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «tu molino»?"
+        },
+        "options": [
+          {
+            "es": "deine Mühle"
+          },
+          {
+            "es": "dein Mühle"
+          },
+          {
+            "es": "meine Mühle"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Tu es dein; Mühle es femenino, así que deine."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "possessiv-drill-meine",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "meine",
+              "reading": "meine",
+              "lemmaId": "mein"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Este es mi molino."
+          },
+          "grammarIds": [
+            "das-ist",
+            "possessiv"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "meine",
+          "mein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Mühle es femenino: meine."
+        }
+      },
+      {
+        "id": "possessiv-drill-dein",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ist",
+              "reading": "Ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "dein",
+              "reading": "dein",
+              "lemmaId": "dein"
+            },
+            {
+              "surface": "Brief",
+              "reading": "Brief",
+              "lemmaId": "brief"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Es esta tu carta?"
+          },
+          "grammarIds": [
+            "fragen",
+            "possessiv"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "dein",
+          "deine"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Brief es masculino: dein."
+        }
+      },
+      {
+        "id": "possessiv-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "mein",
+              "reading": "mein",
+              "lemmaId": "mein"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esta es mi aldea."
+          },
+          "grammarIds": [
+            "das-ist",
+            "possessiv"
+          ]
+        },
+        "distractors": [
+          "dein"
+        ],
+        "feedback": {
+          "es": "Mi aldea: mein Dorf (neutro)."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Mein y dein llevan las terminaciones de ein: nada con masculinos y neutros, -e con femeninos."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "mein y dein según el género"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino: mein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "mein",
+                    "reading": "mein",
+                    "lemmaId": "mein"
+                  },
+                  {
+                    "surface": "Schild",
+                    "reading": "Schild",
+                    "lemmaId": "schild"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Este es mi escudo."
+                },
+                "grammarIds": [
+                  "das-ist",
+                  "possessiv"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro: mein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "mein",
+                    "reading": "mein",
+                    "lemmaId": "mein"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Esta es mi aldea."
+                },
+                "grammarIds": [
+                  "das-ist",
+                  "possessiv"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino: meine"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "meine",
+                    "reading": "meine",
+                    "lemmaId": "mein"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Este es mi molino."
+                },
+                "grammarIds": [
+                  "das-ist",
+                  "possessiv"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   },
@@ -4081,15 +4426,15 @@
     "title": {
       "es": "Decir qué tienes: haben"
     },
-    "pattern": "ich habe · du hast · er/sie hat",
+    "pattern": "ich habe · du hast · er/sie hat · wir/Sie haben",
     "explanation": {
-      "es": "Haben significa «tener»: ich habe, du hast, er/sie hat, wir/Sie haben. Ojo: después de haben, un sustantivo masculino cambia ein por einen (Ich habe einen Brief); femeninos y neutros no cambian."
+      "es": "Haben significa «tener». Lo que se tiene va detrás del verbo: Ich habe Geld."
     },
     "notes": [
       {
         "kind": "usage",
         "text": {
-          "es": "Einen es la forma de ein para el objeto masculino; lo verás con calma en la lección del acusativo."
+          "es": "Con un sustantivo masculino, ein cambia a einen (Ich habe einen Brief); lo verás con calma en la lección del acusativo."
         }
       }
     ],
@@ -4097,9 +4442,9 @@
       {
         "tokens": [
           {
-            "surface": "Volker",
-            "reading": "Volker",
-            "lemmaId": "volker"
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
           },
           {
             "surface": "hat",
@@ -4107,9 +4452,9 @@
             "lemmaId": "haben"
           },
           {
-            "surface": "Magie",
-            "reading": "Magie",
-            "lemmaId": "magie"
+            "surface": "Geld",
+            "reading": "Geld",
+            "lemmaId": "geld"
           },
           {
             "surface": ".",
@@ -4118,7 +4463,7 @@
           }
         ],
         "translation": {
-          "es": "Volker tiene magia."
+          "es": "Tanya tiene dinero."
         },
         "grammarIds": [
           "haben"
@@ -4182,6 +4527,5530 @@
         "feedback": {
           "es": "Er/sie hat."
         }
+      },
+      {
+        "id": "haben-du",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué forma de haben va con du?"
+        },
+        "options": [
+          {
+            "es": "hast"
+          },
+          {
+            "es": "habe"
+          },
+          {
+            "es": "hat"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Du hast."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "haben-drill-habe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tengo dinero."
+          },
+          "grammarIds": [
+            "haben"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "habe",
+          "hat",
+          "hast"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich va habe."
+        }
+      },
+      {
+        "id": "haben-drill-hat",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Müller",
+              "reading": "Müller",
+              "lemmaId": "mueller"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molinero tiene un molino."
+          },
+          "grammarIds": [
+            "artikel",
+            "haben"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "hat",
+          "habe"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con er/sie (der Müller) va hat."
+        }
+      },
+      {
+        "id": "haben-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No tenemos dinero."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "haben"
+          ]
+        },
+        "distractors": [
+          "du"
+        ],
+        "feedback": {
+          "es": "Wir haben: «tenemos»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Haben solo es irregular con du (hast) y con er/sie (hat)."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de haben"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich habe"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "habe",
+                    "reading": "habe",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Tengo dinero."
+                },
+                "grammarIds": [
+                  "haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du hast"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Du",
+                    "reading": "Du",
+                    "lemmaId": "du"
+                  },
+                  {
+                    "surface": "hast",
+                    "reading": "hast",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "Magie",
+                    "reading": "Magie",
+                    "lemmaId": "magie"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Tienes magia."
+                },
+                "grammarIds": [
+                  "haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie hat"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Müller",
+                    "reading": "Müller",
+                    "lemmaId": "mueller"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "eine",
+                    "reading": "eine",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molinero tiene un molino."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir / Sie haben"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "haben",
+                    "reading": "haben",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "kein",
+                    "reading": "kein",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No tenemos dinero."
+                },
+                "grammarIds": [
+                  "ein-kein",
+                  "haben"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verben-praesens",
+    "level": "A1",
+    "title": {
+      "es": "Verbos regulares en presente"
+    },
+    "pattern": "ich mach-e · du mach-st · er/sie mach-t · wir/Sie mach-en",
+    "explanation": {
+      "es": "Los verbos regulares quitan -en al infinitivo y añaden la terminación de cada persona: ich mache, du machst, er/sie macht, wir/Sie machen. Kommen ya funcionaba así: ich komme, du kommst."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Si la raíz acaba en -t o -d, se añade una e antes de -st y -t: du arbeitest, er wartet."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Wir y Sie usan la misma forma que el infinitivo: wir kämpfen, Sie bezahlen."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Die",
+            "reading": "Die",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "macht",
+            "reading": "macht",
+            "lemmaId": "machen"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La bruja hace hielo."
+        },
+        "grammarIds": [
+          "artikel",
+          "verben-praesens"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "wartet",
+            "reading": "wartet",
+            "lemmaId": "warten"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru espera."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "verben-du",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué terminación lleva el verbo con du?"
+        },
+        "options": [
+          {
+            "es": "-st"
+          },
+          {
+            "es": "-t"
+          },
+          {
+            "es": "-e"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Du machst, du kämpfst."
+        }
+      },
+      {
+        "id": "verben-arbeitet",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «er arbeitet» lleva una e más que «er macht»?"
+        },
+        "options": [
+          {
+            "es": "Porque la raíz arbeit- acaba en t."
+          },
+          {
+            "es": "Porque arbeiten es irregular."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con raíz en -t o -d se añade una e: arbeitet, wartet."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "verben-drill-arbeitet",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Müller",
+              "reading": "Müller",
+              "lemmaId": "mueller"
+            },
+            {
+              "surface": "arbeitet",
+              "reading": "arbeitet",
+              "lemmaId": "arbeiten"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molinero trabaja."
+          },
+          "grammarIds": [
+            "artikel",
+            "verben-praesens"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "arbeitet",
+          "arbeitest",
+          "arbeite"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con er/sie va -t, y la raíz arbeit- añade e: arbeitet."
+        }
+      },
+      {
+        "id": "verben-drill-machst",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Was",
+              "reading": "Was",
+              "lemmaId": "was"
+            },
+            {
+              "surface": "machst",
+              "reading": "machst",
+              "lemmaId": "machen"
+            },
+            {
+              "surface": "du",
+              "reading": "du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué haces?"
+          },
+          "grammarIds": [
+            "fragen",
+            "verben-praesens"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "machst",
+          "macht",
+          "mache"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con du va -st: machst."
+        }
+      },
+      {
+        "id": "verben-drill-kaempfen",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "kämpfen",
+              "reading": "kämpfen",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Luchamos."
+          },
+          "grammarIds": [
+            "verben-praesens"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "kämpfen",
+          "kämpft"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con wir va la forma del infinitivo."
+        }
+      },
+      {
+        "id": "verben-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "macht",
+              "reading": "macht",
+              "lemmaId": "machen"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja hace hielo."
+          },
+          "grammarIds": [
+            "artikel",
+            "verben-praesens"
+          ]
+        },
+        "distractors": [
+          "kommen"
+        ],
+        "feedback": {
+          "es": "Die Hexe macht: «la bruja hace»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La raíz no cambia; la terminación dice quién hace la acción."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Terminaciones del presente"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Terminación"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "-e"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "kämpfe",
+                    "reading": "kämpfe",
+                    "lemmaId": "kaempfen"
+                  },
+                  {
+                    "surface": "!",
+                    "reading": "!",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¡Lucho!"
+                },
+                "grammarIds": [
+                  "verben-praesens"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "-st"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Was",
+                    "reading": "Was",
+                    "lemmaId": "was"
+                  },
+                  {
+                    "surface": "machst",
+                    "reading": "machst",
+                    "lemmaId": "machen"
+                  },
+                  {
+                    "surface": "du",
+                    "reading": "du",
+                    "lemmaId": "du"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Qué haces?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "verben-praesens"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "-t"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Müller",
+                    "reading": "Müller",
+                    "lemmaId": "mueller"
+                  },
+                  {
+                    "surface": "arbeitet",
+                    "reading": "arbeitet",
+                    "lemmaId": "arbeiten"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molinero trabaja."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "verben-praesens"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir / Sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "-en"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "bezahlen",
+                    "reading": "bezahlen",
+                    "lemmaId": "bezahlen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Pagamos."
+                },
+                "grammarIds": [
+                  "verben-praesens"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nicht",
+    "level": "A1",
+    "title": {
+      "es": "Negar con nicht"
+    },
+    "pattern": "verbo + nicht · nicht + mein/der … · kein + sustantivo",
+    "explanation": {
+      "es": "Nicht niega un verbo, un lugar o un sustantivo que lleva der, mein o dein. Kein niega un sustantivo que llevaría ein o ningún artículo."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "En una frase corta, nicht suele ir al final: Ich arbeite nicht."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
+          },
+          {
+            "surface": "kommt",
+            "reading": "kommt",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tanya no viene."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "nicht"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": "dein",
+            "reading": "dein",
+            "lemmaId": "dein"
+          },
+          {
+            "surface": "Schwert",
+            "reading": "Schwert",
+            "lemmaId": "schwert"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esa no es tu espada."
+        },
+        "grammarIds": [
+          "das-ist",
+          "possessiv",
+          "nicht"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "nicht-kein",
+        "kind": "choice",
+        "prompt": {
+          "es": "«No tengo dinero»: ¿nicht o kein?"
+        },
+        "options": [
+          {
+            "es": "kein: Ich habe kein Geld."
+          },
+          {
+            "es": "nicht: Ich habe nicht Geld."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Geld va sin artículo, así que se niega con kein."
+        }
+      },
+      {
+        "id": "nicht-verb",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde va nicht en «Ich arbeite nicht»?"
+        },
+        "options": [
+          {
+            "es": "Después del verbo, al final."
+          },
+          {
+            "es": "Antes del sujeto."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "En una frase corta, nicht va al final."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "nicht-drill-verb",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "arbeite",
+              "reading": "arbeite",
+              "lemmaId": "arbeiten"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No trabajo."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "nicht"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "nicht",
+          "kein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Se niega el verbo: nicht."
+        }
+      },
+      {
+        "id": "nicht-drill-kein",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No tengo dinero."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "haben"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "kein",
+          "nicht"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Geld va sin artículo: kein."
+        }
+      },
+      {
+        "id": "nicht-drill-mein",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "das"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "mein",
+              "reading": "mein",
+              "lemmaId": "mein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No es mi dinero."
+          },
+          "grammarIds": [
+            "das-ist",
+            "possessiv",
+            "nicht"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "nicht",
+          "kein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Delante de mein va nicht."
+        }
+      },
+      {
+        "id": "nicht-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja no está aquí."
+          },
+          "grammarIds": [
+            "artikel",
+            "nicht"
+          ]
+        },
+        "distractors": [
+          "kein"
+        ],
+        "feedback": {
+          "es": "Nicht hier: «no aquí»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Nicht niega la acción o algo concreto; kein niega «un» o «nada de»."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "nicht o kein"
+        },
+        "columns": [
+          {
+            "es": "Qué se niega"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un verbo: nicht"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "arbeite",
+                    "reading": "arbeite",
+                    "lemmaId": "arbeiten"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No trabajo."
+                },
+                "grammarIds": [
+                  "verben-praesens",
+                  "nicht"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un sustantivo con mein o der: nicht"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "das"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "mein",
+                    "reading": "mein",
+                    "lemmaId": "mein"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No es mi dinero."
+                },
+                "grammarIds": [
+                  "das-ist",
+                  "possessiv",
+                  "nicht"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un lugar: nicht"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Hexe",
+                    "reading": "Hexe",
+                    "lemmaId": "hexe"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "nicht",
+                    "reading": "nicht",
+                    "lemmaId": "nicht"
+                  },
+                  {
+                    "surface": "hier",
+                    "reading": "hier",
+                    "lemmaId": "hier"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La bruja no está aquí."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "nicht"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Un sustantivo sin artículo o con ein: kein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "habe",
+                    "reading": "habe",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "kein",
+                    "reading": "kein",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No tengo dinero."
+                },
+                "grammarIds": [
+                  "ein-kein",
+                  "haben"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akkusativ",
+    "level": "A1",
+    "title": {
+      "es": "El objeto directo: den, einen, keinen"
+    },
+    "pattern": "der → den · ein → einen · kein → keinen (solo masculino)",
+    "explanation": {
+      "es": "Lo que se ve, se tiene o se encuentra es el objeto directo y va en acusativo. Solo cambia el masculino: der → den, ein → einen, kein → keinen, mein → meinen. Femenino y neutro quedan igual."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Haben, sehen y finden llevan objeto directo: Ich habe einen Brief."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Sehen cambia la vocal con du y er/sie: du siehst, er sieht."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Volker",
+            "reading": "Volker",
+            "lemmaId": "volker"
+          },
+          {
+            "surface": "findet",
+            "reading": "findet",
+            "lemmaId": "finden"
+          },
+          {
+            "surface": "einen",
+            "reading": "einen",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Beutel",
+            "reading": "Beutel",
+            "lemmaId": "beutel"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Volker encuentra una bolsa."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "akkusativ"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "haben",
+            "reading": "haben",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "keinen",
+            "reading": "keinen",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Beutel",
+            "reading": "Beutel",
+            "lemmaId": "beutel"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No tenemos ninguna bolsa."
+        },
+        "grammarIds": [
+          "haben",
+          "akkusativ"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "akkusativ-what",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué artículos cambian en acusativo?"
+        },
+        "options": [
+          {
+            "es": "Solo los masculinos."
+          },
+          {
+            "es": "Todos."
+          },
+          {
+            "es": "Solo los femeninos."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Der → den, ein → einen; die y das no cambian."
+        }
+      },
+      {
+        "id": "akkusativ-muehle",
+        "kind": "choice",
+        "prompt": {
+          "es": "Mühle es femenino. «Veo el molino»: Ich sehe ___ Mühle."
+        },
+        "options": [
+          {
+            "es": "die"
+          },
+          {
+            "es": "den"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El femenino no cambia: die Mühle."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "akkusativ-drill-den",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "sehe",
+              "reading": "sehe",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Veo el río."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "akkusativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "den",
+          "der"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fluss es masculino y es el objeto: den."
+        }
+      },
+      {
+        "id": "akkusativ-drill-einen",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "findet",
+              "reading": "findet",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker encuentra una bolsa."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "akkusativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "einen",
+          "ein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Beutel es masculino y es el objeto: einen."
+        }
+      },
+      {
+        "id": "akkusativ-drill-die",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "sehe",
+              "reading": "sehe",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Veo el puente."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "akkusativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "die",
+          "den"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Brücke es femenino: die no cambia."
+        }
+      },
+      {
+        "id": "akkusativ-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "keinen",
+              "reading": "keinen",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Beutel",
+              "reading": "Beutel",
+              "lemmaId": "beutel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No tenemos ninguna bolsa."
+          },
+          "grammarIds": [
+            "haben",
+            "akkusativ"
+          ]
+        },
+        "distractors": [
+          "der"
+        ],
+        "feedback": {
+          "es": "Keinen: kein con un masculino en acusativo."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Solo el artículo masculino cambia cuando el sustantivo es el objeto directo."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "El artículo del objeto directo"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Sujeto → objeto"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "der → den, ein → einen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "sehe",
+                    "reading": "sehe",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": "den",
+                    "reading": "den",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fluss",
+                    "reading": "Fluss",
+                    "lemmaId": "fluss"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Veo el río."
+                },
+                "grammarIds": [
+                  "verben-praesens",
+                  "akkusativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die, eine (igual)"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "sehe",
+                    "reading": "sehe",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": "die",
+                    "reading": "die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Brücke",
+                    "reading": "Brücke",
+                    "lemmaId": "bruecke"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Veo el puente."
+                },
+                "grammarIds": [
+                  "verben-praesens",
+                  "akkusativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "das, ein (igual)"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "sehe",
+                    "reading": "sehe",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Rad",
+                    "reading": "Rad",
+                    "lemmaId": "rad"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Veo la rueda."
+                },
+                "grammarIds": [
+                  "verben-praesens",
+                  "akkusativ"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "es-gibt",
+    "level": "A1",
+    "title": {
+      "es": "Decir que hay algo: es gibt"
+    },
+    "pattern": "es gibt + acusativo",
+    "explanation": {
+      "es": "Es gibt equivale a «hay». Lo que hay va en acusativo, así que un masculino lleva einen o keinen: Es gibt einen Fluss."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "En la pregunta, gibt va primero: Gibt es eine Hexe?"
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Para decir dónde está algo ya conocido se usa sein: Das Siegel ist hier."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Gibt",
+            "reading": "Gibt",
+            "lemmaId": "geben"
+          },
+          {
+            "surface": "es",
+            "reading": "es",
+            "lemmaId": "es"
+          },
+          {
+            "surface": "eine",
+            "reading": "eine",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Hexe",
+            "reading": "Hexe",
+            "lemmaId": "hexe"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Hay una bruja?"
+        },
+        "grammarIds": [
+          "es-gibt"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Es",
+            "reading": "Es",
+            "lemmaId": "es"
+          },
+          {
+            "surface": "gibt",
+            "reading": "gibt",
+            "lemmaId": "geben"
+          },
+          {
+            "surface": "Brot",
+            "reading": "Brot",
+            "lemmaId": "brot"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "aber",
+            "reading": "aber",
+            "lemmaId": "aber"
+          },
+          {
+            "surface": "es",
+            "reading": "es",
+            "lemmaId": "es"
+          },
+          {
+            "surface": "gibt",
+            "reading": "gibt",
+            "lemmaId": "geben"
+          },
+          {
+            "surface": "kein",
+            "reading": "kein",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Geld",
+            "reading": "Geld",
+            "lemmaId": "geld"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Hay pan, pero no hay dinero."
+        },
+        "grammarIds": [
+          "es-gibt"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "es-gibt-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa «Es gibt ein Siegel»?"
+        },
+        "options": [
+          {
+            "es": "Hay un sello."
+          },
+          {
+            "es": "Es un sello."
+          },
+          {
+            "es": "Da un sello."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Es gibt = «hay»."
+        }
+      },
+      {
+        "id": "es-gibt-case",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «Es gibt einen Fluss» y no «ein Fluss»?"
+        },
+        "options": [
+          {
+            "es": "Porque lo que hay va en acusativo."
+          },
+          {
+            "es": "Porque Fluss es femenino."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fluss es masculino: en acusativo, einen."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "es-gibt-drill-gibt",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay un sello."
+          },
+          "grammarIds": [
+            "es-gibt"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "gibt",
+          "ist"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "«Hay» es es gibt."
+        }
+      },
+      {
+        "id": "es-gibt-drill-einen",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "einen",
+              "reading": "einen",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay un río."
+          },
+          "grammarIds": [
+            "es-gibt",
+            "akkusativ"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "einen",
+          "ein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Fluss es masculino y va en acusativo: einen."
+        }
+      },
+      {
+        "id": "es-gibt-drill-kein",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No hay dinero."
+          },
+          "grammarIds": [
+            "es-gibt"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "kein",
+          "nicht"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Geld va sin artículo: kein."
+        }
+      },
+      {
+        "id": "es-gibt-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Gibt",
+              "reading": "Gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "es",
+              "reading": "es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Hay una bruja?"
+          },
+          "grammarIds": [
+            "es-gibt"
+          ]
+        },
+        "distractors": [
+          "sein"
+        ],
+        "feedback": {
+          "es": "En la pregunta, gibt va primero."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Es gibt presenta algo que existe; sein dice dónde está o cómo es algo ya conocido."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "es gibt o sein"
+        },
+        "columns": [
+          {
+            "es": "Uso"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Hay algo"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Es",
+                    "reading": "Es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "gibt",
+                    "reading": "gibt",
+                    "lemmaId": "geben"
+                  },
+                  {
+                    "surface": "ein",
+                    "reading": "ein",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Siegel",
+                    "reading": "Siegel",
+                    "lemmaId": "siegel"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Hay un sello."
+                },
+                "grammarIds": [
+                  "es-gibt"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Hay + masculino: einen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Es",
+                    "reading": "Es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "gibt",
+                    "reading": "gibt",
+                    "lemmaId": "geben"
+                  },
+                  {
+                    "surface": "einen",
+                    "reading": "einen",
+                    "lemmaId": "ein"
+                  },
+                  {
+                    "surface": "Fluss",
+                    "reading": "Fluss",
+                    "lemmaId": "fluss"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Hay un río."
+                },
+                "grammarIds": [
+                  "es-gibt",
+                  "akkusativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "No hay + masculino: keinen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Es",
+                    "reading": "Es",
+                    "lemmaId": "es"
+                  },
+                  {
+                    "surface": "gibt",
+                    "reading": "gibt",
+                    "lemmaId": "geben"
+                  },
+                  {
+                    "surface": "keinen",
+                    "reading": "keinen",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Beutel",
+                    "reading": "Beutel",
+                    "lemmaId": "beutel"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No hay ninguna bolsa."
+                },
+                "grammarIds": [
+                  "es-gibt",
+                  "akkusativ"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Algo conocido: sein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Siegel",
+                    "reading": "Siegel",
+                    "lemmaId": "siegel"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "hier",
+                    "reading": "hier",
+                    "lemmaId": "hier"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El sello está aquí."
+                },
+                "grammarIds": [
+                  "artikel"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adjektive",
+    "level": "A1",
+    "title": {
+      "es": "Describir con sein: Der Preis ist hoch"
+    },
+    "pattern": "sustantivo + sein + adjetivo (sin terminación)",
+    "explanation": {
+      "es": "Después de sein, el adjetivo no cambia: no concuerda ni con el género ni con el número. Der Preis ist hoch, die Mühle ist alt, das Dorf ist arm."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "En español cambia (alto, alta); en alemán, hoch sirve para todo."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Sehr y nicht van delante del adjetivo: sehr stark, nicht groß."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Brunhild",
+            "reading": "Brunhild",
+            "lemmaId": "brunhild"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "sehr",
+            "reading": "sehr",
+            "lemmaId": "sehr"
+          },
+          {
+            "surface": "stark",
+            "reading": "stark",
+            "lemmaId": "stark"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Brunhild es muy fuerte."
+        },
+        "grammarIds": [
+          "adjektive"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Dein",
+            "reading": "Dein",
+            "lemmaId": "dein"
+          },
+          {
+            "surface": "Mantel",
+            "reading": "Mantel",
+            "lemmaId": "mantel"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "teuer",
+            "reading": "teuer",
+            "lemmaId": "teuer"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tu abrigo es caro."
+        },
+        "grammarIds": [
+          "possessiv",
+          "adjektive"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "adjektive-ending",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «Die Mühle ist alt» y no «alte»?"
+        },
+        "options": [
+          {
+            "es": "Porque después de sein el adjetivo no cambia."
+          },
+          {
+            "es": "Porque Mühle es masculino."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con sein, el adjetivo va sin terminación."
+        }
+      },
+      {
+        "id": "adjektive-sehr",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Cómo se dice «muy fuerte»?"
+        },
+        "options": [
+          {
+            "es": "sehr stark"
+          },
+          {
+            "es": "stark sehr"
+          },
+          {
+            "es": "sehr starke"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Sehr va delante del adjetivo, que no cambia."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "adjektive-drill-alt",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "alt",
+              "reading": "alt",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molino es viejo."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "alt",
+          "alte"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Después de sein, sin terminación."
+        }
+      },
+      {
+        "id": "adjektive-drill-hoch",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Preis",
+              "reading": "Preis",
+              "lemmaId": "preis"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hoch",
+              "reading": "hoch",
+              "lemmaId": "hoch"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El precio es alto."
+          },
+          "grammarIds": [
+            "artikel",
+            "adjektive"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "hoch",
+          "hohe"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Después de sein, sin terminación."
+        }
+      },
+      {
+        "id": "adjektive-drill-gross",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Rad",
+              "reading": "Rad",
+              "lemmaId": "rad"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "groß",
+              "reading": "groß",
+              "lemmaId": "gross"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La rueda no es grande."
+          },
+          "grammarIds": [
+            "artikel",
+            "nicht",
+            "adjektive"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "groß",
+          "große"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Después de sein, sin terminación, también con nicht."
+        }
+      },
+      {
+        "id": "adjektive-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "sehr",
+              "reading": "sehr",
+              "lemmaId": "sehr"
+            },
+            {
+              "surface": "stark",
+              "reading": "stark",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Brunhild es muy fuerte."
+          },
+          "grammarIds": [
+            "adjektive"
+          ]
+        },
+        "distractors": [
+          "klein"
+        ],
+        "feedback": {
+          "es": "Sehr va delante de stark."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Con sein, el adjetivo queda igual con cualquier sustantivo."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Un adjetivo para los tres géneros"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Preis",
+                    "reading": "Preis",
+                    "lemmaId": "preis"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "hoch",
+                    "reading": "hoch",
+                    "lemmaId": "hoch"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El precio es alto."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "adjektive"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "alt",
+                    "reading": "alt",
+                    "lemmaId": "alt"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molino es viejo."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "adjektive"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "arm",
+                    "reading": "arm",
+                    "lemmaId": "arm"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La aldea es pobre."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "adjektive"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "war-hatte",
+    "level": "A1",
+    "title": {
+      "es": "El pasado de sein y haben: war, hatte"
+    },
+    "pattern": "ich/er war · du warst · wir/Sie waren · ich/er hatte · du hattest · wir/Sie hatten",
+    "explanation": {
+      "es": "Para contar algo pasado, sein y haben usan el Präteritum: war («era», «estaba», «estuvo») y hatte («tenía», «tuvo»). Ich y er/sie comparten forma: ich war, er war; ich hatte, sie hatte."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Si gestern o heute abren la frase, el verbo va en segundo lugar: Gestern war Tanja hier."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Al hablar, war y hatte son el pasado normal de sein y haben."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Gestern",
+            "reading": "Gestern",
+            "lemmaId": "gestern"
+          },
+          {
+            "surface": "war",
+            "reading": "war",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ayer Tanya estuvo aquí."
+        },
+        "grammarIds": [
+          "war-hatte"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Du",
+            "reading": "Du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "hattest",
+            "reading": "hattest",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "einen",
+            "reading": "einen",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Brief",
+            "reading": "Brief",
+            "lemmaId": "brief"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tenías una carta."
+        },
+        "grammarIds": [
+          "akkusativ",
+          "war-hatte"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "war-hatte-meaning",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa «Wir hatten Geld»?"
+        },
+        "options": [
+          {
+            "es": "Teníamos dinero."
+          },
+          {
+            "es": "Tenemos dinero."
+          },
+          {
+            "es": "Éramos dinero."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Hatten es el pasado de haben con wir."
+        }
+      },
+      {
+        "id": "war-hatte-ich",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué forma va en «Ich ___ hier»?"
+        },
+        "options": [
+          {
+            "es": "war"
+          },
+          {
+            "es": "waren"
+          },
+          {
+            "es": "warst"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Ich war, como er war."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "war-hatte-drill-war",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Gestern",
+              "reading": "Gestern",
+              "lemmaId": "gestern"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Tanya estuvo aquí."
+          },
+          "grammarIds": [
+            "war-hatte"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "war",
+          "ist"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Es pasado: war."
+        }
+      },
+      {
+        "id": "war-hatte-drill-hatte",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "hatte",
+              "reading": "hatte",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No tenía dinero."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "war-hatte"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "hatte",
+          "hattest"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich va hatte."
+        }
+      },
+      {
+        "id": "war-hatte-drill-waren",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "waren",
+              "reading": "waren",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Estábamos aquí."
+          },
+          "grammarIds": [
+            "war-hatte"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "waren",
+          "war"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con wir va waren."
+        }
+      },
+      {
+        "id": "war-hatte-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "hatten",
+              "reading": "hatten",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Geld",
+              "reading": "Geld",
+              "lemmaId": "geld"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Teníamos dinero."
+          },
+          "grammarIds": [
+            "war-hatte"
+          ]
+        },
+        "distractors": [
+          "sein"
+        ],
+        "feedback": {
+          "es": "Wir hatten: «teníamos»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Para pasar la frase al pasado, solo cambia el verbo: ist → war, haben → hatten."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente y pasado"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Presente"
+          },
+          {
+            "es": "Pasado"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "sein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Heute",
+                    "reading": "Heute",
+                    "lemmaId": "heute"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Preis",
+                    "reading": "Preis",
+                    "lemmaId": "preis"
+                  },
+                  {
+                    "surface": "hoch",
+                    "reading": "hoch",
+                    "lemmaId": "hoch"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Hoy el precio es alto."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "adjektive"
+                ]
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Gestern",
+                    "reading": "Gestern",
+                    "lemmaId": "gestern"
+                  },
+                  {
+                    "surface": "war",
+                    "reading": "war",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "der",
+                    "reading": "der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Preis",
+                    "reading": "Preis",
+                    "lemmaId": "preis"
+                  },
+                  {
+                    "surface": "hoch",
+                    "reading": "hoch",
+                    "lemmaId": "hoch"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Ayer el precio era alto."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "adjektive",
+                  "war-hatte"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "haben"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "haben",
+                    "reading": "haben",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "kein",
+                    "reading": "kein",
+                    "lemmaId": "kein"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "No tenemos dinero."
+                },
+                "grammarIds": [
+                  "ein-kein",
+                  "haben"
+                ]
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "hatten",
+                    "reading": "hatten",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "Geld",
+                    "reading": "Geld",
+                    "lemmaId": "geld"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Teníamos dinero."
+                },
+                "grammarIds": [
+                  "war-hatte"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "denn",
+    "level": "A1",
+    "title": {
+      "es": "Dar el motivo con denn"
+    },
+    "pattern": "frase , denn + sujeto + verbo …",
+    "explanation": {
+      "es": "Denn («porque», «pues») une dos frases y da el motivo. Después de denn el orden no cambia: sujeto y verbo, como en una frase normal. Delante de denn va una coma."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Warum pregunta el motivo; denn lo da en la respuesta."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "kämpfe",
+            "reading": "kämpfe",
+            "lemmaId": "kaempfen"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "denn",
+            "reading": "denn",
+            "lemmaId": "denn"
+          },
+          {
+            "surface": "ich",
+            "reading": "ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "bin",
+            "reading": "bin",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lucho porque soy caballero."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "denn"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Tanja",
+            "reading": "Tanja",
+            "lemmaId": "tanya"
+          },
+          {
+            "surface": "arbeitet",
+            "reading": "arbeitet",
+            "lemmaId": "arbeiten"
+          },
+          {
+            "surface": ",",
+            "reading": ",",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "denn",
+            "reading": "denn",
+            "lemmaId": "denn"
+          },
+          {
+            "surface": "wir",
+            "reading": "wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "bezahlen",
+            "reading": "bezahlen",
+            "lemmaId": "bezahlen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tanya trabaja porque pagamos."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "denn"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "denn-order",
+        "kind": "choice",
+        "prompt": {
+          "es": "Después de denn, ¿cómo va la frase?"
+        },
+        "options": [
+          {
+            "es": "Sujeto y verbo, como siempre."
+          },
+          {
+            "es": "Con el verbo al final."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Denn no cambia el orden: denn die Mühle ist wichtig."
+        }
+      },
+      {
+        "id": "denn-warum",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué palabra pregunta el motivo?"
+        },
+        "options": [
+          {
+            "es": "warum"
+          },
+          {
+            "es": "denn"
+          },
+          {
+            "es": "woher"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Warum pregunta; denn responde."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "denn-drill-denn",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "bezahlen",
+              "reading": "bezahlen",
+              "lemmaId": "bezahlen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "denn",
+              "reading": "denn",
+              "lemmaId": "denn"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Mühle",
+              "reading": "Mühle",
+              "lemmaId": "muehle"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "wichtig",
+              "reading": "wichtig",
+              "lemmaId": "wichtig"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pagamos porque el molino es importante."
+          },
+          "grammarIds": [
+            "adjektive",
+            "denn"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "denn",
+          "und"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El motivo se da con denn."
+        }
+      },
+      {
+        "id": "denn-drill-warum",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Warum",
+              "reading": "Warum",
+              "lemmaId": "warum"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": "arm",
+              "reading": "arm",
+              "lemmaId": "arm"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Por qué es pobre la aldea?"
+          },
+          "grammarIds": [
+            "fragen",
+            "adjektive"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Warum",
+          "Woher"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "«¿Por qué?» es warum."
+        }
+      },
+      {
+        "id": "denn-drill-bin",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "kämpfe",
+              "reading": "kämpfe",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "denn",
+              "reading": "denn",
+              "lemmaId": "denn"
+            },
+            {
+              "surface": "ich",
+              "reading": "ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "bin",
+              "reading": "bin",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Ritter",
+              "reading": "Ritter",
+              "lemmaId": "ritter"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lucho porque soy caballero."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "denn"
+          ]
+        },
+        "blank": 5,
+        "options": [
+          "bin",
+          "bist"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Tras denn, sujeto y verbo normales: ich bin."
+        }
+      },
+      {
+        "id": "denn-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "arbeitet",
+              "reading": "arbeitet",
+              "lemmaId": "arbeiten"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "denn",
+              "reading": "denn",
+              "lemmaId": "denn"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "bezahlen",
+              "reading": "bezahlen",
+              "lemmaId": "bezahlen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya trabaja porque pagamos."
+          },
+          "grammarIds": [
+            "verben-praesens",
+            "denn"
+          ]
+        },
+        "distractors": [
+          "und"
+        ],
+        "feedback": {
+          "es": "Denn wir bezahlen: «porque pagamos»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Denn añade el motivo sin cambiar el orden de la segunda frase."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Pregunta y motivo"
+        },
+        "columns": [
+          {
+            "es": "Tema"
+          },
+          {
+            "es": "Pregunta"
+          },
+          {
+            "es": "Respuesta con denn"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "El pago"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Warum",
+                    "reading": "Warum",
+                    "lemmaId": "warum"
+                  },
+                  {
+                    "surface": "bezahlen",
+                    "reading": "bezahlen",
+                    "lemmaId": "bezahlen"
+                  },
+                  {
+                    "surface": "wir",
+                    "reading": "wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Por qué pagamos?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "verben-praesens"
+                ]
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "bezahlen",
+                    "reading": "bezahlen",
+                    "lemmaId": "bezahlen"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "denn",
+                    "reading": "denn",
+                    "lemmaId": "denn"
+                  },
+                  {
+                    "surface": "die",
+                    "reading": "die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "wichtig",
+                    "reading": "wichtig",
+                    "lemmaId": "wichtig"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Pagamos porque el molino es importante."
+                },
+                "grammarIds": [
+                  "adjektive",
+                  "denn"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "La aldea"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Warum",
+                    "reading": "Warum",
+                    "lemmaId": "warum"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": "arm",
+                    "reading": "arm",
+                    "lemmaId": "arm"
+                  },
+                  {
+                    "surface": "?",
+                    "reading": "?",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "¿Por qué es pobre la aldea?"
+                },
+                "grammarIds": [
+                  "fragen",
+                  "adjektive"
+                ]
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Dorf",
+                    "reading": "Dorf",
+                    "lemmaId": "dorf"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "arm",
+                    "reading": "arm",
+                    "lemmaId": "arm"
+                  },
+                  {
+                    "surface": ",",
+                    "reading": ",",
+                    "lemmaId": "punct"
+                  },
+                  {
+                    "surface": "denn",
+                    "reading": "denn",
+                    "lemmaId": "denn"
+                  },
+                  {
+                    "surface": "die",
+                    "reading": "die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Mühle",
+                    "reading": "Mühle",
+                    "lemmaId": "muehle"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "aus",
+                    "reading": "aus",
+                    "lemmaId": "aus"
+                  },
+                  {
+                    "surface": "Eis",
+                    "reading": "Eis",
+                    "lemmaId": "eis"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La aldea es pobre porque el molino es de hielo."
+                },
+                "grammarIds": [
+                  "adjektive",
+                  "denn"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "perfekt-haben",
+    "level": "A1",
+    "title": {
+      "es": "El Perfekt con haben: hat gemacht"
+    },
+    "pattern": "haben (2.º lugar) … participio (al final)",
+    "explanation": {
+      "es": "El Perfekt cuenta lo que pasó: haben conjugado va en segundo lugar y el participio, al final. Los verbos regulares forman el participio con ge-…-t (gemacht, gearbeitet); otros, con ge-…-en (gesehen, gefunden, gebrochen)."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Los verbos que empiezan por be- o ver- no llevan ge-: bezahlt, versteckt."
+        }
+      },
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Al hablar, el Perfekt es el pasado normal: Ich habe den Fluss gesehen es «vi el río» o «he visto el río»."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Hast",
+            "reading": "Hast",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "du",
+            "reading": "du",
+            "lemmaId": "du"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Siegel",
+            "reading": "Siegel",
+            "lemmaId": "siegel"
+          },
+          {
+            "surface": "gesehen",
+            "reading": "gesehen",
+            "lemmaId": "sehen"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Has visto el sello?"
+        },
+        "grammarIds": [
+          "fragen",
+          "perfekt-haben"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Eis",
+            "reading": "Eis",
+            "lemmaId": "eis"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Siegel",
+            "reading": "Siegel",
+            "lemmaId": "siegel"
+          },
+          {
+            "surface": "versteckt",
+            "reading": "versteckt",
+            "lemmaId": "verstecken"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El hielo escondió el sello."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "perfekt-haben-order",
+        "kind": "choice",
+        "prompt": {
+          "es": "En «Ich habe den Fluss gesehen», ¿dónde va gesehen?"
+        },
+        "options": [
+          {
+            "es": "Al final de la frase."
+          },
+          {
+            "es": "Justo después de habe."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "El participio cierra la frase."
+        }
+      },
+      {
+        "id": "perfekt-haben-ge",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «bezahlt» no lleva ge-?"
+        },
+        "options": [
+          {
+            "es": "Porque bezahlen empieza por be-."
+          },
+          {
+            "es": "Porque bezahlen es irregular."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Be- y ver- no llevan ge-: bezahlt, versteckt."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "perfekt-haben-drill-gemacht",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": "gemacht",
+              "reading": "gemacht",
+              "lemmaId": "machen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja hizo hielo."
+          },
+          "grammarIds": [
+            "artikel",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 4,
+        "options": [
+          "gemacht",
+          "macht"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con hat, el participio al final: gemacht."
+        }
+      },
+      {
+        "id": "perfekt-haben-drill-habe",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Ich",
+              "reading": "Ich",
+              "lemmaId": "ich"
+            },
+            {
+              "surface": "habe",
+              "reading": "habe",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fluss",
+              "reading": "Fluss",
+              "lemmaId": "fluss"
+            },
+            {
+              "surface": "gesehen",
+              "reading": "gesehen",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vi el río."
+          },
+          "grammarIds": [
+            "akkusativ",
+            "perfekt-haben"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "habe",
+          "hat"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ich va habe."
+        }
+      },
+      {
+        "id": "perfekt-haben-drill-bezahlt",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "bezahlt",
+              "reading": "bezahlt",
+              "lemmaId": "bezahlen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hemos pagado."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "bezahlt",
+          "gebezahlt"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Bezahlen empieza por be-: sin ge-."
+        }
+      },
+      {
+        "id": "perfekt-haben-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Held",
+              "reading": "Held",
+              "lemmaId": "held"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Zauber",
+              "reading": "Zauber",
+              "lemmaId": "zauber"
+            },
+            {
+              "surface": "gebrochen",
+              "reading": "gebrochen",
+              "lemmaId": "brechen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El héroe rompió el hechizo."
+          },
+          "grammarIds": [
+            "akkusativ",
+            "perfekt-haben"
+          ]
+        },
+        "distractors": [
+          "sein"
+        ],
+        "feedback": {
+          "es": "Hat en segundo lugar, gebrochen al final."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Haben se conjuga en segundo lugar y el participio cierra la frase."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Participios"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Participio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "machen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "gemacht"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Die",
+                    "reading": "Die",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Hexe",
+                    "reading": "Hexe",
+                    "lemmaId": "hexe"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "Eis",
+                    "reading": "Eis",
+                    "lemmaId": "eis"
+                  },
+                  {
+                    "surface": "gemacht",
+                    "reading": "gemacht",
+                    "lemmaId": "machen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La bruja hizo hielo."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "sehen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "gesehen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Ich",
+                    "reading": "Ich",
+                    "lemmaId": "ich"
+                  },
+                  {
+                    "surface": "habe",
+                    "reading": "habe",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "den",
+                    "reading": "den",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Fluss",
+                    "reading": "Fluss",
+                    "lemmaId": "fluss"
+                  },
+                  {
+                    "surface": "gesehen",
+                    "reading": "gesehen",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Vi el río."
+                },
+                "grammarIds": [
+                  "akkusativ",
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "bezahlen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "bezahlt (sin ge-)"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "haben",
+                    "reading": "haben",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "bezahlt",
+                    "reading": "bezahlt",
+                    "lemmaId": "bezahlen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Hemos pagado."
+                },
+                "grammarIds": [
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "brechen"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "gebrochen"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Held",
+                    "reading": "Held",
+                    "lemmaId": "held"
+                  },
+                  {
+                    "surface": "hat",
+                    "reading": "hat",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "den",
+                    "reading": "den",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Zauber",
+                    "reading": "Zauber",
+                    "lemmaId": "zauber"
+                  },
+                  {
+                    "surface": "gebrochen",
+                    "reading": "gebrochen",
+                    "lemmaId": "brechen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El héroe rompió el hechizo."
+                },
+                "grammarIds": [
+                  "akkusativ",
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "perfekt-sein",
+    "level": "A1",
+    "title": {
+      "es": "El Perfekt con sein: ist gegangen"
+    },
+    "pattern": "sein (2.º lugar) … participio (al final)",
+    "explanation": {
+      "es": "Los verbos que indican ir, venir o cambiar de estado forman el Perfekt con sein en lugar de haben: Tanja ist gegangen, der Müller ist gekommen, das Schwert ist verschwunden. El participio sigue al final."
+    },
+    "notes": [
+      {
+        "kind": "usage",
+        "text": {
+          "es": "Passieren («pasar», «ocurrir») va con sein y no lleva ge-: Was ist passiert?"
+        }
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Was",
+            "reading": "Was",
+            "lemmaId": "was"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "hier",
+            "reading": "hier",
+            "lemmaId": "hier"
+          },
+          {
+            "surface": "passiert",
+            "reading": "passiert",
+            "lemmaId": "passieren"
+          },
+          {
+            "surface": "?",
+            "reading": "?",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Qué pasó aquí?"
+        },
+        "grammarIds": [
+          "fragen",
+          "perfekt-sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Wir",
+            "reading": "Wir",
+            "lemmaId": "wir"
+          },
+          {
+            "surface": "sind",
+            "reading": "sind",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": "gegangen",
+            "reading": "gegangen",
+            "lemmaId": "gehen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No nos fuimos."
+        },
+        "grammarIds": [
+          "nicht",
+          "perfekt-sein"
+        ]
+      }
+    ],
+    "conceptChecks": [
+      {
+        "id": "perfekt-sein-which",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué auxiliar lleva gehen en el Perfekt?"
+        },
+        "options": [
+          {
+            "es": "sein"
+          },
+          {
+            "es": "haben"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Gehen es moverse: Tanja ist gegangen."
+        }
+      },
+      {
+        "id": "perfekt-sein-why",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Por qué «Wir haben das Siegel gesehen» lleva haben?"
+        },
+        "options": [
+          {
+            "es": "Porque sehen tiene objeto directo y no es moverse."
+          },
+          {
+            "es": "Porque wir siempre va con haben."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con objeto directo, haben."
+        }
+      }
+    ],
+    "drills": [
+      {
+        "id": "perfekt-sein-drill-ist",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "gegangen",
+              "reading": "gegangen",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya se fue."
+          },
+          "grammarIds": [
+            "perfekt-sein"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "ist",
+          "hat"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Gehen va con sein: ist gegangen."
+        }
+      },
+      {
+        "id": "perfekt-sein-drill-verschwunden",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schwert",
+              "reading": "Schwert",
+              "lemmaId": "schwert"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "verschwunden",
+              "reading": "verschwunden",
+              "lemmaId": "verschwinden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La espada desapareció."
+          },
+          "grammarIds": [
+            "artikel",
+            "perfekt-sein"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "verschwunden",
+          "verschwindet"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con ist, el participio al final: verschwunden."
+        }
+      },
+      {
+        "id": "perfekt-sein-drill-haben",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "haben",
+              "reading": "haben",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Siegel",
+              "reading": "Siegel",
+              "lemmaId": "siegel"
+            },
+            {
+              "surface": "gesehen",
+              "reading": "gesehen",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vimos el sello."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        "blank": 1,
+        "options": [
+          "haben",
+          "sind"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Sehen tiene objeto directo: haben."
+        }
+      },
+      {
+        "id": "perfekt-sein-drill-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la pregunta."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Was",
+              "reading": "Was",
+              "lemmaId": "was"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": "passiert",
+              "reading": "passiert",
+              "lemmaId": "passieren"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué pasó aquí?"
+          },
+          "grammarIds": [
+            "fragen",
+            "perfekt-sein"
+          ]
+        },
+        "distractors": [
+          "wer"
+        ],
+        "feedback": {
+          "es": "Was ist passiert: «¿qué pasó?»."
+        }
+      }
+    ],
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Si el verbo es moverse o cambiar de estado, el auxiliar es sein; si tiene objeto directo, haben."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "sein o haben"
+        },
+        "columns": [
+          {
+            "es": "Tipo de verbo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Ir o irse: sein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Tanja",
+                    "reading": "Tanja",
+                    "lemmaId": "tanya"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "gegangen",
+                    "reading": "gegangen",
+                    "lemmaId": "gehen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Tanya se fue."
+                },
+                "grammarIds": [
+                  "perfekt-sein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Venir: sein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Der",
+                    "reading": "Der",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Müller",
+                    "reading": "Müller",
+                    "lemmaId": "mueller"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "gekommen",
+                    "reading": "gekommen",
+                    "lemmaId": "kommen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "El molinero vino."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "perfekt-sein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cambiar de estado: sein"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Das",
+                    "reading": "Das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Schwert",
+                    "reading": "Schwert",
+                    "lemmaId": "schwert"
+                  },
+                  {
+                    "surface": "ist",
+                    "reading": "ist",
+                    "lemmaId": "sein"
+                  },
+                  {
+                    "surface": "verschwunden",
+                    "reading": "verschwunden",
+                    "lemmaId": "verschwinden"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "La espada desapareció."
+                },
+                "grammarIds": [
+                  "artikel",
+                  "perfekt-sein"
+                ]
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Con objeto directo: haben"
+              }
+            },
+            {
+              "kind": "example",
+              "sentence": {
+                "tokens": [
+                  {
+                    "surface": "Wir",
+                    "reading": "Wir",
+                    "lemmaId": "wir"
+                  },
+                  {
+                    "surface": "haben",
+                    "reading": "haben",
+                    "lemmaId": "haben"
+                  },
+                  {
+                    "surface": "das",
+                    "reading": "das",
+                    "lemmaId": "der"
+                  },
+                  {
+                    "surface": "Siegel",
+                    "reading": "Siegel",
+                    "lemmaId": "siegel"
+                  },
+                  {
+                    "surface": "gesehen",
+                    "reading": "gesehen",
+                    "lemmaId": "sehen"
+                  },
+                  {
+                    "surface": ".",
+                    "reading": ".",
+                    "lemmaId": "punct"
+                  }
+                ],
+                "translation": {
+                  "es": "Vimos el sello."
+                },
+                "grammarIds": [
+                  "perfekt-haben"
+                ]
+              }
+            }
+          ]
+        ]
       }
     ]
   }

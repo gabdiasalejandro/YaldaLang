@@ -33,6 +33,9 @@ VOICE_PROFILES = {
                         "noise_scale": 0.333},
         "de-female-2": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.03,
                         "noise_scale": 0.333, "pitch_ratio": 0.9},
+        # Kerstin raised and drawled: Tanja sounds higher and lazier than Wassilissa (de-female-2).
+        "de-female-3": {"model": "de_DE-kerstin-medium", "speaker": 0, "length_scale": 1.3,
+                        "noise_scale": 0.333, "pitch_ratio": 1.1},
         "narrator": {"model": "de_DE-thorsten-medium", "speaker": 0, "length_scale": 1.25},
     },
     "ru": {
