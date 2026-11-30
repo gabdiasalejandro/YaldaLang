@@ -393,12 +393,130 @@ mágicos que nadie ha podido deshacer. **Propuesta de estructura:** quién era I
 una hazaña breve (deshizo un sello enorme sobre una ciudad), cómo desapareció y dónde dicen que está
 la espada. Termina con Vasilisa: «Eso dicen.» y Aljoscha mirando el fuego.
 
+## 8c. Capítulos 6–15: «Mil caras» (el arco de Akitsu)
+
+Decisiones del 2026-11-30:
+- La secta aparece poco a poco. El grupo viaja a Akitsu para detener a un yokai, un **kitsune de mil caras**.
+- Tanya **sigue de villana menor**.
+- El primer miembro de la secta es el **rival de Aljoscha**: el miembro fuerte que en el acto III escapará de Vasilisa.
+- Aljoscha y Tsuru llevan el peso del arco y crecen en él; Vasilisa y Tanya siguen siendo importantes.
+- **Tsuru le debe algo al zorro**: de niña se perdió en la montaña y él la salvó.
+- **Aljoscha pierde dos veces contra el rival.** La tercera vez decide proteger a Tsuru y al pueblo en lugar de ganar.
+- **El amuleto no llega en este arco.** El rey o su corte se lo darán más adelante, en una emergencia, porque no quedará otra opción (quizá justo antes de que renazca Adramor). No será un premio.
+- En este arco se cuenta, como relato de lore, la **leyenda de los reyes hermanos**, con el mismo tono que la de Iliá. Antes de escribirla hay que hablar con el usuario, porque quiere cambiar el formato de las historias.
+- La espada de Iliá solo aparece como rumor; la propuesta es guardarla para el acto VI.
+
+**Arcos personales (propuesta):**
+- **Aljoscha:** pasa de querer la revancha a elegir a quién proteger. Pierde rápido el primer duelo (cap. 8). En el segundo aguanta más, pero vuelve a perder (cap. 12). En el tercero puede ganar, pero deja el golpe para cubrir a Tsuru y a los aldeanos (cap. 14). Cierre: «No pude ganar». Vasilisa: «Pero pudiste protegerlos».
+- **Tsuru:** pasa de observar a decidir. Calla su deuda con el zorro hasta el capítulo 9. El zorro adopta su cara (caps. 10–11). Al final decide volver a sellarlo, aunque le debe la vida, y traza el sello con Volker (cap. 15). Pide permiso a Vasilisa por primera vez (cap. 10) y por primera vez no lo pide (cap. 15).
+- **Vasilisa:** frena a Aljoscha y deja que Tsuru decida. Explica M3, M4 y M5. Contiene al rival en la batalla final, lo que anticipa el acto III.
+- **Tanya:** un estorbo con motivos propios. Viaja escondida en el mismo barco y roba esencia del sello roto (M5). Se descubre que la reliquia de sus aretes salió de este santuario. Se va con esencia en el bolsillo.
+
+**Personajes nuevos (propuesta):**
+- **El rival: «Raikō»** (de: Raiko · ja: らいこう), un homenaje irónico a Minamoto no Raikō, el cazador de yokai de las leyendas. Unos 19 años, espadachín de Akitsu, habla brusco (俺, お前). Lleva el círculo roto de siete puntas grabado en la guarda de la espada.
+- **El zorro: «Kuzu»**, un homenaje al nombre de la zorra Kuzunoha del folclore. Es un zorro blanco de muchas colas cuyas caras cambian. No es malvado: la secta rompió su sello para usar su poder de tomar caras.
+- **La maga de la corte de Berendéi:** sin nombre en este arco. Lee la carta del capítulo 6 y siembra Q7.
+
+**Gramática.** Japonés: las unidades del tramo N5 que faltan, en orden. Alemán: unidades nuevas desde a1-17 con la misma función comunicativa en cada lección, para que las viñetas sirvan en los dos idiomas. Lecciones por capítulo: 3, 3, 3, 3, 3, 3, 3, 2, 2 y 2.
+
+| Cap. | Título | Gramática ja | Función comunicativa (guía para de) |
+|---|---|---|---|
+| 6 | La carta de Akitsu | n5-13 time-ni · n5-14 hours-range · n5-16 invitation | decir cuándo · de… a… · invitar («vamos juntos») |
+| 7 | El barco | n5-19 like-dislike · n5-22 counters · n5-23 donna | gustar · contar cosas · preguntar cómo es algo |
+| 8 | El pueblo de la niebla | n5-24 position · n5-25 rough-speech · n5-28 become | situar (delante, dentro) · habla brusca/imperativo · volverse |
+| 9 | Mil caras | n5-29 comparison · n5-30 superlative · n5-31 want-hoshii | comparar · el más… · querer algo |
+| 10 | La otra Tsuru | n5-32 want-tai · n5-33 te-request · n5-34 te-iru | querer hacer · pedir · lo que está pasando |
+| 11 | ¿Cuál eres? | n5-35 kureru-request · n5-36 permission · n5-37 prohibition | pedir un favor · permiso · prohibición |
+| 12 | El sello roto | n5-38 naide · n5-39 casual-style · n5-40 relative-clause | pedir que no · registro informal · describir con una frase |
+| 13 | Lo que dijo el zorro | n5-41 to-omou · n5-42 quote-tte | opinar · contar lo que alguien dijo |
+| 14 | Cuando cae la niebla | n5-43 toki · n5-44 tara | cuando… · si… / en cuanto… |
+| 15 | La decisión de Tsuru | n5-45 temo · n5-46 koto-dekiru | aunque… · poder hacer algo |
+
+### 8c.1 Escenas (propuesta)
+
+**Cap. 6 «La carta de Akitsu».**
+- L1 (sala del trono): Vasilisa informa del signo al rey Berendéi. La maga de la corte lee una carta de una aldea de montaña de Akitsu: de noche hay vecinos con dos caras, y el signo apareció «el día tres, por la noche» junto al santuario. Tsuru reconoce la montaña y no dice nada.
+- L2 (patio): el barco sale a las seis y el viaje dura del puerto al puerto. Antes de partir, Vasilisa desarma otra vez a Aljoscha.
+- L3 (noche, cuartel): Tsuru prepara el morral en silencio. Aljoscha: «Vamos juntos». Ella sonríe a medias.
+- Cierre: en un tejado de la capital, Tanya relee sus notas del signo con un billete del mismo barco.
+
+**Cap. 7 «El barco».**
+- L1 (cubierta): Brunhild odia el mar, Tsuru adora el té y a Volker no le gusta nada. Comedia.
+- L2 (cubierta): Volker cuenta las monedas y faltan tres. Una pasajera encapuchada se vuelve intangible y se escapa a la bodega: es Tanya.
+- L3 (noche, proa): Aljoscha pregunta cómo es Akitsu. Tsuru cuenta a medias que de niña se perdió en la montaña y «alguien» la llevó a casa.
+- Cierre: niebla y el puerto de Akitsu.
+
+**Cap. 8 «El pueblo de la niebla».**
+- L1 (santuario): el signo quemado delante del torii; dentro, la piedra del sello partida. Vasilisa explica M3: un sello roto deja escapar lo que contenía.
+- L2 (puente de madera): un espadachín joven y brusco les cierra el paso: Raikō. Primer duelo. Aljoscha pierde en segundos y Vasilisa no interviene. Raikō: «Eres débil».
+- L3 (plaza al atardecer): la cara del anciano del pueblo se vuelve otra durante un instante. Tsuru se queda helada.
+- Cierre: Aljoscha vendado y furioso; Tsuru callada.
+
+**Cap. 9 «Mil caras».**
+- L1 (casa del anciano): hay dos ancianos iguales. ¿Cuál es el de verdad? Tsuru toma las manos de los dos y una está más fría.
+- L2 (plaza): los aldeanos cuentan que el zorro es el yokai más viejo de la montaña. Tsuru confiesa al grupo que de niña el zorro la salvó: «Es el más amable».
+- L3 (santuario): Tanya recoge en un frasco la esencia morada que sale del sello roto. Vasilisa explica M5: la magia deja esencia y se puede guardar. Tanya: «Quiero esto». Se escapa.
+- Cierre: desde el bosque, el zorro los mira con la cara de Tsuru.
+
+**Cap. 10 «La otra Tsuru».**
+- L1 (noche): Aljoscha quiere la revancha y entrena solo. Tsuru quiere hablar con el zorro, no pelear. Discuten.
+- L2: Tsuru le pide a Vasilisa: «Déjame ir al bosque». Vasilisa: «Ve con Aljoscha».
+- L3 (bosque de cedros): Aljoscha encuentra a Tsuru… y a otra Tsuru que lo espera junto al puente.
+- Cierre: dos Tsurus, frente a frente.
+
+**Cap. 11 «¿Cuál eres?».**
+- L1: las dos piden «ayúdame».
+- L2: Aljoscha pide permiso para hacer una pregunta: ¿qué le contó en el barco? La verdadera Tsuru lo recuerda. El zorro se revela, pero no ataca: «Has crecido».
+- L3: llega Raikō: «No toquen al zorro, es nuestro». Tanya aparece en el tejado del santuario. El zorro huye herido.
+- Cierre: Tsuru cura a Aljoscha. Vasilisa explica M4: curar no devuelve el tiempo.
+
+**Cap. 12 «El sello roto».**
+- L1 (amanecer): Vasilisa: «No vayas solo». Aljoscha va igual.
+- L2 (camino de cedros): segundo duelo. Raikō habla sin cortesía de la secta: su maestro necesita el poder del zorro para tomar caras y entrar donde quiera. Aljoscha aguanta más, pero vuelve a perder.
+- L3: Tsuru lo encuentra. Ordenan lo que saben: el que rompió el sello es Raikō; lo que quiere la secta es la cara de cualquiera.
+- Cierre: Raikō se jactaba de que «con la fuerza de los reyes antiguos» nadie lo vencería. Esa noche, junto al fuego, Vasilisa cuenta la leyenda de los reyes hermanos, que es el segundo relato de lore (`after: 12`, pendiente del formato).
+
+**Cap. 13 «Lo que dijo el zorro».**
+- L1: Volker cree que sus escudos pueden formar un sello nuevo, aunque sostenerlo cansa (M2). Tsuru cree que el zorro no quiere hacer daño.
+- L2 (santuario en ruinas): Tsuru habla con el zorro. Dice que «el hombre del signo» le prometió la libertad y que «la bruja de la luna» robó algo de este santuario hace años: los aretes de Tanya.
+- Cierre: Tsuru tiene que decidir si sella al zorro que la salvó.
+
+**Cap. 14 «Cuando cae la niebla».**
+- L1: cuando cae la niebla, Raikō ataca el santuario para llevarse al zorro. Brunhild se pone delante, Volker traza el sello y Vasilisa contiene a Raikō.
+- L2: tercer duelo. Raikō queda abierto y Aljoscha puede ganar, pero la esencia escapa hacia el pueblo: en cuanto lo ve, Aljoscha se lanza a cubrir a Tsuru y a los aldeanos. Raikō huye. Tanya se lleva otro frasco de esencia y desaparece.
+
+**Cap. 15 «La decisión de Tsuru».**
+- L1 (santuario): «Aunque me salvó, lo voy a sellar». Tsuru traza el sello con Volker y el zorro se duerme tranquilo, con su propia cara.
+- L2 (puerto): Aljoscha: «No pude ganar». Vasilisa: «Pero pudiste protegerlos». Un aldeano menciona el rumor de que la secta busca la tumba de un héroe.
+- Cierre: el barco de vuelta. Vasilisa se pregunta cómo supo la corte tan pronto lo de la aldea (Q7). En el mástil, Tanya sonríe con sus frascos.
+
+### 8c.2 Imágenes del arco
+
+Lista en [arte.md](arte.md) §10. Fondos nuevos:
+- `port-ship-deck`
+- `akitsu-port-fog`
+- `akitsu-village-terraces`
+- `akitsu-shrine`
+- `akitsu-wooden-bridge`
+- `cedar-forest-night`
+- `throne-hall`
+
+`campfire-night` se reutiliza para el cierre del capítulo 12. Retratos nuevos:
+- `raiko-neutral` y `raiko-smirk`
+- `kuzu-fox`
+- `kuzu-tsuru` (el zorro con la cara de Tsuru)
+- `tsuru-sad` y `tsuru-determined`
+- `aljoscha-hurt` y `aljoscha-determined`
+- `berendei-neutral`
+- `court-mage-neutral`
+- `elder-neutral` (el anciano del pueblo)
+
 ## 9. Preguntas abiertas
 
 - **Q1 (resuelta, 2026-11-29).** La narración empieza en el idioma de la interfaz y pasa poco a poco al idioma estudiado.
 - **Q2.** ¿A quién protege Tanya?
 - **Q3.** ¿Quién narra «Antes, en…» después de la muerte de Vasilisa?
-- **Q4.** ¿Quién le da el amuleto a Aljoscha y dónde estaba el otro antes de que Tanya lo robara?
+- **Q4 (en parte resuelta, 2026-11-30).** El rey Berendéi o su corte se lo dan en una emergencia, no como premio, después del arco de Akitsu y quizá justo antes de que renazca Adramor. Sigue abierto dónde estaba el otro antes de que Tanya lo robara.
 - **Q5 (resuelta, 2026-11-29).** La espada desapareció; se cree que está en una tumba protegida
   con sellos mágicos que nadie ha podido deshacer. Su papel en la trama sigue abierto.
 - **Q6.** ¿Cómo se vence al señor oscuro y quiénes mueren en la batalla final? (El usuario lo dejó

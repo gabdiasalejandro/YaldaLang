@@ -1,0 +1,37 @@
+# Fantasy chapters 06–15 (Akitsu arc), German fixes and prep audio
+
+Objective: fix the audited German issues, give every prep word audio (with article for German nouns),
+and write fantasy chapters 06–15 in ja and de with their image requirements.
+Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm check` (Vitest, typecheck, lint, build) + `pnpm content`.
+
+## Specs
+
+- S1. "verificar el audio de las cards, palabras y si falta en alguna, además de checar la calidad del alemán." Done as a read-only audit (2026-11-30); findings in L2.
+- S2. Fix the 21 German findings of the audit (errors, unnatural phrasing, translation mismatches, nits).
+- S3. Every word shown in a lesson prep (`prep.vocab`) has audio, not only `prep.cards`; German noun word audio is synthesized with its article ("der Freund"), and the audio regenerates.
+- S4. "hacer 10 capítulos más de fantasía con los requerimientos de imágenes en el documento": chapters 06–15 in ja and de, same plot and same image paths, image requirements recorded (docs/stories/fantasy/arte.md and docs/imagenes-pendientes.md) with status «Pendiente de encargar».
+- S5. Plot decisions (user, 2026-11-30): gradual sect; "viajan a akitsu a parar a algún yokai"; the yokai is a kitsune of a thousand faces; Tanya stays a minor villain; the first sect member is Aljoscha's rival (the strong member who later escapes Vasilisa); the amulet does NOT arrive in this arc (L6): it will come from King Berendéi or his court later, in an emergency, maybe right before Adramor's resurrection, not as a reward. This arc includes a lore story of the two brother kings, told like Iliá's legend; BEFORE writing it, notify the user, who wants changes to the story format. Tsuru owes the fox: as a child it saved her (L5). Aljoscha loses twice to the rival and the third time chooses to protect Tsuru and the village instead of winning. Aljoscha and Tsuru get a more important role and real development in this arc; Tanya and Vasilisa stay relevant (L4). Defaults stated by the parent: Iliá's sword only as rumor; German syllabus extended in the usual A1→A2 order.
+- S6. ja chapters cover the remaining N5 units (n5-13, 14, 16, 19, 22–25, 28–46); de gets new units after a1-16 mirroring the communicative function of each ja lesson. i+1, translations, audio and all `pnpm content` validations pass.
+
+## Tasks
+
+- T1 [S2] delegated (writer reason: parallel with T2) — German fixes. done (18 findings; #12 adapted for i+1; pnpm content --allow-missing-audio OK, vitest content 59/59)
+- T2 [S3] delegated (writer reason: parallel with T1) — prep word audio + German article. running
+- T3 [S4,S5] inline — beat sheet 06–15 in biblia.md §8c. done, approved by user (L7); image table delegated with T5
+- T4 [S6] delegated — de syllabus units a1-17+. pending (after T1)
+- T5 [S4,S6] delegated — ja chapters 06–10. pending (after T3)
+- T6 [S4,S6] delegated — de chapters 06–10. pending (after T3,T4)
+- T7 [S4,S6] delegated — ja chapters 11–15. pending (after T5)
+- T8 [S4,S6] delegated — de chapters 11–15. pending (after T6)
+- T9 [S5] blocked — lore 02 «los reyes hermanos» (ja, de). Blocked: notify the user and agree the story-format changes first.
+
+## Log
+
+- L1 (2026-11-30, user): "Hola, crees que puedas hacer 2 cosas? 1-verificar el audio de las cards, palabras y si falta en alguna, además de checar la calidad del alemán. Y hacer 10 capítulos más. de fantasía? con los requerimientos de imágenes en el documento. tendrías que lanzar agentes y consultarme decisiones importantes de la trama."
+- L2: Audit: no missing pipeline audio (884 paths ok). Gaps: prep words without card (de 28, ja ~33, ru 22), examples/closing/questions never voiced, de noun audio lacks article. German: 3 errors + ~18 unnatural/nits; full list in scratch german_findings.md.
+- L3 (user): languages "ja y de"; fixes "Alemán + audio de prep".
+- L4 (2026-11-30, user): "en este arco hay que darle un papel un poquito más importante al prota y tsuru (ya que vamos a akitsu), y desarrollarlo un poco más, igual a tsuru, ahorita los únicos dos con desarrollo son Tanya y la capitana. (q siguen siendo relevantes)" → added to S5.
+- L5 (user, Tsuru): "Le debe algo al zorro" (as a child the kitsune saved her when she was lost in the mountain).
+- L6 (user, Aljoscha): "la 1, pero el amuleto debe esperar, en este arco apenas vamos a contar la historia de los reyes hermanos como contamos la del héroe (que por cierto cuando lleguemos ahí hay que hacer algunos cambios al formato de historias, me avisas), el amuleto se lo darán en una emergencia porque no quedaba de otra, no como premio, tal vez justo antes de la resurrección del demonio."
+- L7 (user): beat sheet §8c "Aprobado tal cual" (names Raikō, Kuzu).
+- L8: T2 blocked on ja one-mora particles in piper_ja.py; parent authorized a short-text fallback (technical, within S3).
