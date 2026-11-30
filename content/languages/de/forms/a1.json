@@ -1,0 +1,732 @@
+[
+  {
+    "id": "sein",
+    "title": {
+      "es": "sein: bin, bist, ist, sind"
+    },
+    "kind": "irregular",
+    "grammar": "sein",
+    "pattern": "ich bin · du bist · er/sie ist · wir sind",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "sein es irregular: cada persona tiene su propia forma, y el sujeto siempre se dice."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Presente de sein"
+        },
+        "columns": [
+          {
+            "es": "Persona"
+          },
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Español"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ich bin"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "yo soy"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "du"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "du bist"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "tú eres"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "er / sie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "er ist · sie ist"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "él es · ella es"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "wir sind"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "somos"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Ritter",
+              "reading": "Ritter",
+              "lemmaId": "ritter"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha es caballero."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        "blank": 1,
+        "base": "sein",
+        "options": [
+          "bin",
+          "bist",
+          "ist",
+          "sind"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Du",
+              "reading": "Du",
+              "lemmaId": "du"
+            },
+            {
+              "surface": "bist",
+              "reading": "bist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Brunhild",
+              "reading": "Brunhild",
+              "lemmaId": "brunhild"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Tú eres Brunhild!"
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        "blank": 1,
+        "base": "sein",
+        "options": [
+          "bist",
+          "bin",
+          "sind",
+          "ist"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Wir",
+              "reading": "Wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "sind",
+              "reading": "sind",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Ritter",
+              "reading": "Ritter",
+              "lemmaId": "ritter"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Somos caballeros."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        "blank": 1,
+        "base": "sein",
+        "options": [
+          "ist",
+          "sind",
+          "bin",
+          "bist"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "ein-kein",
+    "title": {
+      "es": "ein / eine · kein / keine"
+    },
+    "kind": "rule",
+    "grammar": "ein-kein",
+    "pattern": "masculino y neutro: ein, kein · femenino: eine, keine",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "ein y kein concuerdan con el género del sustantivo: con femeninos añaden -e."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Según el género"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Afirmativo"
+          },
+          {
+            "es": "Negativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ein Freund"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "kein Freund"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ein Schild"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "kein Schild"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "eine Magie"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "keine Heilerin"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Volker",
+              "reading": "Volker",
+              "lemmaId": "volker"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Freund",
+              "reading": "Freund",
+              "lemmaId": "freund"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volker es un amigo."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "sein"
+          ]
+        },
+        "blank": 2,
+        "base": "ein",
+        "options": [
+          "eine",
+          "ein",
+          "kein",
+          "keine"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Feind",
+              "reading": "Feind",
+              "lemmaId": "feind"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Él no es un enemigo."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "sein"
+          ]
+        },
+        "blank": 2,
+        "base": "kein",
+        "options": [
+          "ein",
+          "eine",
+          "keine",
+          "kein"
+        ],
+        "answer": 3
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "keine",
+              "reading": "keine",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Heilerin",
+              "reading": "Heilerin",
+              "lemmaId": "heilerin"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ella no es sanadora."
+          },
+          "grammarIds": [
+            "ein-kein",
+            "sein"
+          ]
+        },
+        "blank": 2,
+        "base": "kein",
+        "options": [
+          "keine",
+          "kein",
+          "eine",
+          "ein"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "artikel",
+    "title": {
+      "es": "der / die / das"
+    },
+    "kind": "rule",
+    "grammar": "artikel",
+    "pattern": "masculino: der · femenino: die · neutro: das",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "«El» y «la» tienen una forma por género. El género alemán no siempre coincide con el español."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Un artículo por género"
+        },
+        "columns": [
+          {
+            "es": "Género"
+          },
+          {
+            "es": "Artículo"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Masculino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "der"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "der Brief"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Femenino"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "die Mühle"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Neutro"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "das"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "das Eis"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Hexe",
+              "reading": "Hexe",
+              "lemmaId": "hexe"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La bruja es Tanja."
+          },
+          "grammarIds": [
+            "artikel",
+            "sein"
+          ]
+        },
+        "blank": 0,
+        "base": "der",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Müller",
+              "reading": "Müller",
+              "lemmaId": "mueller"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Freund",
+              "reading": "Freund",
+              "lemmaId": "freund"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El molinero es un amigo."
+          },
+          "grammarIds": [
+            "artikel",
+            "ein-kein"
+          ]
+        },
+        "blank": 0,
+        "base": "der",
+        "options": [
+          "Der",
+          "Das",
+          "Die"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Eis",
+              "reading": "Eis",
+              "lemmaId": "eis"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Magie",
+              "reading": "Magie",
+              "lemmaId": "magie"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El hielo es magia."
+          },
+          "grammarIds": [
+            "artikel",
+            "sein"
+          ]
+        },
+        "blank": 0,
+        "base": "der",
+        "options": [
+          "Die",
+          "Der",
+          "Das"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+]

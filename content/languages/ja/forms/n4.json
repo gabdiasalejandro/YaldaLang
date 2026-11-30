@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "potential",
+    "title": {
+      "es": "Potencial: poder hacer"
+    },
+    "kind": "rule",
+    "grammar": "potential",
+    "pattern": "V う → V え + る · V る → V られる",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El potencial dice lo que se puede hacer. El grupo 1 cambia う por え y añade る; el grupo 2 cambia る por られる."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario al potencial"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → え + る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行く → 行ける · 返す → 返せる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → られる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "開ける → 開けられる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行ける → 行けない"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "行ける",
+              "reading": "いける",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Puedo llegar solo hasta la estación."
+          },
+          "grammarIds": [
+            "potential"
+          ]
+        },
+        "blank": 6,
+        "base": "行く",
+        "options": [
+          "行く",
+          "行ける",
+          "行けない",
+          "行った"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "これ",
+              "reading": "これ",
+              "lemmaId": "kore"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "開けられる",
+              "reading": "あけられる",
+              "lemmaId": "akeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui puede abrir esto."
+          },
+          "grammarIds": [
+            "potential",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "開ける",
+        "options": [
+          "開けられる",
+          "開ける",
+          "開けた",
+          "開けて"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "返せる",
+              "reading": "かえせる",
+              "lemmaId": "kaesu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Puedo devolver el nombre de Sui."
+          },
+          "grammarIds": [
+            "potential",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "返す",
+        "options": [
+          "返す",
+          "返した",
+          "返せない",
+          "返せる"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "volitional",
+    "title": {
+      "es": "Volitivo: 〜よう／〜おう"
+    },
+    "kind": "rule",
+    "grammar": "volitional",
+    "pattern": "V う → V お + う · V る → V よう · V-ましょう",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La forma volitiva propone hacer algo juntos: «vamos a…». El grupo 1 cambia う por おう; el grupo 2, る por よう."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario al volitivo"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → お + う"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰る → 帰ろう · 行く → 行こう"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → よう"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "考える → 考えよう"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cortés"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ます → ましょう"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行きます → 行きましょう"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰ろう",
+              "reading": "かえろう",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Volvamos a casa."
+          },
+          "grammarIds": [
+            "volitional",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰る",
+          "帰ろう",
+          "帰らない",
+          "帰った"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べよう",
+              "reading": "たべよう",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy comamos aquí."
+          },
+          "grammarIds": [
+            "volitional",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "base": "食べる",
+        "options": [
+          "食べた",
+          "食べる",
+          "食べよう",
+          "食べない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行きましょう",
+              "reading": "いきましょう",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Profesor, vayamos a la estación."
+          },
+          "grammarIds": [
+            "volitional",
+            "destination-ni"
+          ]
+        },
+        "blank": 4,
+        "base": "行く",
+        "options": [
+          "行きましょう",
+          "行く",
+          "行きます",
+          "行った"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "imperative",
+    "title": {
+      "es": "Imperativo: órdenes tajantes"
+    },
+    "kind": "rule",
+    "grammar": "imperative",
+    "pattern": "V う → V え · V る → V ろ · 来る → 来い",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El imperativo da órdenes sin cortesía. Aquí se aprende a reconocerlo: el grupo 1 cambia う por え; el grupo 2, る por ろ."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario al imperativo"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → え"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待つ → 待て · 帰る → 帰れ"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → ろ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "逃げる → 逃げろ"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregular"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る → 来い"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Prohibición"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "diccionario + な"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る → 来るな"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "そこ",
+              "reading": "そこ",
+              "lemmaId": "soko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待て",
+              "reading": "まて",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Espera ahí!"
+          },
+          "grammarIds": [
+            "imperative",
+            "place-de"
+          ]
+        },
+        "blank": 2,
+        "base": "待つ",
+        "options": [
+          "待つ",
+          "待て",
+          "待った",
+          "待とう"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰れ",
+              "reading": "かえれ",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vete a casa!"
+          },
+          "grammarIds": [
+            "imperative",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰ろう",
+          "帰る",
+          "帰った",
+          "帰れ"
+        ],
+        "answer": 3
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "から",
+              "reading": "から",
+              "lemmaId": "kara"
+            },
+            {
+              "surface": "逃げろ",
+              "reading": "にげろ",
+              "lemmaId": "nigeru"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Huye de aquí!"
+          },
+          "grammarIds": [
+            "imperative"
+          ]
+        },
+        "blank": 2,
+        "base": "逃げる",
+        "options": [
+          "逃げる",
+          "逃げた",
+          "逃げろ",
+          "逃げよう"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "ba",
+    "title": {
+      "es": "Condición con 〜ば"
+    },
+    "kind": "rule",
+    "grammar": "ba-conditional",
+    "pattern": "V う → V え + ば · V る → V れば",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "ば pone una condición para el resultado: «si…, entonces…». El grupo 1 cambia う por えば; el grupo 2, る por れば."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario a ば"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → え + ば"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行く → 行けば · ある → あれば"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → れば"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "つける → つければ"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ない → なければ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ない → なければ"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "あれば",
+              "reading": "あれば",
+              "lemmaId": "aru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si tenemos el farol, estaremos bien."
+          },
+          "grammarIds": [
+            "ba-conditional",
+            "subject-ga"
+          ]
+        },
+        "blank": 2,
+        "base": "ある",
+        "options": [
+          "ある",
+          "あれば",
+          "あった",
+          "ない"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行けば",
+              "reading": "いけば",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si vas a la estación, ahí está Fumi."
+          },
+          "grammarIds": [
+            "ba-conditional",
+            "existence"
+          ]
+        },
+        "blank": 2,
+        "base": "行く",
+        "options": [
+          "行った",
+          "行く",
+          "行けば",
+          "行って"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つければ",
+              "reading": "つければ",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "見える",
+              "reading": "みえる",
+              "lemmaId": "mieru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si enciendes el farol, se ve."
+          },
+          "grammarIds": [
+            "ba-conditional",
+            "object-wo"
+          ]
+        },
+        "blank": 2,
+        "base": "つける",
+        "options": [
+          "つければ",
+          "つける",
+          "つけた",
+          "つけない"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "passive",
+    "title": {
+      "es": "Pasiva: 〜れる／〜られる"
+    },
+    "kind": "rule",
+    "grammar": "passive",
+    "pattern": "V う → V あ + れる · V る → V られる",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La pasiva pone delante a quien recibe la acción; に marca a quien la hace. El grupo 1 cambia う por あれる; el grupo 2, る por られる."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario a la pasiva"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → あ + れる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "取る → 取られる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1 en う"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → わ + れる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "呪う → 呪われる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → られる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る → 見られる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregular"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "する → される"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "取られた",
+              "reading": "とられた",
+              "lemmaId": "toru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A Sui le quitaron el nombre."
+          },
+          "grammarIds": [
+            "passive",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "取る",
+        "options": [
+          "取る",
+          "取った",
+          "取られた",
+          "取られる"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "見られた",
+              "reading": "みられた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo me vio."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        "blank": 4,
+        "base": "見る",
+        "options": [
+          "見られた",
+          "見た",
+          "見る",
+          "見られる"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "呪われた",
+              "reading": "のろわれた",
+              "lemmaId": "norou"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Un monstruo maldijo a Kai."
+          },
+          "grammarIds": [
+            "passive"
+          ]
+        },
+        "blank": 4,
+        "base": "呪う",
+        "options": [
+          "呪う",
+          "呪われた",
+          "呪った",
+          "呪われる"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "causative",
+    "title": {
+      "es": "Causativo: 〜せる／〜させる"
+    },
+    "kind": "rule",
+    "grammar": "causative",
+    "pattern": "V う → V あ + せる · V る → V させる",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "El causativo dice que alguien hace o deja actuar a otra persona. El grupo 1 cambia う por あせる; el grupo 2, る por させる."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario al causativo"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → あ + せる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行く → 行かせる · 待つ → 待たせる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → させる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "食べる → 食べさせる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregular"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "する → させる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先輩",
+              "reading": "せんぱい",
+              "lemmaId": "senpai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "待たせた",
+              "reading": "またせた",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El senpai me hizo esperar."
+          },
+          "grammarIds": [
+            "causative",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "待つ",
+        "options": [
+          "待った",
+          "待たせた",
+          "待たせる",
+          "待たれた"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "食べさせた",
+              "reading": "たべさせた",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El profesor hizo comer a todos."
+          },
+          "grammarIds": [
+            "causative"
+          ]
+        },
+        "blank": 4,
+        "base": "食べる",
+        "options": [
+          "食べさせる",
+          "食べた",
+          "食べさせた",
+          "食べられた"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ユキ",
+              "reading": "ユキ",
+              "lemmaId": "yuki"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "行かせない",
+              "reading": "いかせない",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No dejaré que Yuki vaya sola."
+          },
+          "grammarIds": [
+            "causative",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "行く",
+        "options": [
+          "行かせない",
+          "行かない",
+          "行かせる",
+          "行けない"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]

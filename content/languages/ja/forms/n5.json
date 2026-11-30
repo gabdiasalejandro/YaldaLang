@@ -1,0 +1,4846 @@
+[
+  {
+    "id": "masu",
+    "title": {
+      "es": "Forma en ます"
+    },
+    "kind": "rule",
+    "grammar": "verb-dictionary",
+    "pattern": "V (diccionario) → V-ます",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La forma de diccionario es la casual. Para hablar con cortesía, el verbo termina en ます; el grupo decide el cambio."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario a ます"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → い + ます"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰る → 帰ります"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → ます"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る → 見ます"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregulares"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "する → します"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る → 来ます"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "行きます",
+              "reading": "いきます",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Usted también va, profesor?"
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "additive-mo",
+            "question"
+          ]
+        },
+        "blank": 2,
+        "base": "行く",
+        "options": [
+          "行く",
+          "行きます",
+          "行かない",
+          "行きません"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰ります",
+              "reading": "かえります",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Usted vuelve a casa, profesor?"
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "question"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰ります",
+          "帰る",
+          "帰りません",
+          "帰らない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "見ます",
+              "reading": "みます",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Usted también mira, profesor?"
+          },
+          "grammarIds": [
+            "verb-dictionary",
+            "additive-mo",
+            "question"
+          ]
+        },
+        "blank": 2,
+        "base": "見る",
+        "options": [
+          "見る",
+          "見ない",
+          "見ます",
+          "見ません"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "nai",
+    "title": {
+      "es": "Negativo: ない／ません"
+    },
+    "kind": "rule",
+    "grammar": "verb-negative",
+    "pattern": "V → V-ない · V-ます → V-ません",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En casual, el verbo se niega con ない; en cortés, ます pasa a ません. El grupo 1 cambia う por あ antes de ない."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Cómo se niega"
+        },
+        "columns": [
+          {
+            "es": "Grupo"
+          },
+          {
+            "es": "Cambio"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 1"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "う → あ + ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰る → 帰らない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Grupo 2"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "る → ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る → 見ない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cortés"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ます → ません"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰ります → 帰りません"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregulares"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "する → しない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る → 来ない"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰らない",
+              "reading": "かえらない",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Yo no vuelvo a casa."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰る",
+          "帰らない",
+          "帰ります"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "分かりません",
+              "reading": "わかりません",
+              "lemmaId": "wakaru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Usted no lo entiende, profesor?"
+          },
+          "grammarIds": [
+            "verb-negative",
+            "question"
+          ]
+        },
+        "blank": 2,
+        "base": "分かる",
+        "options": [
+          "分かる",
+          "分かります",
+          "分かりません",
+          "分からない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "やめない",
+              "reading": "やめない",
+              "lemmaId": "yameru"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Yo no lo dejo!"
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "blank": 2,
+        "base": "やめる",
+        "options": [
+          "やめない",
+          "やめる",
+          "やめます"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "adj-i-negative",
+    "title": {
+      "es": "Adjetivos en い: negativo"
+    },
+    "kind": "rule",
+    "grammar": "adjectives",
+    "pattern": "Adj-い → Adj-くない",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Un adjetivo en い se niega cambiando la い final por くない. いい es irregular: よくない."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Afirmativo y negativo"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Afirmativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強い"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強いです"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強くない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強くないです"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Irregular"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いい → よくない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "よくないです"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強くない",
+              "reading": "つよくない",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aquel monstruo no es fuerte."
+          },
+          "grammarIds": [
+            "adjectives",
+            "demonstratives"
+          ]
+        },
+        "blank": 3,
+        "base": "強い",
+        "options": [
+          "強い",
+          "強くない",
+          "強かった",
+          "強くなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "怖くない",
+              "reading": "こわくない",
+              "lemmaId": "kowai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La estación de noche no da miedo."
+          },
+          "grammarIds": [
+            "adjectives",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "怖い",
+        "options": [
+          "怖くない",
+          "怖い",
+          "怖くなかった",
+          "怖かった"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "悪くない",
+              "reading": "わるくない",
+              "lemmaId": "warui"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy no está mal."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "blank": 2,
+        "base": "悪い",
+        "options": [
+          "悪かった",
+          "悪い",
+          "悪くない"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "adj-na-negative",
+    "title": {
+      "es": "Adjetivos en な: negativo"
+    },
+    "kind": "rule",
+    "grammar": "adjectives",
+    "pattern": "Adj-な だ → Adj-な じゃない",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Un adjetivo en な no cambia: lo que se niega es だ, que pasa a じゃない, igual que con un nombre."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Afirmativo y negativo"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Afirmativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫だ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫です"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫じゃない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫じゃありません"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui no está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "blank": 3,
+        "base": "だ",
+        "options": [
+          "だ",
+          "じゃない",
+          "だった",
+          "じゃなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El farol está bien."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "blank": 3,
+        "base": "だ",
+        "options": [
+          "じゃない",
+          "だ",
+          "じゃなかった",
+          "だった"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "past-g1",
+    "title": {
+      "es": "Pasado del grupo 1"
+    },
+    "kind": "rule",
+    "grammar": "past-verb",
+    "pattern": "V う → V-った／V-いた／V-んだ／V-した",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En el grupo 1, la terminación del diccionario decide el pasado. 行く es la excepción: 行った."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Terminación y pasado"
+        },
+        "columns": [
+          {
+            "es": "Termina en"
+          },
+          {
+            "es": "Pasado"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "う・つ・る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "った"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待つ → 待った · 帰る → 帰った"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "く"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いた"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "つく → ついた"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ぐ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いだ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "む・ぶ・ぬ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "んだ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "す"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "した"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Excepción"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行く → 行った"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰った",
+              "reading": "かえった",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer volví a casa."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        },
+        "blank": 4,
+        "base": "帰る",
+        "options": [
+          "帰る",
+          "帰った",
+          "帰らない",
+          "帰らなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待った",
+              "reading": "まった",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer esperé en la estación."
+          },
+          "grammarIds": [
+            "past-verb",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "base": "待つ",
+        "options": [
+          "待った",
+          "待つ",
+          "待たなかった",
+          "待たない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ついた",
+              "reading": "ついた",
+              "lemmaId": "tsuku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Anoche se encendió la luz."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        "blank": 6,
+        "base": "つく",
+        "options": [
+          "つく",
+          "つかない",
+          "ついた",
+          "つかなかった"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "past-g2",
+    "title": {
+      "es": "Pasado del grupo 2"
+    },
+    "kind": "rule",
+    "grammar": "past-verb",
+    "pattern": "V る → V-た",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En el grupo 2, el pasado solo cambia る por た. En cortés, ます pasa a ました."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Casual y cortés"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ます"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見た"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ました"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "食べる"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "食べます"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "食べた"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "食べました"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見た",
+              "reading": "みた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer vi a aquel monstruo."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        },
+        "blank": 5,
+        "base": "見る",
+        "options": [
+          "見る",
+          "見ない",
+          "見た",
+          "見なかった"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "食べた",
+              "reading": "たべた",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer comí en casa."
+          },
+          "grammarIds": [
+            "past-verb",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "base": "食べる",
+        "options": [
+          "食べた",
+          "食べる",
+          "食べない",
+          "食べなかった"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助けた",
+              "reading": "たすけた",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Ren salvó a Fumi."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga",
+            "object-wo"
+          ]
+        },
+        "blank": 6,
+        "base": "助ける",
+        "options": [
+          "助ける",
+          "助けた",
+          "助けない",
+          "助けなかった"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "past-negative",
+    "title": {
+      "es": "Pasado negativo: なかった／ませんでした"
+    },
+    "kind": "rule",
+    "grammar": "past-verb",
+    "pattern": "V-ない → V-なかった · V-ません → V-ませんでした",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Para negar en pasado, parte del negativo: ない pasa a なかった. En cortés, ません pasa a ませんでした."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Negativo en pasado"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰らない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰りません"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰らなかった"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰りませんでした"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ません"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見なかった"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ませんでした"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "帰らなかった",
+              "reading": "かえらなかった",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer no volví a casa."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        "blank": 4,
+        "base": "帰る",
+        "options": [
+          "帰らない",
+          "帰った",
+          "帰らなかった"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "見ませんでした",
+              "reading": "みませんでした",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "か",
+              "reading": "か",
+              "lemmaId": "ka"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Usted no lo vio ayer, profesor?"
+          },
+          "grammarIds": [
+            "past-verb",
+            "question"
+          ]
+        },
+        "blank": 4,
+        "base": "見る",
+        "options": [
+          "見ました",
+          "見ませんでした",
+          "見ません",
+          "見なかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "使わなかった",
+              "reading": "つかわなかった",
+              "lemmaId": "tsukau"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer no usé el farol."
+          },
+          "grammarIds": [
+            "past-verb",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "使う",
+        "options": [
+          "使わなかった",
+          "使わない",
+          "使った"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "adj-i-past",
+    "title": {
+      "es": "Adjetivos en い: pasado"
+    },
+    "kind": "rule",
+    "grammar": "past-adjective",
+    "pattern": "Adj-い → Adj-かった · Adj-くない → Adj-くなかった",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En pasado, la い final pasa a かった, y くない pasa a くなかった. En cortés se añade です."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Las cuatro formas"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Afirmativo"
+          },
+          {
+            "es": "Negativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強い"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強くない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強かった"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強くなかった"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cortés"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強かったです"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "強くなかったです"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強かった",
+              "reading": "つよかった",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El monstruo de ayer era fuerte."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "強い",
+        "options": [
+          "強い",
+          "強かった",
+          "強くない",
+          "強くなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "怖かった",
+              "reading": "こわかった",
+              "lemmaId": "kowai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Anoche dio miedo."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "怖い",
+        "options": [
+          "怖くなかった",
+          "怖い",
+          "怖かった",
+          "怖くない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "lemmaId": "shigoto"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "悪くなかった",
+              "reading": "わるくなかった",
+              "lemmaId": "warui"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El trabajo de ayer no estuvo mal."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "悪い",
+        "options": [
+          "悪かった",
+          "悪くない",
+          "悪い",
+          "悪くなかった"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "adj-na-past",
+    "title": {
+      "es": "Adjetivos en な y nombres: pasado"
+    },
+    "kind": "rule",
+    "grammar": "past-adjective",
+    "pattern": "だ → だった · じゃない → じゃなかった",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Con adjetivos en な y con nombres, solo cambia la cópula: だ pasa a だった y じゃない, a じゃなかった."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Las cuatro formas"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Afirmativo"
+          },
+          {
+            "es": "Negativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫だ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫じゃない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫だった"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫じゃなかった"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cortés"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫でした"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "大丈夫じゃありませんでした"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Sui estaba bien."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        "blank": 5,
+        "base": "だ",
+        "options": [
+          "だ",
+          "だった",
+          "じゃない",
+          "じゃなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "じゃなかった",
+              "reading": "じゃなかった",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer Kai no estaba bien."
+          },
+          "grammarIds": [
+            "past-adjective"
+          ]
+        },
+        "blank": 5,
+        "base": "だ",
+        "options": [
+          "じゃない",
+          "だった",
+          "じゃなかった",
+          "だ"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "まで",
+              "reading": "まで",
+              "lemmaId": "made"
+            },
+            {
+              "surface": "仲間",
+              "reading": "なかま",
+              "lemmaId": "nakama"
+            },
+            {
+              "surface": "だった",
+              "reading": "だった",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hasta ayer era un compañero."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "hours-range"
+          ]
+        },
+        "blank": 3,
+        "base": "だ",
+        "options": [
+          "だった",
+          "だ",
+          "じゃなかった",
+          "じゃない"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "ii",
+    "title": {
+      "es": "いい: よくない／よかった"
+    },
+    "kind": "irregular",
+    "grammar": "past-adjective",
+    "pattern": "いい → よくない · よかった · よくなかった",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "いい solo se usa así en presente afirmativo. Todas las demás formas parten de よい: よくない, よかった, よくなかった."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Las cuatro formas"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Afirmativo"
+          },
+          {
+            "es": "Negativo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いい"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "よくない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "よかった"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "よくなかった"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "lemmaId": "shigoto"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "よかった",
+              "reading": "よかった",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El trabajo de ayer salió bien."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "いい",
+        "options": [
+          "いい",
+          "よかった",
+          "よくない",
+          "よくなかった"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "よくなかった",
+              "reading": "よくなかった",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La foto de ayer no salió bien."
+          },
+          "grammarIds": [
+            "past-adjective",
+            "possession"
+          ]
+        },
+        "blank": 4,
+        "base": "いい",
+        "options": [
+          "よかった",
+          "よくない",
+          "よくなかった",
+          "いい"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "よくない",
+              "reading": "よくない",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy no es un buen día."
+          },
+          "grammarIds": [
+            "adjectives"
+          ]
+        },
+        "blank": 2,
+        "base": "いい",
+        "options": [
+          "よくない",
+          "いい",
+          "よかった",
+          "よくなかった"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "tai",
+    "title": {
+      "es": "Querer hacer: 〜たい"
+    },
+    "kind": "rule",
+    "grammar": "want-tai",
+    "pattern": "V-ます → V-たい · V-たくない",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Quita ます y añade たい. Después, たい se conjuga como un adjetivo en い: たくない, たかった."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "De ます a たい"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Cortés"
+          },
+          {
+            "es": "Querer"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰ります"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰りたい"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ます"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見たい"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見ます"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見たくない"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰りたい",
+              "reading": "かえりたい",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Quiero volver a casa."
+          },
+          "grammarIds": [
+            "want-tai",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰る",
+          "帰りたい",
+          "帰った",
+          "帰りたくない"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あの",
+              "reading": "あの",
+              "lemmaId": "ano"
+            },
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見たくない",
+              "reading": "みたくない",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No quiero ver a aquel monstruo."
+          },
+          "grammarIds": [
+            "want-tai",
+            "object-wo"
+          ]
+        },
+        "blank": 3,
+        "base": "見る",
+        "options": [
+          "見たい",
+          "見ない",
+          "見たくない",
+          "見る"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "俺",
+              "reading": "おれ",
+              "lemmaId": "ore"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なりたい",
+              "reading": "なりたい",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Quiero hacerme fuerte!"
+          },
+          "grammarIds": [
+            "want-tai",
+            "become"
+          ]
+        },
+        "blank": 3,
+        "base": "なる",
+        "options": [
+          "なりたい",
+          "なる",
+          "なった",
+          "なりたくない"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "te-g1",
+    "title": {
+      "es": "Forma en て del grupo 1"
+    },
+    "kind": "rule",
+    "grammar": "te-request",
+    "pattern": "V う → V-って／V-いて／V-んで／V-して",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La forma en て cambia igual que el pasado: donde el pasado dice た o だ, la forma en て dice て o で."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Terminación y forma en て"
+        },
+        "columns": [
+          {
+            "es": "Termina en"
+          },
+          {
+            "es": "Forma en て"
+          },
+          {
+            "es": "Ejemplo"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "う・つ・る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "って"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "言う → 言って · 待つ → 待って"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "く"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いて"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "つく → ついて"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "ぐ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "いで"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "む・ぶ・ぬ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "んで"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "結ぶ → 結んで"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "す"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "して"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "—"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待って",
+              "reading": "まって",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Espere en la estación, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "place-de"
+          ]
+        },
+        "blank": 2,
+        "base": "待つ",
+        "options": [
+          "待つ",
+          "待って",
+          "待った",
+          "待たない"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "名前",
+              "reading": "なまえ",
+              "lemmaId": "namae"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "言って",
+              "reading": "いって",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Diga su nombre, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "object-wo"
+          ]
+        },
+        "blank": 2,
+        "base": "言う",
+        "options": [
+          "言った",
+          "言う",
+          "言わない",
+          "言って"
+        ],
+        "answer": 3
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "結んで",
+              "reading": "むすんで",
+              "lemmaId": "musubu"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Sui, ata el lazo!"
+          },
+          "grammarIds": [
+            "te-request"
+          ]
+        },
+        "blank": 2,
+        "base": "結ぶ",
+        "options": [
+          "結ぶ",
+          "結んだ",
+          "結んで",
+          "結ばない"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "te-g2",
+    "title": {
+      "es": "Forma en て del grupo 2"
+    },
+    "kind": "rule",
+    "grammar": "te-request",
+    "pattern": "V る → V-て",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "En el grupo 2, la forma en て solo cambia る por て. Con ください, la petición es cortés."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Del diccionario a て"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Forma en て"
+          },
+          {
+            "es": "Petición cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見て"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見てください"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "つける"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "つけて"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "つけてください"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "助ける"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "助けて"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "助けてください"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "電気",
+              "reading": "でんき",
+              "lemmaId": "denki"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけて",
+              "reading": "つけて",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Encienda la luz, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "object-wo"
+          ]
+        },
+        "blank": 2,
+        "base": "つける",
+        "options": [
+          "つける",
+          "つけた",
+          "つけて",
+          "つけない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "あれ",
+              "reading": "あれ",
+              "lemmaId": "are"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見て",
+              "reading": "みて",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mire aquello, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "object-wo"
+          ]
+        },
+        "blank": 2,
+        "base": "見る",
+        "options": [
+          "見て",
+          "見る",
+          "見た",
+          "見ない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Salve a Sui, por favor!"
+          },
+          "grammarIds": [
+            "te-request",
+            "object-wo"
+          ]
+        },
+        "blank": 2,
+        "base": "助ける",
+        "options": [
+          "助ける",
+          "助けて",
+          "助けない",
+          "助けた"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "suru",
+    "title": {
+      "es": "する: して／した／しない"
+    },
+    "kind": "irregular",
+    "grammar": "te-request",
+    "pattern": "する → して · した · しない · します",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "する es irregular: su raíz pasa a し en casi todas las formas."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Formas de する"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Presente"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "する"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "します"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "しない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "しません"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "した"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "しました"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Forma en て"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "して"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "してください"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "lemmaId": "shigoto"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "して",
+              "reading": "して",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Trabaje aquí, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "base": "する",
+        "options": [
+          "する",
+          "して",
+          "した",
+          "しない"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "lemmaId": "shigoto"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "した",
+              "reading": "した",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer trabajé en casa."
+          },
+          "grammarIds": [
+            "past-verb",
+            "place-de"
+          ]
+        },
+        "blank": 6,
+        "base": "する",
+        "options": [
+          "した",
+          "して",
+          "する",
+          "しない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "仕事",
+              "reading": "しごと",
+              "lemmaId": "shigoto"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "しない",
+              "reading": "しない",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy no trabajo."
+          },
+          "grammarIds": [
+            "verb-negative",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "する",
+        "options": [
+          "して",
+          "する",
+          "しない",
+          "した"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "kuru",
+    "title": {
+      "es": "来る: 来て／来た／来ない"
+    },
+    "kind": "irregular",
+    "grammar": "te-request",
+    "pattern": "来る（くる） → 来て（きて） · 来た（きた） · 来ない（こない）",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "来る es irregular: se escribe igual, pero la lectura cambia. Se lee き en て, た y ます, y こ en ない."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Formas de 来る"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Escritura"
+          },
+          {
+            "es": "Lectura"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Diccionario"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "くる"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Forma en て"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来て"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "きて"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来た"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "きた"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Negativo"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "こない"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Cortés"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来ます"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "きます"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "来て",
+              "reading": "きて",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Venga aquí, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "来る",
+        "options": [
+          "来る",
+          "来た",
+          "来て",
+          "来ない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "カイ",
+              "reading": "カイ",
+              "lemmaId": "kai"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来た",
+              "reading": "きた",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer vino Kai."
+          },
+          "grammarIds": [
+            "past-verb",
+            "subject-ga"
+          ]
+        },
+        "blank": 4,
+        "base": "来る",
+        "options": [
+          "来た",
+          "来る",
+          "来て",
+          "来ない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "来ない",
+              "reading": "こない",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy Fumi no viene."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "blank": 4,
+        "base": "来る",
+        "options": [
+          "来て",
+          "来ない",
+          "来た",
+          "来る"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "iku",
+    "title": {
+      "es": "行く: 行って／行った"
+    },
+    "kind": "irregular",
+    "grammar": "te-request",
+    "pattern": "行く → 行って · 行った",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "行く termina en く, pero no sigue a つく (ついて): su forma en て es 行って y su pasado, 行った."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "行く frente a つく"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Forma en て"
+          },
+          {
+            "es": "Pasado"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "つく"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ついて"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "ついた"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "行く"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行って"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "行った"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行って",
+              "reading": "いって",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Vaya a la estación, por favor."
+          },
+          "grammarIds": [
+            "te-request",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "行く",
+        "options": [
+          "行く",
+          "行って",
+          "行った",
+          "行かない"
+        ],
+        "answer": 1
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "学校",
+              "reading": "がっこう",
+              "lemmaId": "gakkou"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "行った",
+              "reading": "いった",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ayer fui a la escuela."
+          },
+          "grammarIds": [
+            "past-verb",
+            "destination-ni"
+          ]
+        },
+        "blank": 4,
+        "base": "行く",
+        "options": [
+          "行って",
+          "行く",
+          "行かなかった",
+          "行った"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "te-iru",
+    "title": {
+      "es": "Acción en curso: 〜ている"
+    },
+    "kind": "rule",
+    "grammar": "te-iru",
+    "pattern": "V-て + いる · V-て + いた",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "La forma en て + いる dice que la acción está en curso. En pasado, いる pasa a いた."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "Forma en て + いる"
+        },
+        "columns": [
+          {
+            "es": "Forma"
+          },
+          {
+            "es": "Casual"
+          },
+          {
+            "es": "Cortés"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "En curso"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待っている"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待っています"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "En curso, pasado"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待っていた"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待っていました"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "Acción terminada"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待った"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "待ちました"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "レン",
+              "reading": "レン",
+              "lemmaId": "ren"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "今",
+              "reading": "いま",
+              "lemmaId": "ima"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "走っている",
+              "reading": "はしっている",
+              "lemmaId": "hashiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ren está corriendo ahora."
+          },
+          "grammarIds": [
+            "te-iru"
+          ]
+        },
+        "blank": 4,
+        "base": "走る",
+        "options": [
+          "走る",
+          "走った",
+          "走っている",
+          "走って"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "スイ",
+              "reading": "スイ",
+              "lemmaId": "sui"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき",
+              "lemmaId": "eki"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "待っている",
+              "reading": "まっている",
+              "lemmaId": "matsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Sui está esperando en la estación."
+          },
+          "grammarIds": [
+            "te-iru",
+            "place-de"
+          ]
+        },
+        "blank": 4,
+        "base": "待つ",
+        "options": [
+          "待っている",
+          "待つ",
+          "待った",
+          "待っていた"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "昨日",
+              "reading": "きのう",
+              "lemmaId": "kinou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "写真",
+              "reading": "しゃしん",
+              "lemmaId": "shashin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見ていた",
+              "reading": "みていた",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Anoche Fumi estaba mirando fotos."
+          },
+          "grammarIds": [
+            "te-iru",
+            "object-wo"
+          ]
+        },
+        "blank": 8,
+        "base": "見る",
+        "options": [
+          "見た",
+          "見ていた",
+          "見ている",
+          "見る"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "naide",
+    "title": {
+      "es": "Pedir que no: 〜ないで"
+    },
+    "kind": "rule",
+    "grammar": "naide",
+    "pattern": "V-ない + で · V-ない + で ください",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Para pedir que alguien no haga algo, añade で a la forma en ない. No partas de la forma en て."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "De ない a ないで"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Negativo"
+          },
+          {
+            "es": "Petición"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "死ぬ"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "死なない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "死なないで"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "入る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "入らない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "入らないで"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "出る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "出ない"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "出ないで"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "死なないで",
+              "reading": "しなないで",
+              "lemmaId": "shinu"
+            },
+            {
+              "surface": "！",
+              "reading": "！",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡No te mueras!"
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        "blank": 0,
+        "base": "死ぬ",
+        "options": [
+          "死ぬ",
+          "死なない",
+          "死なないで",
+          "死んで"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "ここ",
+              "reading": "ここ",
+              "lemmaId": "koko"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "入らないで",
+              "reading": "はいらないで",
+              "lemmaId": "hairu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No entre aquí, por favor."
+          },
+          "grammarIds": [
+            "naide",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "入る",
+        "options": [
+          "入らないで",
+          "入って",
+          "入る",
+          "入らない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "今日",
+              "reading": "きょう",
+              "lemmaId": "kyou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "出ないで",
+              "reading": "でないで",
+              "lemmaId": "deru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hoy no salgas de casa."
+          },
+          "grammarIds": [
+            "naide",
+            "object-wo"
+          ]
+        },
+        "blank": 4,
+        "base": "出る",
+        "options": [
+          "出て",
+          "出ないで",
+          "出ない",
+          "出る"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "tara",
+    "title": {
+      "es": "Condición con 〜たら"
+    },
+    "kind": "rule",
+    "grammar": "tara",
+    "pattern": "V-た + ら、…",
+    "explanationBlocks": [
+      {
+        "kind": "paragraph",
+        "title": {
+          "es": "Idea clave"
+        },
+        "text": {
+          "es": "Añade ら a la forma en た para decir «si…» o «cuando…». El verbo final decide el tiempo de la frase."
+        }
+      },
+      {
+        "kind": "table",
+        "title": {
+          "es": "De た a たら"
+        },
+        "columns": [
+          {
+            "es": "Verbo"
+          },
+          {
+            "es": "Pasado"
+          },
+          {
+            "es": "Condición"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰った"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "帰ったら"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "見る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見た"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "見たら"
+              }
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": {
+                "es": "来る"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来た"
+              }
+            },
+            {
+              "kind": "text",
+              "text": {
+                "es": "来たら"
+              }
+            }
+          ]
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "帰ったら",
+              "reading": "かえったら",
+              "lemmaId": "kaeru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "食べる",
+              "reading": "たべる",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Cuando vuelva a casa, comeré."
+          },
+          "grammarIds": [
+            "tara",
+            "destination-ni"
+          ]
+        },
+        "blank": 2,
+        "base": "帰る",
+        "options": [
+          "帰る",
+          "帰った",
+          "帰ったら",
+          "帰らない"
+        ],
+        "answer": 2
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "来たら",
+              "reading": "きたら",
+              "lemmaId": "kuru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "つけて",
+              "reading": "つけて",
+              "lemmaId": "tsukeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si viene el monstruo, enciende el farol."
+          },
+          "grammarIds": [
+            "tara",
+            "te-request"
+          ]
+        },
+        "blank": 2,
+        "base": "来る",
+        "options": [
+          "来たら",
+          "来る",
+          "来た",
+          "来ない"
+        ],
+        "answer": 0
+      },
+      {
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "フミ",
+              "reading": "フミ",
+              "lemmaId": "fumi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "見たら",
+              "reading": "みたら",
+              "lemmaId": "miru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "言って",
+              "reading": "いって",
+              "lemmaId": "iu"
+            },
+            {
+              "surface": "ください",
+              "reading": "ください",
+              "lemmaId": "kudasai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Si ves a Fumi, dímelo, por favor."
+          },
+          "grammarIds": [
+            "tara",
+            "te-request"
+          ]
+        },
+        "blank": 2,
+        "base": "見る",
+        "options": [
+          "見る",
+          "見たら",
+          "見ない",
+          "見た"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
