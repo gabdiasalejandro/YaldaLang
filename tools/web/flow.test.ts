@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Chapter, Exercise, Grammar, StoryIndex, Word } from '../../packages/shared/src/content'
 import {
-  buildTarget, buildTiles, chapterSteps, prepCards, isCorrect, lessonPreview, lessonStart, quotedLine, resumeStep, reviewPoints, shuffle,
+  buildTarget, buildTiles, chapterSteps, exerciseTarget, prepCards, isCorrect, lessonPreview, lessonStart, quotedLine, resumeStep, reviewPoints, shuffle,
 } from '../../apps/web/src/flow'
 import { availableSelections, chaptersOf, resolveSelection, studyContent } from '../../apps/web/src/course'
 
@@ -91,6 +91,14 @@ describe('exercises', () => {
     expect(tiles.map(tile => tile.surface).sort()).toEqual(['あれ', 'これ', 'だ', 'は', '写真'].sort())
     expect(buildTiles(build, words)).toEqual(tiles)
     expect(buildTarget(build)).toEqual(['これ', 'は', '写真', 'だ'])
+  })
+
+  it('shows the meaning to build or complete, but never the meaning a choice asks for', () => {
+    expect(exerciseTarget(build)).toBe(build.sentence.translation.es)
+    const cloze = { ...base, kind: 'cloze', sentence: build.sentence, blank: 3, options: ['だ', 'じゃない'], answer: 0 } as Exercise
+    expect(exerciseTarget(cloze)).toBe(build.sentence.translation.es)
+    const choice = { ...base, kind: 'choice', sentence: build.sentence, options: [{ es: 'a' }, { es: 'b' }], answer: 0 } as Exercise
+    expect(exerciseTarget(choice)).toBeUndefined()
   })
 
   it('accepts the build answer by surfaces, so repeated words may come in any tile order', () => {

@@ -282,6 +282,16 @@ try {
     await modeButton.click();
     assert.equal(await modeButton.getAttribute("aria-pressed"), "true", "the chosen mode is selected");
     await snap("practice-modes");
+    // The mode is saved asynchronously; reload only once IndexedDB holds it.
+    await page.waitForFunction((mode) => new Promise((resolve) => {
+      const open = indexedDB.open("yaldalang-progress");
+      open.onsuccess = () => {
+        const get = open.result.transaction("metadata").objectStore("metadata").get("settings:practice-mode");
+        get.onsuccess = () => { open.result.close(); resolve(get.result === mode); };
+        get.onerror = () => { open.result.close(); resolve(false); };
+      };
+      open.onerror = () => resolve(false);
+    }), chosen);
     await page.reload();
     await button("Flashcards").click();
     await page.locator(`.practice-modes button[data-mode="${chosen}"][aria-pressed="true"]`).waitFor();

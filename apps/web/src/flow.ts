@@ -123,6 +123,15 @@ export function isCorrect(exercise: Exercise, answer: Answer, tiles: readonly Ti
   return surfaces.join("\n") === buildTarget(exercise).join("\n");
 }
 
+/**
+ * The meaning the learner builds or completes, shown under the prompt. Without it a build or
+ * cloze can have several correct answers (word order, register, tense); a choice may ask for
+ * the meaning itself, so it never shows one.
+ */
+export function exerciseTarget(exercise: Exercise): string | undefined {
+  return exercise.kind === "choice" ? undefined : exercise.sentence.translation.es;
+}
+
 /** The scene line a choice question quotes, when it quotes one. */
 export function quotedLine(exercise: Exercise, lines: readonly CompiledLine[]): CompiledLine | undefined {
   return exercise.kind === "choice" && exercise.lineId ? lines.find(line => line.id === exercise.lineId) : undefined;

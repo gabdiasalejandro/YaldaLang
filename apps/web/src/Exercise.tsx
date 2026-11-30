@@ -1,7 +1,7 @@
 import { Fragment, useMemo, useState } from "react";
 import { es as m } from "@yalda/i18n";
 import type { CompiledLine, Exercise, Word } from "@yalda/shared/content";
-import { buildTiles, isCorrect, quotedLine, type Answer } from "./flow";
+import { buildTiles, exerciseTarget, isCorrect, quotedLine, type Answer } from "./flow";
 import { Glyph, glyphs } from "./Icon";
 import { ReadingText, ReadingWord, useSpaceBetween, useStudiedLang } from "./ReadingText";
 import * as sfx from "./sfx";
@@ -41,6 +41,7 @@ export function ExerciseView({
   const [status, setStatus] = useState<Status>("open");
   const [first, setFirst] = useState<boolean>();
   const quoted = quotedLine(exercise, lines);
+  const target = exerciseTarget(exercise);
   const settled = status === "right" || (status === "wrong" && once);
 
   function submit(value: Answer) {
@@ -82,6 +83,7 @@ export function ExerciseView({
   return (
     <section className="exercise" data-exercise={exercise.id} data-status={status}>
       <h2 className="exercise-prompt">{exercise.prompt.es}</h2>
+      {target && <p className="exercise-target">{target}</p>}
       {quoted && (
         <blockquote className="quote">
           <small>{quoted.speakerName}</small>
