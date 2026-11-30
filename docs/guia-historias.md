@@ -102,6 +102,11 @@ vea la punta. No vuelques el iceberg en el diálogo.
 Planifica cada lección como una unidad: qué punto de gramática presenta, qué palabras nuevas, qué
 pasa en la escena y qué pregunta comprueba que se entendió.
 
+En las tarjetas, prioriza los ejemplos sobre la teoría: una idea clave breve y notas solo cuando
+aporten una distinción útil. Para Tokio, 4–5 ejemplos distintos por punto entre tabla y ficha,
+sin duplicar oraciones cambiando solo la puntuación. Una tabla muestra contrastes concretos,
+no un paradigma completo de formas que todavía no se han introducido.
+
 ### 4.3 i+1 estricto
 - Cada línea solo usa vocabulario y gramática ya presentados, más lo nuevo de esa lección.
 - La épica sale del ritmo, del arte y del audio, no de palabras que aún no se enseñaron.

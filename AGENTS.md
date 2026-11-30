@@ -395,7 +395,10 @@ caches de Python y de build.
 - La primera entrega es soporte de explicaciones didácticas con tablas en preparación y al
   consultar la respuesta de las tarjetas de gramática. Las tablas no adelantan contenido de
   unidades posteriores ni revelan la respuesta antes del drill. Implementado: bloques tipados
-  compartidos y primer lote de los 21 puntos de fantasía en ja/de/ru.
+  compartidos, 21 puntos de fantasía en ja/de/ru y los 75 puntos de Tokio 1–18.
+- En las fichas de Tokio se priorizan ejemplos: una idea clave, notas cortas y una tabla de
+  contraste, con 4–5 ejemplos distintos por punto entre tabla y ejemplos. Evitar repetir teoría
+  en párrafo, lista y notas; las tablas también respetan i+1 en fantasía.
 - El roadmap separa vocabulario, gramática y formas (conjugaciones/declinaciones). Los filtros
   y el tercer tipo de tarjeta son fases posteriores; sus contratos aún no están implementados.
   Las reglas de inflexión siguen perteneciendo a los paquetes de idioma.

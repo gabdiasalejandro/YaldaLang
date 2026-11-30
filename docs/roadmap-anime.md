@@ -43,7 +43,7 @@ pertenecen al piloto anterior y no se trasladan al remake.
 
 | Fase | Entrega | Estado y dependencia |
 |---|---|---|
-| 1 | Explicaciones por bloques y tablas consultables | **Implementada: soporte y primer lote de fantasía (21 puntos en ja/de/ru)** |
+| 1 | Explicaciones por bloques y tablas consultables | **Implementada: fantasía (21 puntos en ja/de/ru) y Tokio 1–18 (75 puntos)** |
 | 2 | Filtros de repaso: todo, vocabulario y gramática | Planificada después de la fase 1 |
 | 3 | Datos y repaso independiente de formas en ja/de/ru | Planificada; requiere definir granularidad e introducciones |
 | 4 | Ampliar temario y planificar Tokio 19–40/50 con presupuesto léxico | Planificada; antes de escribir el capítulo 19 |
@@ -59,8 +59,9 @@ siguen reproducibles durante la transición.
 ### Experiencia acordada
 
 - Preparación: conservar vocabulario antes de gramática. Dividir la explicación en piezas breves:
-  **qué comunica**, **cómo se construye**, tabla cuando aclare un contraste, ejemplos y comprobación
-  de concepto. No añadir tablas por obligación cuando una frase basta.
+  **una idea clave breve**, notas de construcción solo cuando aporten algo, tabla de contraste,
+  ejemplos y comprobación de concepto. Priorizar ejemplos frente a prosa y evitar repetir la
+  misma regla en párrafo, lista y notas.
 - Repaso de gramática: mantener el drill como primer paso. Tras responder, ofrecer la consulta de
   la explicación y sus tablas; no adelantar una tabla que revele la respuesta. Consultarla no
   registra otro repaso ni modifica la calificación ya guardada.
@@ -94,9 +95,23 @@ introduzca el mismo punto. No se modifica el reparto de tarjetas ni el calendari
 | Alemán | sein, ein/kein, preguntas, heißen, kommen aus, auch, das ist y artículos | Ocho puntos de fantasía; sin paradigmas de casos futuros |
 | Ruso | Identidad, negación, preguntas, зовут, из, тоже y это | Siete puntos de fantasía; sin paradigma completo de casos |
 
-Cada punto tiene una explicación de uso, una lista de construcción y un contraste en tabla,
+El primer lote incorporó una explicación de uso, una lista de construcción y un contraste en tabla,
 además de sus notas, ejemplos y comprobaciones existentes. Las tablas reutilizan ejemplos originales del catálogo y añaden un sintagma nominal neutro
 en alemán, siempre con palabras y formas ya introducidas; no se han ampliado las escenas.
+
+### Extensión a Tokio 1–18
+
+Los 75 puntos ya usan el formato de tarjetas. Cada uno tiene una idea clave, notas casual/formal
+breves y una tabla con dos ejemplos adicionales, además de los 2–3 ejemplos anteriores.
+En total hay **308 ejemplos distintos**, contando tablas y fichas: 150 añadidos. La prosa de
+explicaciones y notas se redujo aproximadamente un 68 % frente a la entrega anterior. Se han
+abreviado también los seis puntos compartidos con fantasía en japonés. Los contenidos de
+alemán y ruso conservan su primer lote.
+
+Las tablas comparan usos o registros con vocabulario ya disponible al introducir el punto;
+no muestran paradigmas de unidades futuras. Se conservan los IDs, los drills, las preguntas
+de concepto y las escenas. Se registran siete inflexiones adicionales de palabras conocidas,
+sin añadir vocabulario ni tarjetas nuevas al mazo.
 
 ### Criterios de cierre
 
