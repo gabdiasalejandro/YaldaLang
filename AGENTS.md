@@ -368,7 +368,7 @@ caches de Python y de build.
 - Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest solo busca en `packages/` y `tools/`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards, abre la historia de fantasía y lee una leyenda desde la biblioteca. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
-- La PWA se publica como sitio estático con Rosemary en `yaldalang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
+- La PWA se publica como sitio estático con Rosemary en `lang.yaldapika.com`. Ver [despliegue](docs/deploy.md).
 
 ## 12. Decisiones pendientes
 
