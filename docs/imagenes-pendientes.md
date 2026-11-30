@@ -101,6 +101,17 @@ Las ilustraciones se generaron con ImageGen integrado. La última columna conser
 | `characters/haku.webp` | Integrada | 18 | ja-e18, ja-c18-cierre | Retrato del hablante, Viñeta del lector | retrato de Haku para sus globos. El muchacho sin la cara de Nao: rasgos propios, más suaves, pelo claro y corto, abrigo claro; sonrisa tímida. | Create one original YaldaLang narrative illustration. 1990s Japanese cel animation, thin indigo ink linework, two flat shadow tones, lavender grey, muted ink blue, warm streetlamp amber, red paper lantern as the only saturated accent. The lantern is a collapsible ribbed paper chōchin with dark bamboo frame. No text, legible letters, balloons, watermarks or border. Keep clear composition at mobile sizes. Square 1:1 centered chest-up or waist-up portrait, face clear at avatar size. Scene brief in Spanish: retrato de Haku para sus globos. El muchacho sin la cara de Nao: rasgos propios, más suaves, pelo claro y corto, abrigo claro; sonrisa tímida. Reference shows his previous disguise and light coat. Keep precisely the pale stone coat with folded collar and blue crew-neck underlayer; Haku's own face is a different younger, softer design, with short light ash-colored hair and a shy small smile. Attached illustrations are continuity references for boy. Use them only for matching existing characters, props or location; create the new composition described here. |
 | `panels/ch18-haku-register.webp` | Integrada | 18 | ja-c18-cierre | Viñeta del lector | un cuaderno abierto sobre la mesa del sentō, con dos líneas escritas a mano sin texto legible; Ren sostiene el lápiz y Haku mira por encima de su hombro. | Original YaldaLang story epilogue, vertical 4:5 illustration. Medium near-overhead view across a low wooden table in the repurposed sentō public bath from reference 3. In the foreground dominant open notebook with precisely TWO short rows of indistinct handwritten ink strokes and otherwise blank cream pages. No legible letterforms. Ren (reference 1, soft dark hair with a single light strand, ochre jacket and small shoulder radio) clearly holds a pencil and writes. Over Ren's shoulder leans Haku (reference 2, light short hair, gentle face and light stone coat), quietly watching. Their two faces or profiles are secondary to the open notebook. Distinct hands and coherent perspective. Quiet soft dawn light, old bath details from the reference recede into muted blue-grey, no extra objects visible on the table. Delicate Japanese 1990s cel animation, thin indigo ink and flat shadow tones. No text, balloons, logo, watermark or border. |
 
+### Historia de fantasía
+
+Las imágenes de la historia de fantasía se registran en
+[docs/stories/fantasy/arte.md](stories/fantasy/arte.md) (§7, §9 y §10), con su propia pauta común
+del prompt (§5) y los mismos estados. Para integrarlas, la ruta se comprueba con comillas invertidas
+en ese documento en lugar de `docs/design/assets.md`.
+
+- **Capítulos 6–15 (arco de Akitsu):** 65 imágenes «Pendiente de encargar» (10 portadas, 27 viñetas
+  de lección, 10 cierres, 7 fondos y 11 retratos). Lista completa en
+  [arte.md §10](stories/fantasy/arte.md#10-imágenes-de-los-capítulos-615-arco-de-akitsu).
+
 ## Fondos del remake (integrados)
 
 Generados con ImageGen integrado. Los prompts usan la pauta común de este archivo, composición vertical 4:5, ambiente de cel japonés de los noventa y elementos clave dentro de la banda horizontal central para el recorte de novela visual. Sin personajes, letras, números, globos, marcas de agua ni marcos.
