@@ -40,7 +40,7 @@ Objective: optional username/password accounts that sync progress events across 
 | T0 | S2, S4 | inline: packages/shared/src/sync.ts contract | done | c21f9b8 |
 | T1 | S2–S4, S6, S7 (API part) | delegated, parallel with T2 (apps/api, deploy/) | done: 26 RED→GREEN + 3, docker build ok | 7799fd9 |
 | T2 | S1, S4, S5 (client) | delegated, parallel with T1 (packages/engine, apps/web, i18n, tools/web) | done: RED→GREEN, 119 tests | c21f9b8 |
-| T3 | S6 | independent verifier (Risk item 2: auth) | in progress | — |
+| T3 | S6 | independent verifier (Risk item 2: auth) | done: S1–S5, S7 pass; B1 fixed, rechecked | 22b9ec9 |
 | T4 | S7 | end-to-end check, docs, deploy (needs user authorization for the VPS) | pending | — |
 
 ## Log
@@ -62,3 +62,11 @@ Objective: optional username/password accounts that sync progress events across 
   (sign up on A uploads local progress, sign in on B imports it, wrong password message, sign out
   clears B). `pnpm check` 206 tests. Blocked by permission settings: root `.env.example` and
   `apps/web/.env.example` (port 8787 → should be 8080) — left to the user.
+- **L5 (T3):** verifier: isolation, SQL injection, sessions, scrypt, CORS/CSRF pass. Blocker B1:
+  spoofable `cf-connecting-ip` bypassed the per-IP limit and grew memory (166→752 MB). One correction
+  (22b9ec9, 3 RED→GREEN): only valid IPs trusted, limiter capped at 50 000 keys, exact JSON media type.
+  Recheck limited to B1: garbage headers share one bucket (29 990/30 000 limited); 90 000 valid
+  spoofed IPs peak 209 MB RSS with a 160 MB heap and the server stays up. Remaining condition for
+  deploy: the VPS must accept only Cloudflare on 80/443, otherwise valid spoofed IPs still bypass the
+  per-IP limit (per-username limit holds). Advisories left: username lockout by others (A1),
+  cross-account id silently ignored (A3), sign-out race and 401 leftovers on shared devices (A5).
