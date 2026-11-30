@@ -203,6 +203,25 @@ export const chapterSchema = z.object({
   }),
 })
 
+// ── Lore stories (docs/roadmap-anime.md §7) ─────────────────────────────────────────────────
+/**
+ * An optional reading set in the story's world: new words only (no new grammar), sections of
+ * narrated lines with an illustration, and comprehension questions with retry. It is checked for
+ * i+1 against what is known at the end of chapter `after`, and its words never count as known for
+ * later chapters, since nothing is locked and the story may be skipped.
+ */
+export const loreSchema = z.object({
+  id: text, title: localized, cover: imagePath,
+  /** The chapter number it is recommended after; it appears after that chapter in the path. */
+  after: z.number().int().positive(),
+  prep: z.object({ vocab: z.array(slug), cards: z.array(slug) }),
+  sections: z.array(z.object({
+    panel: imagePath.optional(),
+    lines: z.array(studiedLineSchema).min(1),
+  })).min(1),
+  questions: z.array(exerciseSchema).min(1).max(4),
+})
+
 export type Token = z.infer<typeof tokenSchema>
 export type Sentence = z.infer<typeof sentenceSchema>
 export type Language = z.infer<typeof languageSchema>
@@ -219,6 +238,7 @@ export type Character = z.infer<typeof characterSchema>
 export type Line = z.infer<typeof lineSchema>
 export type ChapterSource = z.infer<typeof chapterSchema>
 export type ChapterLessonSource = z.infer<typeof chapterLessonSchema>
+export type LoreSource = z.infer<typeof loreSchema>
 
 // ── Compiled output (generated/, read by the web app) ──────────────────────────────────────
 /** A word with namespaced ids, its pack-enriched `extra` and, for card words, its audio. */
@@ -229,6 +249,13 @@ export type CompiledLesson = Omit<ChapterLessonSource, 'scene'> & {
 }
 export type Chapter = Omit<ChapterSource, 'recap' | 'lessons'> & {
   story: string; language: string; recap?: CompiledLine[]; lessons: CompiledLesson[]
+}
+/** `generated/stories/<story>/<lang>/lore.json`: one entry per lore story, in number order. */
+export type Lore = Omit<LoreSource, 'prep' | 'sections'> & {
+  story: string; language: string
+  /** Lesson-shaped prep, so the preparation and earning paths are the lessons' own. */
+  prep: { grammar: string[]; vocab: string[]; cards: string[]; forms: string[] }
+  sections: { panel?: string; lines: CompiledLine[] }[]
 }
 /** `generated/content/<lang>/language.json`. */
 export interface CompiledLanguage {

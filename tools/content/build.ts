@@ -34,6 +34,15 @@ async function readList(path: string): Promise<unknown[]> {
   return (await Promise.all(files.map(file => readJson(join(path, file))))).flat()
 }
 
+/** `NN.json` files of a folder in number order; the number comes from the file name. */
+async function numberedFiles(path: string, label: string) {
+  return Promise.all((await jsonFiles(path)).map(async file => {
+    const number = Number(/^(\d+)\.json$/.exec(file)?.[1])
+    if (!Number.isInteger(number)) throw new Error(`Nombre de ${label} inválido: ${join(path, file)}`)
+    return { number, data: await readJson(join(path, file)) }
+  }))
+}
+
 // The manifest is optional: without it legacy words simply have no audio.
 const manifestPath = join(out, 'audio/manifest.json')
 const manifest: Record<string, string> = await exists(manifestPath)
@@ -109,17 +118,26 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
     const catalog = catalogs.get(lang)
     if (!catalog) throw new Error(`La historia ${storyId} usa un idioma sin carpeta: ${lang}`)
     const chapterDir = join(dir, lang, 'chapters')
-    const chapters = await Promise.all((await jsonFiles(chapterDir)).map(async file => {
-      const number = Number(/^(\d+)\.json$/.exec(file)?.[1])
-      if (!Number.isInteger(number)) throw new Error(`Nombre de capítulo inválido: ${join(chapterDir, file)}`)
-      return { number, data: await readJson(join(chapterDir, file)) }
-    }))
-    const result = compileStory({ story, characters, chapters }, catalog, audio, { images, allowMissingAudio })
+    const chapters = await numberedFiles(chapterDir, 'capítulo')
+    // Lore stories are optional: a missing `lore/` folder compiles as before and writes `[]`.
+    const lore = await numberedFiles(join(dir, lang, 'lore'), 'lore')
+    const result = compileStory({ story, characters, chapters, lore }, catalog, audio, { images, allowMissingAudio })
     if (result.story.id !== storyId) throw new Error(`La carpeta ${storyId} declara la historia ${result.story.id}`)
     declared = result.story
     missingAudio.push(...result.warnings)
     chaptersByLanguage.set(lang, [...chaptersByLanguage.get(lang) ?? [], ...result.chapters])
     await writeOut(`stories/${storyId}/${lang}/chapters.json`, result.chapters)
+    await writeOut(`stories/${storyId}/${lang}/lore.json`, result.lore)
+    for (const entry of result.lore) {
+      usedImages.add(entry.cover)
+      for (const section of entry.sections) {
+        if (section.panel) usedImages.add(section.panel)
+        for (const line of section.lines) {
+          usedImages.add(line.portrait)
+          if (line.audio) audioFiles.add(line.audio)
+        }
+      }
+    }
     for (const chapter of result.chapters) {
       usedImages.add(chapter.cover)
       for (const line of [...chapter.recap ?? [], ...chapter.lessons.flatMap(lesson => lesson.scene.lines)]) {

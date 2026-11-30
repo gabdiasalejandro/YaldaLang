@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { japanese } from '../../packages/lang-ja/src/index'
+import type { CompiledLine } from '../../packages/shared/src/content'
 import { compileLanguage, compileStory, undeclaredForms, type CompileOptions } from './compile'
 
 const lang = 'content/languages/ja'
@@ -362,5 +363,109 @@ describe('forms rules (prep.forms)', () => {
     expect(undeclaredForms(language.compiled, unused.chapters)).toEqual(['ja:f:copula-da'])
     const used = compile(declaring('copula-da'), {}, language)
     expect(undeclaredForms(language.compiled, used.chapters)).toEqual([])
+  })
+})
+
+describe('lore stories', () => {
+  // Chapter 1 of Tokyo knows kore, wa, watashi, no, desu and demonstratives/possession/identity;
+  // 灯 (akari) is introduced only in chapter 2, so the lore can introduce it after chapter 1.
+  const loreLine = (id: string) => ({
+    id, kind: 'narration', speaker: 'hayato',
+    tokens: [
+      { surface: 'これ', reading: 'これ', lemmaId: 'kore' }, { surface: 'は', reading: 'わ', lemmaId: 'wa' },
+      { surface: '私', reading: 'わたし', lemmaId: 'watashi' }, { surface: 'の', reading: 'の', lemmaId: 'no' },
+      { surface: '灯', reading: 'あかり', lemmaId: 'akari' }, { surface: 'です', reading: 'です', lemmaId: 'desu' },
+      { surface: '。', reading: '。', lemmaId: 'punct' },
+    ],
+    translation: { es: 'Esta es mi luz.' }, grammarIds: ['demonstratives', 'possession', 'identity'],
+  })
+  const loreData = () => ({
+    id: 'tokyo-ja-lore01', title: { es: 'La luz' }, cover: '/stories/tokyo/lore/cover.webp', after: 1,
+    prep: { vocab: ['akari'], cards: ['akari'] },
+    sections: [{ panel: '/stories/tokyo/lore/01.webp', lines: [loreLine('lore01-1')] }],
+    questions: [{
+      id: 'lore01-q1', kind: 'choice', prompt: { es: '¿De quién es la luz?' }, lineId: 'lore01-1',
+      options: [{ es: 'De quien habla' }, { es: 'De un enemigo' }], answer: 0, feedback: { es: '私の灯.' },
+    }],
+  })
+  const withLore = (edit: (l: ReturnType<typeof loreData>) => void = () => {}) => {
+    const data = loreData()
+    edit(data)
+    return { ...storySource(), lore: [{ number: 1, data }] }
+  }
+
+  it('compiles a valid lore with namespaced prep, lines and audio', () => {
+    const { lore } = compile(withLore())
+    expect(lore).toHaveLength(1)
+    const entry = lore[0]!
+    expect(entry).toMatchObject({ id: 'tokyo-ja-lore01', story: 'tokyo', language: 'ja', after: 1 })
+    expect(entry.prep).toEqual({ grammar: [], vocab: ['ja:w:akari'], cards: ['ja:w:akari'], forms: [] })
+    expect(entry.sections[0]!.panel).toBe('/stories/tokyo/lore/01.webp')
+    expect(entry.sections[0]!.lines[0]).toMatchObject({
+      speakerName: 'Hayato', audio: '/audio/tokyo/ja/lore01-1.wav',
+      grammarIds: ['ja:g:demonstratives', 'ja:g:possession', 'ja:g:identity'],
+    })
+    const line = entry.sections[0]!.lines[0]! as Extract<CompiledLine, { tokens: unknown }>
+    expect(line.tokens.map(token => token.lemmaId))
+      .toEqual(['ja:w:kore', 'ja:w:wa', 'ja:w:watashi', 'ja:w:no', 'ja:w:akari', 'ja:w:desu', 'punct'])
+    expect(entry.questions[0]).toMatchObject({ id: 'lore01-q1', lineId: 'lore01-1' })
+  })
+
+  it('compiles a story without lore exactly as before', () => {
+    const before = compile()
+    expect(before.lore).toEqual([])
+    expect(compile(withLore()).chapters).toEqual(before.chapters)
+  })
+
+  it('requires the lore id to follow <story>-<lang>-loreNN', () => {
+    expect(() => compile(withLore(l => { l.id = 'tokyo-ja-lore02' }))).toThrow('Identificador de lore inesperado: tokyo-ja-lore02')
+  })
+
+  it('rejects an `after` that is not a chapter of the story × language', () => {
+    expect(() => compile(withLore(l => { l.after = 7 }))).toThrow('Capítulo desconocido en el lore: 7 (tokyo-ja-lore01)')
+  })
+
+  it('rejects a word not known by the end of chapter `after` nor in its prep', () => {
+    expect(() => compile(withLore(l => { l.prep = { vocab: [], cards: [] } }))).toThrow('Lema no introducido: akari (lore01-1)')
+  })
+
+  it('introduces no grammar', () => {
+    expect(() => compile(withLore(l => { l.sections[0]!.lines[0]!.grammarIds.push('location') })))
+      .toThrow('Gramática no introducida: location (lore01-1)')
+  })
+
+  it('rejects a word already known by then', () => {
+    expect(() => compile(withLore(l => { l.prep.vocab.push('kore') }))).toThrow('Lema reintroducido: kore (tokyo-ja-lore01)')
+  })
+
+  it('rejects a card outside its vocabulary and a proper name', () => {
+    expect(() => compile(withLore(l => { l.prep.cards.push('doko') }))).toThrow('Tarjeta fuera del vocabulario: doko')
+    const source = languageSource()
+    source.words.find((word: { id: string }) => word.id === 'ren').kind = 'name'
+    expect(() => compile(withLore(l => { l.prep.vocab.push('ren') }), {}, catalog(source))).toThrow('Nombre propio en el vocabulario: ren')
+  })
+
+  it('keeps lore words out of the known words of later chapters', () => {
+    const source = withLore()
+    source.chapters.push({ number: 2, data: read('content/stories/tokyo/ja/chapters/02.json') })
+    const language = compileLanguage({ ...languageSource(), forms: list(join(lang, 'forms')) }, japanese, audio)
+    // Chapter 2 introduces 灯 itself: it is not a reintroduction although the lore taught it first.
+    const { chapters, lore } = compile(source, {}, language)
+    expect(chapters[1]!.lessons[3]!.prep.vocab).toContain('ja:w:akari')
+    expect(lore[0]!.prep.vocab).toEqual(['ja:w:akari'])
+  })
+
+  it('checks line audio, card audio and images like chapters', () => {
+    const language = catalog()
+    const noLore = (key: string) => key.includes('lore') || key.includes('akari') ? undefined : audio(key)
+    expect(() => compileStory(withLore(), language, noLore)).toThrow('Falta audio para ja/word/akari')
+    expect(compileStory(withLore(), language, noLore, { allowMissingAudio: true }).warnings)
+      .toEqual(['ja/word/akari', 'tokyo/ja/lore01-1'])
+    expect(() => compile(withLore(l => { l.sections[0]!.lines[0]!.id = 'c01-l1-ren' }))).toThrow('Identificador duplicado: c01-l1-ren')
+    // Every illustration chapter 1 and the cast use is registered, plus the lore cover but not its panel.
+    const used = JSON.stringify([storySource().chapters, storySource().characters]).match(/\/[a-z0-9/-]+\.webp/g)!
+    const images = new Set([...used, '/stories/tokyo/lore/cover.webp'])
+    expect(() => compile(withLore(), { images: new Set([...images, '/stories/tokyo/lore/01.webp']) })).not.toThrow()
+    expect(() => compile(withLore(), { images })).toThrow('Imagen no registrada: /stories/tokyo/lore/01.webp')
   })
 })

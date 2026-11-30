@@ -9,6 +9,9 @@ export const formsId = (language: string, slug: string) => `${language}:f:${slug
 export const chapterId = (story: string, language: string, number: number) =>
   `${story}-${language}-c${String(number).padStart(2, '0')}`
 export const lessonId = (chapter: string, number: number) => `${chapter}-l${number}`
+/** A lore story: `<story>-<lang>-lore<NN>`. Completing it records `lesson-completed` with this id. */
+export const loreId = (story: string, language: string, number: number) =>
+  `${story}-${language}-lore${String(number).padStart(2, '0')}`
 
 export interface CardRef { language: string; kind: 'word' | 'grammar' | 'forms'; slug: string }
 

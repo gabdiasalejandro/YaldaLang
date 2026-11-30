@@ -194,6 +194,22 @@ del resumen) puede ser de dos formas:
 
 El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estudia.
 
+**Relatos de lore** (`content/stories/<story>/<lang>/lore/NN.json`, opcionales; roadmap §7.1):
+
+```ts
+lore = {
+  id, title: localized, cover: path,
+  after: number,                          // capítulo tras el que se recomienda; nada se bloquea
+  prep: { vocab: slug[], cards: slug[] },  // solo palabras nuevas: el relato no introduce gramática
+  sections: [{ panel?: path, lines: studiedLine[≥1] }],   // líneas narradas, con audio
+  questions: exercise[1–4],               // comprensión con reintento
+}
+```
+
+La salida compilada tiene la preparación con forma de lección (`grammar: []`, `vocab`, `cards`,
+`forms: []`, con prefijo) para reutilizar la preparación y el evento `lesson-completed` de las
+lecciones, con el ID del relato.
+
 ### 3.7 Validaciones del compilador (por historia × idioma)
 
 - **i+1:** se dan por sabidas las unidades anteriores a `from`. Cada lección puede usar la gramática y
@@ -216,6 +232,14 @@ El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estud
   aceptan. Un archivo que aún no existe es un aviso, no un error.
 - Cada token, `grammarId` y distractor de las preguntas de concepto y de los drills también cumple i+1
   en la lección que introduce el punto.
+- Relatos de lore: `NN.json` tiene el ID `<story>-<lang>-loreNN` y `after` es un capítulo de la misma
+  historia × idioma. Sus líneas, sus preguntas y los ejemplos de sus palabras cumplen i+1 con lo sabido
+  al terminar el capítulo `after` más su propio `prep.vocab`. No introducen gramática; una palabra ya
+  sabida en ese punto es un error (`Lema reintroducido`), `cards` ⊂ `vocab` y los nombres propios
+  siguen las reglas de las lecciones. Sus palabras **no** cuentan como sabidas para los capítulos
+  siguientes, porque el relato se puede saltar. Sus líneas comparten la unicidad de IDs de la historia,
+  su audio (`<story>/<lang>/<lineId>`) y el de sus tarjetas se exige como en las escenas, y su portada
+  y sus viñetas se validan como las demás imágenes.
 - Formas: cada ejemplo y cada ejemplo de tabla de una regla cumple i+1 en la lección que la declara;
   el token del hueco es `options[answer]` y las opciones no se repiten; la regla existe, se declara
   una sola vez por historia × idioma y su `grammar` ya se introdujo. Una regla que ninguna lección
@@ -237,6 +261,7 @@ sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni 
 | `generated/content/<lang>/legacy-inventory.json` | inventario legacy (§5.3), solo si existe `content/languages/<lang>/legacy/` |
 | `generated/stories/index.json` | historias declaradas (`story.json`) |
 | `generated/stories/<story>/<lang>/chapters.json` | capítulos compilados: tokens con `lemmaId` y `grammarIds` con prefijo, líneas con `speakerName`, `portrait` y `audio` |
+| `generated/stories/<story>/<lang>/lore.json` | relatos de lore compilados en orden de número (tipo `Lore`), con `story` y `language`; `[]` si no hay carpeta `lore/` |
 
 La web carga estos archivos con `import.meta.glob` (`apps/web/src/course.ts`).
 

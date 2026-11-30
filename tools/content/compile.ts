@@ -1,10 +1,10 @@
 import {
   chapterId, chapterSchema, characterSchema, formRuleSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation,
-  languageSchema, lessonId, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
+  languageSchema, lessonId, loreSchema, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
   type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type FormRule,
-  type Grammar, type Line, type Sentence, type Story, type Unit, type Word, type WordSource,
+  type Grammar, type Line, type Lore, type LoreSource, type Sentence, type Story, type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
-import { formsId } from '../../packages/shared/src/ids'
+import { formsId, loreId } from '../../packages/shared/src/ids'
 import type { LanguagePack } from '../../packages/shared/src/languagePack'
 
 /**
@@ -185,9 +185,11 @@ export interface StorySource {
   characters: unknown[]
   /** Chapter files of one language in order; `number` comes from the file name (`01.json`). */
   chapters: { number: number; data: unknown }[]
+  /** Lore files of the same language (`lore/01.json`); absent or empty when the story has none. */
+  lore?: { number: number; data: unknown }[]
 }
 
-export interface StoryResult { story: Story; chapters: Chapter[]; warnings: string[] }
+export interface StoryResult { story: Story; chapters: Chapter[]; lore: Lore[]; warnings: string[] }
 
 /** Compiles one story in one language with the i+1 rules of §3.7. */
 export function compileStory(
@@ -213,8 +215,11 @@ export function compileStory(
   }
 
   // Units before `from` are known; their core vocabulary and grammar can be used anywhere.
-  const knownWords = new Set(catalog.units.slice(0, from).flatMap(unit => unit.vocab))
-  const knownGrammar = new Set(catalog.units.slice(0, from).flatMap(unit => unit.grammar))
+  // `let`: a lore story is checked against a copy of the sets as they were at the end of its chapter.
+  let knownWords = new Set(catalog.units.slice(0, from).flatMap(unit => unit.vocab))
+  let knownGrammar = new Set(catalog.units.slice(0, from).flatMap(unit => unit.grammar))
+  /** What is known at the end of each chapter, by chapter number, for the lore stories. */
+  const knownAfter = new Map<number, { words: ReadonlySet<string>; grammar: ReadonlySet<string> }>()
   const lineIds = new Set<string>()
   // A forms rule is introduced once per story × language, like grammar and vocabulary.
   const introducedForms = new Set<string>()
@@ -286,6 +291,32 @@ export function compileStory(
     return { ...namespaceSentence(line, lang), ...lineFields(line), speakerName, portrait, ...(sound ? { audio: sound } : {}) }
   }
 
+  /** Adds a prep's words to the known set and checks its cards; `where` is appended to the reintroduction error. */
+  function introduceVocab(prep: { vocab: string[]; cards: string[] }, where: string) {
+    for (const id of prep.vocab) {
+      if (requireValue(catalog.words, id, 'Lema desconocido').kind === 'name') throw new Error(`Nombre propio en el vocabulario: ${id}`)
+      if (knownWords.has(id)) throw new Error(`Lema reintroducido: ${id}${where}`)
+      knownWords.add(id)
+    }
+    index(prep.cards, id => id)
+    for (const id of prep.cards) {
+      if (isName(id)) throw new Error(`Nombre propio como tarjeta: ${id}`)
+      if (!prep.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
+      const key = `${lang}/word/${id}`
+      if (!audio(key) && !audio(`word-${id}`)) missingAudio(key)
+    }
+  }
+
+  /** Word examples pass i+1 once their prep is known (grammar examples wait for the lesson's grammar). */
+  function checkVocabExamples(vocab: readonly string[]) {
+    for (const id of vocab) {
+      for (const example of catalog.words.get(id)!.examples) {
+        checkSentence(example, `ejemplo de ${id}`)
+        if (!example.tokens.some(token => token.lemmaId === id)) throw new Error(`Ejemplo sin lema: ${id}`)
+      }
+    }
+  }
+
   const chapters = source.chapters.map(({ number, data }): Chapter => {
     const chapter: ChapterSource = chapterSchema.parse(data)
     const expectedId = chapterId(story.id, lang, number)
@@ -310,24 +341,8 @@ export function compileStory(
         }
         knownGrammar.add(id)
       }
-      for (const id of lesson.prep.vocab) {
-        if (requireValue(catalog.words, id, 'Lema desconocido').kind === 'name') throw new Error(`Nombre propio en el vocabulario: ${id}`)
-        if (knownWords.has(id)) throw new Error(`Lema reintroducido: ${id}`)
-        knownWords.add(id)
-      }
-      index(lesson.prep.cards, id => id)
-      for (const id of lesson.prep.cards) {
-        if (isName(id)) throw new Error(`Nombre propio como tarjeta: ${id}`)
-        if (!lesson.prep.vocab.includes(id)) throw new Error(`Tarjeta fuera del vocabulario: ${id}`)
-        const key = `${lang}/word/${id}`
-        if (!audio(key) && !audio(`word-${id}`)) missingAudio(key)
-      }
-      for (const id of lesson.prep.vocab) {
-        for (const example of catalog.words.get(id)!.examples) {
-          checkSentence(example, `ejemplo de ${id}`)
-          if (!example.tokens.some(token => token.lemmaId === id)) throw new Error(`Ejemplo sin lema: ${id}`)
-        }
-      }
+      introduceVocab(lesson.prep, '')
+      checkVocabExamples(lesson.prep.vocab)
       for (const id of lesson.prep.grammar) {
         const point = catalog.grammar.get(id)!
         point.examples.forEach(example => checkSentence(example, `ejemplo de ${id}`))
@@ -371,6 +386,7 @@ export function compileStory(
     chapter.closing.prose.flat().forEach((sentence, i) => checkSentence(sentence, `${chapter.id} cierre ${i + 1}`))
     const allLines = new Map(chapter.lessons.flatMap(lesson => lesson.scene.lines.map(line => [line.id, line] as const)))
     chapter.closing.evaluation.forEach(exercise => checkExercise(exercise, allLines))
+    knownAfter.set(number, { words: new Set(knownWords), grammar: new Set(knownGrammar) })
     return {
       id: chapter.id, title: chapter.title, cover: chapter.cover,
       ...(chapter.opening ? { opening: chapter.opening } : {}),
@@ -385,7 +401,40 @@ export function compileStory(
       },
     }
   })
-  return { story, chapters, warnings }
+
+  // Lore stories (§3.7): after every chapter, so their words never become known to later chapters.
+  const lore = (source.lore ?? []).map(({ number, data }): Lore => {
+    const entry: LoreSource = loreSchema.parse(data)
+    const expectedId = loreId(story.id, lang, number)
+    if (entry.id !== expectedId) throw new Error(`Identificador de lore inesperado: ${entry.id} (se esperaba ${expectedId})`)
+    const known = knownAfter.get(entry.after)
+    if (!known) throw new Error(`Capítulo desconocido en el lore: ${entry.after} (${entry.id})`)
+    knownWords = new Set(known.words)
+    knownGrammar = new Set(known.grammar)
+    checkImage(entry.cover)
+    introduceVocab(entry.prep, ` (${entry.id})`)
+    checkVocabExamples(entry.prep.vocab)
+    const sections = entry.sections.map(section => {
+      checkImage(section.panel)
+      return { ...section, lines: section.lines.map(compileLine) }
+    })
+    const lines = index(entry.sections.flatMap(section => section.lines), line => line.id)
+    entry.questions.forEach(question => checkExercise(question, lines))
+    return {
+      ...entry,
+      story: story.id,
+      language: lang,
+      prep: {
+        grammar: [],
+        vocab: entry.prep.vocab.map(id => wordId(lang, id)),
+        cards: entry.prep.cards.map(id => wordId(lang, id)),
+        forms: [],
+      },
+      sections,
+      questions: entry.questions.map(question => namespaceExercise(question, lang)),
+    }
+  })
+  return { story, chapters, lore, warnings }
 }
 
 /**
