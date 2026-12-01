@@ -1,0 +1,2363 @@
+{
+  "id": "fantasy-ja-c11",
+  "title": {
+    "es": "¿Cuál eres?"
+  },
+  "cover": "/stories/fantasy/covers/ch11.webp",
+  "recap": [
+    {
+      "id": "c11-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "つる",
+          "reading": "つる",
+          "lemmaId": "tsuru"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "狐",
+          "reading": "きつね",
+          "lemmaId": "kitsune"
+        },
+        {
+          "surface": "に",
+          "reading": "に",
+          "lemmaId": "ni"
+        },
+        {
+          "surface": "会いたい",
+          "reading": "あいたい",
+          "lemmaId": "au"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tsuru quería ver al zorro."
+      },
+      "grammarIds": [
+        "want-tai"
+      ]
+    },
+    {
+      "id": "c11-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "森",
+          "reading": "もり",
+          "lemmaId": "mori"
+        },
+        {
+          "surface": "で",
+          "reading": "で",
+          "lemmaId": "de"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "つる",
+          "reading": "つる",
+          "lemmaId": "tsuru"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "二人",
+          "reading": "ふたり",
+          "lemmaId": "futari"
+        },
+        {
+          "surface": "いた",
+          "reading": "いた",
+          "lemmaId": "iru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "En el bosque había dos Tsurus."
+      },
+      "grammarIds": [
+        "counters",
+        "existence",
+        "past-verb"
+      ]
+    },
+    {
+      "id": "c11-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Las dos con la misma cara y la misma voz. Y Aljoscha, con la espada a medio sacar, sin saber a quién proteger."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c11-l1",
+      "unit": "n5-35",
+      "title": {
+        "es": "Ayúdame"
+      },
+      "prep": {
+        "grammar": [
+          "kureru-request"
+        ],
+        "vocab": [
+          "kureru",
+          "shinjiru",
+          "tachi"
+        ],
+        "cards": [
+          "kureru",
+          "shinjiru",
+          "tachi"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch11-l1-help-me.webp",
+        "background": "/stories/fantasy/backgrounds/cedar-forest-night.webp",
+        "lines": [
+          {
+            "id": "c11-l1-step",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Las dos dieron un paso hacia él a la vez, con la misma mano tendida."
+            }
+          },
+          {
+            "id": "c11-l1-help1",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "助けて",
+                "reading": "たすけて",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha, ayúdame!"
+            },
+            "grammarIds": [
+              "te-request"
+            ]
+          },
+          {
+            "id": "c11-l1-help2",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "助けて",
+                "reading": "たすけて",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha, ayúdame!"
+            },
+            "grammarIds": [
+              "te-request"
+            ]
+          },
+          {
+            "id": "c11-l1-same",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Lo dijeron a la vez. La misma voz, el mismo miedo en los ojos."
+            }
+          },
+          {
+            "id": "c11-l1-which",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "どっち",
+                "reading": "どっち",
+                "lemmaId": "dotchi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "本物",
+                "reading": "ほんもの",
+                "lemmaId": "honmono"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuál es la de verdad?"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "question"
+            ]
+          },
+          {
+            "id": "c11-l1-believe1",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "本物",
+                "reading": "ほんもの",
+                "lemmaId": "honmono"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "信じて",
+                "reading": "しんじて",
+                "lemmaId": "shinjiru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Soy yo! ¡Créeme!"
+            },
+            "grammarIds": [
+              "subject-ga",
+              "te-request"
+            ]
+          },
+          {
+            "id": "c11-l1-believe2",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "信じて",
+                "reading": "しんじて",
+                "lemmaId": "shinjiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "たち",
+                "reading": "たち",
+                "lemmaId": "tachi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "仲間",
+                "reading": "なかま",
+                "lemmaId": "nakama"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Créeme a mí. Somos compañeros."
+            },
+            "grammarIds": [
+              "object-wo",
+              "te-request",
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l1-protected",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "昨日",
+                "reading": "きのう",
+                "lemmaId": "kinou"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "守って",
+                "reading": "まもって",
+                "lemmaId": "mamoru"
+              },
+              {
+                "surface": "くれた",
+                "reading": "くれた",
+                "lemmaId": "kureru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ayer también me protegiste."
+            },
+            "grammarIds": [
+              "kureru-request",
+              "additive-mo",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c11-l1-both",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Las dos tenían razón: ayer la había protegido. Aljoscha bajó un poco la espada y se rio, nervioso, como se ríe cuando tiene miedo."
+            }
+          },
+          {
+            "id": "c11-l1-please",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "助けて",
+                "reading": "たすけて",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "くれ",
+                "reading": "くれ",
+                "lemmaId": "kureru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "どっち",
+                "reading": "どっち",
+                "lemmaId": "dotchi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, échame una mano. ¿Cuál de las dos eres?"
+            },
+            "grammarIds": [
+              "kureru-request",
+              "subject-ga",
+              "question"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l1-q-ask",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le piden las dos Tsurus a Aljoscha?"
+          },
+          "lineId": "c11-l1-help1",
+          "options": [
+            {
+              "es": "Que las ayude."
+            },
+            {
+              "es": "Que se vaya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "助けて: «ayúdame»."
+          }
+        },
+        {
+          "id": "c11-l1-q-please",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pide Aljoscha a Tsuru?"
+          },
+          "lineId": "c11-l1-please",
+          "options": [
+            {
+              "es": "Que le eche una mano y le diga cuál es."
+            },
+            {
+              "es": "Que luche."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "助けてくれ: pedir un favor en forma brusca."
+          }
+        },
+        {
+          "id": "c11-l1-q-kure",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "助けて",
+                "reading": "たすけて",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "くれ",
+                "reading": "くれ",
+                "lemmaId": "kureru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, échame una mano."
+            },
+            "grammarIds": [
+              "kureru-request"
+            ]
+          },
+          "blank": 5,
+          "options": [
+            "くれ",
+            "いる"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Forma en て + くれ: pedir un favor con confianza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c11-l2",
+      "unit": "n5-36",
+      "title": {
+        "es": "Una pregunta"
+      },
+      "prep": {
+        "grammar": [
+          "permission"
+        ],
+        "vocab": [
+          "hairu",
+          "mayou",
+          "ookii"
+        ],
+        "cards": [
+          "hairu",
+          "mayou",
+          "ookii"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch11-l2-question.webp",
+        "background": "/stories/fantasy/backgrounds/cedar-forest-night.webp",
+        "lines": [
+          {
+            "id": "c11-l2-test",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Entonces Aljoscha hizo lo que yo hago siempre: en vez de sacar la espada, puso una prueba."
+            }
+          },
+          {
+            "id": "c11-l2-may",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "一つ",
+                "reading": "ひとつ",
+                "lemmaId": "hitotsu"
+              },
+              {
+                "surface": "聞いて",
+                "reading": "きいて",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Puedo preguntar una cosa?"
+            },
+            "grammarIds": [
+              "permission",
+              "counters"
+            ]
+          },
+          {
+            "id": "c11-l2-ok1",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "うん",
+                "reading": "うん",
+                "lemmaId": "un"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, claro."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c11-l2-ok2",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Claro."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c11-l2-ship",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "船",
+                "reading": "ふね",
+                "lemmaId": "fune"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "話",
+                "reading": "はなし",
+                "lemmaId": "hanashi"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "した",
+                "reading": "した",
+                "lemmaId": "suru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "En el barco, ¿qué me contaste?"
+            },
+            "grammarIds": [
+              "place-de",
+              "possession",
+              "object-wo",
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c11-l2-silence",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Silencio. Una de las dos bajó la mirada. La otra sonrió, demasiado tranquila."
+            }
+          },
+          {
+            "id": "c11-l2-child",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "子供",
+                "reading": "こども",
+                "lemmaId": "kodomo"
+              },
+              {
+                "surface": "だった",
+                "reading": "だった",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "山",
+                "reading": "やま",
+                "lemmaId": "yama"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "迷った",
+                "reading": "まよった",
+                "lemmaId": "mayou"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Era una niña. Me perdí en la montaña."
+            },
+            "grammarIds": [
+              "past-verb",
+              "place-de"
+            ]
+          },
+          {
+            "id": "c11-l2-someone",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "誰か",
+                "reading": "だれか",
+                "lemmaId": "dareka"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "助けて",
+                "reading": "たすけて",
+                "lemmaId": "tasukeru"
+              },
+              {
+                "surface": "くれた",
+                "reading": "くれた",
+                "lemmaId": "kureru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero alguien me salvó."
+            },
+            "grammarIds": [
+              "kureru-request",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c11-l2-you",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Eres tú!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l2-reveal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La otra Tsuru no dijo nada. Su silueta se deshizo en luz blanca, y de la niebla se levantó un zorro enorme, de muchas colas. No atacó. Bajó la cabeza hacia Tsuru, muy despacio."
+            }
+          },
+          {
+            "id": "c11-l2-grown",
+            "kind": "dialogue",
+            "speaker": "kuzu",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "大きく",
+                "reading": "おおきく",
+                "lemmaId": "ookii"
+              },
+              {
+                "surface": "なった",
+                "reading": "なった",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, has crecido."
+            },
+            "grammarIds": [
+              "become",
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c11-l2-that",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "あの",
+                "reading": "あの",
+                "lemmaId": "ano"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Eres aquel zorro?"
+            },
+            "grammarIds": [
+              "demonstratives",
+              "question"
+            ]
+          },
+          {
+            "id": "c11-l2-enter",
+            "kind": "dialogue",
+            "speaker": "kuzu",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "森",
+                "reading": "もり",
+                "lemmaId": "mori"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "入って",
+                "reading": "はいって",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Este es mi bosque. Podéis entrar."
+            },
+            "grammarIds": [
+              "location",
+              "possession",
+              "identity",
+              "permission"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l2-q-ask",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pide Aljoscha?"
+          },
+          "lineId": "c11-l2-may",
+          "options": [
+            {
+              "es": "Permiso para hacer una pregunta."
+            },
+            {
+              "es": "Permiso para irse."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "聞いてもいい？: «¿puedo preguntar?»."
+          }
+        },
+        {
+          "id": "c11-l2-q-grown",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le dice el zorro a Tsuru?"
+          },
+          "lineId": "c11-l2-grown",
+          "options": [
+            {
+              "es": "Que ha crecido."
+            },
+            {
+              "es": "Que se vaya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "大きくなった: «te has hecho grande»."
+          }
+        },
+        {
+          "id": "c11-l2-q-ii",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "一つ",
+                "reading": "ひとつ",
+                "lemmaId": "hitotsu"
+              },
+              {
+                "surface": "聞いて",
+                "reading": "きいて",
+                "lemmaId": "kiku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いい",
+                "reading": "いい",
+                "lemmaId": "ii"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Puedo preguntar una cosa?"
+            },
+            "grammarIds": [
+              "permission"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "いい",
+            "好き"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Forma en て + もいい: pedir permiso."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c11-l3",
+      "unit": "n5-37",
+      "title": {
+        "es": "Prohibido tocar"
+      },
+      "prep": {
+        "grammar": [
+          "prohibition"
+        ],
+        "vocab": [
+          "tsukeru",
+          "dame",
+          "sawaru",
+          "kega",
+          "naosu",
+          "modoru"
+        ],
+        "cards": [
+          "tsukeru",
+          "dame",
+          "sawaru",
+          "kega",
+          "naosu",
+          "modoru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch11-l3-raiko-arrives.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-shrine.webp",
+        "lines": [
+          {
+            "id": "c11-l3-steps",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El zorro los llevó hasta un santuario pequeño en lo alto del bosque. Entonces se oyeron pasos en la niebla. Aljoscha fue a encender el farol."
+            }
+          },
+          {
+            "id": "c11-l3-light",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "つけちゃ",
+                "reading": "つけちゃ",
+                "lemmaId": "tsukeru"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "逃げる",
+                "reading": "にげる",
+                "lemmaId": "nigeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No enciendas el farol. El zorro se va a escapar."
+            },
+            "grammarIds": [
+              "prohibition",
+              "object-wo",
+              "subject-ga"
+            ]
+          },
+          {
+            "id": "c11-l3-touch",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "おい",
+                "reading": "おい",
+                "lemmaId": "oi"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "触っちゃ",
+                "reading": "さわっちゃ",
+                "lemmaId": "sawaru"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Eh! No toquéis al zorro."
+            },
+            "grammarIds": [
+              "rough-speech",
+              "prohibition"
+            ]
+          },
+          {
+            "id": "c11-l3-ours",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "その",
+                "reading": "その",
+                "lemmaId": "sono"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "たち",
+                "reading": "たち",
+                "lemmaId": "tachi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ese zorro es nuestro."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession",
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l3-raiko",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Raikō!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c11-l3-weak",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "弱い",
+                "reading": "よわい",
+                "lemmaId": "yowai"
+              },
+              {
+                "surface": "奴",
+                "reading": "やつ",
+                "lemmaId": "yatsu"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "入っちゃ",
+                "reading": "はいっちゃ",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "帰れ",
+                "reading": "かえれ",
+                "lemmaId": "kaeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Los débiles no pueden entrar. Largo."
+            },
+            "grammarIds": [
+              "prohibition",
+              "rough-speech"
+            ]
+          },
+          {
+            "id": "c11-l3-cut",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Raikō saltó. Su espada curva dibujó una línea de plata en el costado del zorro. El zorro gritó y huyó hacia la niebla, dejando un rastro oscuro en el musgo."
+            }
+          },
+          {
+            "id": "c11-l3-back",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "戻って",
+                "reading": "もどって",
+                "lemmaId": "modoru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Zorro, vuelve!"
+            },
+            "grammarIds": [
+              "te-request"
+            ]
+          },
+          {
+            "id": "c11-l3-hurt",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "逃げた",
+                "reading": "にげた",
+                "lemmaId": "nigeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "怪我",
+                "reading": "けが",
+                "lemmaId": "kega"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "した",
+                "reading": "した",
+                "lemmaId": "suru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El zorro huyó. Estaba herido."
+            },
+            "grammarIds": [
+              "past-verb",
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c11-l3-clap",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el tejado del santuario, alguien aplaudió despacio."
+            }
+          },
+          {
+            "id": "c11-l3-bravo",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "すごい",
+                "reading": "すごい",
+                "lemmaId": "sugoi"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "すごい",
+                "reading": "すごい",
+                "lemmaId": "sugoi"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bravo, bravo."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c11-l3-tanya",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "ターニャ",
+                "reading": "ターニャ",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "いる",
+                "reading": "いる",
+                "lemmaId": "iru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Tanya también está aquí!"
+            },
+            "grammarIds": [
+              "additive-mo",
+              "existence"
+            ]
+          },
+          {
+            "id": "c11-l3-gone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Cuando Aljoscha volvió a mirar, el tejado estaba vacío y Raikō se había ido detrás del zorro. Aljoscha tenía un corte en el brazo."
+            }
+          },
+          {
+            "id": "c11-l3-heal",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "怪我",
+                "reading": "けが",
+                "lemmaId": "kega"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "動いちゃ",
+                "reading": "うごいちゃ",
+                "lemmaId": "ugoku"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "治す",
+                "reading": "なおす",
+                "lemmaId": "naosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Estás herido. No te muevas. Te curo."
+            },
+            "grammarIds": [
+              "identity",
+              "prohibition"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c11-l3-q-ours",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice Raikō del zorro?"
+          },
+          "lineId": "c11-l3-ours",
+          "options": [
+            {
+              "es": "Que es suyo, de su grupo."
+            },
+            {
+              "es": "Que es un amigo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "俺たちの物: «nuestro»."
+          }
+        },
+        {
+          "id": "c11-l3-q-fox",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pasa al zorro?"
+          },
+          "lineId": "c11-l3-hurt",
+          "options": [
+            {
+              "es": "Huye herido."
+            },
+            {
+              "es": "Se queda dormido."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "怪我をした: «se hirió»."
+          }
+        },
+        {
+          "id": "c11-l3-q-dame",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Raikō."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "触っちゃ",
+                "reading": "さわっちゃ",
+                "lemmaId": "sawaru"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No toquéis al zorro."
+            },
+            "grammarIds": [
+              "prohibition"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "だめ",
+            "いい"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Forma en ちゃ + だめ: prohibir."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch11-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "その",
+              "reading": "その",
+              "lemmaId": "sono"
+            },
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "怪我",
+              "reading": "けが",
+              "lemmaId": "kega"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "治した",
+              "reading": "なおした",
+              "lemmaId": "naosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Esa noche, Tsuru curó la herida de Aljoscha."
+          },
+          "grammarIds": [
+            "possession",
+            "object-wo",
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "子供",
+              "reading": "こども",
+              "lemmaId": "kodomo"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "助けて",
+              "reading": "たすけて",
+              "lemmaId": "tasukeru"
+            },
+            {
+              "surface": "くれた",
+              "reading": "くれた",
+              "lemmaId": "kureru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro había salvado a Tsuru de niña."
+          },
+          "grammarIds": [
+            "kureru-request",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "らいこう",
+              "reading": "らいこう",
+              "lemmaId": "raikou"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "切った",
+              "reading": "きった",
+              "lemmaId": "kiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero Raikō hirió al zorro."
+          },
+          "grammarIds": [
+            "subject-ga",
+            "object-wo",
+            "past-verb"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "魔法",
+              "reading": "まほう",
+              "lemmaId": "mahou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "怪我",
+              "reading": "けが",
+              "lemmaId": "kega"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "治す",
+              "reading": "なおす",
+              "lemmaId": "naosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La magia cura las heridas."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "時間",
+              "reading": "じかん",
+              "lemmaId": "jikan"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "戻らない",
+              "reading": "もどらない",
+              "lemmaId": "modoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero el tiempo no vuelve."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "動いちゃ",
+              "reading": "うごいちゃ",
+              "lemmaId": "ugoku"
+            },
+            {
+              "surface": "だめ",
+              "reading": "だめ",
+              "lemmaId": "dame"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha, no te muevas."
+          },
+          "grammarIds": [
+            "prohibition"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c11-eval-time",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "時間",
+              "reading": "じかん",
+              "lemmaId": "jikan"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "戻らない",
+              "reading": "もどらない",
+              "lemmaId": "modoru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero el tiempo no vuelve."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
+        },
+        "options": [
+          {
+            "es": "El tiempo no vuelve."
+          },
+          {
+            "es": "El tiempo vuelve."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "戻らない: «no vuelve»."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      },
+      {
+        "id": "c11-eval-touch",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "触っちゃ",
+              "reading": "さわっちゃ",
+              "lemmaId": "sawaru"
+            },
+            {
+              "surface": "だめ",
+              "reading": "だめ",
+              "lemmaId": "dame"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No toquéis al zorro."
+          },
+          "grammarIds": [
+            "prohibition"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "触っちゃ",
+          "触る"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Forma en ちゃ + だめ: prohibir."
+        },
+        "grammarIds": [
+          "prohibition"
+        ]
+      },
+      {
+        "id": "c11-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "一つ",
+              "reading": "ひとつ",
+              "lemmaId": "hitotsu"
+            },
+            {
+              "surface": "聞いて",
+              "reading": "きいて",
+              "lemmaId": "kiku"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "いい",
+              "reading": "いい",
+              "lemmaId": "ii"
+            },
+            {
+              "surface": "？",
+              "reading": "？",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Puedo preguntar una cosa?"
+          },
+          "grammarIds": [
+            "permission",
+            "counters"
+          ]
+        },
+        "distractors": [
+          "iku"
+        ],
+        "feedback": {
+          "es": "Forma en て + もいい: pedir permiso."
+        },
+        "grammarIds": [
+          "permission"
+        ]
+      },
+      {
+        "id": "c11-eval-saved",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué hizo alguien cuando Tsuru se perdió de niña?"
+        },
+        "lineId": "c11-l2-someone",
+        "options": [
+          {
+            "es": "La salvó."
+          },
+          {
+            "es": "La dejó sola."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "助けてくれた: «me salvó» (un favor para mí)."
+        },
+        "grammarIds": [
+          "kureru-request"
+        ]
+      }
+    ]
+  }
+}

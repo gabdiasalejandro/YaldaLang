@@ -1,0 +1,210 @@
+[
+  {
+    "id": "asa",
+    "surface": "朝",
+    "reading": "あさ",
+    "meaning": {
+      "es": "mañana (las primeras horas), amanecer"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "朝",
+            "reading": "あさ",
+            "lemmaId": "asa"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es por la mañana."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mukashi",
+    "surface": "昔",
+    "reading": "むかし",
+    "meaning": {
+      "es": "hace mucho; 昔の: antiguo, de antes"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "昔",
+            "reading": "むかし",
+            "lemmaId": "mukashi"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "話",
+            "reading": "はなし",
+            "lemmaId": "hanashi"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es una historia antigua."
+        },
+        "grammarIds": [
+          "possession",
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "makeru",
+    "surface": "負ける",
+    "reading": "まける",
+    "meaning": {
+      "es": "perder (N に負ける: perder contra N)"
+    },
+    "forms": [
+      {
+        "surface": "負けた",
+        "reading": "まけた"
+      },
+      {
+        "surface": "負けない",
+        "reading": "まけない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "アリョーシャ",
+            "reading": "アリョーシャ",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "らいこう",
+            "reading": "らいこう",
+            "lemmaId": "raikou"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "負けた",
+            "reading": "まけた",
+            "lemmaId": "makeru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aljoscha perdió contra Raikō."
+        },
+        "grammarIds": [
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "waru",
+    "surface": "割る",
+    "reading": "わる",
+    "meaning": {
+      "es": "romper, partir (algo)"
+    },
+    "forms": [
+      {
+        "surface": "割った",
+        "reading": "わった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "封印",
+            "reading": "ふういん",
+            "lemmaId": "fuuin"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "割った",
+            "reading": "わった",
+            "lemmaId": "waru"
+          },
+          {
+            "surface": "人",
+            "reading": "ひと",
+            "lemmaId": "hito"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "誰",
+            "reading": "だれ",
+            "lemmaId": "dare"
+          },
+          {
+            "surface": "？",
+            "reading": "？",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¿Quién es el que rompió el sello?"
+        },
+        "grammarIds": [
+          "relative-clause",
+          "question"
+        ]
+      }
+    ]
+  }
+]

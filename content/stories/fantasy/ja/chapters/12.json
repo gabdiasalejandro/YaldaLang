@@ -1,0 +1,2189 @@
+{
+  "id": "fantasy-ja-c12",
+  "title": {
+    "es": "El sello roto"
+  },
+  "cover": "/stories/fantasy/covers/ch12.webp",
+  "recap": [
+    {
+      "id": "c12-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "狐",
+          "reading": "きつね",
+          "lemmaId": "kitsune"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "逃げた",
+          "reading": "にげた",
+          "lemmaId": "nigeru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "怪我",
+          "reading": "けが",
+          "lemmaId": "kega"
+        },
+        {
+          "surface": "を",
+          "reading": "を",
+          "lemmaId": "wo"
+        },
+        {
+          "surface": "した",
+          "reading": "した",
+          "lemmaId": "suru"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El zorro huyó herido."
+      },
+      "grammarIds": [
+        "past-verb",
+        "object-wo"
+      ]
+    },
+    {
+      "id": "c12-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "らいこう",
+          "reading": "らいこう",
+          "lemmaId": "raikou"
+        },
+        {
+          "surface": "は",
+          "reading": "わ",
+          "lemmaId": "wa"
+        },
+        {
+          "surface": "、",
+          "reading": "、",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "狐",
+          "reading": "きつね",
+          "lemmaId": "kitsune"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "lemmaId": "ga"
+        },
+        {
+          "surface": "ほしい",
+          "reading": "ほしい",
+          "lemmaId": "hoshii"
+        },
+        {
+          "surface": "。",
+          "reading": "。",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Raikō quiere al zorro."
+      },
+      "grammarIds": [
+        "want-hoshii"
+      ]
+    },
+    {
+      "id": "c12-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Raikō dijo que el zorro era «nuestro». Suyo y de alguien más. Esa noche, Aljoscha no habló con nadie."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-ja-c12-l1",
+      "unit": "n5-38",
+      "title": {
+        "es": "No vayas solo"
+      },
+      "prep": {
+        "grammar": [
+          "naide"
+        ],
+        "vocab": [
+          "korosu",
+          "shinu",
+          "asa"
+        ],
+        "cards": [
+          "korosu",
+          "shinu",
+          "asa"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l1-alone.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c12-l1-dawn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al amanecer, Aljoscha ya tenía la espada a la espalda. No me pidió permiso. Esta vez no."
+            }
+          },
+          {
+            "id": "c12-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "朝",
+                "reading": "あさ",
+                "lemmaId": "asa"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Amanece."
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c12-l1-alone",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "行かないで",
+                "reading": "いかないで",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, no vayas solo."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c12-l1-go",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "行く",
+                "reading": "いく",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "殺す",
+                "reading": "ころす",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy. Raikō va a matar al zorro."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
+          },
+          {
+            "id": "c12-l1-die",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "死なないで",
+                "reading": "しなないで",
+                "lemmaId": "shinu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, no te mueras."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c12-l1-fine",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "死なない",
+                "reading": "しなない",
+                "lemmaId": "shinu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me voy a morir. Tranquila."
+            },
+            "grammarIds": [
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c12-l1-strong",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "強い",
+                "reading": "つよい",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Raikō es fuerte."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
+            "id": "c12-l1-me",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "僕",
+                "reading": "ぼく",
+                "lemmaId": "boku"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "強く",
+                "reading": "つよく",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "なった",
+                "reading": "なった",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también me he hecho más fuerte."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "become"
+            ]
+          },
+          {
+            "id": "c12-l1-let",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Podría haberlo detenido. Lo habría desarmado antes de que llegara a la puerta. No lo hice. Hay cosas que solo se aprenden perdiendo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l1-q-alone",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pide Vasilisa a Aljoscha?"
+          },
+          "lineId": "c12-l1-alone",
+          "options": [
+            {
+              "es": "Que no vaya solo."
+            },
+            {
+              "es": "Que vaya rápido."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "行かないで: «no vayas»."
+          }
+        },
+        {
+          "id": "c12-l1-q-die",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pide Tsuru?"
+          },
+          "lineId": "c12-l1-die",
+          "options": [
+            {
+              "es": "Que no se muera."
+            },
+            {
+              "es": "Que se quede a dormir."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "死なないで: «no te mueras»."
+          }
+        },
+        {
+          "id": "c12-l1-q-naide",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "行かないで",
+                "reading": "いかないで",
+                "lemmaId": "iku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No vayas solo."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "行かないで",
+            "行く"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Forma en ない + で: pedir que no se haga algo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c12-l2",
+      "unit": "n5-39",
+      "title": {
+        "es": "Sin cortesía"
+      },
+      "prep": {
+        "grammar": [
+          "casual-style"
+        ],
+        "vocab": [
+          "karada",
+          "oboeru",
+          "sensei",
+          "chikara",
+          "mukashi"
+        ],
+        "cards": [
+          "karada",
+          "oboeru",
+          "sensei",
+          "chikara",
+          "mukashi"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l2-second-duel.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-wooden-bridge.webp",
+        "lines": [
+          {
+            "id": "c12-l2-wait",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Raikō lo esperaba en el camino de cedros, junto al puente, sentado en una piedra, como si tuviera todo el día. Lo que sigue me lo contó Aljoscha después."
+            }
+          },
+          {
+            "id": "c12-l2-body",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "体",
+                "reading": "からだ",
+                "lemmaId": "karada"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ah, eres tú. ¿Qué tal el cuerpo?"
+            },
+            "grammarIds": [
+              "casual-style",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l2-fine",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bien."
+            },
+            "grammarIds": [
+              "casual-style"
+            ]
+          },
+          {
+            "id": "c12-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "覚えていない",
+                "reading": "おぼえていない",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No me acuerdo de tu nombre."
+            },
+            "grammarIds": [
+              "casual-style",
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c12-l2-remember",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "覚えて",
+                "reading": "おぼえて",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha! ¡Acuérdate!"
+            },
+            "grammarIds": [
+              "identity",
+              "te-request"
+            ]
+          },
+          {
+            "id": "c12-l2-duel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esta vez Aljoscha aguantó. Diez golpes, veinte. Raikō dejó de sonreír un momento. Luego empezó a hablar mientras peleaba, como quien charla del tiempo."
+            }
+          },
+          {
+            "id": "c12-l2-master",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "力",
+                "reading": "ちから",
+                "lemmaId": "chikara"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi maestro quiere el poder del zorro."
+            },
+            "grammarIds": [
+              "casual-style",
+              "want-hoshii",
+              "possession"
+            ]
+          },
+          {
+            "id": "c12-l2-faces",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "なる",
+                "reading": "なる",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El zorro puede ponerse la cara de cualquiera."
+            },
+            "grammarIds": [
+              "become",
+              "casual-style"
+            ]
+          },
+          {
+            "id": "c12-l2-enter",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Y con la cara de cualquiera, dijo, se entra donde uno quiera. Lo dijo sin bajar la espada."
+            }
+          },
+          {
+            "id": "c12-l2-kings",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "昔",
+                "reading": "むかし",
+                "lemmaId": "mukashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "王様",
+                "reading": "おうさま",
+                "lemmaId": "ousama"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "力",
+                "reading": "ちから",
+                "lemmaId": "chikara"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "皆",
+                "reading": "みんな",
+                "lemmaId": "mina"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "勝つ",
+                "reading": "かつ",
+                "lemmaId": "katsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Con la fuerza de los reyes antiguos, venceré a todos."
+            },
+            "grammarIds": [
+              "casual-style",
+              "possession"
+            ]
+          },
+          {
+            "id": "c12-l2-knees",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al final, Aljoscha estaba otra vez de rodillas. Raikō le apoyó el filo en el cuello… y lo retiró."
+            }
+          },
+          {
+            "id": "c12-l2-kill",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "殺さない",
+                "reading": "ころさない",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "弱い",
+                "reading": "よわい",
+                "lemmaId": "yowai"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No te mato. Eres demasiado débil."
+            },
+            "grammarIds": [
+              "verb-negative",
+              "reason-kara"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l2-q-master",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué quiere el maestro de Raikō?"
+          },
+          "lineId": "c12-l2-master",
+          "options": [
+            {
+              "es": "El poder del zorro."
+            },
+            {
+              "es": "La espada de Aljoscha."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "力がほしい: «quiere el poder»."
+          }
+        },
+        {
+          "id": "c12-l2-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De qué no se acuerda Raikō?"
+          },
+          "lineId": "c12-l2-name",
+          "options": [
+            {
+              "es": "Del nombre de Aljoscha."
+            },
+            {
+              "es": "Del camino."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "名前を覚えていない: «no recuerdo el nombre»."
+          }
+        },
+        {
+          "id": "c12-l2-q-da",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de Aljoscha, en forma simple."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bien."
+            },
+            "grammarIds": [
+              "casual-style"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "だ",
+            "か"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Entre gente que se habla sin cortesía: だ en vez de です."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-ja-c12-l3",
+      "unit": "n5-40",
+      "title": {
+        "es": "Lo que sabemos"
+      },
+      "prep": {
+        "grammar": [
+          "relative-clause"
+        ],
+        "vocab": [
+          "makeru",
+          "waru"
+        ],
+        "cards": [
+          "makeru",
+          "waru"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l3-tsuru-finds.webp",
+        "background": "/stories/fantasy/backgrounds/campfire-night.webp",
+        "lines": [
+          {
+            "id": "c12-l3-found",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru lo encontró sentado contra un cedro, con la cara llena de tierra. No le preguntó nada. Se sentó a su lado."
+            }
+          },
+          {
+            "id": "c12-l3-lost",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "負けた",
+                "reading": "まけた",
+                "lemmaId": "makeru"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Perdiste?"
+            },
+            "grammarIds": [
+              "past-verb",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l3-yes",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "うん",
+                "reading": "うん",
+                "lemmaId": "un"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "負けた",
+                "reading": "まけた",
+                "lemmaId": "makeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Perdí."
+            },
+            "grammarIds": [
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c12-l3-draw",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru cogió un palo y empezó a dibujar en la tierra: un círculo roto, un zorro. Como cuando anota en su cuaderno. Siguieron hablando de vuelta en el campamento, junto al fuego."
+            }
+          },
+          {
+            "id": "c12-l3-who",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "割った",
+                "reading": "わった",
+                "lemmaId": "waru"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién rompió el sello?"
+            },
+            "grammarIds": [
+              "relative-clause",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l3-raiko",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "刀",
+                "reading": "かたな",
+                "lemmaId": "katana"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "あった",
+                "reading": "あった",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Raikō. Su espada tenía el signo."
+            },
+            "grammarIds": [
+              "identity",
+              "existence",
+              "past-verb"
+            ]
+          },
+          {
+            "id": "c12-l3-sword",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "印",
+                "reading": "しるし",
+                "lemmaId": "shirushi"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ある",
+                "reading": "ある",
+                "lemmaId": "aru"
+              },
+              {
+                "surface": "刀",
+                "reading": "かたな",
+                "lemmaId": "katana"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Una espada con el signo?"
+            },
+            "grammarIds": [
+              "relative-clause",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l3-remember",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "うん",
+                "reading": "うん",
+                "lemmaId": "un"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Me acuerdo bien."
+            },
+            "grammarIds": [
+              "te-iru"
+            ]
+          },
+          {
+            "id": "c12-l3-want",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "ほしい",
+                "reading": "ほしい",
+                "lemmaId": "hoshii"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "力",
+                "reading": "ちから",
+                "lemmaId": "chikara"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Lo que quiere el maestro de Raikō es el poder del zorro."
+            },
+            "grammarIds": [
+              "relative-clause",
+              "want-hoshii"
+            ]
+          },
+          {
+            "id": "c12-l3-power",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "顔",
+                "reading": "かお",
+                "lemmaId": "kao"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "なる",
+                "reading": "なる",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "力",
+                "reading": "ちから",
+                "lemmaId": "chikara"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un poder para ponerse la cara de cualquiera."
+            },
+            "grammarIds": [
+              "relative-clause",
+              "become"
+            ]
+          },
+          {
+            "id": "c12-l3-throne",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Ninguno de los dos dijo lo obvio: con una cara así, se puede entrar hasta en la sala del trono."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l3-q-who",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién rompió el sello?"
+          },
+          "lineId": "c12-l3-raiko",
+          "options": [
+            {
+              "es": "Raikō."
+            },
+            {
+              "es": "Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "封印を割った人: «la persona que rompió el sello»."
+          }
+        },
+        {
+          "id": "c12-l3-q-want",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué quiere el maestro de Raikō?"
+          },
+          "lineId": "c12-l3-want",
+          "options": [
+            {
+              "es": "El poder del zorro."
+            },
+            {
+              "es": "La espada de Raikō."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "先生がほしい物: «lo que quiere el maestro»."
+          }
+        },
+        {
+          "id": "c12-l3-q-rel",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "割った",
+                "reading": "わった",
+                "lemmaId": "waru"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién rompió el sello?"
+            },
+            "grammarIds": [
+              "relative-clause",
+              "question"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "割った",
+            "割る"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Una frase delante de un nombre lo describe: 封印を割った人."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch12-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "らいこう",
+              "reading": "らいこう",
+              "lemmaId": "raikou"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "負けた",
+              "reading": "まけた",
+              "lemmaId": "makeru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha perdió contra Raikō."
+          },
+          "grammarIds": [
+            "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "でも",
+              "reading": "でも",
+              "lemmaId": "demo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ",
+              "lemmaId": "mae"
+            },
+            {
+              "surface": "より",
+              "reading": "より",
+              "lemmaId": "yori"
+            },
+            {
+              "surface": "強く",
+              "reading": "つよく",
+              "lemmaId": "tsuyoi"
+            },
+            {
+              "surface": "なった",
+              "reading": "なった",
+              "lemmaId": "naru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero se había hecho más fuerte que antes."
+          },
+          "grammarIds": [
+            "comparison",
+            "become"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "らいこう",
+              "reading": "らいこう",
+              "lemmaId": "raikou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "昔",
+              "reading": "むかし",
+              "lemmaId": "mukashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "王様",
+              "reading": "おうさま",
+              "lemmaId": "ousama"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "力",
+              "reading": "ちから",
+              "lemmaId": "chikara"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō quiere la fuerza de los reyes antiguos."
+          },
+          "grammarIds": [
+            "want-hoshii",
+            "possession"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "夜",
+              "reading": "よる",
+              "lemmaId": "yoru"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "皆",
+              "reading": "みんな",
+              "lemmaId": "mina"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "一緒",
+              "reading": "いっしょ",
+              "lemmaId": "issho"
+            },
+            {
+              "surface": "に",
+              "reading": "に",
+              "lemmaId": "ni"
+            },
+            {
+              "surface": "いる",
+              "reading": "いる",
+              "lemmaId": "iru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche. Están todos juntos."
+          },
+          "grammarIds": [
+            "identity",
+            "existence"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "隊長",
+              "reading": "たいちょう",
+              "lemmaId": "taichou"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "昔",
+              "reading": "むかし",
+              "lemmaId": "mukashi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "話",
+              "reading": "はなし",
+              "lemmaId": "hanashi"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "する",
+              "reading": "する",
+              "lemmaId": "suru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La capitana va a contar una historia antigua."
+          },
+          "grammarIds": [
+            "possession",
+            "object-wo"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "二人",
+              "reading": "ふたり",
+              "lemmaId": "futari"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "王様",
+              "reading": "おうさま",
+              "lemmaId": "ousama"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "話",
+              "reading": "はなし",
+              "lemmaId": "hanashi"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La historia de dos reyes."
+          },
+          "grammarIds": [
+            "counters",
+            "possession",
+            "identity"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c12-eval-alone",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "一人",
+              "reading": "ひとり",
+              "lemmaId": "hitori"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "行かないで",
+              "reading": "いかないで",
+              "lemmaId": "iku"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "No vayas solo."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        "options": [
+          {
+            "es": "No vayas solo."
+          },
+          {
+            "es": "Ve solo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "行かないで: «no vayas»."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      },
+      {
+        "id": "c12-eval-die",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "死なないで",
+              "reading": "しなないで",
+              "lemmaId": "shinu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha, no te mueras."
+          },
+          "grammarIds": [
+            "naide"
+          ]
+        },
+        "blank": 2,
+        "options": [
+          "死なないで",
+          "死ぬ"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Forma en ない + で: «no lo hagas»."
+        },
+        "grammarIds": [
+          "naide"
+        ]
+      },
+      {
+        "id": "c12-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "らいこう",
+              "reading": "らいこう",
+              "lemmaId": "raikou"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "先生",
+              "reading": "せんせい",
+              "lemmaId": "sensei"
+            },
+            {
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
+            },
+            {
+              "surface": "ほしい",
+              "reading": "ほしい",
+              "lemmaId": "hoshii"
+            },
+            {
+              "surface": "物",
+              "reading": "もの",
+              "lemmaId": "mono"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "力",
+              "reading": "ちから",
+              "lemmaId": "chikara"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Lo que quiere el maestro de Raikō es el poder del zorro."
+          },
+          "grammarIds": [
+            "relative-clause",
+            "want-hoshii"
+          ]
+        },
+        "distractors": [
+          "kao"
+        ],
+        "feedback": {
+          "es": "La frase 先生がほしい describe a 物."
+        },
+        "grammarIds": [
+          "relative-clause"
+        ]
+      },
+      {
+        "id": "c12-eval-name",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué le dice Raikō a Aljoscha, sin cortesía?"
+        },
+        "lineId": "c12-l2-name",
+        "options": [
+          {
+            "es": "Que no se acuerda de su nombre."
+          },
+          {
+            "es": "Que es su amigo."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Forma simple: 覚えていない, no 覚えていません."
+        },
+        "grammarIds": [
+          "casual-style"
+        ]
+      }
+    ]
+  }
+}

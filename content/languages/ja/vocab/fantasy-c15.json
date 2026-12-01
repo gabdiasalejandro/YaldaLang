@@ -1,0 +1,88 @@
+[
+  {
+    "id": "uwasa",
+    "surface": "噂",
+    "reading": "うわさ",
+    "meaning": {
+      "es": "rumor"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "噂",
+            "reading": "うわさ",
+            "lemmaId": "uwasa"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un rumor."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sagasu",
+    "surface": "探す",
+    "reading": "さがす",
+    "meaning": {
+      "es": "buscar"
+    },
+    "forms": [
+      {
+        "surface": "探している",
+        "reading": "さがしている"
+      },
+      {
+        "surface": "探した",
+        "reading": "さがした"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "墓",
+            "reading": "はか",
+            "lemmaId": "haka"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "探している",
+            "reading": "さがしている",
+            "lemmaId": "sagasu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Están buscando una tumba."
+        },
+        "grammarIds": [
+          "te-iru",
+          "object-wo"
+        ]
+      }
+    ]
+  }
+]

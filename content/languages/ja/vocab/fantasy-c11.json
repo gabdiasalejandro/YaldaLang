@@ -1,0 +1,474 @@
+[
+  {
+    "id": "shinjiru",
+    "surface": "信じる",
+    "reading": "しんじる",
+    "meaning": {
+      "es": "creer (a alguien), confiar en"
+    },
+    "forms": [
+      {
+        "surface": "信じて",
+        "reading": "しんじて"
+      },
+      {
+        "surface": "信じない",
+        "reading": "しんじない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "信じて",
+            "reading": "しんじて",
+            "lemmaId": "shinjiru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Créeme."
+        },
+        "grammarIds": [
+          "object-wo",
+          "te-request"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tachi",
+    "surface": "たち",
+    "reading": "たち",
+    "meaning": {
+      "es": "-s (plural de personas: 私たち «nosotros», 俺たち)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "たち",
+            "reading": "たち",
+            "lemmaId": "tachi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "仲間",
+            "reading": "なかま",
+            "lemmaId": "nakama"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Somos compañeros."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mayou",
+    "surface": "迷う",
+    "reading": "まよう",
+    "meaning": {
+      "es": "perderse (en un camino)"
+    },
+    "forms": [
+      {
+        "surface": "迷った",
+        "reading": "まよった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "山",
+            "reading": "やま",
+            "lemmaId": "yama"
+          },
+          {
+            "surface": "で",
+            "reading": "で",
+            "lemmaId": "de"
+          },
+          {
+            "surface": "迷った",
+            "reading": "まよった",
+            "lemmaId": "mayou"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me perdí en la montaña."
+        },
+        "grammarIds": [
+          "place-de",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ookii",
+    "surface": "大きい",
+    "reading": "おおきい",
+    "meaning": {
+      "es": "grande"
+    },
+    "forms": [
+      {
+        "surface": "大きく",
+        "reading": "おおきく"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "大きい",
+            "reading": "おおきい",
+            "lemmaId": "ookii"
+          },
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un zorro grande."
+        },
+        "grammarIds": [
+          "adjectives",
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "つる",
+            "reading": "つる",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "大きく",
+            "reading": "おおきく",
+            "lemmaId": "ookii"
+          },
+          {
+            "surface": "なった",
+            "reading": "なった",
+            "lemmaId": "naru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru ha crecido."
+        },
+        "grammarIds": [
+          "become"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sawaru",
+    "surface": "触る",
+    "reading": "さわる",
+    "meaning": {
+      "es": "tocar (N に触る)"
+    },
+    "forms": [
+      {
+        "surface": "触っちゃ",
+        "reading": "さわっちゃ"
+      },
+      {
+        "surface": "触った",
+        "reading": "さわった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "触っちゃ",
+            "reading": "さわっちゃ",
+            "lemmaId": "sawaru"
+          },
+          {
+            "surface": "だめ",
+            "reading": "だめ",
+            "lemmaId": "dame"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No toques al zorro."
+        },
+        "grammarIds": [
+          "prohibition"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kega",
+    "surface": "怪我",
+    "reading": "けが",
+    "meaning": {
+      "es": "herida (怪我をする: herirse)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "怪我",
+            "reading": "けが",
+            "lemmaId": "kega"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "した",
+            "reading": "した",
+            "lemmaId": "suru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El zorro se hirió."
+        },
+        "grammarIds": [
+          "object-wo",
+          "past-verb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naosu",
+    "surface": "治す",
+    "reading": "なおす",
+    "meaning": {
+      "es": "curar"
+    },
+    "forms": [
+      {
+        "surface": "治した",
+        "reading": "なおした"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "つる",
+            "reading": "つる",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "怪我",
+            "reading": "けが",
+            "lemmaId": "kega"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "治す",
+            "reading": "なおす",
+            "lemmaId": "naosu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru cura la herida."
+        },
+        "grammarIds": [
+          "object-wo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "modoru",
+    "surface": "戻る",
+    "reading": "もどる",
+    "meaning": {
+      "es": "volver, regresar (a donde se estaba)"
+    },
+    "forms": [
+      {
+        "surface": "戻って",
+        "reading": "もどって"
+      },
+      {
+        "surface": "戻らない",
+        "reading": "もどらない"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "狐",
+            "reading": "きつね",
+            "lemmaId": "kitsune"
+          },
+          {
+            "surface": "、",
+            "reading": "、",
+            "lemmaId": "punct"
+          },
+          {
+            "surface": "戻って",
+            "reading": "もどって",
+            "lemmaId": "modoru"
+          },
+          {
+            "surface": "！",
+            "reading": "！",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Zorro, vuelve!"
+        },
+        "grammarIds": [
+          "te-request"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "時間",
+            "reading": "じかん",
+            "lemmaId": "jikan"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "戻らない",
+            "reading": "もどらない",
+            "lemmaId": "modoru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El tiempo no vuelve."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  }
+]
