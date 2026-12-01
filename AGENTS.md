@@ -326,7 +326,8 @@ pagos ni planes en el MVP.
   Prioridad: que se entienda bien y que la voz se pueda usar en una app gratuita. Se admiten
   licencias no comerciales; no, las que impidan distribuir la app gratis. `VOICES.md` debe indicar en
   cada voz si sirve para una app gratuita y si permite uso comercial. Hay una prueba de ElevenLabs elegida por audición para Tsuru, Tanya y Vasilisa en alemán,
-  con caché WAV versionada y descarga explícita; los demás perfiles siguen con Piper. Una publicación
+  con caché WAV versionada y descarga explícita. Las palabras de estudio de alemán y japonés usan
+  Carola y Hana de ElevenLabs, sin actuación; los demás perfiles siguen con Piper. Una publicación
   comercial exige sustituir antes las voces que no lo permitan.
 - El audio generado va a `generated/` (en `.gitignore`) y se regenera con un comando.
   Ver la decisión pendiente en §12 sobre si se versiona.

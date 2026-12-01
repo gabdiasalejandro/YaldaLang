@@ -3,8 +3,9 @@
 `generate.py` elige el adaptador por perfil de voz; por defecto usa Piper para `ja`, `de` y `ru`. Todos tienen la misma interfaz:
 `parameters(voice)`, `text(tokens, field)` y `generate(text, params, dest)`. Cada personaje de
 `content/stories/<historia>/characters.json` indica en `voices[<idioma>]` el ID de un perfil de
-este documento. Las líneas sin `speaker` (prosa de cierre) y el audio de cada palabra usan el
-perfil `narrator` del idioma.
+este documento. Las líneas sin `speaker` (prosa de cierre) usan el perfil `narrator` del idioma.
+Las palabras de preparación y flashcards usan `STUDY_VOICES` de `elevenlabs.py` para alemán y
+japonés; el resto conserva `narrator`. La voz de estudio es independiente del reparto.
 
 ## Japonés (Piper Plus)
 
@@ -31,7 +32,7 @@ porque un kanji aislado es ambiguo (人: ひと, じん, にん).
 | `nazukeoya` | Nazukeoya, antiguo tōmori (capítulo 15) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.15 | 0.9 | 0.64 |
 | `mio` | Mio, antigua senpai de Kai (capítulo 17) | Tsukuyomi-chan con el tono algo bajado y `noise_scale` 0.65 | 1.08 | 0.95 |
 | `nao` | Nao, el hermano de Ren (capítulo 18) | Tsukuyomi-chan con el tono bajado y `noise_scale` 0.35 | 1.1 | 0.76 |
-| `narrator` | Audio de cada palabra con tarjeta | Tsukuyomi-chan | 1.3 | 1.0 |
+| `narrator` | Perfil anterior de palabras; prosa sin hablante | Tsukuyomi-chan | 1.3 | 1.0 |
 
 Solo hay dos voces japonesas listas en Piper Plus: CSS10 (masculina, descartada
 para Ren por su calidad) y Tsukuyomi-chan. El modelo multilingüe `base` clona
@@ -121,7 +122,7 @@ app gratis. Si algún día hace falta una voz comercial, se sustituirán (por ej
 | `de-female-2` | Perfil anterior de Wassilissa | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `de-female-3` | Perfil anterior de Tanja; maga de la corte | `de_DE-kerstin-medium` | `length_scale` 1.3, `noise_scale` 0.333, `pitch_ratio` 1.1 | 12.5 % (una ronda, ver abajo) | 182 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `de-male-3` | Mikula | `de_DE-karlsson-low` | `length_scale` 1.06, `pitch_ratio` 0.92 | pendiente (criba: 10.3 % sin ajustes) | ≈110 Hz (estimado) | M-AILABS tipo BSD; afinado desde `en_US-ryan` (CC BY-NC-SA 4.0) | Sí, con atribución y misma licencia | No |
-| `narrator` (de) | Palabras sueltas y prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
+| `narrator` (de) | Perfil anterior de palabras; prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
 | `ru-male-1` | Volker | `ru_RU-ruslan-medium` | `length_scale` 1.06, `noise_scale` 0.333, `pitch_ratio` 0.92 | 13.3 % | 118 Hz | CC BY-NC-SA 4.0 (base lessac, no comercial) | Sí, con atribución y misma licencia | No |
 | `ru-male-2` | Aljoscha | `ru_RU-denis-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 14.3 % | 158 Hz | CC0 | Sí | Sí |
 | `ru-female-1` | Brunhild | `ru_RU-irina-medium` | `length_scale` 1.15 | 12.7 % | 168 Hz | «Unknown» (base lessac, no comercial) | Sí | No |
@@ -402,7 +403,7 @@ El [repositorio de CSS10](https://huggingface.co/ayousanz/piper-plus-css10-ja-6l
 conserva los archivos comprobados en la revisión `bd0d812`.
 
 
-## ElevenLabs (fantasía: voces alemanas elegidas en audición)
+## ElevenLabs (reparto de fantasía y voces neutras de estudio)
 
 El adaptador `elevenlabs.py` usa la API REST oficial:
 `POST /v1/text-to-speech/{voice_id}?output_format=pcm_22050`, modelo configurable
@@ -423,10 +424,33 @@ La audición amplió la prueba a tres personajes en alemán por elección del us
 
 Los tres conservan los ajustes de la audición: `stability` 0.45, `similarity_boost` 0.75,
 `style` 0.25 y `speed` 0.9. Se eligieron por ID; el nombre de la biblioteca puede cambiar.
-El resto del reparto y todos los idiomas distintos del alemán conservan Piper.
-La selección japonesa sigue pendiente por problemas percibidos de pronunciación;
-se compara superficie frente a lecturas en kana solo en `/tmp/tanya-audition/`.
+El resto del reparto conserva Piper, incluidos todos los personajes japoneses.
+La selección japonesa de personajes sigue pendiente; la prueba en kana fue aprobada
+para pronunciación y se compara ahora actuación con v3/v4 en `/tmp/tanya-audition/`.
 Los clips de la audición no forman parte de la caché de producción.
+
+### Voces neutras para palabras y flashcards
+
+| Perfil | Idioma | Voz | ID de voz | Modelo |
+|---|---|---|---|---|
+| `de-study-el` | Alemán | Carola (Sharp and Clear) | `K75lPKuh15SyVhQC1LrE` | `eleven_multilingual_v2` |
+| `ja-study-el` | Japonés | Hana (Clear Japanese Narrator) | `oRjJxMXs2RKFFbRt3qwK` | `eleven_multilingual_v2` |
+
+Elegidas por sus perfiles de narración educativa nativa. Ajustes: estabilidad 0.75,
+similitud 0.75, estilo 0 y velocidad 0.9, sin etiquetas de actuación. Se envía la lectura
+kana en japonés y se conserva el artículo de género en las palabras alemanas. Las
+palabras de ambas historias comparten estos perfiles y su caché; no cambian los
+narradores de la historia ni los personajes. Los ejemplos de oración aún no tienen
+clips independientes en el pipeline; estas voces quedan como referencia para ese uso.
+
+### Audición de actuación y coste
+
+La audición compara `eleven_v3` y `eleven_v4` (estabilidad 0.5 y similitud 0.75), con
+entrada neutra o etiquetas `[mischievously]`, `[whispers]` y `[scared]`. No se cambian
+los modelos de los personajes hasta elegir el resultado. La selección de modelos de
+la cuenta reporta multiplicador 1.0 para v2, v3 y v4; las etiquetas cuentan como
+caracteres y cada toma nueva consume cuota. Véase el [cálculo oficial de caracteres](https://elevenlabs.io/docs/help-center/account/general/how-is-character-length-calculated)
+y las [tarifas API](https://elevenlabs.io/pricing/api). Las muestras quedan fuera del repo.
 
 La clave `ELEVEN_LABS_API` se lee del entorno o de `.env` local opcional, sin dependencias.
 Nunca debe guardarse en `.env.example`. Solo el comando explícito de descarga llama a la API:
@@ -438,7 +462,8 @@ pnpm audio
 ```
 
 Antes de cualquier síntesis, la descarga muestra los clips pendientes y el total de
-caracteres. Reutiliza los WAV válidos de `tools/tts/cache/elevenlabs/`, que se versionan.
+caracteres. Descarga como máximo tres clips en paralelo, con reintentos acotados.
+Reutiliza los WAV válidos de `tools/tts/cache/elevenlabs/`, que se versionan.
 El hash incluye texto, perfil, ID de voz, modelo y ajustes. `pnpm audio` copia esa caché
 a `generated/audio/` sin llamadas a ElevenLabs; si falta un clip falla y pide descargarlo.
 El despliegue no necesita la clave ni llama a la API. Piper conserva sus hashes.

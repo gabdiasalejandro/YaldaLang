@@ -16,6 +16,7 @@ Legacy content (content/languages/<lang>/legacy/) gets no audio.
 import argparse
 from array import array
 from dataclasses import dataclass
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
@@ -27,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from piper_espeak import EspeakPiper  # noqa: E402
 from piper_ja import JapanesePiper  # noqa: E402
-from elevenlabs import ElevenLabs, VOICE_PROFILES as ELEVENLABS_PROFILES, load_environment, valid_wav  # noqa: E402
+from elevenlabs import ElevenLabs, VOICE_PROFILES as ELEVENLABS_PROFILES, load_environment, valid_wav, STUDY_VOICES  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -190,7 +191,7 @@ def word_clips(content_root, languages):
                 raise ValueError(f"{path}: la palabra {slug} no está en el vocabulario de {language}")
             # Isolated kanji are ambiguous (人: ひと/じん/にん), so words are read from the reading.
             # The whole entry is passed, so an adapter can add what its reading aid shows (de: article).
-            yield Clip(f"{language}/word/{slug}", language, NARRATOR, [words[slug]], "reading")
+            yield Clip(f"{language}/word/{slug}", language, STUDY_VOICES.get(language, NARRATOR), [words[slug]], "reading")
 
 
 def collect(content_root, languages):
@@ -320,8 +321,13 @@ def fetch_elevenlabs(content_root, languages, dry_run=False):
     print(f"ElevenLabs: {len(pending)} clips pendientes; total: {total} caracteres", flush=True)
     if not dry_run:
         load_environment(ROOT)
-        for name, (_, adapter, text, params) in pending.items():
+        def fetch(item):
+            name, (_, adapter, text, params) = item
             adapter.fetch(text, params, adapter.cache / name)
+            print(f"Descargado {name}", flush=True)
+        # Short word clips dominate this batch; bound concurrency to avoid API bursts.
+        with ThreadPoolExecutor(max_workers=3) as executor:
+            list(executor.map(fetch, pending.items()))
     return total
 
 

@@ -9,11 +9,15 @@ import time
 from urllib import error, parse, request
 import wave
 
-from piper_espeak import join_tokens
+from piper_espeak import join_tokens, german_word
 
 API = "https://api.elevenlabs.io"
 # Audition choices for fantasy; other speakers keep their existing Piper profiles.
 VOICE_PROFILES = {
+    "de-study-el": {"language": "de", "voice_id": "K75lPKuh15SyVhQC1LrE",
+                    "voice_settings": {"stability": 0.75, "similarity_boost": 0.75, "style": 0, "speed": 0.9}},
+    "ja-study-el": {"language": "ja", "voice_id": "oRjJxMXs2RKFFbRt3qwK",
+                    "voice_settings": {"stability": 0.75, "similarity_boost": 0.75, "style": 0, "speed": 0.9}},
     "de-tanya-el": {"language": "de", "voice_id": "dCnu06FiOZma2KVNUoPZ",
                     "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "speed": 0.9}},
     "de-tsuru-el": {"language": "de", "voice_id": "KXxZd16DiBqt82nbarJx",
@@ -21,6 +25,10 @@ VOICE_PROFILES = {
     "de-vasilisa-el": {"language": "de", "voice_id": "2aL479c8D3QMIPExj0tw",
                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "speed": 0.9}},
 }
+
+
+# Study clips are independent from story narrators and character profiles.
+STUDY_VOICES = {"de": "de-study-el", "ja": "ja-study-el"}
 
 
 def load_environment(root):
@@ -79,6 +87,9 @@ class ElevenLabs:
                 "output_format": "pcm_22050", **profile}
 
     def text(self, tokens, field="surface"):
+        if self.language == "de" and field == "reading":
+            # Keep the gender cue used by German study cards; dialogue gets no added article.
+            return join_tokens(german_word(token, field) for token in tokens)
         parts = [token[field] for token in tokens]
         return "".join(parts) if self.language == "ja" else join_tokens(parts)
 

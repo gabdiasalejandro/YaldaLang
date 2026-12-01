@@ -95,6 +95,9 @@ class WalkerTest(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.root = Path(self.directory.name)
         build_fixture(self.root / "content")
+        study = unittest.mock.patch.dict(generate.STUDY_VOICES, {}, clear=True)
+        study.start()
+        self.addCleanup(study.stop)
 
     def tearDown(self):
         self.directory.cleanup()
@@ -416,6 +419,9 @@ class ElevenLabsTest(unittest.TestCase):
         self.env = unittest.mock.patch.dict(os.environ, {"ELEVEN_LABS_API": "test-secret"})
         self.env.start()
         self.params = self.adapter.parameters("de-test-el")
+        study = unittest.mock.patch.dict(generate.STUDY_VOICES, {}, clear=True)
+        study.start()
+        self.addCleanup(study.stop)
 
     def tearDown(self):
         self.env.stop()
@@ -507,6 +513,19 @@ class ElevenLabsTest(unittest.TestCase):
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(generate.fetch_elevenlabs(self.root / "content", ["de"], dry_run=True), 0)
             http.assert_not_called()
+
+    def test_study_voices_do_not_change_story_narration(self):
+        self.fixture()
+        with unittest.mock.patch.dict(generate.STUDY_VOICES, {"de": "de-study-el"}):
+            clips = {c.key: c for c in generate.collect(self.root / "content", ["de"])}
+        self.assertEqual(clips["de/word/haus"].voice, "de-study-el")
+        self.assertEqual(clips["fable/de/c1-prose-1"].voice, "narrator")
+        self.assertEqual(clips["fable/de/c1-recap-1"].voice, "de-male-1")
+
+    def test_study_noun_keeps_german_article(self):
+        word = {"surface": "Hexe", "reading": "Hexe", "extra": {"gender": "f"}}
+        self.assertEqual(self.adapter.text([word], "reading"), "die Hexe")
+        self.assertEqual(self.adapter.text([token("Hexe")], "surface"), "Hexe")
 
     def test_japanese_surface_and_reading(self):
         adapter = elevenlabs.ElevenLabs(self.root, "ja")
