@@ -42,6 +42,7 @@ Todo cambio de contenido o de producto se juzga contra esta frase. Cómo se comp
 | Input comprensible | El validador garantiza i+1 en todo lo que se lee y se escucha. Las palabras útiles reaparecen después de su lección: lo mide `tools/corpus` o un script equivalente y el informe de cada entrega lo reporta. |
 | Las 1000 palabras más comunes | Cada idioma tiene una lista de frecuencia de referencia (ja: el corpus shōnen de §8.1). Se reporta cuántas de las 1000 primeras cubre el vocabulario enseñado y qué porcentaje de los tokens del corpus cubre. |
 | Pequeños añadidos para la historia | Las palabras que no están en la lista de frecuencia son minoría en cada capítulo y se reportan. Las de escena pueden quedar solo en las flashcards. |
+| Meta de fantasía (2026-12-01) | Al terminar fantasía se cubren al menos 800 palabras de la lista objetivo de cada idioma. Cada capítulo introduce unas 15–20 palabras nuevas de la lista objetivo, más de 0 a 5 palabras libres solo cuando la historia las exige. Cada palabra útil reaparece al menos 2 veces en los ~5 capítulos siguientes. |
 
 1. **El vocabulario y los kanji son el centro.** Toda la gramática se practica con vocabulario
    útil para el objetivo (anime shōnen).
