@@ -189,6 +189,9 @@ SQLite y unas tablas propias bastan, sin otro servicio ni dependencias nativas.
 - El progreso se guarda en IndexedDB y se sincroniza con la API cuando hay red.
 - El contenido (lecciones, vocabulario, audio) son **archivos estáticos** generados en el build.
   No pasan por la API.
+- Actualizaciones: la versión nueva se instala en segundo plano y la app muestra «Hay una versión
+  nueva» con «Actualizar»; nunca recarga sola. Solo se descargan los archivos cuyo contenido cambió
+  (detalle en `docs/arquitectura-remake.md` §7.1). Ajustes muestra la versión instalada.
 
 ### 5.2 Historial de repasos como eventos
 - Cada repaso, lección completada o cambio relevante es un **evento inmutable** con un UUID

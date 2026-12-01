@@ -2132,3 +2132,43 @@ ol.route,
     display: none;
   }
 }
+.update-banner {
+  position: fixed;
+  z-index: 10;
+  top: max(8px, env(safe-area-inset-top));
+  inset-inline: max(12px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-right));
+  margin-inline: auto;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 14px;
+  border: 1px solid var(--cyan);
+  border-radius: 12px;
+  background: #0e1220f5;
+  box-shadow: 0 4px 16px #00000066;
+  font-size: 0.9rem;
+}
+.update-banner span {
+  flex: 1;
+}
+.update-apply {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  background: var(--cyan);
+  color: var(--deep);
+  font-weight: 700;
+}
+.update-dismiss {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+.app-version {
+  color: var(--muted);
+  font-size: 0.85rem;
+}

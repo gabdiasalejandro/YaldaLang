@@ -217,6 +217,12 @@ export const es = {
   studyLanguage: "Idioma que estudias",
   storyLabel: "Historia",
   selected: "Seleccionado",
+  appVersion: "Versión de la app",
+
+  // App updates
+  updateAvailable: "Hay una versión nueva",
+  updateApply: "Actualizar",
+  updateDismiss: "Ahora no",
 
   // Optional account and sync
   account: "Cuenta",

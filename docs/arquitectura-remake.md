@@ -444,6 +444,27 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
   `studyContent` en `tools/content/legacy.test.ts`. `tools/web/smoke.mjs` recorre la versión
   compilada sin conexión.
 
+### 7.1 Sin conexión y actualizaciones
+
+- `pnpm build` termina con `tools/web/offline.mjs`, que escribe `dist/sw.js` con `tools/web/sw.mjs`.
+  Cada archivo de `dist` tiene una revisión: los primeros 16 hex del sha256 de sus bytes. El worker
+  lleva el manifiesto `{ ruta: revisión }` y guarda cada archivo con la clave `ruta?rev=<revisión>`
+  en la caché `yaldalang-<hash de rutas y revisiones>`.
+- Al instalarse, copia de las cachés `yaldalang-*` anteriores las entradas con la misma clave y
+  descarga el resto con `cache: 'reload'` (8 a la vez). Un archivo que no se obtiene hace fallar la
+  instalación, así que nunca se activa una caché a medias. Un archivo con la misma ruta y bytes
+  nuevos (una ilustración reemplazada) cambia de revisión y se descarga; el audio sin cambios no.
+  La primera actualización desde un worker anterior a este formato lo descarga todo una vez.
+- Al activarse borra las demás cachés `yaldalang-*`. Las navegaciones se sirven con `/index.html`.
+- El worker nuevo espera hasta que la página le manda `{ type: 'SKIP_WAITING' }`. `pwa.ts` registra
+  `/sw.js` con `updateViaCache: 'none'`, busca versiones al volver a la pestaña y cada 30 minutos
+  mientras está visible, y `UpdateBanner.tsx` muestra «Hay una versión nueva» arriba (fijo, se puede
+  cerrar) cuando hay un worker instalado esperando, también si ya esperaba al abrir la app. Al tocar
+  «Actualizar», la página recarga una sola vez en `controllerchange`; sin el toque nunca recarga.
+- Ajustes muestra `__APP_VERSION__` (hash corto de git y hora UTC del build), que define `vite.config.ts`.
+- Rosemary sirve `sw.js` como un archivo estático más; no hay una regla de cabeceras documentada
+  para él, así que su frescura depende de `updateViaCache: 'none'`.
+
 ## 8. Audio
 
 `tools/tts/generate.py` lleva un registro `{ja, de, ru}` de adaptadores Piper y nombra las claves con

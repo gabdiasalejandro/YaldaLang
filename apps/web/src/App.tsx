@@ -402,6 +402,9 @@ export default function App() {
                       <Glyph icon={glyphs.arrow} />
                     </button>
                   </section>
+                  <p className="app-version">
+                    {m.appVersion} <span>{__APP_VERSION__}</span>
+                  </p>
                 </>
               )}
             </main>

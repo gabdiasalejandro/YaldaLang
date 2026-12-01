@@ -1,7 +1,9 @@
 import { createRoot } from 'react-dom/client'
 import App from './App'
+import { startUpdates } from './pwa'
+import { UpdateBanner } from './UpdateBanner'
 
-createRoot(document.getElementById('root')!).render(<App />)
+createRoot(document.getElementById('root')!).render(<><App /><UpdateBanner /></>)
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/sw.js').catch(console.error)
+  startUpdates(navigator.serviceWorker, document, () => window.location.reload()).catch(console.error)
 }
