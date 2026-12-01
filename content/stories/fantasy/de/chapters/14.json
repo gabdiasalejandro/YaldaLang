@@ -202,6 +202,70 @@
             }
           },
           {
+            "id": "c14-l1-danger",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nebel",
+                "reading": "Nebel",
+                "lemmaId": "nebel"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gefährlich",
+                "reading": "gefährlich",
+                "lemmaId": "gefaehrlich"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Niemand",
+                "reading": "Niemand",
+                "lemmaId": "niemand"
+              },
+              {
+                "surface": "darf",
+                "reading": "darf",
+                "lemmaId": "duerfen"
+              },
+              {
+                "surface": "allein",
+                "reading": "allein",
+                "lemmaId": "allein"
+              },
+              {
+                "surface": "gehen",
+                "reading": "gehen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La niebla es peligrosa. ¡Nadie puede ir solo!"
+            },
+            "grammarIds": [
+              "adjektive",
+              "duerfen"
+            ]
+          },
+          {
             "id": "c14-l1-came",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -299,6 +363,50 @@
             ]
           },
           {
+            "id": "c14-l1-hid",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "versteckt",
+                "reading": "versteckt",
+                "lemmaId": "verstecken"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién ha escondido al zorro?"
+            },
+            "grammarIds": [
+              "perfekt-haben",
+              "fragen"
+            ]
+          },
+          {
             "id": "c14-l1-front",
             "kind": "dialogue",
             "speaker": "brunhild",
@@ -340,6 +448,44 @@
             },
             "grammarIds": [
               "wo-dativ"
+            ]
+          },
+          {
+            "id": "c14-l1-knight",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Heute",
+                "reading": "Heute",
+                "lemmaId": "heute"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "Ritterin",
+                "reading": "Ritterin",
+                "lemmaId": "ritterin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hoy soy caballera."
+            },
+            "grammarIds": [
+              "sein"
             ]
           },
           {
@@ -414,6 +560,39 @@
             "text": {
               "es": "Los escudos de Volker se unieron en el aire, uno tras otro, hasta formar un muro de luz alrededor del santuario. Le temblaban las manos."
             }
+          },
+          {
+            "id": "c14-l1-new",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "neues",
+                "reading": "neues",
+                "lemmaId": "neu"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un sello nuevo!"
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
           },
           {
             "id": "c14-l1-stop",
@@ -782,6 +961,64 @@
             ]
           },
           {
+            "id": "c14-l2-kill",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Wenn",
+                "reading": "Wenn",
+                "lemmaId": "wenn"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "gewinne",
+                "reading": "gewinne",
+                "lemmaId": "gewinnen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "töte",
+                "reading": "töte",
+                "lemmaId": "toeten"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si gano yo, mato al zorro."
+            },
+            "grammarIds": [
+              "wenn-bedingung"
+            ]
+          },
+          {
             "id": "c14-l2-watch",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -933,6 +1170,44 @@
             ]
           },
           {
+            "id": "c14-l2-danger",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Essenz",
+                "reading": "Essenz",
+                "lemmaId": "essenz"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gefährlich",
+                "reading": "gefährlich",
+                "lemmaId": "gefaehrlich"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La esencia es peligrosa!"
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
             "id": "c14-l2-ran",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -1048,6 +1323,44 @@
             }
           },
           {
+            "id": "c14-l2-dont",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "stirb",
+                "reading": "stirb",
+                "lemmaId": "sterben"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha, no te mueras!"
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          {
             "id": "c14-l2-such",
             "kind": "dialogue",
             "speaker": "raiko",
@@ -1078,6 +1391,60 @@
             },
             "grammarIds": [
               "verben-praesens"
+            ]
+          },
+          {
+            "id": "c14-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Deinen",
+                "reading": "Deinen",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Namen",
+                "reading": "Namen",
+                "lemmaId": "name"
+              },
+              {
+                "surface": "vergesse",
+                "reading": "vergesse",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha. Tu nombre no lo olvido."
+            },
+            "grammarIds": [
+              "nicht",
+              "akkusativ"
             ]
           },
           {
@@ -1552,6 +1919,101 @@
           ],
           "translation": {
             "es": "Aljoscha está delante de la gente del pueblo."
+          },
+          "grammarIds": [
+            "wo-dativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "vergisst",
+              "reading": "vergisst",
+              "lemmaId": "vergessen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Namen",
+              "reading": "Namen",
+              "lemmaId": "name"
+            },
+            {
+              "surface": "von",
+              "reading": "von",
+              "lemmaId": "von"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō no olvida el nombre de Aljoscha."
+          },
+          "grammarIds": [
+            "nicht"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Ritterin",
+              "reading": "Ritterin",
+              "lemmaId": "ritterin"
+            },
+            {
+              "surface": "steht",
+              "reading": "steht",
+              "lemmaId": "stehen"
+            },
+            {
+              "surface": "vor",
+              "reading": "vor",
+              "lemmaId": "vor"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schrein",
+              "reading": "Schrein",
+              "lemmaId": "schrein"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La caballera está delante del santuario."
           },
           "grammarIds": [
             "wo-dativ"
