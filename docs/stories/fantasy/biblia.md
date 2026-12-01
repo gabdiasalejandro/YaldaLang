@@ -511,6 +511,18 @@ Lista en [arte.md](arte.md) §10. Fondos nuevos:
 - `court-mage-neutral`
 - `elder-neutral` (el anciano del pueblo)
 
+### 8c.3 Leyenda de los reyes hermanos (segundo relato de lore)
+
+Vasilisa la cuenta junto al fuego tras el capítulo 12, en pasado y con el mismo escepticismo que la de
+Iliá. Sin gramática nueva. Solo usa el lore decidido (§4.1) y no dice de qué reino eran los reyes,
+quién tiene hoy los amuletos ni dónde estaba el gemelo (Q4, Q7). **Propuesta de estructura**, en cinco
+secciones con una ilustración cada una ([arte.md](arte.md) §10): quiénes eran (dos reyes hermanos y
+jóvenes de un reino pequeño); los amuletos y lo que daban (más fuerza que nadie); la conquista (los dos
+solos vencen a un ejército, ningún reino los vence y toman el mundo; Vasilisa: «Eso dicen»); el precio
+(los amuletos se cobran años de vida y los dos mueren jóvenes); y dónde están hoy los amuletos, donde
+solo hay rumores (¿en una montaña?, ¿en el mar?) y nadie lo sabe. Cierra Aljoscha, que todavía piensa en
+Raikō: «Yo también quiero esa fuerza», y Vasilisa le responde que esa fuerza cuesta mucho.
+
 ## 9. Preguntas abiertas
 
 - **Q1 (resuelta, 2026-11-29).** La narración empieza en el idioma de la interfaz y pasa poco a poco al idioma estudiado.
