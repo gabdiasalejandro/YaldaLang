@@ -12,18 +12,24 @@ Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm
 - S4. "hacer 10 capítulos más de fantasía con los requerimientos de imágenes en el documento": chapters 06–15 in ja and de, same plot and same image paths, image requirements recorded (docs/stories/fantasy/arte.md and docs/imagenes-pendientes.md) with status «Pendiente de encargar».
 - S5. Plot decisions (user, 2026-11-30): gradual sect; "viajan a akitsu a parar a algún yokai"; the yokai is a kitsune of a thousand faces; Tanya stays a minor villain; the first sect member is Aljoscha's rival (the strong member who later escapes Vasilisa); the amulet does NOT arrive in this arc (L6): it will come from King Berendéi or his court later, in an emergency, maybe right before Adramor's resurrection, not as a reward. This arc includes a lore story of the two brother kings, told like Iliá's legend; BEFORE writing it, notify the user, who wants changes to the story format. Tsuru owes the fox: as a child it saved her (L5). Aljoscha loses twice to the rival and the third time chooses to protect Tsuru and the village instead of winning. Aljoscha and Tsuru get a more important role and real development in this arc; Tanya and Vasilisa stay relevant (L4). Defaults stated by the parent: Iliá's sword only as rumor; German syllabus extended in the usual A1→A2 order.
 - S6. ja chapters cover the remaining N5 units (n5-13, 14, 16, 19, 22–25, 28–46); de gets new units after a1-16 mirroring the communicative function of each ja lesson. i+1, translations, audio and all `pnpm content` validations pass.
+- S7. Lore "story mode" (user, L12–L13): "lo que no me gusta es el formato, que sean como un montón de oraciones que vas reproduciendo, y la ui de la historia, no sé qué otra propuesta tienes para que se sienta como estar leyendo un pequeño cuento con audio más continuo y que se de clic para ver palabras de forma individual y no la traducción completa". Approved proposal "Sí, con escape": book-like page with continuous paragraphs (no per-line audio buttons) and the illustration between sections; one fixed player (play/pause, previous sentence, speed 0.8×/1×) that plays the story continuously, highlights the sentence being spoken and scrolls gently; tapping a sentence seeks there; per-section audio concatenated by the pipeline with sentence timestamps; tapping a word opens a bubble (reading, meaning, word audio, link to the kanji mini-sheet); long-pressing a sentence shows only that sentence's translation; no full translation anywhere; prep optional (skippable); questions stay. Applies to lore stories (not chapter closings).
+- S8. Lore 02 «Los reyes hermanos» (ja, de), `after: 12`, narrated by Vasilisa in past tense with skepticism like Iliá's legend; uses only decided lore (biblia §4.1: two kings conquered the world with two amulets giving extreme strength for years of life, both died young); does not resolve Q4.
 
 ## Tasks
 
 - T1 [S2] delegated (writer reason: parallel with T2) — German fixes. done (18 findings; #12 adapted for i+1; pnpm content --allow-missing-audio OK, vitest content 59/59)
-- T2 [S3] delegated (writer reason: parallel with T1) — prep word audio + German article. running
+- T2 [S3] delegated — prep word audio + German article. done (pnpm content + pnpm check OK; unittest 25 OK; Risk: item 6, listen by ear)
 - T3 [S4,S5] inline — beat sheet 06–15 in biblia.md §8c. done, approved by user (L7); image table delegated with T5
-- T4 [S6] delegated — de syllabus units a1-17+. pending (after T1)
-- T5 [S4,S6] delegated — ja chapters 06–10. pending (after T3)
-- T6 [S4,S6] delegated — de chapters 06–10. pending (after T3,T4)
-- T7 [S4,S6] delegated — ja chapters 11–15. pending (after T5)
-- T8 [S4,S6] delegated — de chapters 11–15. pending (after T6)
-- T9 [S5] blocked — lore 02 «los reyes hermanos» (ja, de). Blocked: notify the user and agree the story-format changes first.
+- T4 [S6] delegated — de units a1-17…a1-34, a2-01…a2-09 (27, one per lesson; table in commit msg history/T4 report). done; story.json de.to = a2-09
+- T5 [S4,S6] delegated — ja chapters 06–10. done 3380ec1 (47 words, 44 kanji; ja audio generated; pnpm content OK) Parent set story.json ja.to = n5-46; fixed image paths in odd/tasks/fantasy-akitsu-arc-images.md
+- T3b [S4] delegated — image table arte.md §10 (65 rows pending) + pointer in imagenes-pendientes.md. done
+- T6 [S4,S6] delegated — de chapters 06–10. done (247 de clips; parity with ja checked)
+- T7 [S4,S6] delegated — ja chapters 11–15. done (ja audio complete)
+- T8 [S4,S6] delegated — de chapters 11–15. done (pnpm content strict OK)
+- T10 [S4] delegated — neutral words in shared ja grammar/vocab examples; 駅/電気/写真 removed from fantasy preps. done (tokyo lines unchanged; Risk item 3, validator covers both stories)
+- T9 [S5] unblocked (L13) — split into T9a and T9b.
+- T9a [S7] delegated (writer reason: parallel with T9b, disjoint surfaces) — story-mode lore reader + section audio. running
+- T9b [S8] delegated (parallel) — lore 02 content ja+de + images. running
 
 ## Log
 
@@ -35,3 +41,9 @@ Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm
 - L6 (user, Aljoscha): "la 1, pero el amuleto debe esperar, en este arco apenas vamos a contar la historia de los reyes hermanos como contamos la del héroe (que por cierto cuando lleguemos ahí hay que hacer algunos cambios al formato de historias, me avisas), el amuleto se lo darán en una emergencia porque no quedaba de otra, no como premio, tal vez justo antes de la resurrección del demonio."
 - L7 (user): beat sheet §8c "Aprobado tal cual" (names Raikō, Kuzu).
 - L8: T2 blocked on ja one-mora particles in piper_ja.py; parent authorized a short-text fallback (technical, within S3).
+- L9: parent changed raiko de voice de-male-2 → de-male-3 (Volker uses de-male-2 and shares the bridge scene).
+- L10 (user): modern words in shared ja grammar examples → "Ejemplos neutros (Recommended)".
+- L11: ja audio failed on ja/word/jibun (3-kana reading じぶん runs into the filler). Parent raised MAX_UNFILLED_CHARACTERS 2→3 with retries; RED test test_three_kana_word_falls_back_to_no_filler, then GREEN (26 OK); long-text test moved to 4 kana.
+- L12 (user): "lo que no me gusta es el formato, que sean como un montón de oraciones que vas reproduciendo, y la ui de la historia, no sé qué otra propuesta tienes para que se sienta como estar leyendo un pequeño cuento con audio más continuo y que se de clic para ver palabras de forma individual y no la traducción completa"
+- L13 (user): story-mode proposal → "Sí, con escape (Recommended)".
+- L14: pnpm check OK after T8 (211 tests, build OK). Independent feature verifier launched over 6951f10..3476544.
