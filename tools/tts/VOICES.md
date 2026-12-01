@@ -1,6 +1,6 @@
 # Voces de YaldaLang
 
-`generate.py` tiene un adaptador por idioma (`ja`, `de`, `ru`) con la misma interfaz:
+`generate.py` elige el adaptador por perfil de voz; por defecto usa Piper para `ja`, `de` y `ru`. Todos tienen la misma interfaz:
 `parameters(voice)`, `text(tokens, field)` y `generate(text, params, dest)`. Cada personaje de
 `content/stories/<historia>/characters.json` indica en `voices[<idioma>]` el ID de un perfil de
 este documento. Las líneas sin `speaker` (prosa de cierre) y el audio de cada palabra usan el
@@ -117,9 +117,9 @@ app gratis. Si algún día hace falta una voz comercial, se sustituirán (por ej
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `de-male-1` | Aljoscha | `de_DE-thorsten-medium` | `length_scale` 1.15 | 1.5 % | 113 Hz | CC0 | Sí | Sí |
 | `de-male-2` | Volker | `de_DE-thorsten_emotional-medium`, hablante 0 («amused») | `length_scale` 0.98, `pitch_ratio` 0.85 | 8.0 % | 132 Hz | CC0 | Sí | Sí |
-| `de-female-1` | Brunhild, Tsuru | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 7.4 % | 170 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
-| `de-female-2` | Wassilissa | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
-| `de-female-3` | Tanja | `de_DE-kerstin-medium` | `length_scale` 1.3, `noise_scale` 0.333, `pitch_ratio` 1.1 | 12.5 % (una ronda, ver abajo) | 182 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-1` | Brunhild (antes también Tsuru) | `de_DE-kerstin-medium` | `length_scale` 1.15, `noise_scale` 0.333 | 7.4 % | 170 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-2` | Perfil anterior de Wassilissa | `de_DE-kerstin-medium` | `length_scale` 1.03, `noise_scale` 0.333, `pitch_ratio` 0.9 | 6.0 % | 154 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
+| `de-female-3` | Perfil anterior de Tanja; maga de la corte | `de_DE-kerstin-medium` | `length_scale` 1.3, `noise_scale` 0.333, `pitch_ratio` 1.1 | 12.5 % (una ronda, ver abajo) | 182 Hz | CC0 + CC BY 4.0 (base) | Sí, con atribución | Sí, con atribución |
 | `de-male-3` | Mikula | `de_DE-karlsson-low` | `length_scale` 1.06, `pitch_ratio` 0.92 | pendiente (criba: 10.3 % sin ajustes) | ≈110 Hz (estimado) | M-AILABS tipo BSD; afinado desde `en_US-ryan` (CC BY-NC-SA 4.0) | Sí, con atribución y misma licencia | No |
 | `narrator` (de) | Palabras sueltas y prosa sin hablante | `de_DE-thorsten-medium` | `length_scale` 1.25 | — | — | CC0 | Sí | Sí |
 | `ru-male-1` | Volker | `ru_RU-ruslan-medium` | `length_scale` 1.06, `noise_scale` 0.333, `pitch_ratio` 0.92 | 13.3 % | 118 Hz | CC BY-NC-SA 4.0 (base lessac, no comercial) | Sí, con atribución y misma licencia | No |
@@ -400,3 +400,57 @@ una pausa limpia. El nombre del archivo no cambia, porque el hash usa el texto o
 
 El [repositorio de CSS10](https://huggingface.co/ayousanz/piper-plus-css10-ja-6lang/tree/bd0d812)
 conserva los archivos comprobados en la revisión `bd0d812`.
+
+
+## ElevenLabs (fantasía: voces alemanas elegidas en audición)
+
+El adaptador `elevenlabs.py` usa la API REST oficial:
+`POST /v1/text-to-speech/{voice_id}?output_format=pcm_22050`, modelo configurable
+por perfil (`model_id`, por defecto `eleven_multilingual_v2`). Envuelve el PCM en WAV
+mono de 16 bits a 22.050 Hz, compatible con la concatenación de relatos.
+Las líneas japonesas usan su superficie; las palabras su lectura, sin aplicar los
+ajustes de pronunciación exclusivos de Piper.
+
+Los perfiles se declaran en `VOICE_PROFILES` de `elevenlabs.py`, con idioma, ID de voz,
+modelo opcional y `voice_settings` (estabilidad, similitud, estilo y velocidad).
+La audición amplió la prueba a tres personajes en alemán por elección del usuario:
+
+| Perfil | Personaje | Voz | ID de voz | Modelo |
+|---|---|---|---|---|
+| `de-tanya-el` | Tanya (Tanja) | Mila | `dCnu06FiOZma2KVNUoPZ` | `eleven_multilingual_v2` |
+| `de-tsuru-el` | Tsuru | Lucy Fennek (Friendly and Open) | `KXxZd16DiBqt82nbarJx` | `eleven_multilingual_v2` |
+| `de-vasilisa-el` | Vasilisa (Wassilissa), capitana | Selena | `2aL479c8D3QMIPExj0tw` | `eleven_multilingual_v2` |
+
+Los tres conservan los ajustes de la audición: `stability` 0.45, `similarity_boost` 0.75,
+`style` 0.25 y `speed` 0.9. Se eligieron por ID; el nombre de la biblioteca puede cambiar.
+El resto del reparto y todos los idiomas distintos del alemán conservan Piper.
+La selección japonesa sigue pendiente por problemas percibidos de pronunciación;
+se compara superficie frente a lecturas en kana solo en `/tmp/tanya-audition/`.
+Los clips de la audición no forman parte de la caché de producción.
+
+La clave `ELEVEN_LABS_API` se lee del entorno o de `.env` local opcional, sin dependencias.
+Nunca debe guardarse en `.env.example`. Solo el comando explícito de descarga llama a la API:
+
+```sh
+pnpm audio:elevenlabs --dry-run
+pnpm audio:elevenlabs
+pnpm audio
+```
+
+Antes de cualquier síntesis, la descarga muestra los clips pendientes y el total de
+caracteres. Reutiliza los WAV válidos de `tools/tts/cache/elevenlabs/`, que se versionan.
+El hash incluye texto, perfil, ID de voz, modelo y ajustes. `pnpm audio` copia esa caché
+a `generated/audio/` sin llamadas a ElevenLabs; si falta un clip falla y pide descargarlo.
+El despliegue no necesita la clave ni llama a la API. Piper conserva sus hashes.
+
+La cuenta consultada figura en plan **Creator**, de pago (cuota reportada: 131.000).
+Para estas voces y `eleven_multilingual_v2`, generados durante esa suscripción:
+**app gratuita: sí; uso comercial: sí**, sujeto a los términos y derechos aplicables.
+La [ayuda oficial de publicación](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)
+confirma la licencia comercial de los planes de pago y su continuidad después de terminar
+la suscripción. La atribución depende del acuerdo concreto con ElevenLabs: **pendiente de
+confirmar**; no se asume que el plan elimine toda obligación. No extender este permiso a
+Beta Services ni a audio generado en el plan gratuito.
+
+Referencia técnica: [síntesis REST](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
+y [biblioteca de voces](https://elevenlabs.io/docs/api-reference/voices/voice-library/get-shared).

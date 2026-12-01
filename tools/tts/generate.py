@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from piper_espeak import EspeakPiper  # noqa: E402
 from piper_ja import JapanesePiper  # noqa: E402
+from elevenlabs import ElevenLabs, VOICE_PROFILES as ELEVENLABS_PROFILES, load_environment, valid_wav  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -292,6 +293,38 @@ def has_audio(path):
         return False
 
 
+def adapter_for(clip, instances, adapters, root=ROOT):
+    # Existing Piper profiles keep the exact adapter, text and parameters (and therefore hash).
+    external = clip.voice in ELEVENLABS_PROFILES
+    key = (clip.language, "elevenlabs" if external else "piper")
+    if key not in instances:
+        instances[key] = ElevenLabs(root, clip.language) if external else adapters[clip.language](root)
+    return instances[key]
+
+
+def fetch_elevenlabs(content_root, languages, dry_run=False):
+    pending = {}
+    instances = {}
+    for clip in collect(content_root, languages):
+        if clip.voice not in ELEVENLABS_PROFILES:
+            continue
+        adapter = adapter_for(clip, instances, ADAPTERS)
+        params = adapter.parameters(clip.voice)
+        text = adapter.text(clip.tokens, clip.field)
+        name = clip_filename(text, clip.voice, params)
+        if not valid_wav(adapter.cache / name):
+            pending.setdefault(name, (clip, adapter, text, params))
+    total = sum(len(text) for _, _, text, _ in pending.values())
+    for name, (clip, _, text, _) in pending.items():
+        print(f"{clip.key}: {name} · {len(text)} caracteres · {text}")
+    print(f"ElevenLabs: {len(pending)} clips pendientes; total: {total} caracteres", flush=True)
+    if not dry_run:
+        load_environment(ROOT)
+        for name, (_, adapter, text, params) in pending.items():
+            adapter.fetch(text, params, adapter.cache / name)
+    return total
+
+
 def generate(content_root, output, languages, adapters=ADAPTERS):
     clips = collect(content_root, languages)
     if not clips:
@@ -309,14 +342,14 @@ def generate(content_root, output, languages, adapters=ADAPTERS):
     with tempfile.TemporaryDirectory(dir=output) as temporary:
         working = Path(temporary)
         for clip in clips:
-            if clip.language not in instances:
-                instances[clip.language] = adapters[clip.language](ROOT)
-            adapter = instances[clip.language]
+            adapter = adapter_for(clip, instances, adapters)
             try:
                 parameters = adapter.parameters(clip.voice)
                 text = adapter.text(clip.tokens, clip.field)
                 filename = clip_filename(text, clip.voice, parameters)
                 destination = output / filename
+                if clip.voice in ELEVENLABS_PROFILES and not valid_wav(adapter.cache / filename):
+                    raise RuntimeError(f"Falta clip ElevenLabs {filename}; ejecuta pnpm audio:elevenlabs y versiona la caché.")
                 if not has_audio(destination):
                     adapter.generate(text, parameters, working / filename)
                     (working / filename).replace(destination)
@@ -354,8 +387,16 @@ def main(argv=None):
                         help="Carpeta de salida de los WAV y del manifiesto.")
     parser.add_argument("--list", action="store_true",
                         help="Muestra cada clave con su perfil de voz, sin sintetizar.")
+    parser.add_argument("--fetch-elevenlabs", action="store_true",
+                        help="Descarga explícitamente los clips ElevenLabs que faltan en la caché versionada.")
+    parser.add_argument("--dry-run", action="store_true", help="Solo muestra clips y caracteres; no llama a la API.")
     args = parser.parse_args(argv)
+    if args.dry_run and not args.fetch_elevenlabs:
+        parser.error("--dry-run requiere --fetch-elevenlabs")
     languages = args.language or list(ADAPTERS)
+    if args.fetch_elevenlabs:
+        fetch_elevenlabs(args.content_root, languages, args.dry_run)
+        return
     if args.list:
         for clip in collect(args.content_root, languages):
             print(f"{clip.key}\t{clip.voice}")

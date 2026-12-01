@@ -1,4 +1,8 @@
 import json
+import io
+import os
+from contextlib import redirect_stdout
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 import sys
 import tempfile
@@ -9,6 +13,7 @@ import wave
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import generate  # noqa: E402
+import elevenlabs  # noqa: E402
 from piper_espeak import VOICE_PROFILES, EspeakPiper, join_tokens  # noqa: E402
 import piper_ja  # noqa: E402
 from array import array  # noqa: E402
@@ -396,6 +401,143 @@ class JapaneseShortWordTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "pausa antes del relleno"):
             adapter.synthesize_trimmed("なかまだ。", {}, Path("unused.wav"))
         self.assertTrue(all(filler for _, filler in calls))
+
+
+class ElevenLabsTest(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.root = Path(self.directory.name)
+        self.adapter = elevenlabs.ElevenLabs(self.root, "de")
+        self.profile = {"language": "de", "voice_id": "test-voice",
+                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.75,
+                                           "style": 0.25, "speed": 0.9}}
+        self.profiles = unittest.mock.patch.dict(elevenlabs.VOICE_PROFILES, {"de-test-el": self.profile})
+        self.profiles.start()
+        self.env = unittest.mock.patch.dict(os.environ, {"ELEVEN_LABS_API": "test-secret"})
+        self.env.start()
+        self.params = self.adapter.parameters("de-test-el")
+
+    def tearDown(self):
+        self.env.stop()
+        self.profiles.stop()
+        self.directory.cleanup()
+
+    def response(self, pcm=b"\x01\x00" * 100):
+        response = unittest.mock.MagicMock()
+        response.__enter__.return_value.read.return_value = pcm
+        return response
+
+    def test_request_and_pcm_wav(self):
+        destination = self.root / "clip.wav"
+        with unittest.mock.patch.object(elevenlabs.request, "urlopen", return_value=self.response()) as http:
+            self.adapter.fetch("Hallo!", self.params, destination)
+        req = http.call_args.args[0]
+        self.assertEqual(req.full_url, "https://api.elevenlabs.io/v1/text-to-speech/test-voice?output_format=pcm_22050")
+        self.assertEqual(req.get_header("Xi-api-key"), "test-secret")
+        self.assertEqual(json.loads(req.data), {"text": "Hallo!", "model_id": "eleven_multilingual_v2",
+                                               "language_code": "de", "voice_settings": self.profile["voice_settings"]})
+        with wave.open(str(destination), "rb") as audio:
+            self.assertEqual((audio.getnchannels(), audio.getsampwidth(), audio.getframerate()), (1, 2, 22050))
+            self.assertEqual(audio.readframes(100), b"\x01\x00" * 100)
+        with unittest.mock.patch.object(elevenlabs.request, "urlopen") as http:
+            self.assertFalse(self.adapter.fetch("Hallo!", self.params, destination))
+            http.assert_not_called()
+
+    def test_retries_and_secret_safe_errors(self):
+        for code in (429, 500, 503, 401):
+            errors = [HTTPError("test-secret", code, "test-secret", {}, io.BytesIO(b"test-secret"))
+                      for _ in range(4)]
+            with unittest.mock.patch.object(elevenlabs.request, "urlopen", side_effect=errors) as http, \
+                    unittest.mock.patch.object(elevenlabs.time, "sleep"):
+                with self.assertRaises(RuntimeError) as failure:
+                    self.adapter.fetch("Text", self.params, self.root / "bad.wav")
+            self.assertNotIn("test-secret", str(failure.exception))
+            self.assertIn(str(code), str(failure.exception))
+            self.assertEqual(http.call_count, 1 if code == 401 else 4)
+            self.assertFalse((self.root / "bad.wav").exists())
+        with unittest.mock.patch.object(elevenlabs.request, "urlopen", side_effect=URLError("test-secret")):
+            with self.assertRaises(RuntimeError) as failure:
+                elevenlabs.api_request("/v1/voices")
+            self.assertNotIn("test-secret", str(failure.exception))
+
+    def test_invalid_pcm_never_creates_cache_entry(self):
+        for pcm in (b"", b"x"):
+            with unittest.mock.patch.object(elevenlabs.request, "urlopen", return_value=self.response(pcm)):
+                with self.assertRaisesRegex(RuntimeError, "PCM"):
+                    self.adapter.fetch("Text", self.params, self.root / "bad.wav")
+            self.assertFalse((self.root / "bad.wav").exists())
+
+    def fixture(self):
+        build_fixture(self.root / "content")
+        cast = self.root / "content/stories/fable/characters.json"
+        data = generate.read_json(cast)
+        data[1]["voices"]["de"] = "de-test-el"
+        write(cast, data)
+
+    def test_offline_cache_miss_and_hit(self):
+        self.fixture()
+        with unittest.mock.patch.object(generate, "ElevenLabs", return_value=self.adapter), \
+                unittest.mock.patch.object(elevenlabs.request, "urlopen") as http:
+            with self.assertRaisesRegex(ValueError, r"fable/de/c1-l1-1:.*[a-f0-9]{64}.wav.*pnpm audio:elevenlabs"):
+                generate.generate(self.root / "content", self.root / "audio", ["de"], {"de": FakeAdapter})
+            name = generate.clip_filename("Das Haus!", "de-test-el", self.params)
+            self.adapter.cache.mkdir(parents=True)
+            FakeAdapter(self.root).generate("x", {}, self.adapter.cache / name)
+            manifest = generate.generate(self.root / "content", self.root / "audio", ["de"], {"de": FakeAdapter})
+            self.assertEqual(manifest["fable/de/c1-l1-1"], name)
+            self.assertEqual((self.root / "audio" / name).read_bytes(), (self.adapter.cache / name).read_bytes())
+            # A generated copy cannot hide a missing versioned clip from the next checkout.
+            (self.adapter.cache / name).unlink()
+            with self.assertRaisesRegex(ValueError, "pnpm audio:elevenlabs"):
+                generate.generate(self.root / "content", self.root / "audio", ["de"], {"de": FakeAdapter})
+            http.assert_not_called()
+
+    def test_dry_run_counts_only_unique_misses_without_network(self):
+        self.fixture()
+        with unittest.mock.patch.object(generate, "ElevenLabs", return_value=self.adapter), \
+                unittest.mock.patch.object(elevenlabs.request, "urlopen") as http:
+            output = io.StringIO()
+            with redirect_stdout(output):
+                total = generate.fetch_elevenlabs(self.root / "content", ["de"], dry_run=True)
+            self.assertEqual(total, len("Das Haus!"))
+            self.assertIn("1 clips pendientes; total: 9 caracteres", output.getvalue())
+            self.assertFalse(self.adapter.cache.exists())
+            with unittest.mock.patch.object(elevenlabs.request, "urlopen", return_value=self.response()):
+                generate.fetch_elevenlabs(self.root / "content", ["de"])
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(generate.fetch_elevenlabs(self.root / "content", ["de"], dry_run=True), 0)
+            http.assert_not_called()
+
+    def test_japanese_surface_and_reading(self):
+        adapter = elevenlabs.ElevenLabs(self.root, "ja")
+        self.assertEqual(adapter.text([token("魔女", "まじょ")], "surface"), "魔女")
+        self.assertEqual(adapter.text([token("魔女", "まじょ")], "reading"), "まじょ")
+
+    def test_piper_routes_and_hashes_are_unchanged_for_every_current_clip(self):
+        instances = {}
+        for clip in generate.collect(generate.ROOT / "content", list(generate.ADAPTERS)):
+            if clip.voice in elevenlabs.VOICE_PROFILES:
+                continue
+            routed = generate.adapter_for(clip, instances, generate.ADAPTERS)
+            original = generate.ADAPTERS[clip.language](generate.ROOT)
+            # Synthetic model hashes avoid requiring installed models in unit tests.
+            model = original.profiles[clip.voice]["model"] if hasattr(original, "profiles") else piper_ja.VOICE_PROFILES[clip.voice]["model"]
+            hashes = {"model_hash": "fixed-model", "config_hash": "fixed-config"}
+            routed.model_hashes[model] = original.model_hashes[model] = hashes
+            old = generate.clip_filename(original.text(clip.tokens, clip.field), clip.voice, original.parameters(clip.voice))
+            new = generate.clip_filename(routed.text(clip.tokens, clip.field), clip.voice, routed.parameters(clip.voice))
+            self.assertEqual(new, old, clip.key)
+
+    def test_optional_dotenv_and_process_precedence(self):
+        with unittest.mock.patch.dict(os.environ, {}, clear=True):
+            elevenlabs.load_environment(self.root)  # Missing file is fine.
+            self.assertNotIn("ELEVEN_LABS_API", os.environ)
+            (self.root / ".env").write_text('OTHER=ignored\nELEVEN_LABS_API="file-secret"\n')
+            elevenlabs.load_environment(self.root)
+            self.assertEqual(os.environ["ELEVEN_LABS_API"], "file-secret")
+            os.environ["ELEVEN_LABS_API"] = "process-secret"
+            elevenlabs.load_environment(self.root)
+            self.assertEqual(os.environ["ELEVEN_LABS_API"], "process-secret")
 
 
 if __name__ == "__main__":

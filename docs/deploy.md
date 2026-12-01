@@ -18,6 +18,7 @@ retire con `lab rm yaldalang`.
 Desde la raíz del repositorio, usa Node 26 y pnpm 12. Prepara Piper Plus y las
 voces en la ruta indicada en la [guía de voces](../tools/tts/VOICES.md).
 Ejecuta estos comandos en la misma terminal.
+`pnpm audio` funciona sin red: descarga antes los clips de ElevenLabs con `pnpm audio:elevenlabs` y commitea su caché; el despliegue nunca llama a esa API.
 
 ```sh
 pnpm install --frozen-lockfile
