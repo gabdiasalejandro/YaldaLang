@@ -1,4 +1,5 @@
-import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises'
+import { readFile, readdir, stat } from 'node:fs/promises'
+import { OutputWriter } from './output'
 import { join } from 'node:path'
 import { z } from 'zod'
 import { languagePack } from '../../packages/shared/src/languages'
@@ -65,12 +66,9 @@ for (const doc of artDocs) {
   for (const match of (await readFile(doc, 'utf8')).matchAll(/`((?:[a-z0-9-]+\/)+[a-z0-9-]+\.webp)`/g)) images.add('/' + match[1])
 }
 
-await rm(join(out, 'content'), { recursive: true, force: true })
-await rm(join(out, 'stories'), { recursive: true, force: true })
-const writeOut = async (path: string, data: unknown) => {
-  await mkdir(join(out, path, '..'), { recursive: true })
-  await writeFile(join(out, path), JSON.stringify(data))
-}
+// Replaced in place and pruned at the end, so the dev server never sees these folders empty.
+const output = new OutputWriter(out, ['content', 'stories'])
+const writeOut = (path: string, data: unknown) => output.write(path, data)
 
 const catalogs = new Map<string, LanguageCatalog>()
 const audioFiles = new Set<string>()
@@ -160,6 +158,7 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
   if (declared) index.push(declared)
 }
 await writeOut('stories/index.json', index)
+await output.prune()
 
 // A forms rule no story declares never reaches the deck; it is a warning (see `undeclaredForms`).
 for (const [lang, catalog] of catalogs) {
