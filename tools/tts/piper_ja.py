@@ -63,10 +63,10 @@ MIN_PAUSE_SECONDS = 0.06
 MAX_FILLER_SECONDS = 0.6
 FADE_SECONDS = 0.015
 SYNTHESIS_ATTEMPTS = 4
-# One-mora words (particles: わ。, が。) always run into the filler. Texts this short, without
+# One-mora words (particles: わ。, が。) and some three-kana words (じぶん。) run into the filler. Texts this short, without
 # their final punctuation, are synthesized without the filler as a last resort and only lose
 # their trailing silence.
-MAX_UNFILLED_CHARACTERS = 2
+MAX_UNFILLED_CHARACTERS = 3
 # Tokens OpenJTalk misreads, spoken from their stored kana reading instead. Kana is not used
 # everywhere because OpenJTalk reads kana は as the particle わ (はいって → わいって).
 KANA_READINGS = {
@@ -207,10 +207,11 @@ class JapanesePiper:
                 if cut is not None:
                     return samples[:cut], model_rate
         if len(text.rstrip("。？！?!…")) <= MAX_UNFILLED_CHARACTERS:
-            samples, model_rate = self.synthesize(text, parameters, source, filler="")
-            trimmed = trim_trailing_silence(samples, model_rate)
-            if trimmed is not None:
-                return trimmed, model_rate
+            for _ in range(SYNTHESIS_ATTEMPTS):
+                samples, model_rate = self.synthesize(text, parameters, source, filler="")
+                trimmed = trim_trailing_silence(samples, model_rate)
+                if trimmed is not None:
+                    return trimmed, model_rate
         raise ValueError("No se encontró la pausa antes del relleno")
 
     def generate(self, text, parameters, destination):

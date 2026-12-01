@@ -316,10 +316,15 @@ class JapaneseShortWordTest(unittest.TestCase):
         self.assertEqual(calls, [("なかま。", piper_ja.END_FILLER)])
         self.assertEqual(len(samples), 200)
 
+    def test_three_kana_word_falls_back_to_no_filler(self):
+        adapter, calls = self.adapter(joins_filler="じぶん")
+        adapter.synthesize_trimmed("じぶん。", {}, Path("unused.wav"))
+        self.assertEqual(calls[-1], ("じぶん。", ""))
+
     def test_long_text_without_pause_still_fails(self):
-        adapter, calls = self.adapter(joins_filler="なかま")
+        adapter, calls = self.adapter(joins_filler="なかまだ")
         with self.assertRaisesRegex(ValueError, "pausa antes del relleno"):
-            adapter.synthesize_trimmed("なかま。", {}, Path("unused.wav"))
+            adapter.synthesize_trimmed("なかまだ。", {}, Path("unused.wav"))
         self.assertTrue(all(filler for _, filler in calls))
 
 
