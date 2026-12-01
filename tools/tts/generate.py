@@ -2,6 +2,7 @@
 
 Layout (docs/arquitectura-remake.md §2):
   content/stories/<story>/characters.json        voices[lang] -> voice profile id
+  content/stories/<story>/tts.json               optional directions, tempo and voice overrides
   content/stories/<story>/<lang>/chapters/*.json  recap, scene lines, closing prose
   content/stories/<story>/<lang>/lore/*.json      lore section lines and lore cards
   content/languages/<lang>/vocab/*.json           words; a clip per prep word (`prep.vocab`)
@@ -51,6 +52,8 @@ class Clip:
     voice: str
     tokens: list
     field: str
+    direction: tuple = ()
+    tempo: float = 1.0
 
 
 def read_json(path):
@@ -117,12 +120,41 @@ def voice_for(cast, speaker, language, where):
     return voice
 
 
+def story_audio_config(story_dir):
+    """Optional editorial TTS directions; they never alter the text shown by the app."""
+    path = story_dir / "tts.json"
+    if not path.exists():
+        return {}
+    config = read_json(path)
+    if not isinstance(config, dict):
+        raise ValueError(f"{path}: se esperaba un objeto de configuración")
+    if set(config) - {"narratorVoices", "directions", "tempos", "voiceOverrides"}:
+        raise ValueError(f"{path}: claves de audio desconocidas")
+    for name, values in config.items():
+        if not isinstance(values, dict):
+            raise ValueError(f"{path}: {name} debe ser un objeto")
+    for name in ("narratorVoices", "voiceOverrides"):
+        if any(not isinstance(value, str) or not value for value in config.get(name, {}).values()):
+            raise ValueError(f"{path}: perfiles inválidos en {name}")
+    for key, tags in config.get("directions", {}).items():
+        if not isinstance(tags, list) or not tags or any(
+                not isinstance(tag, str) or not tag or not all(c.isalpha() or c == " " for c in tag)
+                for tag in tags):
+            raise ValueError(f"{path}: dirección inválida en {key}")
+    for key, tempo in config.get("tempos", {}).items():
+        if not isinstance(tempo, (int, float)) or isinstance(tempo, bool) or not 0.5 <= tempo <= 2:
+            raise ValueError(f"{path}: tempo inválido en {key}")
+    return config
+
+
 def story_clips(content_root, languages):
     stories = content_root / "stories"
     if not stories.is_dir():
         return
     for story_dir in sorted(path for path in stories.iterdir() if path.is_dir()):
         cast = characters(story_dir)
+        config = story_audio_config(story_dir)
+        seen = set()
         for language in languages:
             for folder, lines in STORY_FILES:
                 files = story_dir / language / folder
@@ -136,8 +168,18 @@ def story_clips(content_root, languages):
                         if "tokens" not in line:
                             continue  # Narration in the interface language: no studied-language audio.
                         voice = voice_for(cast, line.get("speaker"), language, where)
+                        key = f"{language}/{line['id']}"
+                        seen.add(key)
+                        if line.get("speaker") is None:
+                            voice = config.get("narratorVoices", {}).get(language, voice)
+                        voice = config.get("voiceOverrides", {}).get(key, voice)
                         yield Clip(f"{story_dir.name}/{language}/{line['id']}", language, voice,
-                                   line["tokens"], "surface")
+                                   line["tokens"], "surface", tuple(config.get("directions", {}).get(key, [])),
+                                   config.get("tempos", {}).get(key, 1.0))
+        configured = set(config.get("directions", {})) | set(config.get("tempos", {})) | set(config.get("voiceOverrides", {}))
+        unknown = {key for key in configured if key.split("/")[0] in languages and key not in seen}
+        if unknown:
+            raise ValueError(f"{story_dir}/tts.json: líneas desconocidas: {', '.join(sorted(unknown))}")
 
 
 def section_key(story, language, lore_id, number):
@@ -303,6 +345,19 @@ def adapter_for(clip, instances, adapters, root=ROOT):
     return instances[key]
 
 
+def clip_spec(clip, adapter):
+    params = adapter.parameters(clip.voice)
+    text = adapter.text(clip.tokens, params.get("spoken_field", clip.field))
+    if clip.direction or clip.tempo != 1:
+        if params.get("model_id") != "eleven_v4":
+            raise ValueError(f"{clip.key}: dirección/tempo requiere un perfil Eleven v4")
+        if clip.direction:
+            text = " ".join(f"[{tag}]" for tag in clip.direction) + " " + text
+        if clip.tempo != 1:
+            params = params | {"tempo": clip.tempo, "tempo_engine": "ffmpeg-atempo-v1"}
+    return text, params, clip_filename(text, clip.voice, params)
+
+
 def fetch_elevenlabs(content_root, languages, dry_run=False):
     pending = {}
     instances = {}
@@ -310,9 +365,7 @@ def fetch_elevenlabs(content_root, languages, dry_run=False):
         if clip.voice not in ELEVENLABS_PROFILES:
             continue
         adapter = adapter_for(clip, instances, ADAPTERS)
-        params = adapter.parameters(clip.voice)
-        text = adapter.text(clip.tokens, clip.field)
-        name = clip_filename(text, clip.voice, params)
+        text, params, name = clip_spec(clip, adapter)
         if not valid_wav(adapter.cache / name):
             pending.setdefault(name, (clip, adapter, text, params))
     total = sum(len(text) for _, _, text, _ in pending.values())
@@ -350,9 +403,7 @@ def generate(content_root, output, languages, adapters=ADAPTERS):
         for clip in clips:
             adapter = adapter_for(clip, instances, adapters)
             try:
-                parameters = adapter.parameters(clip.voice)
-                text = adapter.text(clip.tokens, clip.field)
-                filename = clip_filename(text, clip.voice, parameters)
+                text, parameters, filename = clip_spec(clip, adapter)
                 destination = output / filename
                 if clip.voice in ELEVENLABS_PROFILES and not valid_wav(adapter.cache / filename):
                     raise RuntimeError(f"Falta clip ElevenLabs {filename}; ejecuta pnpm audio:elevenlabs y versiona la caché.")

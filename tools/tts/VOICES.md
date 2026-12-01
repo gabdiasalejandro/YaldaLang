@@ -3,7 +3,8 @@
 `generate.py` elige el adaptador por perfil de voz; por defecto usa Piper para `ja`, `de` y `ru`. Todos tienen la misma interfaz:
 `parameters(voice)`, `text(tokens, field)` y `generate(text, params, dest)`. Cada personaje de
 `content/stories/<historia>/characters.json` indica en `voices[<idioma>]` el ID de un perfil de
-este documento. Las líneas sin `speaker` (prosa de cierre) usan el perfil `narrator` del idioma.
+este documento. Las líneas sin `speaker` (prosa de cierre) usan `narrator`, salvo la
+sustitución explícita de `narratorVoices` en el `tts.json` de la historia.
 Las palabras de preparación y flashcards usan `STUDY_VOICES` de `elevenlabs.py` para alemán y
 japonés; el resto conserva `narrator`. La voz de estudio es independiente del reparto.
 
@@ -403,57 +404,71 @@ El [repositorio de CSS10](https://huggingface.co/ayousanz/piper-plus-css10-ja-6l
 conserva los archivos comprobados en la revisión `bd0d812`.
 
 
-## ElevenLabs (reparto de fantasía y voces neutras de estudio)
+## ElevenLabs v4 (fantasía y mazo compartido)
 
-El adaptador `elevenlabs.py` usa la API REST oficial:
-`POST /v1/text-to-speech/{voice_id}?output_format=pcm_22050`, modelo configurable
-por perfil (`model_id`, por defecto `eleven_multilingual_v2`). Envuelve el PCM en WAV
-mono de 16 bits a 22.050 Hz, compatible con la concatenación de relatos.
-Las líneas japonesas usan su superficie; las palabras su lectura, sin aplicar los
-ajustes de pronunciación exclusivos de Piper.
+El reparto aprobado de fantasía usa `eleven_v4` en alemán y japonés. Los IDs, el
+modelo y los ajustes viven en `tools/tts/fantasy-voices.json`; `characters.json`
+solo referencia perfiles. Se conservan los perfiles de las pruebas anteriores en
+`elevenlabs.py` para no cambiar sus hashes. Tokio conserva sus perfiles de personaje
+y su narración; ruso continúa con Piper.
 
-Los perfiles se declaran en `VOICE_PROFILES` de `elevenlabs.py`, con idioma, ID de voz,
-modelo opcional y `voice_settings` (estabilidad, similitud, estilo y velocidad).
-La audición amplió la prueba a tres personajes en alemán por elección del usuario:
-
-| Perfil | Personaje | Voz | ID de voz | Modelo |
+| Personaje | Perfil alemán | Voz alemana | Perfil japonés | Voz japonesa |
 |---|---|---|---|---|
-| `de-tanya-el` | Tanya (Tanja) | Mila | `dCnu06FiOZma2KVNUoPZ` | `eleven_multilingual_v2` |
-| `de-tsuru-el` | Tsuru | Lucy Fennek (Friendly and Open) | `KXxZd16DiBqt82nbarJx` | `eleven_multilingual_v2` |
-| `de-vasilisa-el` | Vasilisa (Wassilissa), capitana | Selena | `2aL479c8D3QMIPExj0tw` | `eleven_multilingual_v2` |
+| Aljoscha | `de-fantasy-aljoscha-v4` | Ben - Effortless and Casual (`aTTiK3YzK3dXETpuDE2h`) | `ja-fantasy-aljoscha-v4` | Akira - Bright, Clear & Friendly (`CtUbzbpXB2NakSL8sYID`) |
+| Brunhild | `de-fantasy-brunhild-v4` | Anna - Excited & Journalistic  (`DEZHhPbmb8LVZmWufkCh`) | `ja-fantasy-brunhild-v4` | itsuki - Anime energetic voice (`oAlEJuW30knHWhA6cF0e`) |
+| Tsuru | `de-fantasy-tsuru-v4` | Lucy Fennek -  Friendly and Open (`KXxZd16DiBqt82nbarJx`) | `ja-fantasy-tsuru-v4` | Shizuka - Natural and Soft (`WQz3clzUdMqvBf0jswZQ`) |
+| Volker | `de-fantasy-volker-v4` | Charlie Chatlin - Real & Casual (`vmVmHDKBkkCgbLVIOJRb`) | `ja-fantasy-volker-v4` | Minto - Encouraging, Clear and Steady (`lfG6BR3yQRoBrnUm4Z8N`) |
+| Vasilisa · capitana | `de-fantasy-vasilisa-v4` | Clara - Warm, clear & Calm (`E13qNLHLLuVPKQvesCoy`) | `ja-fantasy-vasilisa-v4` | Kazusa - Warm, Measured and Soft (`TTFPf9GdFfg1WOEncIAI`) |
+| Tanya | `de-fantasy-tanya-v4` | Mila - Confident and Opinionated (`dCnu06FiOZma2KVNUoPZ`) | `ja-fantasy-tanya-v4` | Ayame - Anime (`Y1JL3teRC0POFnlfftJe`) |
+| Mikula | `de-fantasy-mikula-v4` | Otto - Casual and Normal (`FTNCalFNG5bRnkkaP5Ug`) | `ja-fantasy-mikula-v4` | Ishibashi - Inviting, Natural and Smoky (`Mv8AjrYZCBkdsmDHNwcB`) |
+| Raikō | `de-fantasy-raiko-v4` | Juan - Understanding and Serious (`lx8LAX2EUAKftVz0Dk5z`) | `ja-fantasy-raiko-v4` | Nayuta - Dark Anime Hero (`ZcX76PwFSkrkyI78RBTK`) |
+| Kuzu | `de-fantasy-kuzu-v4` | Jorin - Captivating and Soft (`wloRHjPaKZv3ucH7TQOT`) | `ja-fantasy-kuzu-v4` | Ritsuto - Anime Prince Voice (`A4AyGcPAjb1pHgflyZZp`) |
+| Berendéi | `de-fantasy-berendei-v4` | Helmut - Distinctive and Authentic (`5KvpaGteYkNayiswuX2h`) | `ja-fantasy-berendei-v4` | Jun - Calm, Clear and Husky (`JOcmGzB8OFjY8MhjHHEf`) |
+| Maga de la corte | `de-fantasy-court-mage-v4` | Annika - Calm, Confident and Pleasant (`ViKqgJNeCiWZlYgHiAOO`) | `ja-fantasy-court-mage-v4` | Konoha - Professional JP Explainer (`T7yYq3WpB94yAuOXraRi`) |
+| Anciano del pueblo | `de-fantasy-elder-v4` | William - Soothing and Calm (`oae6GCCzwoEbfc5FHdEu`) | `ja-fantasy-elder-v4` | Akio - 47-Year Japanese Authority (`eRD4wLHoHH7P30TZIexm`) |
+| Voz neutra · masculina | `de-fantasy-study-v4` | Johannes - Clear and Neutral (`r8MyP4qUsq5WFFSkPdfV`) | `ja-fantasy-study-v4` | Koichi Takase - Clear and Measured (`aEdqPekRcUrJjvnAh1Eb`) |
+| Iliá · reserva futura | `de-fantasy-ilia-v4` | Leon Stern - Rich and Deep (`re2r5d74PqDzicySNW0I`) | `ja-fantasy-ilia-v4` | Kenshow - Conviction, Leadership (`VDClGpojHSdifnTtoT9y`) |
+| Adramor · reserva futura | `de-fantasy-adramor-v4` | Anton - Formal and Strong (`Ay1WwRHxUsu3hEeAp8JZ`) | `ja-fantasy-adramor-v4` | Hiro - Ultra Deep Japanese Voice (`qaCSabKToUUT4sTqBZtz`) |
+| Señor oscuro · reserva futura | `de-fantasy-dark-lord-v4` | Niander Wallace - Mature, Deep (`bAFkvitDGeDMmqo9gJzO`) | `ja-fantasy-dark-lord-v4` | Henry - Neutral, Clear and Smoky (`2UGDsJpBJAiAlF0jQQ7x`) |
 
-Los tres conservan los ajustes de la audición: `stability` 0.45, `similarity_boost` 0.75,
-`style` 0.25 y `speed` 0.9. Se eligieron por ID; el nombre de la biblioteca puede cambiar.
-El resto del reparto conserva Piper, incluidos todos los personajes japoneses.
-La selección japonesa de personajes sigue pendiente; la prueba en kana fue aprobada
-para pronunciación y se compara ahora actuación con v3/v4 en `/tmp/tanya-audition/`.
-Los clips de la audición no forman parte de la caché de producción.
+Tanya usa la opción 1 (Mila/Ayame); Vasilisa, la opción 2 (Clara/Kazusa). Los tres
+perfiles de figuras futuras quedan reservados: no generan clips sin líneas publicadas.
+Los personajes usan estabilidad 0.5 y similitud 0.75; las voces neutras masculinas,
+estabilidad 0.75 y similitud 0.75. V4 no recibe `style` ni `speed`.
 
-### Voces neutras para palabras y flashcards
+### Pronunciación, actuación y ritmo
 
-| Perfil | Idioma | Voz | ID de voz | Modelo |
-|---|---|---|---|---|
-| `de-study-el` | Alemán | Carola (Sharp and Clear) | `K75lPKuh15SyVhQC1LrE` | `eleven_multilingual_v2` |
-| `ja-study-el` | Japonés | Hana (Clear Japanese Narrator) | `oRjJxMXs2RKFFbRt3qwK` | `eleven_multilingual_v2` |
+- Todas las líneas japonesas de estos perfiles se envían desde `reading`, en kana,
+  incluidas las partículas con su pronunciación (`は` → `わ`). El texto visible sigue
+  en kanji. Las palabras japonesas también usan su lectura; las alemanas conservan
+  el artículo de género.
+- `content/stories/fantasy/tts.json` contiene direcciones explícitas por
+  `<idioma>/<idLínea>` y perfiles para las frases sin hablante. Las etiquetas actúan
+  sobre la intervención concreta; no se fija una emoción permanente por personaje.
+  Se parte de las expresiones de las viñetas y preguntas; las líneas sin dirección
+  se interpretan naturalmente. La narración conserva su tono narrativo. En las cuatro
+  líneas donde Kuzu lleva el rostro de Tsuru, `voiceOverrides` usa su voz para no revelar
+  la suplantación antes de tiempo; el resto usa su propia voz.
+- Las voces de Aljoscha, Volker y Raikō se ajustan a 0.9× en capítulos 1–5 y 0.95×
+  en 6–10; después van a ritmo natural. Solo se ajustan sus diálogos. Las voces calmadas,
+  la narración y las palabras van a ritmo natural.
+- V4 no aplica `speed`. El comando explícito de descarga usa **ffmpeg con `atempo`**
+  para conservar el tono, sin reinterpretar la tasa de muestreo. Se necesita `ffmpeg`
+  instalado solo para descargar clips con ajuste de ritmo, no para compilar, desplegar
+  ni generar desde la caché. Es una pauta editorial por tramo, no una adaptación
+  automática al dominio individual del alumno.
+- Las tarjetas comparten audio por idioma: Johannes y Koichi Takase se usan en todas
+  las palabras de alemán y japonés, incluidas las de Tokio. Cambiar la voz no cambia
+  IDs, progreso ni historial. Los ejemplos de oración aún no tienen clips independientes.
 
-Elegidas por sus perfiles de narración educativa nativa. Ajustes: estabilidad 0.75,
-similitud 0.75, estilo 0 y velocidad 0.9, sin etiquetas de actuación. Se envía la lectura
-kana en japonés y se conserva el artículo de género en las palabras alemanas. Las
-palabras de ambas historias comparten estos perfiles y su caché; no cambian los
-narradores de la historia ni los personajes. Los ejemplos de oración aún no tienen
-clips independientes en el pipeline; estas voces quedan como referencia para ese uso.
+### Descarga explícita y caché sin red
 
-### Audición de actuación y coste
+El adaptador usa `POST /v1/text-to-speech/{voice_id}?output_format=pcm_22050` y envuelve
+el PCM en WAV mono de 16 bits a 22.050 Hz. Los relatos continúan concatenando los
+clips y calculando sus tiempos de oración después del ajuste de ritmo.
 
-La audición compara `eleven_v3` y `eleven_v4` (estabilidad 0.5 y similitud 0.75), con
-entrada neutra o etiquetas `[mischievously]`, `[whispers]` y `[scared]`. No se cambian
-los modelos de los personajes hasta elegir el resultado. La selección de modelos de
-la cuenta reporta multiplicador 1.0 para v2, v3 y v4; las etiquetas cuentan como
-caracteres y cada toma nueva consume cuota. Véase el [cálculo oficial de caracteres](https://elevenlabs.io/docs/help-center/account/general/how-is-character-length-calculated)
-y las [tarifas API](https://elevenlabs.io/pricing/api). Las muestras quedan fuera del repo.
-
-La clave `ELEVEN_LABS_API` se lee del entorno o de `.env` local opcional, sin dependencias.
-Nunca debe guardarse en `.env.example`. Solo el comando explícito de descarga llama a la API:
+`ELEVEN_LABS_API` se lee del entorno o de `.env` local opcional, sin dependencias Python.
+Nunca debe guardarse en `.env.example`. Solo el comando explícito llama a la API:
 
 ```sh
 pnpm audio:elevenlabs --dry-run
@@ -461,21 +476,28 @@ pnpm audio:elevenlabs
 pnpm audio
 ```
 
-Antes de cualquier síntesis, la descarga muestra los clips pendientes y el total de
-caracteres. Descarga como máximo tres clips en paralelo, con reintentos acotados.
-Reutiliza los WAV válidos de `tools/tts/cache/elevenlabs/`, que se versionan.
-El hash incluye texto, perfil, ID de voz, modelo y ajustes. `pnpm audio` copia esa caché
-a `generated/audio/` sin llamadas a ElevenLabs; si falta un clip falla y pide descargarlo.
-El despliegue no necesita la clave ni llama a la API. Piper conserva sus hashes.
+El primer comando muestra archivos y caracteres pendientes sin peticiones. La descarga
+usa hasta tres peticiones paralelas y reintentos acotados. Cada WAV válido se reutiliza
+por su hash de texto enviado (incluidas etiquetas), perfil, modelo, ID, ajustes y tempo.
+La caché `tools/tts/cache/elevenlabs/` se versiona. `pnpm audio` la copia a `generated/audio/`
+sin red y falla si falta un clip; el despliegue nunca llama a ElevenLabs.
 
-La cuenta consultada figura en plan **Creator**, de pago (cuota reportada: 131.000).
-Para estas voces y `eleven_multilingual_v2`, generados durante esa suscripción:
-**app gratuita: sí; uso comercial: sí**, sujeto a los términos y derechos aplicables.
-La [ayuda oficial de publicación](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)
-confirma la licencia comercial de los planes de pago y su continuidad después de terminar
-la suscripción. La atribución depende del acuerdo concreto con ElevenLabs: **pendiente de
-confirmar**; no se asume que el plan elimine toda obligación. No extender este permiso a
-Beta Services ni a audio generado en el plan gratuito.
+Las direcciones y los tempos de líneas inexistentes o inválidas hacen fallar `pnpm audio`.
+El protocolo editorial y sus claves se describen en `tts.json`; para añadir una escena,
+se revisa su dirección y ritmo antes de ejecutar la descarga y versionar su caché.
 
-Referencia técnica: [síntesis REST](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
-y [biblioteca de voces](https://elevenlabs.io/docs/api-reference/voices/voice-library/get-shared).
+### Licencia y coste
+
+La cuenta consultada tiene plan **Creator**, de pago. Para el audio generado durante
+esa suscripción con v4: **app gratuita: sí; uso comercial: sí**, sujeto a los términos
+y derechos aplicables. La atribución depende del acuerdo con ElevenLabs: **pendiente de
+confirmar**. No se extiende este permiso a Beta Services ni a audio generado fuera de
+la suscripción de pago. [Publicación y licencia](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform).
+
+Las candidatas elegidas tenían multiplicador de biblioteca 1.0. La audición v4 de
+2.871 caracteres consumió 1.334 créditos en esta cuenta; la tarifa efectiva puede
+cambiar. Las etiquetas cuentan como caracteres y repetir una toma consume cuota.
+Ajustar `atempo`, concatenar relatos, reutilizar la caché y desplegar no consumen créditos.
+[Facturación](https://elevenlabs.io/docs/overview/administration/billing) ·
+[Conteo de caracteres](https://elevenlabs.io/docs/help-center/account/general/how-is-character-length-calculated) ·
+[Síntesis REST](https://elevenlabs.io/docs/api-reference/text-to-speech/convert).

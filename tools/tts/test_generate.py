@@ -1,6 +1,8 @@
 import json
 import io
 import os
+import math
+import shutil
 from contextlib import redirect_stdout
 from urllib.error import HTTPError, URLError
 from pathlib import Path
@@ -461,6 +463,8 @@ class ElevenLabsTest(unittest.TestCase):
             self.assertIn(str(code), str(failure.exception))
             self.assertEqual(http.call_count, 1 if code == 401 else 4)
             self.assertFalse((self.root / "bad.wav").exists())
+            for error in errors:
+                error.close()
         with unittest.mock.patch.object(elevenlabs.request, "urlopen", side_effect=URLError("test-secret")):
             with self.assertRaises(RuntimeError) as failure:
                 elevenlabs.api_request("/v1/voices")
@@ -546,6 +550,86 @@ class ElevenLabsTest(unittest.TestCase):
             old = generate.clip_filename(original.text(clip.tokens, clip.field), clip.voice, original.parameters(clip.voice))
             new = generate.clip_filename(routed.text(clip.tokens, clip.field), clip.voice, routed.parameters(clip.voice))
             self.assertEqual(new, old, clip.key)
+
+
+    def test_v4_kana_direction_and_tempo_are_hashed_and_not_sent_as_settings(self):
+        adapter = elevenlabs.ElevenLabs(self.root, "ja")
+        clip = generate.Clip("fantasy/ja/test", "ja", "ja-fantasy-tanya-v4",
+                             [token("私は魔女", "わたしわまじょ")], "surface", ("scared",), 0.9)
+        text, params, name = generate.clip_spec(clip, adapter)
+        self.assertEqual(text, "[scared] わたしわまじょ")
+        self.assertEqual(params["model_id"], "eleven_v4")
+        self.assertEqual(params["tempo"], 0.9)
+        self.assertEqual(set(params["voice_settings"]), {"stability", "similarity_boost"})
+        plain = generate.Clip(clip.key, clip.language, clip.voice, clip.tokens, clip.field)
+        self.assertNotEqual(name, generate.clip_spec(plain, adapter)[2])
+        with unittest.mock.patch.object(elevenlabs.request, "urlopen", return_value=self.response()) as http:
+            # No tempo adjustment here: inspect the API payload independently of ffmpeg.
+            adapter.fetch(text, {k: v for k, v in params.items() if k not in ("tempo", "tempo_engine")}, self.root / "v4.wav")
+        payload = json.loads(http.call_args.args[0].data)
+        self.assertEqual(payload["model_id"], "eleven_v4")
+        self.assertEqual(payload["text"], text)
+        self.assertNotIn("tempo", payload)
+        self.assertNotIn("speed", payload["voice_settings"])
+
+    def test_directions_require_v4_and_known_lines(self):
+        self.fixture()
+        plan = self.root / "content/stories/fable/tts.json"
+        write(plan, {"directions": {"de/typo": ["scared"]}})
+        with self.assertRaisesRegex(ValueError, "líneas desconocidas.*de/typo"):
+            generate.collect(self.root / "content", ["de"])
+        write(plan, {"directions": {"de/c1-l1-1": ["[bad]"]}})
+        with self.assertRaisesRegex(ValueError, "dirección inválida"):
+            generate.collect(self.root / "content", ["de"])
+        clip = generate.Clip("fable/de/test", "de", "de-test-el", [token("Hallo")], "surface", ("scared",))
+        with self.assertRaisesRegex(ValueError, "requiere un perfil Eleven v4"):
+            generate.clip_spec(clip, self.adapter)
+
+    def test_missing_ffmpeg_fails_before_paid_request(self):
+        with unittest.mock.patch.object(elevenlabs.shutil, "which", return_value=None), \
+                unittest.mock.patch.object(elevenlabs.request, "urlopen") as http:
+            with self.assertRaisesRegex(RuntimeError, "Falta ffmpeg"):
+                self.adapter.fetch("Hallo", self.params | {"tempo": 0.9}, self.root / "slow.wav")
+            http.assert_not_called()
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg opcional para descargar clips con tempo")
+    def test_tempo_extends_duration_without_lowering_pitch(self):
+        samples = array("h", (round(8000 * math.sin(2 * math.pi * 440 * i / 22050)) for i in range(22050)))
+        dest = self.root / "slow.wav"
+        with unittest.mock.patch.object(elevenlabs.request, "urlopen", return_value=self.response(samples.tobytes())):
+            self.adapter.fetch("Hallo", self.params | {"tempo": 0.9}, dest)
+        result, rate = generate.read_samples(dest)
+        duration = len(result) / rate
+        self.assertAlmostEqual(duration, 1 / 0.9, delta=0.04)
+        crossings = sum(result[i - 1] < 0 <= result[i] for i in range(1, len(result)))
+        self.assertAlmostEqual(crossings / duration, 440, delta=5)
+
+    def test_selected_cast_and_shared_study_voices(self):
+        clips = generate.collect(generate.ROOT / "content", ["de", "ja"])
+        for clip in clips:
+            if clip.key.startswith("fantasy/") or "/word/" in clip.key:
+                # This test restores the production study mapping hidden by the fixture.
+                if "/word/" in clip.key:
+                    continue
+                self.assertEqual(elevenlabs.VOICE_PROFILES[clip.voice]["model_id"], "eleven_v4")
+            elif clip.key.startswith("tokyo/"):
+                self.assertNotIn("fantasy", clip.voice)
+        self.assertEqual(elevenlabs.VOICE_PROFILES["de-fantasy-tanya-v4"]["voice_id"], "dCnu06FiOZma2KVNUoPZ")
+        self.assertEqual(elevenlabs.VOICE_PROFILES["de-fantasy-vasilisa-v4"]["voice_id"], "E13qNLHLLuVPKQvesCoy")
+        self.assertEqual(elevenlabs.VOICE_PROFILES["ja-fantasy-tanya-v4"]["voice_id"], "Y1JL3teRC0POFnlfftJe")
+        self.assertEqual(elevenlabs.VOICE_PROFILES["ja-fantasy-vasilisa-v4"]["voice_id"], "TTFPf9GdFfg1WOEncIAI")
+        for lang in ("de", "ja"):
+            profile = elevenlabs.VOICE_PROFILES[f"{lang}-fantasy-study-v4"]
+            self.assertEqual(profile["voice_settings"]["stability"], 0.75)
+            self.assertNotIn("style", profile["voice_settings"])
+
+    def test_kuzu_uses_tsurus_voice_only_during_impersonation(self):
+        clips = {clip.key: clip for clip in generate.collect(generate.ROOT / "content", ["ja", "de"])}
+        for lang in ("ja", "de"):
+            for line in ("c10-l3-waited", "c10-l3-mirror"):
+                self.assertEqual(clips[f"fantasy/{lang}/{line}"].voice, f"{lang}-fantasy-tsuru-v4")
+            ordinary = [c for c in clips.values() if c.voice == f"{lang}-fantasy-kuzu-v4"]
+            self.assertTrue(ordinary)
 
     def test_optional_dotenv_and_process_precedence(self):
         with unittest.mock.patch.dict(os.environ, {}, clear=True):

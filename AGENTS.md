@@ -342,9 +342,10 @@ pagos ni planes en el MVP.
 - Registra en `tools/tts/VOICES.md` el modelo, la voz y la **licencia** de cada voz que se use.
   Prioridad: que se entienda bien y que la voz se pueda usar en una app gratuita. Se admiten
   licencias no comerciales; no, las que impidan distribuir la app gratis. `VOICES.md` debe indicar en
-  cada voz si sirve para una app gratuita y si permite uso comercial. Hay una prueba de ElevenLabs elegida por audición para Tsuru, Tanya y Vasilisa en alemán,
-  con caché WAV versionada y descarga explícita. Las palabras de estudio de alemán y japonés usan
-  Carola y Hana de ElevenLabs, sin actuación; los demás perfiles siguen con Piper. Una publicación
+  cada voz si sirve para una app gratuita y si permite uso comercial. Fantasía en alemán y japonés usa el reparto aprobado de ElevenLabs v4, con direcciones por
+  intervención y japonés en kana (`content/stories/fantasy/tts.json`). Las palabras y flashcards
+  compartidas de esos idiomas usan Johannes y Koichi Takase, voces masculinas neutras. Tokio conserva
+  sus voces de personaje y ruso sigue con Piper. La caché WAV se versiona; la descarga es explícita. Una publicación
   comercial exige sustituir antes las voces que no lo permitan.
 - El audio generado va a `generated/` (en `.gitignore`) y se regenera con un comando.
   Ver la decisión pendiente en §12 sobre si se versiona.
@@ -399,7 +400,7 @@ caches de Python y de build.
 ### Comandos disponibles
 - Instalar con `pnpm install --frozen-lockfile`. El entorno verificado usa Node 26 y pnpm 12.
 - En un checkout nuevo, preparar Piper Plus en `~/.local/share/piper-plus` como se indica en `tools/tts/VOICES.md` y ejecutar `pnpm audio` (sin variables de entorno) antes de compilar contenido.
-- `pnpm audio:elevenlabs --dry-run` lista los clips ElevenLabs pendientes y sus caracteres; `pnpm audio:elevenlabs` los descarga explícitamente con `ELEVEN_LABS_API` (entorno o `.env` local opcional). La caché en `tools/tts/cache/elevenlabs/` se versiona. `pnpm audio` usa esa caché sin red; el despliegue nunca llama a la API de ElevenLabs.
+- `pnpm audio:elevenlabs --dry-run` lista los clips ElevenLabs pendientes y sus caracteres; `pnpm audio:elevenlabs` los descarga explícitamente con `ELEVEN_LABS_API` (entorno o `.env` local opcional). La descarga requiere `ffmpeg` para los diálogos rápidos ajustados a 0.9× (capítulos 1–5) y 0.95× (6–10), conservando el tono; las voces calmadas y palabras van a ritmo natural. La caché en `tools/tts/cache/elevenlabs/` se versiona. `pnpm audio` usa esa caché sin red; el despliegue nunca llama a la API de ElevenLabs.
 - `pnpm dev` inicia la web. `pnpm content` valida y compila el contenido en `generated/` (rutas en `docs/arquitectura-remake.md` §3.8). Falla si falta audio; mientras se escribe contenido nuevo se puede ejecutar a mano con `--allow-missing-audio` antes de `pnpm audio`. `pnpm test` compila el contenido antes de las pruebas, porque algunas leen `generated/`. `pnpm check` ejecuta lint, pruebas, typecheck y build.
 - Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest busca en `packages/`, `tools/` y `apps/api/`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards, abre la historia de fantasía y lee una leyenda desde la biblioteca. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.

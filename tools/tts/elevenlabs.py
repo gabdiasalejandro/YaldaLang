@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import tempfile
 import time
 from urllib import error, parse, request
@@ -25,10 +26,11 @@ VOICE_PROFILES = {
     "de-vasilisa-el": {"language": "de", "voice_id": "2aL479c8D3QMIPExj0tw",
                        "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.25, "speed": 0.9}},
 }
+VOICE_PROFILES.update(json.loads(Path(__file__).with_name("fantasy-voices.json").read_text(encoding="utf-8")))
 
 
 # Study clips are independent from story narrators and character profiles.
-STUDY_VOICES = {"de": "de-study-el", "ja": "ja-study-el"}
+STUDY_VOICES = {"de": "de-fantasy-study-v4", "ja": "ja-fantasy-study-v4"}
 
 
 def load_environment(root):
@@ -105,6 +107,11 @@ class ElevenLabs:
             return False
         if params["output_format"] != "pcm_22050":
             raise ValueError("ElevenLabs requiere pcm_22050 para escribir WAV mono de 16 bits")
+        tempo = params.get("tempo", 1.0)
+        if not 0.5 <= tempo <= 2:
+            raise ValueError("El tempo debe estar entre 0.5 y 2")
+        if tempo != 1 and not shutil.which("ffmpeg"):
+            raise RuntimeError("Falta ffmpeg para ajustar el ritmo conservando el tono; instálalo antes de descargar.")
         voice_id = parse.quote(params["voice_id"], safe="")
         pcm = api_request(f"/v1/text-to-speech/{voice_id}?output_format=pcm_22050", {
             "text": text, "model_id": params["model_id"], "language_code": params["language"],
@@ -120,5 +127,14 @@ class ElevenLabs:
                 output.setsampwidth(2)
                 output.setframerate(22050)
                 output.writeframes(pcm)
+            if tempo != 1:
+                adjusted = Path(directory) / "adjusted.wav"
+                result = subprocess.run([
+                    "ffmpeg", "-nostdin", "-v", "error", "-i", str(staged),
+                    "-af", f"atempo={tempo}", "-ar", "22050", "-ac", "1", "-c:a", "pcm_s16le", str(adjusted),
+                ], capture_output=True)
+                if result.returncode or not valid_wav(adjusted):
+                    raise RuntimeError("ffmpeg no pudo ajustar el ritmo; no se guardó el clip.")
+                adjusted.replace(staged)
             staged.replace(dest)
         return True
