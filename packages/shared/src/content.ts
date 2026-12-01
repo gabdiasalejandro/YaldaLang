@@ -250,12 +250,19 @@ export type CompiledLesson = Omit<ChapterLessonSource, 'scene'> & {
 export type Chapter = Omit<ChapterSource, 'recap' | 'lessons'> & {
   story: string; language: string; recap?: CompiledLine[]; lessons: CompiledLesson[]
 }
+/** Where one sentence sounds inside a section clip, in seconds from its start. */
+export interface SentenceTiming { start: number; end: number }
+/**
+ * A compiled lore section. `audio` joins its line clips for continuous playback and `timings`
+ * has one entry per line, in order; both are absent only under `--allow-missing-audio`.
+ */
+export interface LoreSection { panel?: string; lines: CompiledLine[]; audio?: string; timings?: SentenceTiming[] }
 /** `generated/stories/<story>/<lang>/lore.json`: one entry per lore story, in number order. */
 export type Lore = Omit<LoreSource, 'prep' | 'sections'> & {
   story: string; language: string
   /** Lesson-shaped prep, so the preparation and earning paths are the lessons' own. */
   prep: { grammar: string[]; vocab: string[]; cards: string[]; forms: string[] }
-  sections: { panel?: string; lines: CompiledLine[] }[]
+  sections: LoreSection[]
 }
 /** `generated/content/<lang>/language.json`. */
 export interface CompiledLanguage {

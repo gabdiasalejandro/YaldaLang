@@ -4,7 +4,7 @@
  * language knowledge: they work on the compiled shapes.
  */
 import { lessonCardIds, type CourseLesson } from "@yalda/engine";
-import type { CompiledLesson, CompiledLine, Lore } from "@yalda/shared/content";
+import type { CompiledLesson, CompiledLine, Lore, SentenceTiming } from "@yalda/shared/content";
 
 /** Times each word id appears in some lines; counted once the lesson (or lore) is completed. */
 export function lineExposures(lines: readonly CompiledLine[]): Record<string, number> {
@@ -52,4 +52,79 @@ export type LoreStep = "prep" | "reading" | "questions";
 
 export function loreSteps(lore: Pick<Lore, "prep">): LoreStep[] {
   return [...(lore.prep.vocab.length ? (["prep"] as const) : []), "reading", "questions"];
+}
+
+// ── Story mode (AGENTS.md §3.3): continuous playback of the section clips ───────────────────
+
+/** A sentence of the story: its section and its line within that section's clip. */
+export interface SentenceRef { section: number; line: number }
+
+/** True when every section has its joined clip and timings, so the story can play continuously. */
+export const canPlayContinuously = (lore: Pick<Lore, "sections">): boolean =>
+  lore.sections.every(section => section.audio !== undefined && section.timings?.length === section.lines.length);
+
+/**
+ * The sentence sounding at `time` (seconds into its section clip): the last one whose start has
+ * passed, so the highlight stays on a sentence through the pause after it. -1 without timings.
+ */
+export function activeSentence(timings: readonly SentenceTiming[], time: number): number {
+  let active = timings.length ? 0 : -1;
+  timings.forEach((timing, index) => {
+    if (time >= timing.start) active = index;
+  });
+  return active;
+}
+
+/** Seconds into a sentence after which «previous» restarts it instead of going back one. */
+export const restartAfterSeconds = 1.5;
+
+/** «Previous sentence»: restart the current one once it has played a while, else the one before. */
+export function previousSentence(
+  at: SentenceRef,
+  time: number,
+  timings: readonly (readonly SentenceTiming[])[],
+): SentenceRef {
+  const start = timings[at.section]?.[at.line]?.start ?? 0;
+  if (time - start > restartAfterSeconds) return at;
+  if (at.line > 0) return { section: at.section, line: at.line - 1 };
+  if (at.section > 0) return { section: at.section - 1, line: (timings[at.section - 1]?.length ?? 1) - 1 };
+  return at;
+}
+
+/**
+ * Whether `time` is inside a loaded range of the clip (`audio.seekable`). A clip served without
+ * range requests (e.g. from the offline cache) is seekable only once loaded: until then a seek
+ * would fall back to 0, so it waits.
+ */
+export const canSeek = (ranges: readonly (readonly [number, number])[], time: number): boolean =>
+  time <= 0.01 || ranges.some(([start, end]) => start <= time && time <= end);
+
+/** Whether the spoken sentence left the visible band (between the header and the player bar). */
+export const scrollTarget = (rect: { top: number; bottom: number }, band: { top: number; bottom: number }): boolean =>
+  rect.top < band.top || rect.bottom > band.bottom;
+
+/** A long press on a sentence shows its translation; moving more than the slop is a scroll. */
+export const longPressMs = 500;
+const longPressSlop = 10;
+export const cancelsLongPress = (dx: number, dy: number): boolean => Math.hypot(dx, dy) > longPressSlop;
+
+/** Side gutter of the layout (AGENTS.md design rules: 16px at phone width). */
+const gutter = 16;
+const bubbleGap = 8;
+
+/**
+ * Where a bubble goes for an anchor (viewport coordinates): centred under it inside the gutters,
+ * or above it when it would cover the fixed player (`bottomInset`) or leave the screen.
+ */
+export function bubblePosition(
+  anchor: { left: number; right: number; top: number; bottom: number },
+  size: { width: number; height: number },
+  view: { width: number; height: number },
+  bottomInset = 0,
+): { left: number; top: number } {
+  const centred = (anchor.left + anchor.right) / 2 - size.width / 2;
+  const left = Math.max(gutter, Math.min(centred, view.width - gutter - size.width));
+  const below = anchor.bottom + bubbleGap;
+  const fits = below + size.height <= view.height - bottomInset;
+  return { left, top: fits ? below : Math.max(gutter, anchor.top - bubbleGap - size.height) };
 }

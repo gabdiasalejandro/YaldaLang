@@ -15,10 +15,14 @@ export const loreId = (story: string, language: string, number: number) =>
 
 /**
  * Keys of the audio manifest written by tools/tts/generate.py: a clip per word of any lesson or
- * lore prep (`<lang>/word/<slug>`) and per story line (`<story>/<lang>/<lineId>`).
+ * lore prep (`<lang>/word/<slug>`), per story line (`<story>/<lang>/<lineId>`) and per lore
+ * section (`<story>/<lang>/<loreId>/s<N>`, its lines joined for continuous playback).
  */
 export const wordAudioKey = (language: string, slug: string) => `${language}/word/${slug}`
 export const lineAudioKey = (story: string, language: string, line: string) => `${story}/${language}/${line}`
+/** `index` is the section's 0-based position; the key numbers sections from 1. */
+export const sectionAudioKey = (story: string, language: string, lore: string, index: number) =>
+  `${story}/${language}/${lore}/s${index + 1}`
 
 export interface CardRef { language: string; kind: 'word' | 'grammar' | 'forms'; slug: string }
 

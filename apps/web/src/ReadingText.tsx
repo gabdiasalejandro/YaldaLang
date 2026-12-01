@@ -32,6 +32,9 @@ export const useStudiedLang = () => useStudied().htmlLang;
 /** The pack's rule for a space between two shown tokens (de/ru: between words; ja: never). */
 export const useSpaceBetween = () => useStudied().spaceBetween;
 
+/** Opens the app's word sheet (meaning, mini-sheet and examples); `undefined` outside the app. */
+export const useOpenWord = () => useContext(OpenWord);
+
 /** A vocabulary entry seen as a token of its own lemma. */
 export const wordToken = (word: Pick<Word, "id" | "surface" | "reading">): ReadingToken => ({
   surface: word.surface,
@@ -83,8 +86,8 @@ type WordProps = {
   token: ReadingToken;
   /** Omitted: follows mastery. `true` forces the aid (new word card); `false` hides it (reading quiz). */
   showAid?: boolean;
-  /** Opens the word's detail; a hidden aid is revealed on the first tap instead. */
-  onOpen?: () => void;
+  /** Opens the word's detail, anchored to the tapped word; a hidden aid is revealed on the first tap instead. */
+  onOpen?: (anchor: HTMLElement) => void;
   /** False when the token sits inside another control (a tile, a list button). */
   interactive?: boolean;
 };
@@ -106,7 +109,7 @@ export function ReadingWord({ token, showAid, onOpen, interactive = true }: Word
       <button
         className={revealed ? "aid-revealed" : undefined}
         aria-label={hidden ? m.revealReading(token.surface) : undefined}
-        onClick={() => (hidden ? setRevealed(true) : onOpen())}
+        onClick={(event) => (hidden ? setRevealed(true) : onOpen(event.currentTarget))}
       >
         {node}
       </button>
@@ -127,26 +130,34 @@ export function ReadingWord({ token, showAid, onOpen, interactive = true }: Word
 export function ReadingText({
   sentence,
   details = false,
+  onWord,
+  inline = false,
 }: {
   sentence: Pick<Sentence, "tokens">;
   /** Tapping a known word opens its sheet (reading text); off in exercises so answers stay hidden. */
   details?: boolean;
+  /** Replaces the sheet on a known word's tap, e.g. the story mode's word bubble. */
+  onWord?: (word: Word, anchor: HTMLElement) => void;
+  /** A run of text inside a paragraph (story mode) instead of a line of its own. */
+  inline?: boolean;
 }) {
   const { htmlLang, spaceBetween } = useStudied();
   const words = useContext(Words);
   const openWord = useContext(OpenWord);
+  const open = onWord ?? (details && openWord ? (word: Word) => openWord(word) : undefined);
   const { tokens } = sentence;
+  const Line = inline ? "span" : "div";
   return (
-    <div className="studied-line" lang={htmlLang}>
+    <Line className="studied-line" lang={htmlLang}>
       {tokens.map((token, index) => {
-        const word = details && openWord ? words.get(token.lemmaId) : undefined;
+        const word = open ? words.get(token.lemmaId) : undefined;
         return (
           <Fragment key={index}>
             {index > 0 && spaceBetween(tokens[index - 1]!, token) && " "}
-            <ReadingWord token={token} onOpen={word && (() => openWord!(word))} />
+            <ReadingWord token={token} onOpen={word && ((anchor) => open!(word, anchor))} />
           </Fragment>
         );
       })}
-    </div>
+    </Line>
   );
 }

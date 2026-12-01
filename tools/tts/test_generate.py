@@ -199,6 +199,76 @@ class WalkerTest(unittest.TestCase):
         self.assertEqual(generate.clip_filename("猫。", "ren", {"a": 1}),
                          hashlib.sha256(key.encode()).hexdigest() + ".wav")
 
+    def lore_fixture(self):
+        write(self.root / "content/stories/fable/de/lore/01.json", {
+            "id": "fable-de-lore01",
+            "prep": {"vocab": [], "cards": []},
+            "sections": [
+                {"lines": [
+                    {"id": "lore01-1", "kind": "narration", "speaker": "mentor", "tokens": [token("Held"), token(".")]},
+                    {"id": "lore01-2", "kind": "dialogue", "speaker": "hero", "tokens": [token("Ja"), token("!")]},
+                ]},
+                {"lines": [{"id": "lore01-3", "kind": "narration", "speaker": "mentor", "tokens": [token("Ende")]}]},
+            ],
+        })
+
+    def test_lore_sections_list_their_line_keys(self):
+        self.lore_fixture()
+        sections = generate.collect_sections(self.root / "content", ["de", "ru"])
+        self.assertEqual([(section.key, section.lines) for section in sections], [
+            ("fable/de/fable-de-lore01/s1", ("fable/de/lore01-1", "fable/de/lore01-2")),
+            ("fable/de/fable-de-lore01/s2", ("fable/de/lore01-3",)),
+        ])
+        self.assertEqual(generate.key_language("fable/de/fable-de-lore01/s1"), "de")
+
+    def test_section_clip_and_timings_are_generated_once(self):
+        self.lore_fixture()
+        output = self.root / "audio"
+        adapters = {"ja": FakeAdapter, "de": FakeAdapter, "ru": FakeAdapter}
+        FakeAdapter.calls = []
+        manifest = generate.generate(self.root / "content", output, ["de"], adapters)
+        # Line clips keep their keys and names: the section clip is added beside them.
+        self.assertEqual(manifest["fable/de/lore01-1"], generate.clip_filename("Held.", "de-male-1", {"voice": "de-male-1"}))
+        lines = [manifest["fable/de/lore01-1"], manifest["fable/de/lore01-2"]]
+        self.assertEqual(manifest["fable/de/fable-de-lore01/s1"], generate.section_filename(lines))
+        timings = json.loads((output / "timings.json").read_text())
+        # Fake clips are 8 frames at 8000 Hz (1 ms); the gap between sentences is added in between.
+        gap = round(8000 * generate.SENTENCE_GAP_SECONDS)
+        self.assertEqual(timings["fable/de/fable-de-lore01/s1"],
+                         [{"start": 0, "end": 0.001}, {"start": round((8 + gap) / 8000, 3), "end": round((16 + gap) / 8000, 3)}])
+        with wave.open(str(output / manifest["fable/de/fable-de-lore01/s1"]), "rb") as audio:
+            self.assertEqual(audio.getnframes(), 16 + gap)
+        clip = output / manifest["fable/de/fable-de-lore01/s1"]
+        stamp = clip.stat().st_mtime_ns
+        again = generate.generate(self.root / "content", output, ["de"], adapters)
+        self.assertEqual(again, manifest)
+        self.assertEqual(clip.stat().st_mtime_ns, stamp)
+        self.assertEqual(json.loads((output / "timings.json").read_text()), timings)
+
+    def test_timings_keep_other_languages(self):
+        self.lore_fixture()
+        output = self.root / "audio"
+        output.mkdir()
+        write(output / "timings.json", {"fable/ja/fable-ja-lore01/s1": [{"start": 0, "end": 1}], "fable/de/old/s1": []})
+        adapters = {"ja": FakeAdapter, "de": FakeAdapter, "ru": FakeAdapter}
+        generate.generate(self.root / "content", output, ["de"], adapters)
+        timings = json.loads((output / "timings.json").read_text())
+        self.assertIn("fable/ja/fable-ja-lore01/s1", timings)
+        self.assertNotIn("fable/de/old/s1", timings)
+
+    def test_section_filename_follows_its_lines(self):
+        self.assertNotEqual(generate.section_filename(["a.wav", "b.wav"]), generate.section_filename(["a.wav", "c.wav"]))
+        self.assertTrue(generate.section_filename(["a.wav"]).endswith(".wav"))
+
+    def test_concatenate_resamples_to_the_highest_rate(self):
+        loud, quiet = array("h", [1000] * 100), array("h", [2000] * 50)
+        samples, rate, spans = generate.concatenate([(loud, 1000), (quiet, 500)], 0.1)
+        self.assertEqual(rate, 1000)
+        self.assertEqual(len(samples), 100 + 100 + 100)
+        self.assertEqual(spans, [{"start": 0, "end": 0.1}, {"start": 0.2, "end": 0.3}])
+        self.assertEqual(set(samples[100:200]), {0})
+        self.assertEqual(set(samples[200:]), {2000})
+
     def test_key_language(self):
         self.assertEqual(generate.key_language("fable/ru/c1"), "ru")
         self.assertEqual(generate.key_language("de/word/haus"), "de")

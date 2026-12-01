@@ -89,8 +89,15 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
   se registra, un fallo nunca bloquea y el resumen dice qué gramática repasar.
 - **Relatos de lore:** un nodo «Leyenda» aparece en el camino después del capítulo que recomienda, y
   una «Biblioteca» lista todos los relatos de la historia («Leído» o «Recomendado después del cap. N»;
-  nada se bloquea). El lector muestra preparación de palabras, lectura por secciones con viñeta, audio
-  y traducción, y preguntas con reintento; completarlas suma sus palabras al mazo.
+  nada se bloquea). El lector empieza con la preparación de palabras, que se puede saltar («Saltar a la
+  lectura»). La lectura es en **modo cuento**: cada sección fluye como un párrafo continuo, con su
+  viñeta entre secciones y sin botones de audio por línea. Un reproductor fijo abajo (anterior,
+  reproducir/pausa y velocidad 0,8×/1×) lee el relato seguido, resalta la oración que suena y desplaza
+  la página con suavidad (sin animación si se pide menos movimiento). Tocar fuera de las palabras de una
+  oración la reproduce desde ahí. Tocar una palabra abre una burbuja con lectura, significado, audio,
+  «Ver ficha» y «Escuchar desde aquí». Mantener presionada una oración (o abrir su menú contextual)
+  muestra solo su traducción; no hay traducción completa. Al final van las preguntas con reintento;
+  completarlas suma sus palabras al mazo.
 - En **modo lectura** la preparación aparece plegada y se puede saltar.
 - El capítulo guarda la posición y se retoma donde se dejó; tocar una lección del camino empieza
   en esa lección.

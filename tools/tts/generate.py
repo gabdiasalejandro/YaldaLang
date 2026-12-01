@@ -6,11 +6,15 @@ Layout (docs/arquitectura-remake.md §2):
   content/stories/<story>/<lang>/lore/*.json      lore section lines and lore cards
   content/languages/<lang>/vocab/*.json           words; a clip per prep word (`prep.vocab`)
 
-Manifest keys: `<story>/<lang>/<lineId>` and `<lang>/word/<slug>`.
+Manifest keys: `<story>/<lang>/<lineId>`, `<lang>/word/<slug>` and, per lore section, one clip
+`<story>/<lang>/<loreId>/s<N>` (1-based) that joins the section's line clips for continuous
+playback. `timings.json`, beside the manifest, gives each section clip's sentence start/end in
+seconds, one entry per tokenized line in order.
 Legacy content (content/languages/<lang>/legacy/) gets no audio.
 """
 
 import argparse
+from array import array
 from dataclasses import dataclass
 import hashlib
 import json
@@ -33,6 +37,9 @@ ADAPTERS = {
     "ru": lambda root: EspeakPiper(root, "ru"),
 }
 NARRATOR = "narrator"
+# Silence added between two sentences of a section clip, on top of each line clip's own lead
+# (0.15 s) and tail (0.45 s): a short, natural pause when the story plays continuously.
+SENTENCE_GAP_SECONDS = 0.1
 
 
 @dataclass(frozen=True)
@@ -81,6 +88,13 @@ def chapter_lines(chapter):
         yield from (sentence for sentence in prose_sentences(paragraph) if "id" in sentence)
 
 
+@dataclass(frozen=True)
+class Section:
+    key: str
+    language: str
+    lines: tuple
+
+
 def lore_lines(lore):
     for section in lore.get("sections", []):
         yield from section.get("lines", [])
@@ -122,6 +136,32 @@ def story_clips(content_root, languages):
                         voice = voice_for(cast, line.get("speaker"), language, where)
                         yield Clip(f"{story_dir.name}/{language}/{line['id']}", language, voice,
                                    line["tokens"], "surface")
+
+
+def section_key(story, language, lore_id, number):
+    """Same as `sectionAudioKey` in packages/shared/src/ids.ts."""
+    return f"{story}/{language}/{lore_id}/s{number}"
+
+
+def collect_sections(content_root, languages):
+    """Each lore section with its tokenized lines' clip keys, in reading order."""
+    stories = content_root / "stories"
+    if not stories.is_dir():
+        return []
+    sections = []
+    for story_dir in sorted(path for path in stories.iterdir() if path.is_dir()):
+        for language in languages:
+            for path in sorted((story_dir / language / "lore").glob("*.json")):
+                lore = read_json(path)
+                if "id" not in lore:
+                    raise ValueError(f"{story_dir.name}/{language}/{path.name}: lore sin id")
+                for number, section in enumerate(lore.get("sections", []), 1):
+                    lines = tuple(f"{story_dir.name}/{language}/{line['id']}"
+                                  for line in section.get("lines", []) if "tokens" in line)
+                    if lines:
+                        sections.append(Section(section_key(story_dir.name, language, lore["id"], number),
+                                                language, lines))
+    return sections
 
 
 def prep_slugs(content_root, language):
@@ -172,6 +212,78 @@ def clip_filename(text, voice, parameters):
     return hashlib.sha256(key.encode()).hexdigest() + ".wav"
 
 
+def section_filename(line_filenames, gap=SENTENCE_GAP_SECONDS):
+    """Named after its line clips (already content hashes), so it changes only when one of them does."""
+    return clip_filename(list(line_filenames), "section", {"gap": gap})
+
+
+def resample(samples, rate, target):
+    """Linear resampling of 16-bit mono samples; voices with a pitch ratio have their own rate."""
+    if rate == target:
+        return samples
+    length = round(len(samples) * target / rate)
+    step = rate / target
+    out = array("h", bytes(2 * length))
+    last = len(samples) - 1
+    for i in range(length):
+        x = i * step
+        j = min(int(x), last)
+        a = samples[j]
+        b = samples[min(j + 1, last)]
+        out[i] = round(a + (b - a) * (x - j))
+    return out
+
+
+def section_layout(clips, gap):
+    """Rate (the highest) and each clip's (offset, length) in frames once resampled and joined."""
+    rate = max(clip_rate for _, clip_rate in clips)
+    pause = round(rate * gap)
+    layout, offset = [], 0
+    for index, (length, clip_rate) in enumerate(clips):
+        if index:
+            offset += pause
+        frames = length if clip_rate == rate else round(length * rate / clip_rate)
+        layout.append((offset, frames))
+        offset += frames
+    return rate, pause, layout
+
+
+def spans(rate, layout):
+    return [{"start": round(offset / rate, 3), "end": round((offset + length) / rate, 3)}
+            for offset, length in layout]
+
+
+def concatenate(clips, gap=SENTENCE_GAP_SECONDS):
+    """Joins (samples, rate) clips with `gap` seconds of silence; returns samples, rate and spans."""
+    rate, pause, layout = section_layout([(len(samples), clip_rate) for samples, clip_rate in clips], gap)
+    out = array("h")
+    for index, (samples, clip_rate) in enumerate(clips):
+        if index:
+            out.extend(array("h", bytes(2 * pause)))
+        out.extend(resample(samples, clip_rate, rate))
+    return out, rate, spans(rate, layout)
+
+
+def wav_info(path):
+    with wave.open(str(path), "rb") as audio:
+        if audio.getsampwidth() != 2 or audio.getnchannels() != 1:
+            raise ValueError(f"{path.name}: se esperaba audio mono de 16 bits")
+        return audio.getnframes(), audio.getframerate()
+
+
+def read_samples(path):
+    with wave.open(str(path), "rb") as audio:
+        return array("h", audio.readframes(audio.getnframes())), audio.getframerate()
+
+
+def write_samples(path, samples, rate):
+    with wave.open(str(path), "wb") as output:
+        output.setnchannels(1)
+        output.setsampwidth(2)
+        output.setframerate(rate)
+        output.writeframes(samples.tobytes())
+
+
 def has_audio(path):
     try:
         with wave.open(str(path), "rb") as audio:
@@ -189,8 +301,11 @@ def generate(content_root, output, languages, adapters=ADAPTERS):
     manifest_path = output / "manifest.json"
     previous = read_json(manifest_path) if manifest_path.exists() else {}
     # Keys of other languages are kept; keys without a language prefix (pre-remake) are dropped.
-    manifest = {key: name for key, name in previous.items()
-                if key_language(key) in adapters and key_language(key) not in languages}
+    keep = lambda key: key_language(key) in adapters and key_language(key) not in languages  # noqa: E731
+    manifest = {key: name for key, name in previous.items() if keep(key)}
+    timings_path = output / "timings.json"
+    timings = {key: value for key, value in (read_json(timings_path) if timings_path.exists() else {}).items()
+               if keep(key)}
     with tempfile.TemporaryDirectory(dir=output) as temporary:
         working = Path(temporary)
         for clip in clips:
@@ -209,10 +324,23 @@ def generate(content_root, output, languages, adapters=ADAPTERS):
             except (ValueError, RuntimeError, OSError) as error:
                 raise ValueError(f"Audio de {clip.key}: {error}") from error
             manifest[clip.key] = filename
-        staged = working / "manifest.json"
-        staged.write_text(json.dumps(dict(sorted(manifest.items())), ensure_ascii=False, indent=2) + "\n",
-                          encoding="utf-8")
-        staged.replace(manifest_path)
+        for section in collect_sections(content_root, languages):
+            files = [manifest[key] for key in section.lines]
+            filename = section_filename(files)
+            destination = output / filename
+            rate, _, layout = section_layout([wav_info(output / name) for name in files], SENTENCE_GAP_SECONDS)
+            if not has_audio(destination):
+                samples, rate, _ = concatenate([read_samples(output / name) for name in files])
+                write_samples(working / filename, samples, rate)
+                (working / filename).replace(destination)
+                print(f"Generado {section.key}: {filename}")
+            manifest[section.key] = filename
+            timings[section.key] = spans(rate, layout)
+        for name, data in (("timings.json", timings), ("manifest.json", manifest)):
+            staged = working / name
+            staged.write_text(json.dumps(dict(sorted(data.items())), ensure_ascii=False, indent=2) + "\n",
+                              encoding="utf-8")
+            staged.replace(output / name)
     return manifest
 
 
@@ -231,6 +359,8 @@ def main(argv=None):
     if args.list:
         for clip in collect(args.content_root, languages):
             print(f"{clip.key}\t{clip.voice}")
+        for section in collect_sections(args.content_root, languages):
+            print(f"{section.key}\tsection")
         return
     generate(args.content_root, args.output, languages)
 

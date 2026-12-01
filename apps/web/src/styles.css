@@ -1843,14 +1843,153 @@ ol.route,
   justify-self: start;
   margin: 2px 0 0;
 }
-.lore-line {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  margin: 6px 0;
-}
 .lore-section .panel-art {
   margin-bottom: 10px;
+}
+.lore-skip {
+  margin: 0 0 14px;
+}
+
+/* Story mode: the lore reading as a short illustrated book; clean like the exercises (§3.1). */
+.story-mode {
+  padding-bottom: 104px;
+}
+/* «Ir a las preguntas» closes the story instead of sticking under the fixed player. */
+.story-mode .step-controls {
+  position: static;
+  border-top: 0;
+  background: none;
+}
+.story-hint {
+  font-size: 0.85rem;
+  margin: -6px 0 16px;
+}
+.story-text .lore-section {
+  padding: 4px 0 18px;
+}
+.story-text .panel-art {
+  margin: 8px 0 18px;
+}
+.story-paragraph {
+  margin: 0;
+  color: var(--paper);
+  font-size: 1.3rem;
+  line-height: 2.15;
+  overflow-wrap: anywhere;
+  /* A long press shows the translation, not the selection callout. */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.story-paragraph .studied-line {
+  font-size: inherit;
+  line-height: inherit;
+}
+.story-paragraph .studied-line button {
+  font-weight: inherit;
+}
+.story-sentence {
+  border-radius: 6px;
+  cursor: pointer;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color 0.25s;
+}
+.story-sentence.active {
+  background: #5fd4e01f;
+  box-shadow: inset 0 -2px var(--cyan);
+}
+.story-player {
+  position: fixed;
+  z-index: 3;
+  bottom: 0;
+  inset-inline: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  border-top: 1px solid var(--line);
+  background: #0e1220f5;
+  padding: 8px 16px max(8px, env(safe-area-inset-bottom));
+}
+.story-player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.story-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  color: var(--paper);
+}
+.story-play {
+  min-width: 56px;
+  min-height: 56px;
+  color: #111725;
+  background: var(--cyan);
+  box-shadow: 0 0 14px #5fd4e040;
+}
+.story-speed {
+  min-width: 64px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  font-size: 0.9rem;
+}
+.story-bubble {
+  position: absolute;
+  z-index: 5;
+  width: min(300px, calc(100vw - 32px));
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--paper);
+  box-shadow: 0 8px 24px #0009;
+}
+.story-bubble:focus {
+  outline: none;
+}
+.story-bubble h2 {
+  font-size: 1.7rem;
+  padding-right: 40px;
+}
+.story-bubble p {
+  margin: 6px 0 0;
+  padding-right: 32px;
+  color: var(--paper);
+}
+.story-bubble h2 + p {
+  padding-right: 0;
+}
+.story-bubble-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  min-width: 44px;
+  min-height: 44px;
+}
+.story-bubble-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.story-bubble-actions .ghost-button {
+  flex: 1;
+  width: auto;
+  padding: 0 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-sentence {
+    transition: none;
+  }
 }
 .library-cover.art-placeholder {
   padding: 6px;

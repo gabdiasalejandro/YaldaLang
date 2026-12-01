@@ -2,9 +2,10 @@ import {
   chapterId, chapterSchema, characterSchema, formRuleSchema, grammarId, grammarSchema, isInterfaceLine, isPunctuation,
   languageSchema, lessonId, loreSchema, mapExplanationSentences, storySchema, syllabusSchema, wordId, wordSchema,
   type Chapter, type ChapterSource, type Character, type CompiledLanguage, type CompiledLine, type Exercise, type FormRule,
-  type Grammar, type Line, type Lore, type LoreSource, type Sentence, type Story, type Unit, type Word, type WordSource,
+  type Grammar, type Line, type Lore, type LoreSection, type LoreSource, type Sentence, type SentenceTiming, type Story,
+  type Unit, type Word, type WordSource,
 } from '../../packages/shared/src/content'
-import { formsId, lineAudioKey, loreId, wordAudioKey } from '../../packages/shared/src/ids'
+import { formsId, lineAudioKey, loreId, sectionAudioKey, wordAudioKey } from '../../packages/shared/src/ids'
 import type { LanguagePack } from '../../packages/shared/src/languagePack'
 
 /**
@@ -16,6 +17,8 @@ export type Pack = Pick<LanguagePack, 'id' | 'punctuation' | 'wordExtra' | 'gram
 
 /** Resolves an audio key of the manifest to its served path; `undefined` when it is missing. */
 export type AudioLookup = (key: string) => string | undefined
+/** Sentence timings of a section clip (`generated/audio/timings.json`); `undefined` when missing. */
+export type TimingsLookup = (key: string) => SentenceTiming[] | undefined
 
 export interface CompileOptions {
   /**
@@ -29,6 +32,8 @@ export interface CompileOptions {
    * v2 stories as warnings instead of errors until the TTS pipeline writes the new keys.
    */
   allowMissingAudio?: boolean
+  /** Sentence timings of the lore section clips; a section without them counts as missing audio. */
+  timings?: TimingsLookup
 }
 
 export interface LanguageSource {
@@ -420,9 +425,16 @@ export function compileStory(
     checkImage(entry.cover)
     introduceVocab(entry.prep, ` (${entry.id})`)
     checkVocabExamples(entry.prep.vocab)
-    const sections = entry.sections.map(section => {
+    const sections = entry.sections.map((section, index): LoreSection => {
       checkImage(section.panel)
-      return { ...section, lines: section.lines.map(compileLine) }
+      const lines = section.lines.map(compileLine)
+      // The joined clip of the section plays the story continuously (§3.7); line clips stay.
+      const key = sectionAudioKey(story.id, lang, entry.id, index)
+      const sound = audio(key)
+      const timings = sound ? options.timings?.(key) : undefined
+      if (timings && timings.length !== lines.length) throw new Error(`Tiempos desalineados: ${key}`)
+      if (!sound || !timings) missingAudio(key)
+      return { ...section, lines, ...(sound && timings ? { audio: sound, timings } : {}) }
     })
     const lines = index(entry.sections.flatMap(section => section.lines), line => line.id)
     entry.questions.forEach(question => checkExercise(question, lines))

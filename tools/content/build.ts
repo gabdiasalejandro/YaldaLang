@@ -2,7 +2,7 @@ import { mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { z } from 'zod'
 import { languagePack } from '../../packages/shared/src/languages'
-import { compileLanguage, compileStory, undeclaredForms, type AudioLookup, type LanguageCatalog } from './compile'
+import { compileLanguage, compileStory, undeclaredForms, type AudioLookup, type LanguageCatalog, type TimingsLookup } from './compile'
 import type { Chapter } from '../../packages/shared/src/content'
 import { imageStatus } from './images'
 import { compileLegacy } from './legacy'
@@ -50,6 +50,12 @@ const manifest: Record<string, string> = await exists(manifestPath)
   : {}
 if (!await exists(manifestPath)) console.warn(`No existe ${manifestPath}: se compila sin audio.`)
 const audio: AudioLookup = key => manifest[key] && '/audio/' + manifest[key]
+// Sentence timings of the lore section clips, written beside the manifest by the same pipeline.
+const timingsPath = join(out, 'audio/timings.json')
+const sectionTimings: Record<string, { start: number; end: number }[]> = await exists(timingsPath)
+  ? z.record(z.string(), z.array(z.object({ start: z.number().min(0), end: z.number().min(0) }))).parse(await readJson(timingsPath))
+  : {}
+const timings: TimingsLookup = key => sectionTimings[key]
 
 // Illustrations are registered by path in the art documents, e.g. `scenes/platform.webp`.
 const artDocs = ['docs/design/assets.md', ...(await folders('docs/stories')).map(story => `docs/stories/${story}/arte.md`)]
@@ -121,7 +127,7 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
     const chapters = await numberedFiles(chapterDir, 'capítulo')
     // Lore stories are optional: a missing `lore/` folder compiles as before and writes `[]`.
     const lore = await numberedFiles(join(dir, lang, 'lore'), 'lore')
-    const result = compileStory({ story, characters, chapters, lore }, catalog, audio, { images, allowMissingAudio })
+    const result = compileStory({ story, characters, chapters, lore }, catalog, audio, { images, allowMissingAudio, timings })
     if (result.story.id !== storyId) throw new Error(`La carpeta ${storyId} declara la historia ${result.story.id}`)
     declared = result.story
     missingAudio.push(...result.warnings)
@@ -132,6 +138,7 @@ for (const storyId of await folders(join(contentRoot, 'stories'))) {
       usedImages.add(entry.cover)
       for (const section of entry.sections) {
         if (section.panel) usedImages.add(section.panel)
+        if (section.audio) audioFiles.add(section.audio)
         for (const line of section.lines) {
           usedImages.add(line.portrait)
           if (line.audio) audioFiles.add(line.audio)

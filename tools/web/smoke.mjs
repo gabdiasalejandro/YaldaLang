@@ -3,7 +3,8 @@
  * Path → Tokyo chapter 1 (recap, every lesson's prep → scene → questions, closing, evaluation)
  * → deck with earned words and grammar → a grammar review → a Flashcards round in one practice
  * mode, remembered after a reload → switch to the fantasy story → the
- * fantasy legend, when one is compiled (library → preparation → reading → questions) → the
+ * fantasy legend, when one is compiled (library → preparation → story-mode reading with its word
+ * bubble, one sentence's translation and the player → questions) → the
  * German and Russian fantasy chapters, whose words are shown with spaces between them.
  * Answers come from the compiled chapters, so the walk is deterministic. Set SHOTS=<dir> to
  * save screenshots of each stage.
@@ -346,13 +347,39 @@ try {
     await page.locator(".player-title", { hasText: legend.title.es }).waitFor();
     if (legend.prep.vocab.length) {
       assert.equal(await page.locator(".prep-dots li").count(), legend.prep.vocab.length, "one card per new word");
+      await button("Saltar a la lectura").waitFor();
       for (let i = 1; i < legend.prep.vocab.length; i++) await button("Siguiente", page.locator(".prep-deck")).click();
       await button("Ir a la lectura").click();
     }
     await page.locator(".lore-section").first().waitFor();
     assert.equal(await page.locator(".lore-section").count(), legend.sections.length, "one block per section");
+    // Story mode: the sentences flow as paragraphs, with no per-line audio and no full translation.
+    const sentences = legend.sections.flatMap((section) => section.lines.filter((line) => line.tokens));
+    assert.equal(await page.locator(".story-sentence").count(), sentences.length, "one run of text per sentence");
+    assert.equal(await page.locator(".lore-reading .translation, .lore-reading .audio").count(), 0, "no per-line audio or full translation");
+    if (legend.sections.every((section) => section.audio && section.timings)) {
+      await button("Reproducir", page.locator(".story-player")).waitFor();
+    }
     assert.ok(await fits(), "the legend fits the phone width");
     await snap("lore");
+    // A word opens its bubble (reading, meaning, audio, sheet); a long press shows one translation.
+    const first = page.locator(".story-sentence").first();
+    const known = sentences[0].tokens.find((token) => words.get(token.lemmaId) && words.get(token.lemmaId).kind !== "name");
+    if (known) {
+      await first.getByRole("button").filter({ hasText: known.surface }).first().click();
+      // A hidden reading aid is revealed on the first tap; the second opens the bubble.
+      if (!(await page.locator(".story-bubble").count())) await first.getByRole("button").filter({ hasText: known.surface }).first().click();
+      const bubble = page.locator(".story-bubble");
+      await bubble.getByText(words.get(known.lemmaId).meaning.es, { exact: true }).waitFor();
+      await button("Ver ficha", bubble).waitFor();
+      await snap("lore-word");
+      await page.keyboard.press("Escape");
+      await bubble.waitFor({ state: "detached" });
+    }
+    await first.dispatchEvent("contextmenu");
+    await page.locator(".story-bubble").getByText(sentences[0].translation.es, { exact: true }).waitFor();
+    await snap("lore-translation");
+    await page.keyboard.press("Escape");
     await button("Ir a las preguntas").click();
     for (const _ of legend.questions) await button("Continuar", await answer()).click();
     await page.getByText("Leyenda leída").waitFor();

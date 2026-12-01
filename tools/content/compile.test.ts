@@ -27,8 +27,10 @@ function storySource() {
 const audio = (key: string) => `/audio/${key}.wav`
 const silent = () => undefined
 const catalog = (source = languageSource()) => compileLanguage(source, japanese, audio)
+/** One sentence timing per section clip: the lore fixtures have one line per section. */
+const timings = (key: string) => /\/s\d+$/.test(key) ? [{ start: 0, end: 1.5 }] : undefined
 const compile = (source = storySource(), options: CompileOptions = {}, language = catalog()) =>
-  compileStory(source, language, audio, options)
+  compileStory(source, language, audio, { timings, ...options })
 const lesson = (source: ReturnType<typeof storySource>) => source.chapters[0]!.data.lessons[0]
 
 describe('language compilation', () => {
@@ -466,12 +468,33 @@ describe('lore stories', () => {
     expect(lore[0]!.prep.vocab).toEqual(['ja:w:akari'])
   })
 
+  it('attaches each section its joined clip and sentence timings', () => {
+    const section = compile(withLore()).lore[0]!.sections[0]!
+    expect(section.audio).toBe('/audio/tokyo/ja/tokyo-ja-lore01/s1.wav')
+    expect(section.timings).toEqual([{ start: 0, end: 1.5 }])
+    // The line clips stay, with their keys unchanged.
+    expect(section.lines[0]!.audio).toBe('/audio/tokyo/ja/lore01-1.wav')
+  })
+
+  it('fails without a section clip or its timings, unless audio may be missing', () => {
+    const language = catalog()
+    const noSection = (key: string) => key.endsWith('/s1') ? undefined : audio(key)
+    expect(() => compileStory(withLore(), language, noSection, { timings })).toThrow('Falta audio para tokyo/ja/tokyo-ja-lore01/s1')
+    expect(() => compileStory(withLore(), language, audio)).toThrow('Falta audio para tokyo/ja/tokyo-ja-lore01/s1')
+    const lenient = compileStory(withLore(), language, noSection, { timings, allowMissingAudio: true })
+    expect(lenient.warnings).toEqual(['tokyo/ja/tokyo-ja-lore01/s1'])
+    expect(lenient.lore[0]!.sections[0]).not.toHaveProperty('audio')
+    expect(lenient.lore[0]!.sections[0]).not.toHaveProperty('timings')
+    const misaligned = () => [{ start: 0, end: 1 }, { start: 1.2, end: 2 }]
+    expect(() => compile(withLore(), { timings: misaligned })).toThrow('Tiempos desalineados: tokyo/ja/tokyo-ja-lore01/s1')
+  })
+
   it('checks line audio, card audio and images like chapters', () => {
     const language = catalog()
     const noLore = (key: string) => key.includes('lore') || key.includes('akari') ? undefined : audio(key)
     expect(() => compileStory(withLore(), language, noLore)).toThrow('Falta audio para ja/word/akari')
     expect(compileStory(withLore(), language, noLore, { allowMissingAudio: true }).warnings)
-      .toEqual(['ja/word/akari', 'tokyo/ja/lore01-1'])
+      .toEqual(['ja/word/akari', 'tokyo/ja/lore01-1', 'tokyo/ja/tokyo-ja-lore01/s1'])
     expect(() => compile(withLore(l => { l.sections[0]!.lines[0]!.id = 'c01-l1-ren' }))).toThrow('Identificador duplicado: c01-l1-ren')
     // Every illustration chapter 1 and the cast use is registered, plus the lore cover but not its panel.
     const used = JSON.stringify([storySource().chapters, storySource().characters]).match(/\/[a-z0-9/-]+\.webp/g)!

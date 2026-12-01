@@ -1,51 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { es as m } from "@yalda/i18n";
 import type { Lore } from "@yalda/shared/content";
-import { Art } from "./Art";
-import { AudioButton } from "./AudioButton";
 import { Questions, type RecordEvent } from "./ChapterPlayer";
 import type { StudyContent } from "./course";
 import { Glyph, glyphs } from "./Icon";
 import { loreLesson, loreSteps } from "./lore";
 import { Prep } from "./Prep";
-import { ReadingText } from "./ReadingText";
-
-/** The reading: each section's illustration, then its narrated lines as prose with their audio. */
-function Reading({ lore, onDone }: { lore: Lore; onDone: () => void }) {
-  return (
-    <article className="closing lore-reading">
-      <label className="step-label">{m.loreSteps.reading}</label>
-      <h1>{lore.title.es}</h1>
-      {lore.sections.map((section, i) => (
-        <section key={i} className="prose-paragraph lore-section">
-          {section.panel && <Art src={section.panel} alt={m.panelAlt(lore.title.es)} className="panel-art" />}
-          {section.lines.map(line =>
-            "tokens" in line ? (
-              <div key={line.id} className="lore-line">
-                {line.audio && <AudioButton src={line.audio} label={m.listenLine} />}
-                <ReadingText sentence={line} details />
-              </div>
-            ) : null,
-          )}
-          <details className="translation">
-            <summary>{m.translate}</summary>
-            <p>{section.lines.map(line => ("tokens" in line ? line.translation.es : line.text.es)).join(" ")}</p>
-          </details>
-        </section>
-      ))}
-      <div className="step-controls">
-        <button className="primary" onClick={onDone}>
-          {m.toQuestions}
-          <Glyph icon={glyphs.arrow} />
-        </button>
-      </div>
-    </article>
-  );
-}
+import { StoryReader } from "./StoryReader";
 
 /**
- * A lore story (roadmap §7.1): the preparation of its new words, the reading and comprehension
- * questions with retry. Completing the questions records `lesson-completed` with the lore id and
+ * A lore story (roadmap §7.1): the preparation of its new words (skippable), the reading in story
+ * mode (StoryReader) and comprehension questions with retry. Completing the questions records `lesson-completed` with the lore id and
  * its cards, the lessons' own earning path. Nothing is locked.
  */
 export function LorePlayer({
@@ -87,6 +52,12 @@ export function LorePlayer({
       </header>
       <progress className="stage-progress" aria-label={m.loreProgress} max={steps.length} value={at} />
       {step === "prep" && (
+        <button className="ghost-button lore-skip" onClick={next}>
+          {m.skipToReading}
+          <Glyph icon={glyphs.arrow} />
+        </button>
+      )}
+      {step === "prep" && (
         <Prep
           lesson={lesson}
           grammar={study.grammar}
@@ -97,7 +68,7 @@ export function LorePlayer({
           onDone={next}
         />
       )}
-      {step === "reading" && <Reading lore={lore} onDone={next} />}
+      {step === "reading" && <StoryReader lore={lore} onDone={next} />}
       {step === "questions" && (
         <Questions lesson={lesson} words={study.words} record={record} doneTitle={m.loreDone} onDone={onExit} />
       )}

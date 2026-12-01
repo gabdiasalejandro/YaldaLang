@@ -239,7 +239,9 @@ lecciones, con el ID del relato.
   siguen las reglas de las lecciones. Sus palabras **no** cuentan como sabidas para los capítulos
   siguientes, porque el relato se puede saltar. Sus líneas comparten la unicidad de IDs de la historia,
   su audio (`<story>/<lang>/<lineId>`) y el de las palabras de su preparación se exige como en las escenas, y su portada
-  y sus viñetas se validan como las demás imágenes.
+  y sus viñetas se validan como las demás imágenes. Cada sección exige además su audio unido
+  (`<story>/<lang>/<loreId>/s<N>`, `N` desde 1) y sus tiempos, uno por línea y en orden; si el número no
+  coincide, el build falla (`Tiempos desalineados`).
 - Formas: cada ejemplo y cada ejemplo de tabla de una regla cumple i+1 en la lección que la declara;
   el token del hueco es `options[answer]` y las opciones no se repiten; la regla existe, se declara
   una sola vez por historia × idioma y su `grammar` ya se introdujo. Una regla que ninguna lección
@@ -249,7 +251,8 @@ lecciones, con el ID del relato.
 `prep.vocab` (capítulos y relatos), porque la preparación muestra una tarjeta por cada una. La
 bandera `--allow-missing-audio` convierte la falta en un aviso; solo se usa a mano mientras se escribe
 contenido nuevo, antes de ejecutar `pnpm audio`. Sin `generated/audio/manifest.json` el build compila
-sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni audio.
+sin audio y lo avisa. Los tiempos de las secciones de lore se leen de `generated/audio/timings.json`;
+una sección sin audio unido o sin tiempos cuenta como audio que falta. Las frases de la prosa de cierre todavía no tienen ID ni audio.
 
 ### 3.8 Salidas del compilador
 
@@ -262,7 +265,7 @@ sin audio y lo avisa. Las frases de la prosa de cierre todavía no tienen ID ni 
 | `generated/content/<lang>/legacy-inventory.json` | inventario legacy (§5.3), solo si existe `content/languages/<lang>/legacy/` |
 | `generated/stories/index.json` | historias declaradas (`story.json`) |
 | `generated/stories/<story>/<lang>/chapters.json` | capítulos compilados: tokens con `lemmaId` y `grammarIds` con prefijo, líneas con `speakerName`, `portrait` y `audio` |
-| `generated/stories/<story>/<lang>/lore.json` | relatos de lore compilados en orden de número (tipo `Lore`), con `story` y `language`; `[]` si no hay carpeta `lore/` |
+| `generated/stories/<story>/<lang>/lore.json` | relatos de lore compilados en orden de número (tipo `Lore`), con `story` y `language`; cada sección lleva `audio` (sus líneas unidas) y `timings: { start, end }[]` en segundos, uno por línea; `[]` si no hay carpeta `lore/` |
 
 La web carga estos archivos con `import.meta.glob` (`apps/web/src/course.ts`).
 
@@ -416,7 +419,8 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 | `Exercise.tsx` | `choice`, `cloze` y `build` con respuesta inmediata; con reintento (preguntas de escena y de concepto) o con una sola respuesta que cuenta (evaluación, drills, diagnóstico) |
 | `Review.tsx` | Palabras como antes; la gramática muestra `pickDrill` (palabras ganadas y pendientes, `cardWords`, semilla = repasos de la tarjeta) y califica con `drillRating` |
 | `Diagnostic.tsx` | `diagnosticItems` por unidad; se puede terminar antes; `scoreDiagnostic` → `completeDiagnostic` |
-| `ReadingText.tsx` | Todo texto tokenizado. Busca la palabra de cada token por `lemmaId` y se la pasa a `needsAid` y `render` del paquete |
+| `ReadingText.tsx` | Todo texto tokenizado. Busca la palabra de cada token por `lemmaId` y se la pasa a `needsAid` y `render` del paquete. `inline` lo pone dentro de un párrafo y `onWord` reemplaza la ficha al tocar una palabra |
+| `LorePlayer.tsx`, `StoryReader.tsx`, `StoryPlayerBar.tsx` | Relato de lore: preparación que se puede saltar → lectura en modo cuento → preguntas. La lectura une las oraciones de cada sección en un párrafo, reproduce los audios de sección uno tras otro con un solo `<audio>`, resalta la oración activa (`activeSentence` sobre `timings`), la mantiene visible, salta a una oración tocada y abre burbujas de palabra y de traducción de una oración. La lógica pura (oración activa, anterior, desplazamiento, pulsación larga y posición de la burbuja) está en `lore.ts` |
 
 - Las líneas en el idioma de la interfaz se muestran como texto localizado; las del idioma estudiado,
   con `ReadingText` (ayuda al tocar durante 2,5 s, ficha de la palabra) y su traducción a demanda.
@@ -439,6 +443,15 @@ El adaptador de cada idioma puede añadir lo que muestra su ayuda de lectura: en
 sustantivos (con `extra.gender`) se sintetizan con su artículo («der Freund», «die Mühle», «das Rad»),
 como la pista de género. El nombre del archivo es un hash del texto, la voz y los parámetros, así que
 un texto nuevo se regenera solo. Las voces y sus licencias se anotan en `tools/tts/VOICES.md`.
+
+Cada sección de un relato de lore tiene además un audio unido (`<story>/<lang>/<loreId>/s<N>`, helper
+`sectionAudioKey`) para leerlo seguido. Se arma con los audios de sus líneas, que se conservan: cada
+uno ya trae su silencio inicial (0,15 s) y final (0,45 s), y entre dos oraciones se añaden 0,1 s más.
+Si las voces tienen distinta frecuencia de muestreo, se remuestrean a la más alta. El nombre del
+archivo es un hash de los nombres de sus líneas, así que solo se regenera si cambia alguna.
+`generated/audio/timings.json` guarda, por clave de sección, el inicio y el fin de cada oración en
+segundos (`[{ start, end }]`), y conserva las claves de los idiomas que no se regeneran, como el
+manifiesto.
 
 ## 9. Roadmap
 
