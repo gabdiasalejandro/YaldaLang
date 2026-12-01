@@ -6580,9 +6580,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "駅",
-                    "reading": "えき",
-                    "lemmaId": "eki"
+                    "surface": "家",
+                    "reading": "いえ",
+                    "lemmaId": "ie"
                   },
                   {
                     "surface": "に",
@@ -6590,9 +6590,9 @@
                     "lemmaId": "ni"
                   },
                   {
-                    "surface": "行きましょう",
-                    "reading": "いきましょう",
-                    "lemmaId": "iku"
+                    "surface": "帰りましょう",
+                    "reading": "かえりましょう",
+                    "lemmaId": "kaeru"
                   },
                   {
                     "surface": "。",
@@ -6601,7 +6601,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Vamos a la estación."
+                  "es": "Volvamos a casa."
                 },
                 "grammarIds": [
                   "invitation",
@@ -7585,9 +7585,9 @@
       {
         "tokens": [
           {
-            "surface": "電気",
-            "reading": "でんき",
-            "lemmaId": "denki"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
             "surface": "が",
@@ -7611,7 +7611,7 @@
           }
         ],
         "translation": {
-          "es": "No me gusta la luz eléctrica."
+          "es": "No me gustan los monstruos."
         },
         "grammarIds": [
           "like-dislike"
@@ -7744,14 +7744,14 @@
         "id": "like-dislike-build",
         "kind": "build",
         "prompt": {
-          "es": "Ordena: No me gusta la luz eléctrica."
+          "es": "Ordena: No me gustan los monstruos."
         },
         "sentence": {
           "tokens": [
             {
-              "surface": "電気",
-              "reading": "でんき",
-              "lemmaId": "denki"
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
             },
             {
               "surface": "が",
@@ -7775,7 +7775,7 @@
             }
           ],
           "translation": {
-            "es": "No me gusta la luz eléctrica."
+            "es": "No me gustan los monstruos."
           },
           "grammarIds": [
             "like-dislike"
@@ -7885,9 +7885,9 @@
                     "lemmaId": "wa"
                   },
                   {
-                    "surface": "写真",
-                    "reading": "しゃしん",
-                    "lemmaId": "shashin"
+                    "surface": "夜",
+                    "reading": "よる",
+                    "lemmaId": "yoru"
                   },
                   {
                     "surface": "が",
@@ -7911,7 +7911,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Me gustan las fotos."
+                  "es": "Me gusta la noche."
                 },
                 "grammarIds": [
                   "like-dislike"
@@ -8933,9 +8933,9 @@
       {
         "tokens": [
           {
-            "surface": "写真",
-            "reading": "しゃしん",
-            "lemmaId": "shashin"
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
           },
           {
             "surface": "が",
@@ -8959,7 +8959,7 @@
           }
         ],
         "translation": {
-          "es": "Hay dos fotos."
+          "es": "Hay dos casas."
         },
         "grammarIds": [
           "counters",
@@ -9054,14 +9054,14 @@
         "id": "counters-build",
         "kind": "build",
         "prompt": {
-          "es": "Ordena: Hay dos fotos."
+          "es": "Ordena: Hay dos casas."
         },
         "sentence": {
           "tokens": [
             {
-              "surface": "写真",
-              "reading": "しゃしん",
-              "lemmaId": "shashin"
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
             },
             {
               "surface": "が",
@@ -9085,7 +9085,7 @@
             }
           ],
           "translation": {
-            "es": "Hay dos fotos."
+            "es": "Hay dos casas."
           },
           "grammarIds": [
             "counters",
@@ -9109,9 +9109,9 @@
         "sentence": {
           "tokens": [
             {
-              "surface": "写真",
-              "reading": "しゃしん",
-              "lemmaId": "shashin"
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
             },
             {
               "surface": "が",
@@ -9135,7 +9135,7 @@
             }
           ],
           "translation": {
-            "es": "Hay dos fotos."
+            "es": "Hay dos casas."
           },
           "grammarIds": [
             "counters",
@@ -9239,9 +9239,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "写真",
-                    "reading": "しゃしん",
-                    "lemmaId": "shashin"
+                    "surface": "家",
+                    "reading": "いえ",
+                    "lemmaId": "ie"
                   },
                   {
                     "surface": "が",
@@ -9265,7 +9265,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Hay una foto."
+                  "es": "Hay una casa."
                 },
                 "grammarIds": [
                   "counters",
@@ -9719,9 +9719,9 @@
       {
         "tokens": [
           {
-            "surface": "駅",
-            "reading": "えき",
-            "lemmaId": "eki"
+            "surface": "家",
+            "reading": "いえ",
+            "lemmaId": "ie"
           },
           {
             "surface": "の",
@@ -9739,9 +9739,9 @@
             "lemmaId": "ni"
           },
           {
-            "surface": "人",
-            "reading": "ひと",
-            "lemmaId": "hito"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
             "surface": "が",
@@ -9760,7 +9760,7 @@
           }
         ],
         "translation": {
-          "es": "Hay alguien delante de la estación."
+          "es": "Hay un monstruo delante de la casa."
         },
         "grammarIds": [
           "position",
@@ -9852,10 +9852,10 @@
         },
         "options": [
           {
-            "es": "Hay alguien delante de la estación."
+            "es": "Hay un monstruo delante de la casa."
           },
           {
-            "es": "Hay alguien dentro de la estación."
+            "es": "Hay un monstruo dentro de la casa."
           }
         ],
         "answer": 0,
@@ -9868,9 +9868,9 @@
         "sentence": {
           "tokens": [
             {
-              "surface": "駅",
-              "reading": "えき",
-              "lemmaId": "eki"
+              "surface": "家",
+              "reading": "いえ",
+              "lemmaId": "ie"
             },
             {
               "surface": "の",
@@ -9888,9 +9888,9 @@
               "lemmaId": "ni"
             },
             {
-              "surface": "人",
-              "reading": "ひと",
-              "lemmaId": "hito"
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
             },
             {
               "surface": "が",
@@ -9909,7 +9909,7 @@
             }
           ],
           "translation": {
-            "es": "Hay alguien delante de la estación."
+            "es": "Hay un monstruo delante de la casa."
           },
           "grammarIds": [
             "position",
@@ -10152,9 +10152,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "駅",
-                    "reading": "えき",
-                    "lemmaId": "eki"
+                    "surface": "家",
+                    "reading": "いえ",
+                    "lemmaId": "ie"
                   },
                   {
                     "surface": "の",
@@ -10172,9 +10172,9 @@
                     "lemmaId": "ni"
                   },
                   {
-                    "surface": "灯",
-                    "reading": "あかり",
-                    "lemmaId": "akari"
+                    "surface": "人",
+                    "reading": "ひと",
+                    "lemmaId": "hito"
                   },
                   {
                     "surface": "が",
@@ -10182,9 +10182,9 @@
                     "lemmaId": "ga"
                   },
                   {
-                    "surface": "あります",
-                    "reading": "あります",
-                    "lemmaId": "aru"
+                    "surface": "います",
+                    "reading": "います",
+                    "lemmaId": "iru"
                   },
                   {
                     "surface": "。",
@@ -10193,7 +10193,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Hay un farol dentro de la estación."
+                  "es": "Hay alguien dentro de la casa."
                 },
                 "grammarIds": [
                   "position",
@@ -13639,9 +13639,9 @@
               "sentence": {
                 "tokens": [
                   {
-                    "surface": "駅",
-                    "reading": "えき",
-                    "lemmaId": "eki"
+                    "surface": "家",
+                    "reading": "いえ",
+                    "lemmaId": "ie"
                   },
                   {
                     "surface": "に",
@@ -13649,9 +13649,9 @@
                     "lemmaId": "ni"
                   },
                   {
-                    "surface": "行きたい",
-                    "reading": "いきたい",
-                    "lemmaId": "iku"
+                    "surface": "帰りたい",
+                    "reading": "かえりたい",
+                    "lemmaId": "kaeru"
                   },
                   {
                     "surface": "。",
@@ -13660,7 +13660,7 @@
                   }
                 ],
                 "translation": {
-                  "es": "Quiero ir a la estación."
+                  "es": "Quiero volver a casa."
                 },
                 "grammarIds": [
                   "want-tai",
@@ -17981,9 +17981,9 @@
       {
         "tokens": [
           {
-            "surface": "電気",
-            "reading": "でんき",
-            "lemmaId": "denki"
+            "surface": "灯",
+            "reading": "あかり",
+            "lemmaId": "akari"
           },
           {
             "surface": "が",
@@ -18006,19 +18006,19 @@
             "lemmaId": "punct"
           },
           {
-            "surface": "灯",
-            "reading": "あかり",
-            "lemmaId": "akari"
+            "surface": "化け物",
+            "reading": "ばけもの",
+            "lemmaId": "bakemono"
           },
           {
-            "surface": "を",
-            "reading": "を",
-            "lemmaId": "wo"
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
           },
           {
-            "surface": "つける",
-            "reading": "つける",
-            "lemmaId": "tsukeru"
+            "surface": "来る",
+            "reading": "くる",
+            "lemmaId": "kuru"
           },
           {
             "surface": "。",
@@ -18027,7 +18027,7 @@
           }
         ],
         "translation": {
-          "es": "Cuando no hay luz eléctrica, se enciende el farol."
+          "es": "Cuando el farol no se enciende, vienen los monstruos."
         },
         "grammarIds": [
           "toki",
@@ -18124,15 +18124,15 @@
         },
         "options": [
           {
-            "es": "Cuando no hay luz eléctrica, se enciende el farol."
+            "es": "Cuando el farol no se enciende, vienen los monstruos."
           },
           {
-            "es": "Encendemos el farol mientras funciona la luz eléctrica."
+            "es": "El farol no se enciende porque vienen los monstruos."
           }
         ],
         "answer": 0,
         "feedback": {
-          "es": "とき detrás de una frase simple marca el momento: 電気がつかないとき, «cuando no hay luz»."
+          "es": "とき detrás de una frase simple marca el momento: 灯がつかないとき, «cuando el farol no se enciende»."
         },
         "grammarIds": [
           "toki"
@@ -18140,9 +18140,9 @@
         "sentence": {
           "tokens": [
             {
-              "surface": "電気",
-              "reading": "でんき",
-              "lemmaId": "denki"
+              "surface": "灯",
+              "reading": "あかり",
+              "lemmaId": "akari"
             },
             {
               "surface": "が",
@@ -18165,19 +18165,19 @@
               "lemmaId": "punct"
             },
             {
-              "surface": "灯",
-              "reading": "あかり",
-              "lemmaId": "akari"
+              "surface": "化け物",
+              "reading": "ばけもの",
+              "lemmaId": "bakemono"
             },
             {
-              "surface": "を",
-              "reading": "を",
-              "lemmaId": "wo"
+              "surface": "が",
+              "reading": "が",
+              "lemmaId": "ga"
             },
             {
-              "surface": "つける",
-              "reading": "つける",
-              "lemmaId": "tsukeru"
+              "surface": "来る",
+              "reading": "くる",
+              "lemmaId": "kuru"
             },
             {
               "surface": "。",
@@ -18186,7 +18186,7 @@
             }
           ],
           "translation": {
-            "es": "Cuando no hay luz eléctrica, se enciende el farol."
+            "es": "Cuando el farol no se enciende, vienen los monstruos."
           },
           "grammarIds": [
             "toki",
