@@ -150,6 +150,50 @@
             }
           },
           {
+            "id": "c15-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "朝",
+                "reading": "あさ",
+                "lemmaId": "asa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "来た",
+                "reading": "きた",
+                "lemmaId": "kuru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por la mañana vino Tsuru."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
+          },
+          {
             "id": "c15-l1-seal",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -309,6 +353,60 @@
             ]
           },
           {
+            "id": "c15-l1-free",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "したら",
+                "reading": "したら",
+                "lemmaId": "suru"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "自由",
+                "reading": "じゆう",
+                "lemmaId": "jiyuu"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si lo sellas, el zorro no será libre."
+            },
+            "grammarIds": [
+              "tara",
+              "negation"
+            ]
+          },
+          {
             "id": "c15-l1-myself",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -418,6 +516,40 @@
             "text": {
               "es": "Lo trazaron juntos en el santuario: las plumas de luz de Tsuru y los escudos de Volker, uno dentro del otro. El zorro se acercó solo, sin que nadie lo empujara."
             }
+          },
+          {
+            "id": "c15-l1-new",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "新しい",
+                "reading": "あたらしい",
+                "lemmaId": "atarashii"
+              },
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un sello nuevo."
+            },
+            "grammarIds": [
+              "adjectives",
+              "identity"
+            ]
           },
           {
             "id": "c15-l1-fear",
@@ -700,6 +832,50 @@
             }
           },
           {
+            "id": "c15-l2-blade",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "剣",
+                "reading": "けん",
+                "lemmaId": "ken"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "置いた",
+                "reading": "おいた",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha dejó la espada."
+            },
+            "grammarIds": [
+              "object-wo",
+              "past-verb"
+            ]
+          },
+          {
             "id": "c15-l2-lost",
             "kind": "dialogue",
             "speaker": "aljoscha",
@@ -798,12 +974,117 @@
             ]
           },
           {
+            "id": "c15-l2-matters",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "大切",
+                "reading": "たいせつ",
+                "lemmaId": "taisetsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eso es lo importante."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "adjectives"
+            ]
+          },
+          {
             "id": "c15-l2-hand",
             "kind": "narration",
             "speaker": "vasilisa",
             "text": {
               "es": "Le puse la mano en el hombro. No soy de discursos. Él tampoco dijo nada, pero levantó la cabeza."
             }
+          },
+          {
+            "id": "c15-l2-onigiri",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "おにぎり",
+                "reading": "おにぎり",
+                "lemmaId": "onigiri"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "食べない",
+                "reading": "たべない",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ¿nos comemos un onigiri?"
+            },
+            "grammarIds": [
+              "invitation"
+            ]
+          },
+          {
+            "id": "c15-l2-eat",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "食べる",
+                "reading": "たべる",
+                "lemmaId": "taberu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vale."
+            },
+            "grammarIds": [
+              "verb-dictionary"
+            ]
           },
           {
             "id": "c15-l2-villager",
@@ -1036,6 +1317,50 @@
             "text": {
               "es": "Lo dije como digo siempre lo de las leyendas. Pero esta vez lo apunté."
             }
+          },
+          {
+            "id": "c15-l2-wrote2",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "書いた",
+                "reading": "かいた",
+                "lemmaId": "kaku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero lo apunté."
+            },
+            "grammarIds": [
+              "object-wo",
+              "past-verb"
+            ]
           }
         ]
       },
@@ -1227,6 +1552,46 @@
               "lemmaId": "punct"
             },
             {
+              "surface": "自由",
+              "reading": "じゆう",
+              "lemmaId": "jiyuu"
+            },
+            {
+              "surface": "じゃない",
+              "reading": "じゃない",
+              "lemmaId": "janai"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro no es libre."
+          },
+          "grammarIds": [
+            "negation"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
               "surface": "自分",
               "reading": "じぶん",
               "lemmaId": "jibun"
@@ -1367,6 +1732,58 @@
           },
           "grammarIds": [
             "koto-dekiru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "体",
+              "reading": "からだ",
+              "lemmaId": "karada"
+            },
+            {
+              "surface": "も",
+              "reading": "も",
+              "lemmaId": "mo"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "大丈夫",
+              "reading": "だいじょうぶ",
+              "lemmaId": "daijoubu"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El cuerpo de Aljoscha también está bien."
+          },
+          "grammarIds": [
+            "possession",
+            "additive-mo",
+            "identity"
           ]
         }
       ],
@@ -1584,6 +2001,52 @@
             "counters",
             "existence",
             "te-iru"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "ターニャ",
+              "reading": "ターニャ",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "瓶",
+              "reading": "びん",
+              "lemmaId": "bin"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "隠した",
+              "reading": "かくした",
+              "lemmaId": "kakusu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya escondió los frascos."
+          },
+          "grammarIds": [
+            "object-wo",
+            "past-verb"
           ]
         }
       ]

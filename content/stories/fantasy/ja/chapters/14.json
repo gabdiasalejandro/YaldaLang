@@ -192,6 +192,94 @@
             }
           },
           {
+            "id": "c14-l1-cold",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "霧",
+                "reading": "きり",
+                "lemmaId": "kiri"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "冷たかった",
+                "reading": "つめたかった",
+                "lemmaId": "tsumetai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La niebla estaba fría."
+            },
+            "grammarIds": [
+              "past-adjective"
+            ]
+          },
+          {
+            "id": "c14-l1-lost",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "霧",
+                "reading": "きり",
+                "lemmaId": "kiri"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "中",
+                "reading": "なか",
+                "lemmaId": "naka"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "迷っちゃ",
+                "reading": "まよっちゃ",
+                "lemmaId": "mayou"
+              },
+              {
+                "surface": "だめ",
+                "reading": "だめ",
+                "lemmaId": "dame"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No os perdáis en la niebla."
+            },
+            "grammarIds": [
+              "prohibition",
+              "position",
+              "place-de"
+            ]
+          },
+          {
             "id": "c14-l1-came",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -299,6 +387,47 @@
             "grammarIds": [
               "rough-speech",
               "location",
+              "question"
+            ]
+          },
+          {
+            "id": "c14-l1-hid",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "隠した",
+                "reading": "かくした",
+                "lemmaId": "kakusu"
+              },
+              {
+                "surface": "か",
+                "reading": "か",
+                "lemmaId": "ka"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Habéis escondido al zorro?"
+            },
+            "grammarIds": [
+              "rough-speech",
+              "object-wo",
+              "past-verb",
               "question"
             ]
           },
@@ -421,6 +550,40 @@
             }
           },
           {
+            "id": "c14-l1-new",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "新しい",
+                "reading": "あたらしい",
+                "lemmaId": "atarashii"
+              },
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un sello nuevo!"
+            },
+            "grammarIds": [
+              "adjectives",
+              "identity"
+            ]
+          },
+          {
             "id": "c14-l1-stop",
             "kind": "dialogue",
             "speaker": "vasilisa",
@@ -467,6 +630,61 @@
             },
             "grammarIds": [
               "subject-ga"
+            ]
+          },
+          {
+            "id": "c14-l1-job",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "これ",
+                "reading": "これ",
+                "lemmaId": "kore"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "仕事",
+                "reading": "しごと",
+                "lemmaId": "shigoto"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esto es trabajo mío."
+            },
+            "grammarIds": [
+              "demonstratives",
+              "possession",
+              "identity"
             ]
           },
           {
@@ -793,6 +1011,61 @@
             ]
           },
           {
+            "id": "c14-l2-kill",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "勝ったら",
+                "reading": "かったら",
+                "lemmaId": "katsu"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "殺す",
+                "reading": "ころす",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Si gano yo, mato al zorro."
+            },
+            "grammarIds": [
+              "tara",
+              "subject-ga",
+              "object-wo"
+            ]
+          },
+          {
             "id": "c14-l2-watch",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -1046,6 +1319,82 @@
             }
           },
           {
+            "id": "c14-l2-dont",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "死なないで",
+                "reading": "しなないで",
+                "lemmaId": "shinu"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha, no te mueras!"
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
+            "id": "c14-l2-body",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "大丈夫",
+                "reading": "だいじょうぶ",
+                "lemmaId": "daijoubu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "体",
+                "reading": "からだ",
+                "lemmaId": "karada"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "強い",
+                "reading": "つよい",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tranquila. Mi cuerpo es fuerte."
+            },
+            "grammarIds": [
+              "adjectives"
+            ]
+          },
+          {
             "id": "c14-l2-such",
             "kind": "dialogue",
             "speaker": "raiko",
@@ -1086,6 +1435,61 @@
             },
             "grammarIds": [
               "verb-negative"
+            ]
+          },
+          {
+            "id": "c14-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "名前",
+                "reading": "なまえ",
+                "lemmaId": "namae"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "覚えている",
+                "reading": "おぼえている",
+                "lemmaId": "oboeru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha. Tu nombre lo recuerdo."
+            },
+            "grammarIds": [
+              "casual-style",
+              "possession",
+              "te-iru"
             ]
           },
           {

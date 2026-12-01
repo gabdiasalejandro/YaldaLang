@@ -345,6 +345,29 @@
             ]
           },
           {
+            "id": "c12-l1-back",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "戻って",
+                "reading": "もどって",
+                "lemmaId": "modoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vuelve."
+            },
+            "grammarIds": [
+              "te-request"
+            ]
+          },
+          {
             "id": "c12-l1-strong",
             "kind": "dialogue",
             "speaker": "vasilisa",
@@ -416,6 +439,39 @@
             "grammarIds": [
               "additive-mo",
               "become"
+            ]
+          },
+          {
+            "id": "c12-l1-believe",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "信じる",
+                "reading": "しんじる",
+                "lemmaId": "shinjiru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Confío en ti, Aljoscha."
+            },
+            "grammarIds": [
+              "object-wo"
             ]
           },
           {
@@ -802,6 +858,84 @@
             ]
           },
           {
+            "id": "c12-l2-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "先生",
+                "reading": "せんせい",
+                "lemmaId": "sensei"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es tu maestro?"
+            },
+            "grammarIds": [
+              "casual-style",
+              "possession",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l2-secret",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "秘密",
+                "reading": "ひみつ",
+                "lemmaId": "himitsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un secreto."
+            },
+            "grammarIds": [
+              "casual-style"
+            ]
+          },
+          {
             "id": "c12-l2-faces",
             "kind": "dialogue",
             "speaker": "raiko",
@@ -862,6 +996,54 @@
             },
             "grammarIds": [
               "become",
+              "casual-style"
+            ]
+          },
+          {
+            "id": "c12-l2-houses",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "誰",
+                "reading": "だれ",
+                "lemmaId": "dare"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "家",
+                "reading": "いえ",
+                "lemmaId": "ie"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "入る",
+                "reading": "はいる",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Entra en la casa de cualquiera."
+            },
+            "grammarIds": [
               "casual-style"
             ]
           },
@@ -951,6 +1133,51 @@
             "grammarIds": [
               "casual-style",
               "possession"
+            ]
+          },
+          {
+            "id": "c12-l2-strongest",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "俺",
+                "reading": "おれ",
+                "lemmaId": "ore"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "一番",
+                "reading": "いちばん",
+                "lemmaId": "ichiban"
+              },
+              {
+                "surface": "強く",
+                "reading": "つよく",
+                "lemmaId": "tsuyoi"
+              },
+              {
+                "surface": "なる",
+                "reading": "なる",
+                "lemmaId": "naru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Seré el más fuerte."
+            },
+            "grammarIds": [
+              "superlative",
+              "become",
+              "subject-ga"
             ]
           },
           {
@@ -1128,6 +1355,40 @@
             }
           },
           {
+            "id": "c12-l3-water",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "水",
+                "reading": "みず",
+                "lemmaId": "mizu"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "持っている",
+                "reading": "もっている",
+                "lemmaId": "motsu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tengo agua."
+            },
+            "grammarIds": [
+              "object-wo",
+              "te-iru"
+            ]
+          },
+          {
             "id": "c12-l3-lost",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -1187,12 +1448,140 @@
             ]
           },
           {
+            "id": "c12-l3-cold",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "手",
+                "reading": "て",
+                "lemmaId": "te"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "冷たい",
+                "reading": "つめたい",
+                "lemmaId": "tsumetai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "治す",
+                "reading": "なおす",
+                "lemmaId": "naosu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tienes las manos frías. Te curo."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "adjectives"
+            ]
+          },
+          {
             "id": "c12-l3-draw",
             "kind": "narration",
             "speaker": "vasilisa",
             "text": {
               "es": "Tsuru cogió un palo y empezó a dibujar en la tierra: un círculo roto, un zorro. Como cuando anota en su cuaderno. Siguieron hablando de vuelta en el campamento, junto al fuego."
             }
+          },
+          {
+            "id": "c12-l3-writing",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "何",
+                "reading": "なに",
+                "lemmaId": "nani"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "書いている",
+                "reading": "かいている",
+                "lemmaId": "kaku"
+              },
+              {
+                "surface": "？",
+                "reading": "？",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué escribes?"
+            },
+            "grammarIds": [
+              "te-iru",
+              "object-wo",
+              "question"
+            ]
+          },
+          {
+            "id": "c12-l3-lostme",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "ここ",
+                "reading": "ここ",
+                "lemmaId": "koko"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "迷った",
+                "reading": "まよった",
+                "lemmaId": "mayou"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí me perdí yo."
+            },
+            "grammarIds": [
+              "place-de",
+              "past-verb"
+            ]
           },
           {
             "id": "c12-l3-who",
@@ -1802,6 +2191,63 @@
           "grammarIds": [
             "want-hoshii",
             "possession"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "怪我",
+              "reading": "けが",
+              "lemmaId": "kega"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "治した",
+              "reading": "なおした",
+              "lemmaId": "naosu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru curó las heridas de Aljoscha."
+          },
+          "grammarIds": [
+            "possession",
+            "object-wo",
+            "past-verb"
           ]
         }
       ],

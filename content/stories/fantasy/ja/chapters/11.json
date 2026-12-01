@@ -152,6 +152,49 @@
             }
           },
           {
+            "id": "c11-l1-hands",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "手",
+                "reading": "て",
+                "lemmaId": "te"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "同じ",
+                "reading": "おなじ",
+                "lemmaId": "onaji"
+              },
+              {
+                "surface": "だった",
+                "reading": "だった",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Las manos eran iguales."
+            },
+            "grammarIds": [
+              "past-adjective"
+            ]
+          },
+          {
             "id": "c11-l1-help1",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -260,6 +303,45 @@
             "grammarIds": [
               "subject-ga",
               "question"
+            ]
+          },
+          {
+            "id": "c11-l1-voice",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "声",
+                "reading": "こえ",
+                "lemmaId": "koe"
+              },
+              {
+                "surface": "も",
+                "reading": "も",
+                "lemmaId": "mo"
+              },
+              {
+                "surface": "同じ",
+                "reading": "おなじ",
+                "lemmaId": "onaji"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La voz también es la misma."
+            },
+            "grammarIds": [
+              "additive-mo",
+              "identity"
             ]
           },
           {
@@ -833,6 +915,46 @@
             ]
           },
           {
+            "id": "c11-l2-secret",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "二人",
+                "reading": "ふたり",
+                "lemmaId": "futari"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "秘密",
+                "reading": "ひみつ",
+                "lemmaId": "himitsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un secreto entre los dos."
+            },
+            "grammarIds": [
+              "counters",
+              "possession",
+              "identity"
+            ]
+          },
+          {
             "id": "c11-l2-silence",
             "kind": "narration",
             "speaker": "vasilisa",
@@ -976,6 +1098,62 @@
             "text": {
               "es": "La otra Tsuru no dijo nada. Su silueta se deshizo en luz blanca, y de la niebla se levantó un zorro enorme, de muchas colas. No atacó. Bajó la cabeza hacia Tsuru, muy despacio."
             }
+          },
+          {
+            "id": "c11-l2-monster",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Un monstruo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
+            "id": "c11-l2-notmonster",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "じゃない",
+                "reading": "じゃない",
+                "lemmaId": "janai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No es un monstruo."
+            },
+            "grammarIds": [
+              "negation"
+            ]
           },
           {
             "id": "c11-l2-grown",
@@ -1311,6 +1489,51 @@
               "prohibition",
               "object-wo",
               "subject-ga"
+            ]
+          },
+          {
+            "id": "c11-l3-put",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "灯",
+                "reading": "あかり",
+                "lemmaId": "akari"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "そこ",
+                "reading": "そこ",
+                "lemmaId": "soko"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "置いて",
+                "reading": "おいて",
+                "lemmaId": "oku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Deja el farol ahí."
+            },
+            "grammarIds": [
+              "te-request",
+              "object-wo",
+              "destination-ni"
             ]
           },
           {
@@ -1755,6 +1978,92 @@
               "identity",
               "prohibition"
             ]
+          },
+          {
+            "id": "c11-l3-doctor",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "私",
+                "reading": "わたし",
+                "lemmaId": "watashi"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "医者",
+                "reading": "いしゃ",
+                "lemmaId": "isha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "から",
+                "reading": "から",
+                "lemmaId": "kara"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Porque soy médica."
+            },
+            "grammarIds": [
+              "reason-kara"
+            ]
+          },
+          {
+            "id": "c11-l3-water",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "隊長",
+                "reading": "たいちょう",
+                "lemmaId": "taichou"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "水",
+                "reading": "みず",
+                "lemmaId": "mizu"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "ください",
+                "reading": "ください",
+                "lemmaId": "kudasai"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, agua, por favor."
+            },
+            "grammarIds": [
+              "object-wo"
+            ]
           }
         ]
       },
@@ -2040,6 +2349,108 @@
             "subject-ga",
             "object-wo",
             "past-verb"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "山",
+              "reading": "やま",
+              "lemmaId": "yama"
+            },
+            {
+              "surface": "で",
+              "reading": "で",
+              "lemmaId": "de"
+            },
+            {
+              "surface": "一番",
+              "reading": "いちばん",
+              "lemmaId": "ichiban"
+            },
+            {
+              "surface": "古い",
+              "reading": "ふるい",
+              "lemmaId": "furui"
+            },
+            {
+              "surface": "妖怪",
+              "reading": "ようかい",
+              "lemmaId": "youkai"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el yōkai más antiguo de la montaña."
+          },
+          "grammarIds": [
+            "superlative",
+            "place-de"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "狐",
+              "reading": "きつね",
+              "lemmaId": "kitsune"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "声",
+              "reading": "こえ",
+              "lemmaId": "koe"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "優しかった",
+              "reading": "やさしかった",
+              "lemmaId": "yasashii"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La voz del zorro era amable."
+          },
+          "grammarIds": [
+            "possession",
+            "past-adjective"
           ]
         }
       ],
