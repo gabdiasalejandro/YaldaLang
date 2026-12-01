@@ -108,9 +108,12 @@ Las imágenes de la historia de fantasía se registran en
 del prompt (§5) y los mismos estados. Para integrarlas, la ruta se comprueba con comillas invertidas
 en ese documento en lugar de `docs/design/assets.md`.
 
-- **Capítulos 6–15 (arco de Akitsu):** 65 imágenes «Pendiente de encargar» (10 portadas, 27 viñetas
+- **Capítulos 6–15 (arco de Akitsu):** 65 imágenes integradas (10 portadas, 27 viñetas
   de lección, 10 cierres, 7 fondos y 11 retratos). Lista completa en
   [arte.md §10](stories/fantasy/arte.md#10-imágenes-de-los-capítulos-615-arco-de-akitsu).
+- **Leyenda de los reyes hermanos:** 6 imágenes integradas (portada y cinco secciones),
+  compartidas por japonés y alemán. Generadas con ImageGen integrado; prompts finales de las
+  71 imágenes en [imagegen-akitsu.json](stories/fantasy/imagegen-akitsu.json).
 
 ## Fondos del remake (integrados)
 
