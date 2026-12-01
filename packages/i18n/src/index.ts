@@ -45,7 +45,7 @@ export const es = {
   loreDone: "Leyenda leída",
   // Story mode: the lore reading as a short illustrated book with continuous audio
   skipToReading: "Saltar a la lectura",
-  storyHint: "Toca una palabra para ver qué significa. Mantén presionada una oración para ver su traducción.",
+  storyHint: "Toca una palabra para ver qué significa. Mantén presionada una oración (o, con teclado, Mayús+F10) para ver su traducción.",
   storyPlayer: "Audio de la leyenda",
   storyPlay: "Reproducir",
   storyPause: "Pausar",

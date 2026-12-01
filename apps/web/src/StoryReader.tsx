@@ -126,6 +126,8 @@ function StorySentence({
     <span
       className={"story-sentence" + (active ? " active" : "")}
       data-sentence={sentenceKey(at)}
+      // Focusable so keyboard users can open its translation with the context-menu key or Shift+F10.
+      tabIndex={0}
       onPointerDown={(event) => {
         cancel();
         longPressed.current = false;
