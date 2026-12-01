@@ -3,7 +3,7 @@
  * Path → Tokyo chapter 1 (recap, every lesson's prep → scene → questions, closing, evaluation)
  * → deck with earned words and grammar → a grammar review → a Flashcards round in one practice
  * mode, remembered after a reload → switch to the fantasy story → the
- * fantasy legend, when one is compiled (library → preparation → story-mode reading with its word
+ * fantasy legend, when one is compiled (Historias → preparation → story-mode reading with its word
  * bubble, one sentence's translation and the player → questions) → the
  * German and Russian fantasy chapters, whose words are shown with spaces between them.
  * Answers come from the compiled chapters, so the walk is deterministic. Set SHOTS=<dir> to
@@ -332,17 +332,28 @@ try {
       .join("");
   await button("Volver al camino", page.locator(".player-header")).click();
 
-  // A legend: a special node after its chapter, and the library, where nothing is locked.
-  if (fantasyLore.length) {
-    const legend = fantasyLore[0];
+  // A legend: a special node after its chapter, and the Historias tab, where nothing is locked.
+  // Review stories (`kind: "story"`) are listed in Historias only, never in the path.
+  const legends = fantasyLore.filter((lore) => (lore.kind ?? "legend") === "legend");
+  for (const review of fantasyLore.filter((lore) => lore.kind === "story")) {
+    assert.equal(await page.locator(".lore-node", { hasText: review.title.es }).count(), 0, "review stories stay out of the path");
+  }
+  if (legends.length) {
+    const legend = legends[0];
     if (legend.after <= fantasyChapters.length) {
       await page.locator(".lore-node", { hasText: legend.title.es }).waitFor();
     }
-    await button("Biblioteca").click();
+    await button("Historias").click();
+    assert.equal(await page.locator(".library-entry").count(), fantasyLore.length, "every legend and review story is listed");
     const entry = page.locator(".library-entry", { hasText: legend.title.es });
-    await entry.getByText(`Recomendado después del cap. ${legend.after}`).waitFor();
-    assert.ok(await fits(), "the library fits the phone width");
-    await snap("library");
+    await entry.getByText(`Recomendada después del cap. ${legend.after}`).waitFor();
+    assert.ok(await fits(), "Historias fits the phone width");
+    await snap("stories");
+    // Filters only narrow the list: nothing read yet, so «Leídas» is empty.
+    await button("Leídas").click();
+    assert.equal(await page.locator(".library-entry").count(), 0, "nothing read yet");
+    await snap("stories-read-empty");
+    await button("Todas").click();
     await entry.click();
     await page.locator(".player-title", { hasText: legend.title.es }).waitFor();
     if (legend.prep.vocab.length) {
@@ -384,7 +395,7 @@ try {
     for (const _ of legend.questions) await button("Continuar", await answer()).click();
     await page.getByText("Leyenda leída").waitFor();
     await button("Continuar").click();
-    await entry.getByText("Leído", { exact: true }).waitFor();
+    await entry.getByText("Leída", { exact: true }).waitFor();
     await button("Camino").click();
   }
 

@@ -10,19 +10,20 @@ import { Diagnostic } from "./Diagnostic";
 import { deckWordIds, modeSummaries, reviewQueue } from "./deck";
 import { chapterSteps, lessonStart, resumeStep } from "./flow";
 import { Glyph, glyphs } from "./Icon";
-import { Library } from "./Library";
 import { LorePlayer } from "./LorePlayer";
 import { Path } from "./Path";
 import { ReadingAidProvider, ReadingText, ReadingWord, wordToken } from "./ReadingText";
 import { Review } from "./Review";
+import { Stories } from "./Stories";
 import { loadPracticeMode, loadSelection, savePracticeMode, saveSelection } from "./settings";
 import * as sfx from "./sfx";
 import "./styles.css";
 
-type Screen = "home" | "deck" | "settings" | "library" | "chapter" | "lore" | "review" | "done" | "diagnostic";
+type Screen = "home" | "deck" | "stories" | "settings" | "chapter" | "lore" | "review" | "done" | "diagnostic";
 const mainPages = [
   { page: "home", icon: glyphs.path, label: m.path },
   { page: "deck", icon: glyphs.cards, label: m.cards },
+  { page: "stories", icon: glyphs.book, label: m.stories },
   { page: "settings", icon: glyphs.gear, label: m.settings },
 ] as const;
 const choices = availableSelections();
@@ -83,10 +84,10 @@ export default function App() {
   // The Flashcards mode is remembered on the device; a round keeps the mode it started in.
   const [practiceMode, setPracticeMode] = useState<PracticeMode>("mixed");
   const [roundMode, setRoundMode] = useState<PracticeMode>("mixed");
-  // An open lore story returns to where it was opened: the path or the library.
-  const [lore, setLore] = useState<{ lore: Lore; from: "home" | "library" }>();
+  // An open lore story returns to where it was opened: the path or Historias.
+  const [lore, setLore] = useState<{ lore: Lore; from: "home" | "stories" }>();
   const [accountOpen, setAccountOpen] = useState(false);
-  const home = screen === "home" || screen === "deck" || screen === "settings" || screen === "library";
+  const home = screen === "home" || screen === "deck" || screen === "settings" || screen === "stories";
 
   // The saved study selection loads once; a failure keeps the default.
   useEffect(() => {
@@ -179,12 +180,12 @@ export default function App() {
     setChapter({ chapter: next, step });
     go("chapter");
   }
-  const openLoreFrom = (from: "home" | "library") => (next: Lore) => {
+  const openLoreFrom = (from: "home" | "stories") => (next: Lore) => {
     setLore({ lore: next, from });
     go("lore");
   };
   const openLoreFromPath = openLoreFrom("home");
-  const openLoreFromLibrary = openLoreFrom("library");
+  const openLoreFromStories = openLoreFrom("stories");
   /** "Mi mazo" and chapters review the whole deck; Flashcards reviews the chosen mode. */
   const startReview = (inMode: PracticeMode = "mixed") => {
     const queue = reviewQueue(due, practice, inMode);
@@ -244,15 +245,7 @@ export default function App() {
             <main className="dashboard">
               {screen === "home" && (
                 <>
-                  <div className="page-heading">
-                    <h1 className="page-title">{story?.title.es ?? m.course}</h1>
-                    {!!study.lore.length && (
-                      <button className="ghost-button library-open" onClick={() => go("library")}>
-                        <Glyph icon={glyphs.book} />
-                        {m.library}
-                      </button>
-                    )}
-                  </div>
+                  <h1 className="page-title">{story?.title.es ?? m.course}</h1>
                   <div className="board">
                     <Path
                       study={study}
@@ -285,10 +278,16 @@ export default function App() {
                   </div>
                 </>
               )}
-              {screen === "library" && (
+              {screen === "stories" && (
                 <>
-                  <h1 className="page-title">{m.library}</h1>
-                  <Library lore={study.lore} completed={completed} ready={ready} onOpen={openLoreFromLibrary} />
+                  <h1 className="page-title">{m.stories}</h1>
+                  <Stories
+                    lore={study.lore}
+                    chapters={study.chapters}
+                    completed={completed}
+                    ready={ready}
+                    onOpen={openLoreFromStories}
+                  />
                 </>
               )}
               {screen === "deck" && (
@@ -435,7 +434,7 @@ export default function App() {
             lore={lore.lore}
             study={study}
             record={record}
-            backLabel={lore.from === "library" ? m.backToLibrary : m.back}
+            backLabel={lore.from === "stories" ? m.backToStories : m.back}
             onExit={() => go(lore.from)}
           />
         ) : (

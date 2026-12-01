@@ -200,11 +200,20 @@ El diálogo (`kind: 'dialogue'`) siempre va tokenizado en el idioma que se estud
 lore = {
   id, title: localized, cover: path,
   after: number,                          // capítulo tras el que se recomienda; nada se bloquea
+  kind?: 'legend' | 'story',              // por defecto 'legend'; 'story' = historia de repaso
+  featuring?: slug[],                     // IDs de characters.json que aparecen; por defecto []
   prep: { vocab: slug[], cards: slug[] },  // solo palabras nuevas: el relato no introduce gramática
   sections: [{ panel?: path, lines: studiedLine[≥1] }],   // líneas narradas, con audio
   questions: exercise[1–4],               // comprensión con reintento
 }
 ```
+
+Las **leyendas** (`legend`) aparecen en el camino después de su capítulo y en la sección Historias.
+Las **historias de repaso** (`story`) usan la misma ubicación, las mismas reglas i+1 respecto de
+`after`, el mismo lector en modo cuento y las mismas preguntas, pero solo aparecen en Historias:
+reciclan palabras ya vistas (de 0 a 5 nuevas) y sirven de repaso de vocabulario. En la salida
+compilada `kind` siempre está presente y `featuring` pasa a `{ id, name, portrait }[]`, con el nombre
+en el idioma que se estudia y el retrato neutral.
 
 La salida compilada tiene la preparación con forma de lección (`grammar: []`, `vocab`, `cards`,
 `forms: []`, con prefijo) para reutilizar la preparación y el evento `lesson-completed` de las
@@ -241,7 +250,8 @@ lecciones, con el ID del relato.
   su audio (`<story>/<lang>/<lineId>`) y el de las palabras de su preparación se exige como en las escenas, y su portada
   y sus viñetas se validan como las demás imágenes. Cada sección exige además su audio unido
   (`<story>/<lang>/<loreId>/s<N>`, `N` desde 1) y sus tiempos, uno por línea y en orden; si el número no
-  coincide, el build falla (`Tiempos desalineados`).
+  coincide, el build falla (`Tiempos desalineados`). Cada ID de `featuring` existe en
+  `characters.json` (`Personaje desconocido en featuring: <id> (<loreId>)`) y tiene nombre en el idioma.
 - Formas: cada ejemplo y cada ejemplo de tabla de una regla cumple i+1 en la lección que la declara;
   el token del hueco es `options[answer]` y las opciones no se repiten; la regla existe, se declara
   una sola vez por historia × idioma y su `grammar` ya se introdujo. Una regla que ninguna lección
@@ -265,7 +275,7 @@ una sección sin audio unido o sin tiempos cuenta como audio que falta. Las fras
 | `generated/content/<lang>/legacy-inventory.json` | inventario legacy (§5.3), solo si existe `content/languages/<lang>/legacy/` |
 | `generated/stories/index.json` | historias declaradas (`story.json`) |
 | `generated/stories/<story>/<lang>/chapters.json` | capítulos compilados: tokens con `lemmaId` y `grammarIds` con prefijo, líneas con `speakerName`, `portrait` y `audio` |
-| `generated/stories/<story>/<lang>/lore.json` | relatos de lore compilados en orden de número (tipo `Lore`), con `story` y `language`; cada sección lleva `audio` (sus líneas unidas) y `timings: { start, end }[]` en segundos, uno por línea; `[]` si no hay carpeta `lore/` |
+| `generated/stories/<story>/<lang>/lore.json` | relatos de lore compilados en orden de número (tipo `Lore`), con `story`, `language`, `kind` y `featuring` (`{ id, name, portrait }[]`); cada sección lleva `audio` (sus líneas unidas) y `timings: { start, end }[]` en segundos, uno por línea; `[]` si no hay carpeta `lore/` |
 
 La web carga estos archivos con `import.meta.glob` (`apps/web/src/course.ts`).
 
@@ -420,6 +430,7 @@ se compila completo en `language.json`. El build falla si una tarjeta del invent
 | `Review.tsx` | Palabras como antes; la gramática muestra `pickDrill` (palabras ganadas y pendientes, `cardWords`, semilla = repasos de la tarjeta) y califica con `drillRating` |
 | `Diagnostic.tsx` | `diagnosticItems` por unidad; se puede terminar antes; `scoreDiagnostic` → `completeDiagnostic` |
 | `ReadingText.tsx` | Todo texto tokenizado. Busca la palabra de cada token por `lemmaId` y se la pasa a `needsAid` y `render` del paquete. `inline` lo pone dentro de un párrafo y `onWord` reemplaza la ficha al tocar una palabra |
+| `Stories.tsx` | Pestaña Historias: leyendas e historias de repaso de la historia × idioma elegidos, con clase, personajes, estado y los filtros Todas, Recomendadas, Por personaje y Leídas. La lógica pura (`legendsAfter`, `shelf`, `lastCompletedChapter`, `featuredCharacters`, `loreKind`) está en `lore.ts` |
 | `LorePlayer.tsx`, `StoryReader.tsx`, `StoryPlayerBar.tsx` | Relato de lore: preparación que se puede saltar → lectura en modo cuento → preguntas. La lectura une las oraciones de cada sección en un párrafo, reproduce los audios de sección uno tras otro con un solo `<audio>`, resalta la oración activa (`activeSentence` sobre `timings`), la mantiene visible, salta a una oración tocada y abre burbujas de palabra y de traducción de una oración. La lógica pura (oración activa, anterior, desplazamiento, pulsación larga y posición de la burbuja) está en `lore.ts` |
 
 - Las líneas en el idioma de la interfaz se muestran como texto localizado; las del idioma estudiado,

@@ -15,7 +15,9 @@
     "build": "pnpm typecheck && vite build && node tools/web/offline.mjs",
     "preview": "vite preview",
     "check": "pnpm lint && pnpm test && pnpm build",
-    "test:offline": "node tools/web/smoke.mjs"
+    "test:offline": "node tools/web/smoke.mjs",
+    "vocab:coverage": "$([ -x .venv/bin/python ] && echo .venv/bin/python || echo python3) tools/corpus/coverage.py",
+    "vocab:plan": "$([ -x .venv/bin/python ] && echo .venv/bin/python || echo python3) tools/corpus/plan.py"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

@@ -489,6 +489,29 @@ describe('lore stories', () => {
     expect(() => compile(withLore(), { timings: misaligned })).toThrow('Tiempos desalineados: tokyo/ja/tokyo-ja-lore01/s1')
   })
 
+  it('defaults a lore story without kind to a legend that features nobody', () => {
+    const entry = compile(withLore()).lore[0]!
+    expect(entry.kind).toBe('legend')
+    expect(entry.featuring).toEqual([])
+  })
+
+  it('compiles a review story with its featured characters, named in the studied language', () => {
+    const entry = compile(withLore(l => Object.assign(l, { kind: 'story', featuring: ['hayato'] }))).lore[0]!
+    expect(entry.kind).toBe('story')
+    expect(entry.featuring).toEqual([{ id: 'hayato', name: 'Hayato', portrait: '/characters/hayato-calm.webp' }])
+  })
+
+  it('rejects an unknown kind and an unknown featured character', () => {
+    expect(() => compile(withLore(l => Object.assign(l, { kind: 'saga' })))).toThrow()
+    expect(() => compile(withLore(l => Object.assign(l, { featuring: ['nadie'] }))))
+      .toThrow('Personaje desconocido en featuring: nadie (tokyo-ja-lore01)')
+  })
+
+  it('checks a review story with the same i+1 rules as a legend', () => {
+    expect(() => compile(withLore(l => Object.assign(l, { kind: 'story', prep: { vocab: [], cards: [] } }))))
+      .toThrow('Lema no introducido: akari (lore01-1)')
+  })
+
   it('checks line audio, card audio and images like chapters', () => {
     const language = catalog()
     const noLore = (key: string) => key.includes('lore') || key.includes('akari') ? undefined : audio(key)

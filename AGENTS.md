@@ -104,9 +104,15 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
   con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
   suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
   se registra, un fallo nunca bloquea y el resumen dice qué gramática repasar.
-- **Relatos de lore:** un nodo «Leyenda» aparece en el camino después del capítulo que recomienda, y
-  una «Biblioteca» lista todos los relatos de la historia («Leído» o «Recomendado después del cap. N»;
-  nada se bloquea). El lector empieza con la preparación de palabras, que se puede saltar («Saltar a la
+- **Relatos de lore:** hay dos clases (`kind`): **leyendas** (`legend`, por defecto) e **historias de
+  repaso** (`story`), que reciclan palabras ya vistas (casi ninguna nueva). Una leyenda aparece como
+  nodo «Leyenda» en el camino después del capítulo que recomienda; una historia de repaso no aparece en
+  el camino. La pestaña **«Historias»** de la barra inferior (junto a Camino, Flashcards y Ajustes)
+  lista ambas para la historia e idioma elegidos: título, clase («Leyenda» o «Historia»), personajes
+  que aparecen (`featuring`, con su retrato), «Leída» o «Recomendada después del cap. N». Filtros:
+  «Todas», «Recomendadas» (sin leer y con `after` ≤ último capítulo completado, en orden), «Por
+  personaje» y «Leídas». Nada se bloquea. El camino enseña sobre todo gramática, las historias sirven de
+  repaso y vocabulario, y las flashcards de repasos rápidos. El lector empieza con la preparación de palabras, que se puede saltar («Saltar a la
   lectura»). La lectura es en **modo cuento**: cada sección fluye como un párrafo continuo, con su
   viñeta entre secciones y sin botones de audio por línea. Un reproductor fijo abajo (anterior,
   reproducir/pausa y velocidad 0,8×/1×) lee el relato seguido, resalta la oración que suena y desplaza
@@ -405,6 +411,7 @@ caches de Python y de build.
 - Las pruebas de la lógica pura de la web viven en `tools/web/*.test.ts` (Vitest busca en `packages/`, `tools/` y `apps/api/`).
 - Para probar sin conexión, ejecutar `pnpm build`, iniciar `pnpm preview` y correr `pnpm test:offline` desde otra terminal. El service worker se instala al abrir la versión compilada. El recorrido completa el capítulo 1 de Tokio, revisa el mazo, repasa una tarjeta de gramática, practica un modo de Flashcards, abre la historia de fantasía y lee una leyenda desde la biblioteca. Con otro puerto, `PREVIEW_URL=http://localhost:<puerto>`; con `SHOTS=<carpeta>` guarda capturas.
 - El análisis de frecuencias se reproduce con las instrucciones de `tools/corpus/README.md`.
+- `pnpm vocab:coverage --lang ja|de [--story <historia>]` mide el vocabulario enseñado contra la lista objetivo (`tools/corpus/targets/`) y el reciclaje; `pnpm vocab:plan --lang ja|de --story <historia> --after <cap>` propone las siguientes palabras y `--check <cap>` comprueba la cuota de §2.0. Necesitan `tools/corpus/requirements.txt` instalado en `.venv`; las pruebas se ejecutan con `.venv/bin/python -m unittest discover -s tools/corpus -p 'test_*.py'`.
 - `pnpm dev:api` inicia la API en `http://localhost:8080` con una base en `generated/api/dev.sqlite`, cookies sin `Secure` y CORS para `http://localhost:5173`. Sus pruebas viven en `apps/api/test/` y usan un SQLite temporal por prueba. Variables en `.env.example`.
 - La PWA se publica como sitio estático con Rosemary en `lang.yaldapika.com` y la API como proyecto Docker `lang-api`. Ver [despliegue](docs/deploy.md).
 
