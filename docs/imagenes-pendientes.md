@@ -114,6 +114,9 @@ en ese documento en lugar de `docs/design/assets.md`.
 - **Leyenda de los reyes hermanos:** 6 imágenes integradas (portada y cinco secciones),
   compartidas por japonés y alemán. Generadas con ImageGen integrado; prompts finales de las
   71 imágenes en [imagegen-akitsu.json](stories/fantasy/imagegen-akitsu.json).
+- **La niña de la niebla:** 6 imágenes integradas (portada y cinco escenas de Tsuru niña),
+  compartidas por japonés y alemán. Prompts y rutas de ImageGen integrado en
+  [imagegen-tsuru.json](stories/fantasy/imagegen-tsuru.json).
 
 ## Fondos del remake (integrados)
 
