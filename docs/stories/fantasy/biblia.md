@@ -523,6 +523,26 @@ solos vencen a un ejército, ningún reino los vence y toman el mundo; Vasilisa:
 solo hay rumores (¿en una montaña?, ¿en el mar?) y nadie lo sabe. Cierra Aljoscha, que todavía piensa en
 Raikō: «Yo también quiero esa fuerza», y Vasilisa le responde que esa fuerza cuesta mucho.
 
+### 8c.4 Historia de repaso: «La niña de la niebla»
+
+Primera historia de repaso (`kind: "story"`, `after: 9`, `featuring: tsuru, kuzu`), aprobada por el
+usuario el 2026-12-01. Tsuru adulta la cuenta en primera persona y en pasado. Es coherente con lo que
+dice en los capítulos 7 («estuve sola en la montaña; alguien me salvó») y 9 («ese zorro me salvó de
+niña»): el zorro que la guía es Kuzu, ella no supo su nombre y lo guardó como secreto hasta el capítulo 9.
+Cinco secciones con una ilustración cada una ([arte.md](arte.md) §10):
+1. Tsuru, de unos 7 años, en una familia de sanadores; la abuela enferma; sube sola a la montaña por
+   una hierba medicinal aunque se lo prohíben.
+2. Cae la niebla, se pierde entre los cedros, llega la noche y el frío, y llora.
+3. Aparece un zorro blanco cuya cara cambia (la de su madre, la de un anciano). No tiene miedo, le
+   da su bola de arroz y el zorro se la come.
+4. El zorro camina delante de ella toda la noche; al amanecer aparecen las luces de la aldea y el
+   zorro desaparece. Tsuru lleva la hierba y la abuela se recupera.
+5. Nadie la cree salvo la abuela («la montaña tiene un guardián»). Desde entonces Tsuru lo anota todo.
+
+Vocabulario: casi todo ya visto al terminar el capítulo 9, elegido para reciclar las palabras menos
+reutilizadas según `tools/corpus/coverage.py`; cinco palabras nuevas por idioma (ja: 祖母, 母, 薬,
+泣く, 全部; de: Großmutter, Mutter, Nebel, weinen, Kraut).
+
 ## 9. Preguntas abiertas
 
 - **Q1 (resuelta, 2026-11-29).** La narración empieza en el idioma de la interfaz y pasa poco a poco al idioma estudiado.

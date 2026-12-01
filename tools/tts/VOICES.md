@@ -412,6 +412,9 @@ solo referencia perfiles. Se conservan los perfiles de las pruebas anteriores en
 `elevenlabs.py` para no cambiar sus hashes. Tokio conserva sus perfiles de personaje
 y su narración; ruso continúa con Piper.
 
+El audio de ElevenLabs se generó con el plan Creator (confirmado por el usuario el 2026-12-01),
+cuya licencia permite uso comercial; las voces de este reparto no bloquean una publicación comercial.
+
 | Personaje | Perfil alemán | Voz alemana | Perfil japonés | Voz japonesa |
 |---|---|---|---|---|
 | Aljoscha | `de-fantasy-aljoscha-v4` | Ben - Effortless and Casual (`aTTiK3YzK3dXETpuDE2h`) | `ja-fantasy-aljoscha-v4` | Akira - Bright, Clear & Friendly (`CtUbzbpXB2NakSL8sYID`) |

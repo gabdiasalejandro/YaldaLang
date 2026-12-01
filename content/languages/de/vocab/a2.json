@@ -254,6 +254,10 @@
       {
         "surface": "Geister",
         "reading": "Geister"
+      },
+      {
+        "surface": "Geistern",
+        "reading": "Geistern"
       }
     ],
     "examples": [
@@ -662,19 +666,9 @@
       {
         "tokens": [
           {
-            "surface": "Wir",
-            "reading": "Wir",
-            "lemmaId": "wir"
-          },
-          {
-            "surface": "suchen",
-            "reading": "suchen",
-            "lemmaId": "suchen"
-          },
-          {
-            "surface": "ein",
-            "reading": "ein",
-            "lemmaId": "ein"
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
           },
           {
             "surface": "Dorf",
@@ -682,14 +676,9 @@
             "lemmaId": "dorf"
           },
           {
-            "surface": ",",
-            "reading": ",",
-            "lemmaId": "punct"
-          },
-          {
-            "surface": "das",
-            "reading": "das",
-            "lemmaId": "der"
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
           },
           {
             "surface": "im",
@@ -702,21 +691,16 @@
             "lemmaId": "nebel"
           },
           {
-            "surface": "liegt",
-            "reading": "liegt",
-            "lemmaId": "liegen"
-          },
-          {
             "surface": ".",
             "reading": ".",
             "lemmaId": "punct"
           }
         ],
         "translation": {
-          "es": "Buscamos una aldea que está en la niebla."
+          "es": "La aldea está en la niebla."
         },
         "grammarIds": [
-          "relativsatz"
+          "wo-dativ"
         ]
       }
     ],

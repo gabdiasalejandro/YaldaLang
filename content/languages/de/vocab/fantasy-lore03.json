@@ -1,0 +1,399 @@
+[
+  {
+    "id": "grossmutter",
+    "surface": "Großmutter",
+    "reading": "Großmutter",
+    "meaning": {
+      "es": "abuela"
+    },
+    "extra": {
+      "gender": "f",
+      "plural": "Großmütter"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Meine",
+            "reading": "Meine",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Großmutter",
+            "reading": "Großmutter",
+            "lemmaId": "grossmutter"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "Heilerin",
+            "reading": "Heilerin",
+            "lemmaId": "heilerin"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi abuela es sanadora."
+        },
+        "grammarIds": [
+          "possessiv",
+          "sein"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "habe",
+            "reading": "habe",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "meine",
+            "reading": "meine",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Großmutter",
+            "reading": "Großmutter",
+            "lemmaId": "grossmutter"
+          },
+          {
+            "surface": "gern",
+            "reading": "gern",
+            "lemmaId": "gern"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero mucho a mi abuela."
+        },
+        "grammarIds": [
+          "moegen-gern",
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mutter",
+    "surface": "Mutter",
+    "reading": "Mutter",
+    "meaning": {
+      "es": "madre"
+    },
+    "extra": {
+      "gender": "f",
+      "plural": "Mütter"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Meine",
+            "reading": "Meine",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Mutter",
+            "reading": "Mutter",
+            "lemmaId": "mutter"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "nett",
+            "reading": "nett",
+            "lemmaId": "nett"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi madre es amable."
+        },
+        "grammarIds": [
+          "possessiv",
+          "adjektive"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Gesicht",
+            "reading": "Gesicht",
+            "lemmaId": "gesicht"
+          },
+          {
+            "surface": "von",
+            "reading": "von",
+            "lemmaId": "von"
+          },
+          {
+            "surface": "meiner",
+            "reading": "meiner",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "Mutter",
+            "reading": "Mutter",
+            "lemmaId": "mutter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es la cara de mi madre."
+        },
+        "grammarIds": [
+          "das-ist",
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weinen",
+    "surface": "weinen",
+    "reading": "weinen",
+    "meaning": {
+      "es": "llorar"
+    },
+    "forms": [
+      {
+        "surface": "weine",
+        "reading": "weine"
+      },
+      {
+        "surface": "weinst",
+        "reading": "weinst"
+      },
+      {
+        "surface": "weint",
+        "reading": "weint"
+      },
+      {
+        "surface": "geweint",
+        "reading": "geweint"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "weine",
+            "reading": "weine",
+            "lemmaId": "weinen"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lloro."
+        },
+        "grammarIds": [
+          "verben-praesens",
+          "nicht"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Sie",
+            "reading": "Sie",
+            "lemmaId": "sie"
+          },
+          {
+            "surface": "hat",
+            "reading": "hat",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "geweint",
+            "reading": "geweint",
+            "lemmaId": "weinen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ella lloró."
+        },
+        "grammarIds": [
+          "perfekt-haben"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kraut",
+    "surface": "Kraut",
+    "reading": "Kraut",
+    "meaning": {
+      "es": "hierba (medicinal o de cocina)"
+    },
+    "forms": [
+      {
+        "surface": "Kräuter",
+        "reading": "Kräuter"
+      }
+    ],
+    "extra": {
+      "gender": "n",
+      "plural": "Kräuter"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Kraut",
+            "reading": "Kraut",
+            "lemmaId": "kraut"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "gut",
+            "reading": "gut",
+            "lemmaId": "gut"
+          },
+          {
+            "surface": "für",
+            "reading": "für",
+            "lemmaId": "fuer"
+          },
+          {
+            "surface": "sie",
+            "reading": "sie",
+            "lemmaId": "sie"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La hierba es buena para ella."
+        },
+        "grammarIds": [
+          "adjektive"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "Auf",
+            "reading": "Auf",
+            "lemmaId": "auf"
+          },
+          {
+            "surface": "dem",
+            "reading": "dem",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Berg",
+            "reading": "Berg",
+            "lemmaId": "berg"
+          },
+          {
+            "surface": "gibt",
+            "reading": "gibt",
+            "lemmaId": "geben"
+          },
+          {
+            "surface": "es",
+            "reading": "es",
+            "lemmaId": "es"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Kraut",
+            "reading": "Kraut",
+            "lemmaId": "kraut"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "En la montaña hay una hierba."
+        },
+        "grammarIds": [
+          "wo-dativ",
+          "es-gibt"
+        ]
+      }
+    ]
+  }
+]

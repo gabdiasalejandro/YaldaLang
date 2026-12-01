@@ -1,0 +1,431 @@
+[
+  {
+    "id": "sobo",
+    "surface": "祖母",
+    "reading": "そぼ",
+    "meaning": {
+      "es": "abuela (la propia)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "祖母",
+            "reading": "そぼ",
+            "lemmaId": "sobo"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "医者",
+            "reading": "いしゃ",
+            "lemmaId": "isha"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi abuela es sanadora."
+        },
+        "grammarIds": [
+          "identity"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "祖母",
+            "reading": "そぼ",
+            "lemmaId": "sobo"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "好き",
+            "reading": "すき",
+            "lemmaId": "suki"
+          },
+          {
+            "surface": "だ",
+            "reading": "だ",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Quiero mucho a mi abuela."
+        },
+        "grammarIds": [
+          "like-dislike"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haha",
+    "surface": "母",
+    "reading": "はは",
+    "meaning": {
+      "es": "madre (la propia)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "母",
+            "reading": "はは",
+            "lemmaId": "haha"
+          },
+          {
+            "surface": "の",
+            "reading": "の",
+            "lemmaId": "no"
+          },
+          {
+            "surface": "顔",
+            "reading": "かお",
+            "lemmaId": "kao"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "優しい",
+            "reading": "やさしい",
+            "lemmaId": "yasashii"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "La cara de mi madre es dulce."
+        },
+        "grammarIds": [
+          "possession",
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "母",
+            "reading": "はは",
+            "lemmaId": "haha"
+          },
+          {
+            "surface": "も",
+            "reading": "も",
+            "lemmaId": "mo"
+          },
+          {
+            "surface": "医者",
+            "reading": "いしゃ",
+            "lemmaId": "isha"
+          },
+          {
+            "surface": "だった",
+            "reading": "だった",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Mi madre también era sanadora."
+        },
+        "grammarIds": [
+          "additive-mo",
+          "past-adjective"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kusuri",
+    "surface": "薬",
+    "reading": "くすり",
+    "meaning": {
+      "es": "medicina; hierba medicinal"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "この",
+            "reading": "この",
+            "lemmaId": "kono"
+          },
+          {
+            "surface": "薬",
+            "reading": "くすり",
+            "lemmaId": "kusuri"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "高い",
+            "reading": "たかい",
+            "lemmaId": "takai"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta medicina es cara."
+        },
+        "grammarIds": [
+          "demonstratives",
+          "adjectives"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "山",
+            "reading": "やま",
+            "lemmaId": "yama"
+          },
+          {
+            "surface": "に",
+            "reading": "に",
+            "lemmaId": "ni"
+          },
+          {
+            "surface": "薬",
+            "reading": "くすり",
+            "lemmaId": "kusuri"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "ある",
+            "reading": "ある",
+            "lemmaId": "aru"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "En la montaña hay medicinas."
+        },
+        "grammarIds": [
+          "existence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naku",
+    "surface": "泣く",
+    "reading": "なく",
+    "meaning": {
+      "es": "llorar"
+    },
+    "forms": [
+      {
+        "surface": "泣かない",
+        "reading": "なかない"
+      },
+      {
+        "surface": "泣いた",
+        "reading": "ないた"
+      },
+      {
+        "surface": "泣かなかった",
+        "reading": "なかなかった"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "子供",
+            "reading": "こども",
+            "lemmaId": "kodomo"
+          },
+          {
+            "surface": "が",
+            "reading": "が",
+            "lemmaId": "ga"
+          },
+          {
+            "surface": "泣く",
+            "reading": "なく",
+            "lemmaId": "naku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El niño llora."
+        },
+        "grammarIds": [
+          "subject-ga",
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "泣かない",
+            "reading": "なかない",
+            "lemmaId": "naku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Yo no lloro."
+        },
+        "grammarIds": [
+          "verb-negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zenbu",
+    "surface": "全部",
+    "reading": "ぜんぶ",
+    "meaning": {
+      "es": "todo, todo entero"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "私",
+            "reading": "わたし",
+            "lemmaId": "watashi"
+          },
+          {
+            "surface": "は",
+            "reading": "わ",
+            "lemmaId": "wa"
+          },
+          {
+            "surface": "全部",
+            "reading": "ぜんぶ",
+            "lemmaId": "zenbu"
+          },
+          {
+            "surface": "書く",
+            "reading": "かく",
+            "lemmaId": "kaku"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo escribo todo."
+        },
+        "grammarIds": [
+          "verb-dictionary"
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "surface": "おにぎり",
+            "reading": "おにぎり",
+            "lemmaId": "onigiri"
+          },
+          {
+            "surface": "を",
+            "reading": "を",
+            "lemmaId": "wo"
+          },
+          {
+            "surface": "全部",
+            "reading": "ぜんぶ",
+            "lemmaId": "zenbu"
+          },
+          {
+            "surface": "食べた",
+            "reading": "たべた",
+            "lemmaId": "taberu"
+          },
+          {
+            "surface": "。",
+            "reading": "。",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Me comí todas las bolas de arroz."
+        },
+        "grammarIds": [
+          "object-wo",
+          "past-verb"
+        ]
+      }
+    ]
+  }
+]
