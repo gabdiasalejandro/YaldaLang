@@ -168,6 +168,55 @@
             }
           },
           {
+            "id": "c13-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "朝",
+                "reading": "あさ",
+                "lemmaId": "asa"
+              },
+              {
+                "surface": "まで",
+                "reading": "まで",
+                "lemmaId": "made"
+              },
+              {
+                "surface": "寝なかった",
+                "reading": "ねなかった",
+                "lemmaId": "neru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker no durmió hasta la mañana."
+            },
+            "grammarIds": [
+              "hours-range",
+              "past-verb"
+            ]
+          },
+          {
             "id": "c13-l1-plan",
             "kind": "dialogue",
             "speaker": "volker",
@@ -419,6 +468,39 @@
             ]
           },
           {
+            "id": "c13-l1-dont",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "死なないで",
+                "reading": "しなないで",
+                "lemmaId": "shinu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker, no te mueras."
+            },
+            "grammarIds": [
+              "naide"
+            ]
+          },
+          {
             "id": "c13-l1-fine",
             "kind": "dialogue",
             "speaker": "volker",
@@ -573,6 +655,125 @@
             "grammarIds": [
               "to-omou",
               "additive-mo"
+            ]
+          },
+          {
+            "id": "c13-l1-kill",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "人",
+                "reading": "ひと",
+                "lemmaId": "hito"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "殺さない",
+                "reading": "ころさない",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "と",
+                "reading": "と",
+                "lemmaId": "to"
+              },
+              {
+                "surface": "思う",
+                "reading": "おもう",
+                "lemmaId": "omou"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Creo que el zorro no mata a la gente."
+            },
+            "grammarIds": [
+              "to-omou",
+              "object-wo",
+              "verb-negative"
+            ]
+          },
+          {
+            "id": "c13-l1-raiko",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "でも",
+                "reading": "でも",
+                "lemmaId": "demo"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "らいこう",
+                "reading": "らいこう",
+                "lemmaId": "raikou"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "殺す",
+                "reading": "ころす",
+                "lemmaId": "korosu"
+              },
+              {
+                "surface": "と",
+                "reading": "と",
+                "lemmaId": "to"
+              },
+              {
+                "surface": "思う",
+                "reading": "おもう",
+                "lemmaId": "omou"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero creo que Raikō va a matar al zorro."
+            },
+            "grammarIds": [
+              "to-omou",
+              "object-wo"
             ]
           },
           {
@@ -738,6 +939,50 @@
             "text": {
               "es": "Fuimos todos al santuario en ruinas, pero Tsuru entró sola. El resto esperamos en la puerta. El zorro estaba tumbado junto a la piedra partida, con la herida todavía abierta."
             }
+          },
+          {
+            "id": "c13-l2-alone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "一人",
+                "reading": "ひとり",
+                "lemmaId": "hitori"
+              },
+              {
+                "surface": "で",
+                "reading": "で",
+                "lemmaId": "de"
+              },
+              {
+                "surface": "入った",
+                "reading": "はいった",
+                "lemmaId": "hairu"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru entró sola."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "past-verb"
+            ]
           },
           {
             "id": "c13-l2-who",
@@ -982,6 +1227,40 @@
             ]
           },
           {
+            "id": "c13-l2-noback",
+            "kind": "dialogue",
+            "speaker": "kuzu",
+            "tokens": [
+              {
+                "surface": "封印",
+                "reading": "ふういん",
+                "lemmaId": "fuuin"
+              },
+              {
+                "surface": "に",
+                "reading": "に",
+                "lemmaId": "ni"
+              },
+              {
+                "surface": "戻りたくない",
+                "reading": "もどりたくない",
+                "lemmaId": "modoru"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No quiero volver al sello."
+            },
+            "grammarIds": [
+              "want-tai",
+              "destination-ni"
+            ]
+          },
+          {
             "id": "c13-l2-witch",
             "kind": "dialogue",
             "speaker": "kuzu",
@@ -1161,6 +1440,56 @@
             "text": {
               "es": "Tsuru salió y nos lo contó todo, palabra por palabra."
             }
+          },
+          {
+            "id": "c13-l2-wrote",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "フォルカー",
+                "reading": "フォルカー",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "を",
+                "reading": "を",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "書いた",
+                "reading": "かいた",
+                "lemmaId": "kaku"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker lo apuntó."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "object-wo",
+              "past-verb"
+            ]
           },
           {
             "id": "c13-l2-said",
@@ -1414,6 +1743,51 @@
     "panel": "/stories/fantasy/panels/ch13-closing.webp",
     "prose": [
       [
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "、",
+              "reading": "、",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "つる",
+              "reading": "つる",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "を",
+              "reading": "を",
+              "lemmaId": "wo"
+            },
+            {
+              "surface": "信じる",
+              "reading": "しんじる",
+              "lemmaId": "shinjiru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha confía en Tsuru."
+          },
+          "grammarIds": [
+            "object-wo"
+          ]
+        },
         {
           "tokens": [
             {

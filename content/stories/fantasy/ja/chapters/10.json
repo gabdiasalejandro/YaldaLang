@@ -539,6 +539,44 @@
             ]
           },
           {
+            "id": "c10-l1-monster",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "化け物",
+                "reading": "ばけもの",
+                "lemmaId": "bakemono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "！",
+                "reading": "！",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡El zorro es un monstruo!"
+            },
+            "grammarIds": [
+              "identity"
+            ]
+          },
+          {
             "id": "c10-l1-saved",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -854,6 +892,60 @@
             ]
           },
           {
+            "id": "c10-l2-medic",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "つる",
+                "reading": "つる",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "は",
+                "reading": "わ",
+                "lemmaId": "wa"
+              },
+              {
+                "surface": "医者",
+                "reading": "いしゃ",
+                "lemmaId": "isha"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "大切",
+                "reading": "たいせつ",
+                "lemmaId": "taisetsu"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, eres la médica. Eres importante."
+            },
+            "grammarIds": [
+              "identity",
+              "adjectives"
+            ]
+          },
+          {
             "id": "c10-l2-please",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -1016,6 +1108,61 @@
             "grammarIds": [
               "te-request",
               "object-wo"
+            ]
+          },
+          {
+            "id": "c10-l2-job",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "それ",
+                "reading": "それ",
+                "lemmaId": "sore"
+              },
+              {
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
+              },
+              {
+                "surface": "、",
+                "reading": "、",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "アリョーシャ",
+                "reading": "アリョーシャ",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "仕事",
+                "reading": "しごと",
+                "lemmaId": "shigoto"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "。",
+                "reading": "。",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ese es tu trabajo, Aljoscha."
+            },
+            "grammarIds": [
+              "subject-ga",
+              "possession",
+              "identity"
             ]
           },
           {
@@ -1836,9 +1983,91 @@
             "te-request",
             "object-wo"
           ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "食べない",
+              "reading": "たべない",
+              "lemmaId": "taberu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "寝ない",
+              "reading": "ねない",
+              "lemmaId": "neru"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha no come. No duerme."
+          },
+          "grammarIds": [
+            "verb-negative"
+          ]
         }
       ],
       [
+        {
+          "tokens": [
+            {
+              "surface": "古い",
+              "reading": "ふるい",
+              "lemmaId": "furui"
+            },
+            {
+              "surface": "杉",
+              "reading": "すぎ",
+              "lemmaId": "sugi"
+            },
+            {
+              "surface": "の",
+              "reading": "の",
+              "lemmaId": "no"
+            },
+            {
+              "surface": "森",
+              "reading": "もり",
+              "lemmaId": "mori"
+            },
+            {
+              "surface": "だ",
+              "reading": "だ",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es un bosque de cedros viejos."
+          },
+          "grammarIds": [
+            "adjectives",
+            "possession",
+            "identity"
+          ]
+        },
         {
           "tokens": [
             {

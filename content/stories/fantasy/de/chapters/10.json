@@ -906,6 +906,54 @@
             "grammarIds": []
           },
           {
+            "id": "c10-l2-healer",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Heilerin",
+                "reading": "Heilerin",
+                "lemmaId": "heilerin"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eres la sanadora, Tsuru."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
             "id": "c10-l2-yes",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -1982,6 +2030,56 @@
           },
           "grammarIds": [
             "imperativ-du",
+            "nicht"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "isst",
+              "reading": "isst",
+              "lemmaId": "essen"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "schläft",
+              "reading": "schläft",
+              "lemmaId": "schlafen"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha no come. No duerme."
+          },
+          "grammarIds": [
             "nicht"
           ]
         }

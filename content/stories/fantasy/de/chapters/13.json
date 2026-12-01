@@ -147,6 +147,71 @@
             }
           },
           {
+            "id": "c13-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Morgen",
+                "reading": "Morgen",
+                "lemmaId": "morgen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "Volker",
+                "reading": "Volker",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "geschlafen",
+                "reading": "geschlafen",
+                "lemmaId": "schlafen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Era de mañana, y Volker no había dormido."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "perfekt-haben",
+              "nicht"
+            ]
+          },
+          {
             "id": "c13-l1-plan",
             "kind": "dialogue",
             "speaker": "volker",
@@ -417,6 +482,44 @@
             ]
           },
           {
+            "id": "c13-l1-dont",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Volker",
+                "reading": "Volker",
+                "lemmaId": "volker"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "stirb",
+                "reading": "stirb",
+                "lemmaId": "sterben"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Volker, ¡no te mueras!"
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          {
             "id": "c13-l1-fine",
             "kind": "dialogue",
             "speaker": "volker",
@@ -467,6 +570,49 @@
             },
             "grammarIds": [
               "dass-meinung"
+            ]
+          },
+          {
+            "id": "c13-l1-mage",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "guter",
+                "reading": "guter",
+                "lemmaId": "gut"
+              },
+              {
+                "surface": "Magier",
+                "reading": "Magier",
+                "lemmaId": "magier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eres un buen mago."
+            },
+            "grammarIds": [
+              "adjektive"
             ]
           },
           {
@@ -596,6 +742,127 @@
             "grammarIds": [
               "dass-meinung",
               "auch"
+            ]
+          },
+          {
+            "id": "c13-l1-kill",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "glaube",
+                "reading": "glaube",
+                "lemmaId": "glauben"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "dass",
+                "reading": "dass",
+                "lemmaId": "dass"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "niemanden",
+                "reading": "niemanden",
+                "lemmaId": "niemand"
+              },
+              {
+                "surface": "tötet",
+                "reading": "tötet",
+                "lemmaId": "toeten"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Creo que el zorro no mata a nadie."
+            },
+            "grammarIds": [
+              "dass-meinung"
+            ]
+          },
+          {
+            "id": "c13-l1-raiko",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Aber",
+                "reading": "Aber",
+                "lemmaId": "aber"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "glaube",
+                "reading": "glaube",
+                "lemmaId": "glauben"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "dass",
+                "reading": "dass",
+                "lemmaId": "dass"
+              },
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "tötet",
+                "reading": "tötet",
+                "lemmaId": "toeten"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Pero creo que Raikō va a matar al zorro."
+            },
+            "grammarIds": [
+              "dass-meinung"
             ]
           },
           {
@@ -862,6 +1129,88 @@
             "grammarIds": []
           },
           {
+            "id": "c13-l2-name",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "heißt",
+                "reading": "heißt",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mann",
+                "reading": "Mann",
+                "lemmaId": "mann"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo se llama el hombre?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c13-l2-noname",
+            "kind": "dialogue",
+            "speaker": "kuzu",
+            "tokens": [
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "keinen",
+                "reading": "keinen",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Namen",
+                "reading": "Namen",
+                "lemmaId": "name"
+              },
+              {
+                "surface": "gesagt",
+                "reading": "gesagt",
+                "lemmaId": "sagen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No dijo ningún nombre."
+            },
+            "grammarIds": [
+              "perfekt-haben",
+              "ein-kein"
+            ]
+          },
+          {
             "id": "c13-l2-free",
             "kind": "dialogue",
             "speaker": "kuzu",
@@ -1031,6 +1380,45 @@
             ]
           },
           {
+            "id": "c13-l2-noback",
+            "kind": "dialogue",
+            "speaker": "kuzu",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "will",
+                "reading": "will",
+                "lemmaId": "wollen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "zurück",
+                "reading": "zurück",
+                "lemmaId": "zurueck"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No quiero volver."
+            },
+            "grammarIds": [
+              "wollen",
+              "nicht"
+            ]
+          },
+          {
             "id": "c13-l2-witch",
             "kind": "dialogue",
             "speaker": "kuzu",
@@ -1178,6 +1566,49 @@
             "text": {
               "es": "Tsuru salió y nos lo contó todo, palabra por palabra."
             }
+          },
+          {
+            "id": "c13-l2-asked",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "haben",
+                "reading": "haben",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "sie",
+                "reading": "sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "viel",
+                "reading": "viel",
+                "lemmaId": "viel"
+              },
+              {
+                "surface": "gefragt",
+                "reading": "gefragt",
+                "lemmaId": "fragen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Le preguntamos mucho."
+            },
+            "grammarIds": [
+              "perfekt-haben"
+            ]
           },
           {
             "id": "c13-l2-said",
@@ -1492,6 +1923,51 @@
         {
           "tokens": [
             {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Kapitänin",
+              "reading": "Kapitänin",
+              "lemmaId": "kapitaenin"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Geschichte",
+              "reading": "Geschichte",
+              "lemmaId": "geschichte"
+            },
+            {
+              "surface": "erzählt",
+              "reading": "erzählt",
+              "lemmaId": "erzaehlen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La capitana contó una historia."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
               "surface": "Tsuru",
               "reading": "Tsuru",
               "lemmaId": "tsuru"
@@ -1698,6 +2174,81 @@
           },
           "grammarIds": [
             "sagen-dass"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "mit",
+              "reading": "mit",
+              "lemmaId": "mit"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "gesprochen",
+              "reading": "gesprochen",
+              "lemmaId": "sprechen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru habló con el zorro."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "vertraut",
+              "reading": "vertraut",
+              "lemmaId": "vertrauen"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha confía en Tsuru."
+          },
+          "grammarIds": [
+            "verben-praesens"
           ]
         }
       ],

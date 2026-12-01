@@ -155,6 +155,45 @@
             }
           },
           {
+            "id": "c11-l1-hands",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Hände",
+                "reading": "Hände",
+                "lemmaId": "hand"
+              },
+              {
+                "surface": "waren",
+                "reading": "waren",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gleich",
+                "reading": "gleich",
+                "lemmaId": "gleich"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Las manos eran iguales."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "adjektive"
+            ]
+          },
+          {
             "id": "c11-l1-help1",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -822,6 +861,44 @@
             "grammarIds": [
               "perfekt-haben",
               "wo-dativ"
+            ]
+          },
+          {
+            "id": "c11-l2-secret",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Geheimnis",
+                "reading": "Geheimnis",
+                "lemmaId": "geheimnis"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un secreto."
+            },
+            "grammarIds": [
+              "das-ist"
             ]
           },
           {
@@ -1778,6 +1855,92 @@
               "adjektive",
               "imperativ-du"
             ]
+          },
+          {
+            "id": "c11-l3-healer",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Heilerin",
+                "reading": "Heilerin",
+                "lemmaId": "heilerin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy sanadora."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c11-l3-fire",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "machen",
+                "reading": "machen",
+                "lemmaId": "machen"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "bitte",
+                "reading": "bitte",
+                "lemmaId": "bitte"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Feuer",
+                "reading": "Feuer",
+                "lemmaId": "feuer"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, haga un fuego, por favor."
+            },
+            "grammarIds": [
+              "bitte-imperativ"
+            ]
           }
         ]
       },
@@ -2042,6 +2205,51 @@
           ],
           "translation": {
             "es": "Pero Raikō hirió al zorro."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "mit",
+              "reading": "mit",
+              "lemmaId": "mit"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "gesprochen",
+              "reading": "gesprochen",
+              "lemmaId": "sprechen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro habló con Tsuru."
           },
           "grammarIds": [
             "perfekt-haben"

@@ -375,6 +375,34 @@
             ]
           },
           {
+            "id": "c12-l1-back",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Komm",
+                "reading": "Komm",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "zurück",
+                "reading": "zurück",
+                "lemmaId": "zurueck"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Vuelve!"
+            },
+            "grammarIds": [
+              "imperativ-du"
+            ]
+          },
+          {
             "id": "c12-l1-strong",
             "kind": "dialogue",
             "speaker": "vasilisa",
@@ -476,12 +504,88 @@
             ]
           },
           {
+            "id": "c12-l1-trust",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "vertraue",
+                "reading": "vertraue",
+                "lemmaId": "vertrauen"
+              },
+              {
+                "surface": "dir",
+                "reading": "dir",
+                "lemmaId": "dir"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Confío en ti."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
             "id": "c12-l1-let",
             "kind": "narration",
             "speaker": "vasilisa",
             "text": {
               "es": "Podría haberlo detenido. Lo habría desarmado antes de que llegara a la puerta. No lo hice. Hay cosas que solo se aprenden perdiendo."
             }
+          },
+          {
+            "id": "c12-l1-letgo",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "gehen",
+                "reading": "gehen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "lassen",
+                "reading": "lassen",
+                "lemmaId": "lassen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dejé ir a Aljoscha."
+            },
+            "grammarIds": [
+              "perfekt-haben"
+            ]
           }
         ]
       },
@@ -855,6 +959,82 @@
             ]
           },
           {
+            "id": "c12-l2-who",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "heißt",
+                "reading": "heißt",
+                "lemmaId": "heissen"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Meister",
+                "reading": "Meister",
+                "lemmaId": "meister"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cómo se llama tu maestro?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c12-l2-secret",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Geheimnis",
+                "reading": "Geheimnis",
+                "lemmaId": "geheimnis"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un secreto."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
             "id": "c12-l2-faces",
             "kind": "dialogue",
             "speaker": "raiko",
@@ -897,6 +1077,84 @@
             ],
             "translation": {
               "es": "El zorro puede tomar todas las caras."
+            },
+            "grammarIds": [
+              "koennen-bitte"
+            ]
+          },
+          {
+            "id": "c12-l2-city",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "kann",
+                "reading": "kann",
+                "lemmaId": "koennen"
+              },
+              {
+                "surface": "in",
+                "reading": "in",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Stadt",
+                "reading": "Stadt",
+                "lemmaId": "stadt"
+              },
+              {
+                "surface": "gehen",
+                "reading": "gehen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "niemand",
+                "reading": "niemand",
+                "lemmaId": "niemand"
+              },
+              {
+                "surface": "sieht",
+                "reading": "sieht",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Puede ir a la ciudad, y nadie ve al zorro."
             },
             "grammarIds": [
               "koennen-bitte"
@@ -1203,6 +1461,34 @@
             }
           },
           {
+            "id": "c12-l3-drink",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Trink",
+                "reading": "Trink",
+                "lemmaId": "trinken"
+              },
+              {
+                "surface": "etwas",
+                "reading": "etwas",
+                "lemmaId": "etwas"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bebe algo."
+            },
+            "grammarIds": [
+              "imperativ-du"
+            ]
+          },
+          {
             "id": "c12-l3-lost",
             "kind": "dialogue",
             "speaker": "tsuru",
@@ -1282,12 +1568,114 @@
             ]
           },
           {
+            "id": "c12-l3-cold",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Deine",
+                "reading": "Deine",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Hand",
+                "reading": "Hand",
+                "lemmaId": "hand"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "kalt",
+                "reading": "kalt",
+                "lemmaId": "kalt"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "heile",
+                "reading": "heile",
+                "lemmaId": "heilen"
+              },
+              {
+                "surface": "dich",
+                "reading": "dich",
+                "lemmaId": "dich"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tu mano está fría. Te curo."
+            },
+            "grammarIds": [
+              "adjektive",
+              "verben-praesens"
+            ]
+          },
+          {
             "id": "c12-l3-draw",
             "kind": "narration",
             "speaker": "vasilisa",
             "text": {
               "es": "Tsuru cogió un palo y empezó a dibujar en la tierra: un círculo roto, un zorro. Como cuando anota en su cuaderno. Siguieron hablando de vuelta en el campamento, junto al fuego."
             }
+          },
+          {
+            "id": "c12-l3-ask",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Darf",
+                "reading": "Darf",
+                "lemmaId": "duerfen"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "dich",
+                "reading": "dich",
+                "lemmaId": "dich"
+              },
+              {
+                "surface": "etwas",
+                "reading": "etwas",
+                "lemmaId": "etwas"
+              },
+              {
+                "surface": "fragen",
+                "reading": "fragen",
+                "lemmaId": "fragen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Puedo preguntarte algo?"
+            },
+            "grammarIds": [
+              "duerfen"
+            ]
           },
           {
             "id": "c12-l3-who",
@@ -1919,6 +2307,46 @@
           "grammarIds": [
             "wollen"
           ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "wieder",
+              "reading": "wieder",
+              "lemmaId": "wieder"
+            },
+            {
+              "surface": "geheilt",
+              "reading": "geheilt",
+              "lemmaId": "heilen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru volvió a curar a Aljoscha."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
         }
       ],
       [
@@ -1970,6 +2398,41 @@
           },
           "grammarIds": [
             "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "gibt",
+              "reading": "gibt",
+              "lemmaId": "geben"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Feuer",
+              "reading": "Feuer",
+              "lemmaId": "feuer"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Hay una hoguera."
+          },
+          "grammarIds": [
+            "es-gibt"
           ]
         },
         {
