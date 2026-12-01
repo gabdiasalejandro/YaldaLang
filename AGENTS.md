@@ -27,6 +27,22 @@ La arquitectura tiene que soportarlo desde el día uno (ver §6 y §7).
 
 ## 2. Principios pedagógicos (decididos)
 
+### 2.0 Propuesta pedagógica (decidida el 2026-12-01)
+
+> «Enseñar idiomas siguiendo el orden de la gramática estándar de libros o cursos reconocidos a
+> través de input comprensible, aspirando a que el usuario logre entender las 1000 palabras más
+> comunes del idioma (shōnen para japonés), con pequeños añadidos de vocabulario para enriquecer
+> la historia.»
+
+Todo cambio de contenido o de producto se juzga contra esta frase. Cómo se comprueba cada parte:
+
+| Parte | Criterio comprobable |
+|---|---|
+| Orden de la gramática de un curso reconocido | Cada idioma sigue el orden de un curso de referencia citado en su `syllabus.json` (ja: Minna no Nihongo). Si la paridad de una historia entre idiomas obliga a reordenar la gramática de uno de ellos, se consulta al usuario. |
+| Input comprensible | El validador garantiza i+1 en todo lo que se lee y se escucha. Las palabras útiles reaparecen después de su lección: lo mide `tools/corpus` o un script equivalente y el informe de cada entrega lo reporta. |
+| Las 1000 palabras más comunes | Cada idioma tiene una lista de frecuencia de referencia (ja: el corpus shōnen de §8.1). Se reporta cuántas de las 1000 primeras cubre el vocabulario enseñado y qué porcentaje de los tokens del corpus cubre. |
+| Pequeños añadidos para la historia | Las palabras que no están en la lista de frecuencia son minoría en cada capítulo y se reportan. Las de escena pueden quedar solo en las flashcards. |
+
 1. **El vocabulario y los kanji son el centro.** Toda la gramática se practica con vocabulario
    útil para el objetivo (anime shōnen).
 2. **Secuencia gramatical guiada por Minna no Nihongo.** Las lecciones 1–25 de MnN ≈ N5 y las
