@@ -940,9 +940,14 @@
                 "lemmaId": "wo"
               },
               {
-                "surface": "見たら",
-                "reading": "みたら",
+                "surface": "見た",
+                "reading": "みた",
                 "lemmaId": "miru"
+              },
+              {
+                "surface": "とき",
+                "reading": "とき",
+                "lemmaId": "toki"
               },
               {
                 "surface": "、",
@@ -971,10 +976,10 @@
               }
             ],
             "translation": {
-              "es": "En cuanto lo vio, Aljoscha echó a correr."
+              "es": "Cuando lo vio, Aljoscha corrió."
             },
             "grammarIds": [
-              "tara",
+              "toki",
               "past-verb"
             ]
           },
@@ -1201,7 +1206,7 @@
           "id": "c14-l2-q-ran",
           "kind": "choice",
           "prompt": {
-            "es": "¿Qué hizo Aljoscha en cuanto vio la esencia?"
+            "es": "¿Qué hizo Aljoscha cuando vio la esencia?"
           },
           "lineId": "c14-l2-ran",
           "options": [
@@ -1214,7 +1219,7 @@
           ],
           "answer": 0,
           "feedback": {
-            "es": "見たら: «en cuanto lo vio»."
+            "es": "見たとき: «cuando lo vio»."
           }
         },
         {
@@ -1226,19 +1231,19 @@
           "sentence": {
             "tokens": [
               {
-                "surface": "それ",
-                "reading": "それ",
-                "lemmaId": "sore"
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
               },
               {
-                "surface": "を",
-                "reading": "を",
-                "lemmaId": "wo"
+                "surface": "が",
+                "reading": "が",
+                "lemmaId": "ga"
               },
               {
-                "surface": "見たら",
-                "reading": "みたら",
-                "lemmaId": "miru"
+                "surface": "勝ったら",
+                "reading": "かったら",
+                "lemmaId": "katsu"
               },
               {
                 "surface": "、",
@@ -1246,9 +1251,9 @@
                 "lemmaId": "punct"
               },
               {
-                "surface": "アリョーシャ",
-                "reading": "アリョーシャ",
-                "lemmaId": "aljoscha"
+                "surface": "狐",
+                "reading": "きつね",
+                "lemmaId": "kitsune"
               },
               {
                 "surface": "は",
@@ -1256,9 +1261,24 @@
                 "lemmaId": "wa"
               },
               {
-                "surface": "走った",
-                "reading": "はしった",
-                "lemmaId": "hashiru"
+                "surface": "お前",
+                "reading": "おまえ",
+                "lemmaId": "omae"
+              },
+              {
+                "surface": "の",
+                "reading": "の",
+                "lemmaId": "no"
+              },
+              {
+                "surface": "物",
+                "reading": "もの",
+                "lemmaId": "mono"
+              },
+              {
+                "surface": "だ",
+                "reading": "だ",
+                "lemmaId": "da"
               },
               {
                 "surface": "。",
@@ -1267,21 +1287,21 @@
               }
             ],
             "translation": {
-              "es": "En cuanto lo vio, Aljoscha echó a correr."
+              "es": "Si me ganas, el zorro es tuyo."
             },
             "grammarIds": [
               "tara",
-              "past-verb"
+              "possession"
             ]
           },
           "blank": 2,
           "options": [
-            "見たら",
-            "見る"
+            "勝ったら",
+            "勝つ"
           ],
           "answer": 0,
           "feedback": {
-            "es": "Forma en た + ら: «si…» o «en cuanto…»."
+            "es": "Forma en た + ら: «si…»."
           }
         }
       ]
@@ -1349,16 +1369,6 @@
         {
           "tokens": [
             {
-              "surface": "アリョーシャ",
-              "reading": "アリョーシャ",
-              "lemmaId": "aljoscha"
-            },
-            {
-              "surface": "が",
-              "reading": "が",
-              "lemmaId": "ga"
-            },
-            {
               "surface": "切ったら",
               "reading": "きったら",
               "lemmaId": "kiru"
@@ -1369,9 +1379,29 @@
               "lemmaId": "punct"
             },
             {
-              "surface": "勝った",
-              "reading": "かった",
+              "surface": "勝つ",
+              "reading": "かつ",
               "lemmaId": "katsu"
+            },
+            {
+              "surface": "。",
+              "reading": "。",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "アリョーシャ",
+              "reading": "アリョーシャ",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "は",
+              "reading": "わ",
+              "lemmaId": "wa"
+            },
+            {
+              "surface": "切らない",
+              "reading": "きらない",
+              "lemmaId": "kiru"
             },
             {
               "surface": "。",
@@ -1380,10 +1410,11 @@
             }
           ],
           "translation": {
-            "es": "Si Aljoscha hubiera cortado, habría ganado."
+            "es": "Si corta, gana. Aljoscha no corta."
           },
           "grammarIds": [
-            "tara"
+            "tara",
+            "verb-negative"
           ]
         },
         {
@@ -1549,7 +1580,7 @@
             }
           ],
           "translation": {
-            "es": "Aljoscha sigue delante de la gente del pueblo."
+            "es": "Aljoscha está delante de la gente del pueblo."
           },
           "grammarIds": [
             "position",
@@ -1751,7 +1782,7 @@
         "id": "c14-eval-ran",
         "kind": "choice",
         "prompt": {
-          "es": "¿Qué hizo Aljoscha en cuanto vio la esencia?"
+          "es": "¿Qué hizo Aljoscha cuando vio la esencia?"
         },
         "lineId": "c14-l2-ran",
         "options": [
@@ -1764,10 +1795,10 @@
         ],
         "answer": 0,
         "feedback": {
-          "es": "見たら: «en cuanto lo vio»."
+          "es": "見たとき: «cuando lo vio»."
         },
         "grammarIds": [
-          "tara"
+          "toki"
         ]
       }
     ]
