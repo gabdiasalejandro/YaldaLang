@@ -58,3 +58,55 @@ solo contiene lemas y conteos derivados.
 El [roadmap editorial](../../docs/roadmap-anime.md) usa la versión del ranking a partir del
 piloto de dos capítulos. La proyección se recalcula con el inventario fuente al volver a ejecutar
 el comando.
+
+## Listas objetivo, cobertura y plan de vocabulario
+
+Miden el vocabulario de las historias contra la meta de AGENTS.md §2.0. Necesitan las
+dependencias de [requirements.txt](requirements.txt) instaladas en `.venv` (incluye `wordfreq` y
+`simplemma`) y no leen `references/`.
+
+```sh
+.venv/bin/python tools/corpus/targets.py                       # regenera targets/ja.csv y targets/de.csv
+pnpm vocab:coverage --lang ja [--story fantasy] [--json]
+pnpm vocab:plan --lang ja --story fantasy --after 15 [--count 25]
+pnpm vocab:plan --lang de --story fantasy --check 8
+```
+
+**Listas objetivo** (`targets/<lang>.csv`, 1500 lemas; columnas `rank, lemma, reading, sources,
+corpus_count, general_rank, pos`). Atribución: frecuencias generales de
+[wordfreq](https://github.com/rspeer/wordfreq) (Robyn Speer), datos CC BY-SA 4.0. El corpus shōnen
+solo aporta conteos de lemas ([frequency.csv](frequency.csv)); ninguna línea de diálogo.
+
+- **ja:** los lemas de UniDic del corpus y de la lista general de wordfreq, analizados con el mismo
+  etiquetador (fugashi + unidic-lite). Se excluyen la gramática (助詞, 助動詞, auxiliares contraídos
+  como てる o ちゃう, 接頭辞 y raíces auxiliares como el よう de ようだ), las interjecciones y
+  onomatopeyas, los nombres propios, los numerales y los nombres y términos propios de las series
+  (`JA_SERIES_TERMS` en `vocablib.py`, incluidas piezas de nombres partidos como 谷 de 緑谷). Regla
+  de mezcla: primero los lemas con 3 o más apariciones en el corpus, por conteo y, en empate, por
+  rango general; después el resto (lemas raros del corpus y lemas solo generales) por rango general.
+  Un conteo de 1 o 2 en ~26 000 tokens es ruido. `--min-corpus` cambia el umbral.
+- **de:** la lista general lematizada con simplemma (clave en minúsculas; se restaura la mayúscula de
+  los sustantivos cuando se puede deducir). wordfreq no conserva mayúsculas, así que la ambigüedad
+  sustantivo/verbo (tag/Tag, stunden/Stunde) se resuelve con una regla de frecuencia y una tabla de
+  correcciones (`DE_OVERRIDES`). Se excluyen números, siglas, muletillas y los nombres propios y
+  palabras extranjeras detectables (`DE_EXCLUDED`). La columna `pos` es aproximada.
+
+Las palabras de la app se comparan lematizando su superficie (y su lectura, si la superficie se
+parte) con la misma herramienta: する, いる, それ y お前 coinciden con 為る, 居る, 其れ y 御前.
+
+**Cobertura** (`coverage.py`): cuántas palabras de las 300/500/800/1000/1500 primeras enseñan las
+historias (unión de `prep.vocab` de capítulos y relatos), el porcentaje de tokens del corpus
+cubiertos (todos y solo los de la lista objetivo, ja) y de la masa de frecuencia general de la lista;
+por capítulo, las palabras nuevas objetivo, libres y excluidas; y el reciclaje: palabras objetivo que
+no reaparecen y las que reaparecen menos de 2 veces en los 5 capítulos siguientes. Se cuentan
+apariciones de tokens en capítulos y relatos (un relato tras el capítulo N cuenta como N,5). Las
+ventanas que pasan del último capítulo se marcan como incompletas.
+
+**Plan** (`plan.py`): `--after N` propone las siguientes palabras de la lista que la historia aún no
+enseña, en orden, e indica si se pueden usar con la gramática vista hasta el capítulo N (los verbos y
+adjetivos necesitan la gramática de su forma básica; los sustantivos y adverbios siempre) y, en
+japonés, qué kanji no ha mostrado aún ninguna palabra enseñada. `--check N` compara el capítulo con la
+cuota de §2.0 (15–20 palabras objetivo, 0–5 libres, ≥ 2 reapariciones en 5 capítulos) y sale con 1 si
+no la cumple.
+
+Pruebas: `.venv/bin/python -m unittest discover -s tools/corpus -p 'test_*.py'`.
