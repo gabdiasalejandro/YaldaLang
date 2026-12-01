@@ -420,6 +420,13 @@ export function compileStory(
     if (entry.id !== expectedId) throw new Error(`Identificador de lore inesperado: ${entry.id} (se esperaba ${expectedId})`)
     const known = knownAfter.get(entry.after)
     if (!known) throw new Error(`Capítulo desconocido en el lore: ${entry.after} (${entry.id})`)
+    const featuring = entry.featuring.map(id => {
+      const character = characters.get(id)
+      if (!character) throw new Error(`Personaje desconocido en featuring: ${id} (${entry.id})`)
+      const name = character.names[lang]
+      if (!name) throw new Error(`Personaje sin nombre en ${lang}: ${id}`)
+      return { id, name, portrait: character.portraits.neutral! }
+    })
     knownWords = new Set(known.words)
     knownGrammar = new Set(known.grammar)
     checkImage(entry.cover)
@@ -442,6 +449,7 @@ export function compileStory(
       ...entry,
       story: story.id,
       language: lang,
+      featuring,
       prep: {
         grammar: [],
         vocab: entry.prep.vocab.map(id => wordId(lang, id)),

@@ -214,6 +214,13 @@ export const loreSchema = z.object({
   id: text, title: localized, cover: imagePath,
   /** The chapter number it is recommended after; it appears after that chapter in the path. */
   after: z.number().int().positive(),
+  /**
+   * `legend`: lore of the world, also shown in the path after its chapter. `story`: a review story
+   * that recycles known words; it is listed only in the Historias section.
+   */
+  kind: z.enum(['legend', 'story']).default('legend'),
+  /** Character ids (`characters.json`) the story features, for the Historias filter. */
+  featuring: z.array(slug).default([]),
   prep: z.object({ vocab: z.array(slug), cards: z.array(slug) }),
   sections: z.array(z.object({
     panel: imagePath.optional(),
@@ -258,8 +265,12 @@ export interface SentenceTiming { start: number; end: number }
  */
 export interface LoreSection { panel?: string; lines: CompiledLine[]; audio?: string; timings?: SentenceTiming[] }
 /** `generated/stories/<story>/<lang>/lore.json`: one entry per lore story, in number order. */
-export type Lore = Omit<LoreSource, 'prep' | 'sections'> & {
+/** A featured character with its name in the studied language and its neutral portrait. */
+export interface FeaturedCharacter { id: string; name: string; portrait: string }
+export type LoreKind = LoreSource['kind']
+export type Lore = Omit<LoreSource, 'prep' | 'sections' | 'featuring'> & {
   story: string; language: string
+  featuring: FeaturedCharacter[]
   /** Lesson-shaped prep, so the preparation and earning paths are the lessons' own. */
   prep: { grammar: string[]; vocab: string[]; cards: string[]; forms: string[] }
   sections: LoreSection[]

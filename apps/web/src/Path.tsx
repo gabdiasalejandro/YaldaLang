@@ -4,7 +4,7 @@ import { City } from "./City";
 import { imageVar, type StudyContent } from "./course";
 import { lessonPreview, reviewPoints } from "./flow";
 import { Glyph, glyphs } from "./Icon";
-import { loreAfter, loreLesson } from "./lore";
+import { legendsAfter, loreLesson } from "./lore";
 import { ReadingWord, wordToken } from "./ReadingText";
 
 /** How many new words a lesson node previews. */
@@ -166,7 +166,7 @@ export function Path({
                   <h3>{m.closingNode}</h3>
                 </article>
               </li>
-              {loreAfter(study.lore, number + 1).map(item => (
+              {legendsAfter(study.lore, number + 1).map(item => (
                 <LoreNode key={item.id} lore={item} study={study} done={completed.has(item.id)} ready={ready} onOpen={onOpenLore} />
               ))}
             </ol>

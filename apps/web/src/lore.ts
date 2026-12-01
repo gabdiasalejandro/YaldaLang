@@ -4,7 +4,7 @@
  * language knowledge: they work on the compiled shapes.
  */
 import { lessonCardIds, type CourseLesson } from "@yalda/engine";
-import type { CompiledLesson, CompiledLine, Lore, SentenceTiming } from "@yalda/shared/content";
+import type { CompiledLesson, CompiledLine, FeaturedCharacter, Lore, LoreKind, SentenceTiming } from "@yalda/shared/content";
 
 /** Times each word id appears in some lines; counted once the lesson (or lore) is completed. */
 export function lineExposures(lines: readonly CompiledLine[]): Record<string, number> {
@@ -37,14 +37,64 @@ export function loreCourseLesson(lore: Lore): CourseLesson {
   return { id: lore.id, cards: lessonCardIds(lesson.prep), forms: [], exposures: lineExposures(lesson.scene.lines) };
 }
 
-/** Lore stories recommended after a chapter (1-based number), shown right after it in the path. */
+/** A legend or a review story; content compiled before `kind` existed is a legend. */
+export const loreKind = (lore: Partial<Pick<Lore, "kind">>): LoreKind => lore.kind ?? "legend";
+
+/** Lore stories recommended after a chapter (1-based number): the course places them after it. */
 export const loreAfter = (lore: readonly Lore[], chapter: number): Lore[] => lore.filter(item => item.after === chapter);
 
-/** One library entry: every lore story is open; it is either read or recommended after a chapter. */
-export interface LibraryEntry { lore: Lore; read: boolean; after: number }
+/** The path shows only legends after their chapter; review stories live in the Historias section. */
+export const legendsAfter = (lore: readonly Lore[], chapter: number): Lore[] =>
+  loreAfter(lore, chapter).filter(item => loreKind(item) === "legend");
+
+/** One Historias entry: every lore story is open; it is either read or recommended after a chapter. */
+export interface LibraryEntry { lore: Lore; read: boolean; after: number; kind: LoreKind; featuring: FeaturedCharacter[] }
 
 export function libraryEntries(lore: readonly Lore[], completed: ReadonlySet<string>): LibraryEntry[] {
-  return lore.map(item => ({ lore: item, read: completed.has(item.id), after: item.after }));
+  return lore.map(item => ({
+    lore: item, read: completed.has(item.id), after: item.after, kind: loreKind(item), featuring: item.featuring ?? [],
+  }));
+}
+
+/** The highest chapter number (1-based) whose lessons are all completed; 0 when none is. */
+export function lastCompletedChapter(
+  chapters: readonly { lessons: readonly { id: string }[] }[],
+  completed: ReadonlySet<string>,
+): number {
+  let last = 0;
+  chapters.forEach((chapter, index) => {
+    if (chapter.lessons.length && chapter.lessons.every(lesson => completed.has(lesson.id))) last = index + 1;
+  });
+  return last;
+}
+
+/** The Historias filters. Nothing is locked: they only narrow the list. */
+export type ShelfFilter = { by: "all" } | { by: "recommended" } | { by: "character"; character: string } | { by: "read" };
+
+/**
+ * The entries a filter shows. «Recomendadas» are the unread ones whose chapter (`after`) is at or
+ * before the last completed chapter, in chapter order; the others keep the number order.
+ */
+export function shelf(entries: readonly LibraryEntry[], filter: ShelfFilter, lastCompleted: number): LibraryEntry[] {
+  switch (filter.by) {
+    case "all":
+      return [...entries];
+    case "read":
+      return entries.filter(entry => entry.read);
+    case "character":
+      return entries.filter(entry => entry.featuring.some(character => character.id === filter.character));
+    case "recommended":
+      return entries
+        .filter(entry => !entry.read && entry.after <= lastCompleted)
+        .sort((a, b) => a.after - b.after);
+  }
+}
+
+/** Each featured character once, in order of first appearance, for the «Por personaje» filter. */
+export function featuredCharacters(lore: readonly Lore[]): FeaturedCharacter[] {
+  const seen = new Map<string, FeaturedCharacter>();
+  for (const item of lore) for (const character of item.featuring ?? []) if (!seen.has(character.id)) seen.set(character.id, character);
+  return [...seen.values()];
 }
 
 /** The lore reader: preparation of its new words (when it has any), the reading and the questions. */

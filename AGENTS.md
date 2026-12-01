@@ -104,9 +104,15 @@ El formato está en `docs/direccion-remake.md` §4 y §7; la web lo implementa a
   con audio por línea) → preguntas con reintento. Completar las preguntas guarda la lección y
   suma sus palabras y su gramática al mazo. Cierra la prosa larga y una evaluación: cada respuesta
   se registra, un fallo nunca bloquea y el resumen dice qué gramática repasar.
-- **Relatos de lore:** un nodo «Leyenda» aparece en el camino después del capítulo que recomienda, y
-  una «Biblioteca» lista todos los relatos de la historia («Leído» o «Recomendado después del cap. N»;
-  nada se bloquea). El lector empieza con la preparación de palabras, que se puede saltar («Saltar a la
+- **Relatos de lore:** hay dos clases (`kind`): **leyendas** (`legend`, por defecto) e **historias de
+  repaso** (`story`), que reciclan palabras ya vistas (casi ninguna nueva). Una leyenda aparece como
+  nodo «Leyenda» en el camino después del capítulo que recomienda; una historia de repaso no aparece en
+  el camino. La pestaña **«Historias»** de la barra inferior (junto a Camino, Flashcards y Ajustes)
+  lista ambas para la historia e idioma elegidos: título, clase («Leyenda» o «Historia»), personajes
+  que aparecen (`featuring`, con su retrato), «Leída» o «Recomendada después del cap. N». Filtros:
+  «Todas», «Recomendadas» (sin leer y con `after` ≤ último capítulo completado, en orden), «Por
+  personaje» y «Leídas». Nada se bloquea. El camino enseña sobre todo gramática, las historias sirven de
+  repaso y vocabulario, y las flashcards de repasos rápidos. El lector empieza con la preparación de palabras, que se puede saltar («Saltar a la
   lectura»). La lectura es en **modo cuento**: cada sección fluye como un párrafo continuo, con su
   viñeta entre secciones y sin botones de audio por línea. Un reproductor fijo abajo (anterior,
   reproducir/pausa y velocidad 0,8×/1×) lee el relato seguido, resalta la oración que suena y desplaza

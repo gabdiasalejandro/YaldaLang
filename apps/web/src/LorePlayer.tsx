@@ -4,7 +4,7 @@ import type { Lore } from "@yalda/shared/content";
 import { Questions, type RecordEvent } from "./ChapterPlayer";
 import type { StudyContent } from "./course";
 import { Glyph, glyphs } from "./Icon";
-import { loreLesson, loreSteps } from "./lore";
+import { loreKind, loreLesson, loreSteps } from "./lore";
 import { Prep } from "./Prep";
 import { StoryReader } from "./StoryReader";
 
@@ -23,7 +23,7 @@ export function LorePlayer({
   lore: Lore;
   study: StudyContent;
   record: RecordEvent;
-  /** Where the back button returns: the path or the library. */
+  /** Where the back button returns: the path or Historias. */
   backLabel: string;
   onExit: () => void;
 }) {
@@ -45,7 +45,7 @@ export function LorePlayer({
           <Glyph icon={glyphs.back} />
         </button>
         <div className="player-title">
-          <small>{m.lore}</small>
+          <small>{m.loreKinds[loreKind(lore)]}</small>
           <strong>{lore.title.es}</strong>
         </div>
         <small>{m.loreSteps[step]}</small>
@@ -70,7 +70,7 @@ export function LorePlayer({
       )}
       {step === "reading" && <StoryReader lore={lore} onDone={next} />}
       {step === "questions" && (
-        <Questions lesson={lesson} words={study.words} record={record} doneTitle={m.loreDone} onDone={onExit} />
+        <Questions lesson={lesson} words={study.words} record={record} doneTitle={m.loreDone[loreKind(lore)]} onDone={onExit} />
       )}
     </main>
   );
