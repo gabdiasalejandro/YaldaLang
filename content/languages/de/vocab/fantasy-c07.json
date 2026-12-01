@@ -1,0 +1,101 @@
+[
+  {
+    "id": "jemand",
+    "surface": "jemand",
+    "reading": "jemand",
+    "meaning": {
+      "es": "alguien"
+    },
+    "forms": [
+      {
+        "surface": "Jemand",
+        "reading": "Jemand"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Da",
+            "reading": "Da",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "jemand",
+            "reading": "jemand",
+            "lemmaId": "jemand"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ahí hay alguien."
+        },
+        "grammarIds": []
+      }
+    ]
+  },
+  {
+    "id": "hafen",
+    "surface": "Hafen",
+    "reading": "Hafen",
+    "meaning": {
+      "es": "puerto"
+    },
+    "forms": [
+      {
+        "surface": "Häfen",
+        "reading": "Häfen"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Da",
+            "reading": "Da",
+            "lemmaId": "da"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Hafen",
+            "reading": "Hafen",
+            "lemmaId": "hafen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Ahí hay un puerto."
+        },
+        "grammarIds": [
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "m",
+      "plural": "Häfen"
+    }
+  }
+]

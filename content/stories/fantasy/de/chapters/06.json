@@ -1,0 +1,2685 @@
+{
+  "id": "fantasy-de-c06",
+  "title": {
+    "es": "La carta de Akitsu"
+  },
+  "cover": "/stories/fantasy/covers/ch06.webp",
+  "recap": [
+    {
+      "id": "c06-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Das",
+          "reading": "Das",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Eis",
+          "reading": "Eis",
+          "lemmaId": "eis"
+        },
+        {
+          "surface": "ist",
+          "reading": "ist",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "verschwunden",
+          "reading": "verschwunden",
+          "lemmaId": "verschwinden"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El hielo desapareció."
+      },
+      "grammarIds": [
+        "perfekt-sein"
+      ]
+    },
+    {
+      "id": "c06-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Aber",
+          "reading": "Aber",
+          "lemmaId": "aber"
+        },
+        {
+          "surface": "da",
+          "reading": "da",
+          "lemmaId": "da"
+        },
+        {
+          "surface": "war",
+          "reading": "war",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "ein",
+          "reading": "ein",
+          "lemmaId": "ein"
+        },
+        {
+          "surface": "Zeichen",
+          "reading": "Zeichen",
+          "lemmaId": "zeichen"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Pero ahí había un signo."
+      },
+      "grammarIds": [
+        "war-hatte"
+      ]
+    },
+    {
+      "id": "c06-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Das",
+          "reading": "Das",
+          "lemmaId": "das"
+        },
+        {
+          "surface": "war",
+          "reading": "war",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "nicht",
+          "reading": "nicht",
+          "lemmaId": "nicht"
+        },
+        {
+          "surface": "Tanja",
+          "reading": "Tanja",
+          "lemmaId": "tanya"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Eso no fue Tanya."
+      },
+      "grammarIds": [
+        "war-hatte",
+        "nicht"
+      ]
+    },
+    {
+      "id": "c06-recap-4",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Esa noche les conté la leyenda de Iliá. A la mañana siguiente volvimos a la capital: un signo así no se le cuenta a un escribano. Se le cuenta al rey."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c06-l1",
+      "unit": "a1-17",
+      "title": {
+        "es": "El rey y la carta"
+      },
+      "prep": {
+        "grammar": [
+          "uhrzeit"
+        ],
+        "vocab": [
+          "wann",
+          "um",
+          "uhr",
+          "am",
+          "abend",
+          "nacht",
+          "in",
+          "drei",
+          "sechs",
+          "schiff",
+          "fahren",
+          "koenig"
+        ],
+        "cards": [
+          "wann",
+          "um",
+          "uhr",
+          "am",
+          "abend",
+          "nacht",
+          "in",
+          "drei",
+          "sechs",
+          "schiff",
+          "fahren",
+          "koenig"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l1-throne.webp",
+        "background": "/stories/fantasy/backgrounds/throne-hall.webp",
+        "lines": [
+          {
+            "id": "c06-l1-hall",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La sala del trono olía a cera y a nieve. El rey Berendéi escuchó mi informe sin interrumpirme: la rueda, el círculo roto de siete puntas, Tanya marchándose sin cobrar."
+            }
+          },
+          {
+            "id": "c06-l1-mark",
+            "kind": "dialogue",
+            "speaker": "berendei",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Wassilissa",
+                "reading": "Wassilissa",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un signo, Vasilisa?"
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c06-l1-letter",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "Mein",
+                "reading": "Mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "König",
+                "reading": "König",
+                "lemmaId": "koenig"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "gibt",
+                "reading": "gibt",
+                "lemmaId": "geben"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "einen",
+                "reading": "einen",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Brief",
+                "reading": "Brief",
+                "lemmaId": "brief"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi rey, también hay una carta."
+            },
+            "grammarIds": [
+              "possessiv",
+              "es-gibt",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c06-l1-akitsu",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Brief",
+                "reading": "Brief",
+                "lemmaId": "brief"
+              },
+              {
+                "surface": "kommt",
+                "reading": "kommt",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "aus",
+                "reading": "aus",
+                "lemmaId": "aus"
+              },
+              {
+                "surface": "Akitsu",
+                "reading": "Akitsu",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La carta viene de Akitsu."
+            },
+            "grammarIds": [
+              "kommen-aus"
+            ]
+          },
+          {
+            "id": "c06-l1-seal",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga de la corte rompió el lacre y leyó en voz alta, despacio, como quien lee una receta. La escribía una aldea de montaña."
+            }
+          },
+          {
+            "id": "c06-l1-night",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "passiert",
+                "reading": "passiert",
+                "lemmaId": "passieren"
+              },
+              {
+                "surface": "in",
+                "reading": "in",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué pasa por la noche?"
+            },
+            "grammarIds": [
+              "fragen",
+              "uhrzeit"
+            ]
+          },
+          {
+            "id": "c06-l1-read",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga siguió leyendo. De noche, algunos vecinos de la aldea tienen dos caras: la de siempre y otra que nadie conoce."
+            }
+          },
+          {
+            "id": "c06-l1-when",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Wann",
+                "reading": "Wann",
+                "lemmaId": "wann"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "gesehen",
+                "reading": "gesehen",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo vio la aldea el signo?"
+            },
+            "grammarIds": [
+              "fragen",
+              "uhrzeit",
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "c06-l1-third",
+            "kind": "dialogue",
+            "speaker": "court-mage",
+            "tokens": [
+              {
+                "surface": "Um",
+                "reading": "Um",
+                "lemmaId": "um"
+              },
+              {
+                "surface": "drei",
+                "reading": "drei",
+                "lemmaId": "drei"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": "in",
+                "reading": "in",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A las tres de la madrugada."
+            },
+            "grammarIds": [
+              "uhrzeit"
+            ]
+          },
+          {
+            "id": "c06-l1-where",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Wo",
+                "reading": "Wo",
+                "lemmaId": "wo"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Dónde?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c06-l1-shrine",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga buscó la línea con el dedo: junto al santuario de la aldea. Tsuru no dijo nada. Pero cuando la maga nombró la montaña de la aldea, se le fue el color de la cara."
+            }
+          },
+          {
+            "id": "c06-l1-go",
+            "kind": "dialogue",
+            "speaker": "berendei",
+            "tokens": [
+              {
+                "surface": "Wann",
+                "reading": "Wann",
+                "lemmaId": "wann"
+              },
+              {
+                "surface": "fahren",
+                "reading": "fahren",
+                "lemmaId": "fahren"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Wassilissa",
+                "reading": "Wassilissa",
+                "lemmaId": "vasilisa"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo parte usted, Vasilisa?"
+            },
+            "grammarIds": [
+              "fragen",
+              "uhrzeit"
+            ]
+          },
+          {
+            "id": "c06-l1-six",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Um",
+                "reading": "Um",
+                "lemmaId": "um"
+              },
+              {
+                "surface": "sechs",
+                "reading": "sechs",
+                "lemmaId": "sechs"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "mein",
+                "reading": "mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "König",
+                "reading": "König",
+                "lemmaId": "koenig"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A las seis, mi rey."
+            },
+            "grammarIds": [
+              "uhrzeit",
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c06-l1-fold",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "La maga dobló la carta antes de que nadie más pudiera verla. Una carta de una aldea perdida en las montañas de Akitsu, en la corte antes que nosotros. No le di más vueltas. Entonces."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l1-q-when",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuándo vio la aldea el signo?"
+          },
+          "lineId": "c06-l1-third",
+          "options": [
+            {
+              "es": "A las tres de la madrugada."
+            },
+            {
+              "es": "A las seis de la tarde."
+            },
+            {
+              "es": "Ayer, a mediodía."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Um drei Uhr in der Nacht: «a las tres de la madrugada»."
+          }
+        },
+        {
+          "id": "c06-l1-q-from",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿De dónde viene la carta?"
+          },
+          "lineId": "c06-l1-akitsu",
+          "options": [
+            {
+              "es": "De Akitsu."
+            },
+            {
+              "es": "De Rhenmark."
+            },
+            {
+              "es": "Del molino de Mikula."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Der Brief kommt aus Akitsu: «la carta viene de Akitsu»."
+          }
+        },
+        {
+          "id": "c06-l1-q-um",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la respuesta de la maga."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Um",
+                "reading": "Um",
+                "lemmaId": "um"
+              },
+              {
+                "surface": "drei",
+                "reading": "drei",
+                "lemmaId": "drei"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": "in",
+                "reading": "in",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "A las tres de la madrugada."
+            },
+            "grammarIds": [
+              "uhrzeit"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Um",
+            "Am"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con la hora se usa um: um drei Uhr."
+          }
+        },
+        {
+          "id": "c06-l1-q-wann",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wann",
+                "reading": "Wann",
+                "lemmaId": "wann"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "gesehen",
+                "reading": "gesehen",
+                "lemmaId": "sehen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuándo vio la aldea el signo?"
+            },
+            "grammarIds": [
+              "fragen",
+              "uhrzeit",
+              "perfekt-haben"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Wann",
+            "Wo"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Wann pregunta «¿cuándo?»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c06-l2",
+      "unit": "a1-18",
+      "title": {
+        "es": "De Zarjana a Akitsu"
+      },
+      "prep": {
+        "grammar": [
+          "von-bis"
+        ],
+        "vocab": [
+          "von",
+          "bis",
+          "nach",
+          "reise",
+          "dauern",
+          "tag",
+          "lange",
+          "fahrkarte",
+          "zeit"
+        ],
+        "cards": [
+          "von",
+          "bis",
+          "nach",
+          "reise",
+          "dauern",
+          "tag",
+          "lange",
+          "fahrkarte",
+          "zeit"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l2-departure.webp",
+        "background": "/stories/fantasy/backgrounds/barracks-courtyard.webp",
+        "lines": [
+          {
+            "id": "c06-l2-map",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En el patio, Volker había extendido el mapa sobre un barril y hacía cuentas con los dedos."
+            }
+          },
+          {
+            "id": "c06-l2-ship",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "expression": "proud",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Schiff",
+                "reading": "Schiff",
+                "lemmaId": "schiff"
+              },
+              {
+                "surface": "fährt",
+                "reading": "fährt",
+                "lemmaId": "fahren"
+              },
+              {
+                "surface": "um",
+                "reading": "um",
+                "lemmaId": "um"
+              },
+              {
+                "surface": "sechs",
+                "reading": "sechs",
+                "lemmaId": "sechs"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El barco sale a las seis."
+            },
+            "grammarIds": [
+              "uhrzeit"
+            ]
+          },
+          {
+            "id": "c06-l2-boat",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Schiff",
+                "reading": "Schiff",
+                "lemmaId": "schiff"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Un barco?"
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c06-l2-port",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Von",
+                "reading": "Von",
+                "lemmaId": "von"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "nach",
+                "reading": "nach",
+                "lemmaId": "nach"
+              },
+              {
+                "surface": "Akitsu",
+                "reading": "Akitsu",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "De Zarjana a Akitsu."
+            },
+            "grammarIds": [
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l2-long",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "lange",
+                "reading": "lange",
+                "lemmaId": "lange"
+              },
+              {
+                "surface": "dauert",
+                "reading": "dauert",
+                "lemmaId": "dauern"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Reise",
+                "reading": "Reise",
+                "lemmaId": "reise"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuánto dura el viaje?"
+            },
+            "grammarIds": [
+              "fragen",
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l2-days",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Reise",
+                "reading": "Reise",
+                "lemmaId": "reise"
+              },
+              {
+                "surface": "dauert",
+                "reading": "dauert",
+                "lemmaId": "dauern"
+              },
+              {
+                "surface": "drei",
+                "reading": "drei",
+                "lemmaId": "drei"
+              },
+              {
+                "surface": "Tage",
+                "reading": "Tage",
+                "lemmaId": "tag"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El viaje dura tres días."
+            },
+            "grammarIds": [
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l2-green",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild no dijo nada, pero se puso un poco verde. Volker repartió los pasajes como si fueran premios."
+            }
+          },
+          {
+            "id": "c06-l2-ticket",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Hier",
+                "reading": "Hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "deine",
+                "reading": "deine",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Fahrkarte",
+                "reading": "Fahrkarte",
+                "lemmaId": "fahrkarte"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Brunhild",
+                "reading": "Brunhild",
+                "lemmaId": "brunhild"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí está tu pasaje, Brunhild."
+            },
+            "grammarIds": [
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c06-l2-time",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "haben",
+                "reading": "haben",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "Zeit",
+                "reading": "Zeit",
+                "lemmaId": "zeit"
+              },
+              {
+                "surface": "bis",
+                "reading": "bis",
+                "lemmaId": "bis"
+              },
+              {
+                "surface": "sechs",
+                "reading": "sechs",
+                "lemmaId": "sechs"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Tenemos tiempo hasta las seis!"
+            },
+            "grammarIds": [
+              "haben",
+              "uhrzeit",
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l2-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "kämpfen",
+                "reading": "kämpfen",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿luchamos?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c06-l2-disarm",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "text": {
+              "es": "No desenvainé. Aljoscha atacó; di medio paso a un lado, le tomé la muñeca y su espada acabó en la nieve. Otra vez. Lo hacía cada mañana desde que llegó al cuartel."
+            }
+          },
+          {
+            "id": "c06-l2-work",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "Heute",
+                "reading": "Heute",
+                "lemmaId": "heute"
+              },
+              {
+                "surface": "arbeiten",
+                "reading": "arbeiten",
+                "lemmaId": "arbeiten"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hoy trabajamos, Aljoscha."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c06-l2-training",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "amused",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "kämpfst",
+                "reading": "kämpfst",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "von",
+                "reading": "von",
+                "lemmaId": "von"
+              },
+              {
+                "surface": "drei",
+                "reading": "drei",
+                "lemmaId": "drei"
+              },
+              {
+                "surface": "bis",
+                "reading": "bis",
+                "lemmaId": "bis"
+              },
+              {
+                "surface": "sechs",
+                "reading": "sechs",
+                "lemmaId": "sechs"
+              },
+              {
+                "surface": "Uhr",
+                "reading": "Uhr",
+                "lemmaId": "uhr"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Y tú luchas de tres a seis."
+            },
+            "grammarIds": [
+              "verben-praesens",
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l2-hai",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, capitana."
+            },
+            "grammarIds": []
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l2-q-long",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cuánto dura el viaje?"
+          },
+          "lineId": "c06-l2-days",
+          "options": [
+            {
+              "es": "Tres días."
+            },
+            {
+              "es": "Seis días."
+            },
+            {
+              "es": "Un día."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Die Reise dauert drei Tage: «el viaje dura tres días»."
+          }
+        },
+        {
+          "id": "c06-l2-q-ship",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿A qué hora sale el barco?"
+          },
+          "lineId": "c06-l2-ship",
+          "options": [
+            {
+              "es": "A las seis."
+            },
+            {
+              "es": "A las tres."
+            },
+            {
+              "es": "Por la noche."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Um sechs Uhr: «a las seis»."
+          }
+        },
+        {
+          "id": "c06-l2-q-nach",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa lo que dice Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Von",
+                "reading": "Von",
+                "lemmaId": "von"
+              },
+              {
+                "surface": "Zarjana",
+                "reading": "Zarjana",
+                "lemmaId": "zarjana"
+              },
+              {
+                "surface": "nach",
+                "reading": "nach",
+                "lemmaId": "nach"
+              },
+              {
+                "surface": "Akitsu",
+                "reading": "Akitsu",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "De Zarjana a Akitsu."
+            },
+            "grammarIds": [
+              "von-bis"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "nach",
+            "von"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con reinos y ciudades, «a» es nach."
+          }
+        },
+        {
+          "id": "c06-l2-q-lange",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "lange",
+                "reading": "lange",
+                "lemmaId": "lange"
+              },
+              {
+                "surface": "dauert",
+                "reading": "dauert",
+                "lemmaId": "dauern"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Reise",
+                "reading": "Reise",
+                "lemmaId": "reise"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Cuánto dura el viaje?"
+            },
+            "grammarIds": [
+              "fragen",
+              "von-bis"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "lange",
+            "hoch"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Wie lange?: «¿cuánto tiempo?»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c06-l3",
+      "unit": "a1-19",
+      "title": {
+        "es": "La noche antes"
+      },
+      "prep": {
+        "grammar": [
+          "gehen-wir"
+        ],
+        "vocab": [
+          "zusammen",
+          "jetzt",
+          "essen",
+          "packen",
+          "haus",
+          "onigiri"
+        ],
+        "cards": [
+          "zusammen",
+          "jetzt",
+          "essen",
+          "packen",
+          "haus",
+          "onigiri"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch06-l3-packing.webp",
+        "background": "/stories/fantasy/backgrounds/map-hall.webp",
+        "lines": [
+          {
+            "id": "c06-l3-night",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa noche el cuartel dormía. Tsuru no. Metía hierbas en el morral, una por una, sin hacer ruido."
+            }
+          },
+          {
+            "id": "c06-l3-bag",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "packst",
+                "reading": "packst",
+                "lemmaId": "packen"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, ¿haces el equipaje?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c06-l3-home",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "fahre",
+                "reading": "fahre",
+                "lemmaId": "fahren"
+              },
+              {
+                "surface": "nach",
+                "reading": "nach",
+                "lemmaId": "nach"
+              },
+              {
+                "surface": "Hause",
+                "reading": "Hause",
+                "lemmaId": "haus"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Me voy a casa."
+            },
+            "grammarIds": [
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c06-l3-house",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ist",
+                "reading": "Ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "dein",
+                "reading": "dein",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Haus",
+                "reading": "Haus",
+                "lemmaId": "haus"
+              },
+              {
+                "surface": "in",
+                "reading": "in",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "Akitsu",
+                "reading": "Akitsu",
+                "lemmaId": "akitsu"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Tu casa está en Akitsu?"
+            },
+            "grammarIds": [
+              "fragen",
+              "possessiv"
+            ]
+          },
+          {
+            "id": "c06-l3-yes",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c06-l3-rice",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No dijo más. Aljoscha esperó. Luego sacó del bolsillo dos bolas de arroz envueltas en un paño: las había robado de la cocina."
+            }
+          },
+          {
+            "id": "c06-l3-onigiri",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Essen",
+                "reading": "Essen",
+                "lemmaId": "essen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Onigiri",
+                "reading": "Onigiri",
+                "lemmaId": "onigiri"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Nos comemos un onigiri?"
+            },
+            "grammarIds": [
+              "gehen-wir"
+            ]
+          },
+          {
+            "id": "c06-l3-eat",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Essen",
+                "reading": "Essen",
+                "lemmaId": "essen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "jetzt",
+                "reading": "jetzt",
+                "lemmaId": "jetzt"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Comamos ahora."
+            },
+            "grammarIds": [
+              "gehen-wir"
+            ]
+          },
+          {
+            "id": "c06-l3-floor",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Comieron sentados en el suelo, entre mapas enrollados. Fuera nevaba."
+            }
+          },
+          {
+            "id": "c06-l3-together",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "gehen",
+                "reading": "gehen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "zusammen",
+                "reading": "zusammen",
+                "lemmaId": "zusammen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, vamos juntos."
+            },
+            "grammarIds": [
+              "gehen-wir"
+            ]
+          },
+          {
+            "id": "c06-l3-issho",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Zusammen",
+                "reading": "Zusammen",
+                "lemmaId": "zusammen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Juntos?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c06-l3-sure",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "zusammen",
+                "reading": "zusammen",
+                "lemmaId": "zusammen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Sí, juntos!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c06-l3-smile",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru sonrió a medias, como quien agradece algo que todavía no puede contar."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c06-l3-q-first",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le propone Aljoscha a Tsuru primero?"
+          },
+          "lineId": "c06-l3-onigiri",
+          "options": [
+            {
+              "es": "Comer un onigiri."
+            },
+            {
+              "es": "Luchar con la espada."
+            },
+            {
+              "es": "Volver a Zarjana."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Essen wir ein Onigiri?: «¿nos comemos un onigiri?»."
+          }
+        },
+        {
+          "id": "c06-l3-q-home",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Adónde va Tsuru?"
+          },
+          "lineId": "c06-l3-home",
+          "options": [
+            {
+              "es": "A casa."
+            },
+            {
+              "es": "Al castillo del rey."
+            },
+            {
+              "es": "Al molino."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich fahre nach Hause: «me voy a casa»."
+          }
+        },
+        {
+          "id": "c06-l3-q-gehen",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la propuesta de Aljoscha."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "gehen",
+                "reading": "gehen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "wir",
+                "reading": "wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "zusammen",
+                "reading": "zusammen",
+                "lemmaId": "zusammen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru, vamos juntos."
+            },
+            "grammarIds": [
+              "gehen-wir"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "gehen",
+            "geht"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Para proponer, el verbo va en forma de wir, delante de wir."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch06-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Um",
+              "reading": "Um",
+              "lemmaId": "um"
+            },
+            {
+              "surface": "drei",
+              "reading": "drei",
+              "lemmaId": "drei"
+            },
+            {
+              "surface": "Uhr",
+              "reading": "Uhr",
+              "lemmaId": "uhr"
+            },
+            {
+              "surface": "in",
+              "reading": "in",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Nacht",
+              "reading": "Nacht",
+              "lemmaId": "nacht"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Zeichen",
+              "reading": "Zeichen",
+              "lemmaId": "zeichen"
+            },
+            {
+              "surface": "in",
+              "reading": "in",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "A las tres de la madrugada hubo un signo en Akitsu."
+          },
+          "grammarIds": [
+            "uhrzeit",
+            "war-hatte"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brief",
+              "reading": "Brief",
+              "lemmaId": "brief"
+            },
+            {
+              "surface": "kommt",
+              "reading": "kommt",
+              "lemmaId": "kommen"
+            },
+            {
+              "surface": "aus",
+              "reading": "aus",
+              "lemmaId": "aus"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La carta viene de Akitsu."
+          },
+          "grammarIds": [
+            "kommen-aus"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Was",
+              "reading": "Was",
+              "lemmaId": "was"
+            },
+            {
+              "surface": "passiert",
+              "reading": "passiert",
+              "lemmaId": "passieren"
+            },
+            {
+              "surface": "in",
+              "reading": "in",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Nacht",
+              "reading": "Nacht",
+              "lemmaId": "nacht"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Qué pasa por la noche?"
+          },
+          "grammarIds": [
+            "fragen",
+            "uhrzeit"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schiff",
+              "reading": "Schiff",
+              "lemmaId": "schiff"
+            },
+            {
+              "surface": "fährt",
+              "reading": "fährt",
+              "lemmaId": "fahren"
+            },
+            {
+              "surface": "um",
+              "reading": "um",
+              "lemmaId": "um"
+            },
+            {
+              "surface": "sechs",
+              "reading": "sechs",
+              "lemmaId": "sechs"
+            },
+            {
+              "surface": "Uhr",
+              "reading": "Uhr",
+              "lemmaId": "uhr"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco sale a las seis."
+          },
+          "grammarIds": [
+            "uhrzeit"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Reise",
+              "reading": "Reise",
+              "lemmaId": "reise"
+            },
+            {
+              "surface": "dauert",
+              "reading": "dauert",
+              "lemmaId": "dauern"
+            },
+            {
+              "surface": "drei",
+              "reading": "drei",
+              "lemmaId": "drei"
+            },
+            {
+              "surface": "Tage",
+              "reading": "Tage",
+              "lemmaId": "tag"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El viaje dura tres días."
+          },
+          "grammarIds": [
+            "von-bis"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Gehen",
+              "reading": "Gehen",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "zusammen",
+              "reading": "zusammen",
+              "lemmaId": "zusammen"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vamos juntos!"
+          },
+          "grammarIds": [
+            "gehen-wir"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "In",
+              "reading": "In",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Nacht",
+              "reading": "Nacht",
+              "lemmaId": "nacht"
+            },
+            {
+              "surface": "sieht",
+              "reading": "sieht",
+              "lemmaId": "sehen"
+            },
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Zeichen",
+              "reading": "Zeichen",
+              "lemmaId": "zeichen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por la noche, Tanya mira el signo."
+          },
+          "grammarIds": [
+            "uhrzeit",
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "auch",
+              "reading": "auch",
+              "lemmaId": "auch"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Fahrkarte",
+              "reading": "Fahrkarte",
+              "lemmaId": "fahrkarte"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya también tiene un pasaje."
+          },
+          "grammarIds": [
+            "haben",
+            "akkusativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Sie",
+              "reading": "Sie",
+              "lemmaId": "sie"
+            },
+            {
+              "surface": "fährt",
+              "reading": "fährt",
+              "lemmaId": "fahren"
+            },
+            {
+              "surface": "auch",
+              "reading": "auch",
+              "lemmaId": "auch"
+            },
+            {
+              "surface": "nach",
+              "reading": "nach",
+              "lemmaId": "nach"
+            },
+            {
+              "surface": "Akitsu",
+              "reading": "Akitsu",
+              "lemmaId": "akitsu"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ella también va a Akitsu."
+          },
+          "grammarIds": [
+            "von-bis"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c06-eval-days",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Reise",
+              "reading": "Reise",
+              "lemmaId": "reise"
+            },
+            {
+              "surface": "dauert",
+              "reading": "dauert",
+              "lemmaId": "dauern"
+            },
+            {
+              "surface": "drei",
+              "reading": "drei",
+              "lemmaId": "drei"
+            },
+            {
+              "surface": "Tage",
+              "reading": "Tage",
+              "lemmaId": "tag"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El viaje dura tres días."
+          },
+          "grammarIds": [
+            "von-bis"
+          ]
+        },
+        "options": [
+          {
+            "es": "El viaje dura tres días."
+          },
+          {
+            "es": "El barco sale en tres días."
+          },
+          {
+            "es": "El viaje dura seis días."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Dauert drei Tage: «dura tres días»."
+        },
+        "grammarIds": [
+          "von-bis"
+        ]
+      },
+      {
+        "id": "c06-eval-um",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Schiff",
+              "reading": "Schiff",
+              "lemmaId": "schiff"
+            },
+            {
+              "surface": "fährt",
+              "reading": "fährt",
+              "lemmaId": "fahren"
+            },
+            {
+              "surface": "um",
+              "reading": "um",
+              "lemmaId": "um"
+            },
+            {
+              "surface": "sechs",
+              "reading": "sechs",
+              "lemmaId": "sechs"
+            },
+            {
+              "surface": "Uhr",
+              "reading": "Uhr",
+              "lemmaId": "uhr"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El barco sale a las seis."
+          },
+          "grammarIds": [
+            "uhrzeit"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "um",
+          "am"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Con la hora se usa um."
+        },
+        "grammarIds": [
+          "uhrzeit"
+        ]
+      },
+      {
+        "id": "c06-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Gehen",
+              "reading": "Gehen",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "wir",
+              "reading": "wir",
+              "lemmaId": "wir"
+            },
+            {
+              "surface": "zusammen",
+              "reading": "zusammen",
+              "lemmaId": "zusammen"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vamos juntos!"
+          },
+          "grammarIds": [
+            "gehen-wir"
+          ]
+        },
+        "distractors": [
+          "jetzt"
+        ],
+        "feedback": {
+          "es": "Para proponer, el verbo va primero y wir detrás."
+        },
+        "grammarIds": [
+          "gehen-wir"
+        ]
+      },
+      {
+        "id": "c06-eval-ask",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué pregunta Vasilisa en la sala del trono?"
+        },
+        "lineId": "c06-l1-when",
+        "options": [
+          {
+            "es": "Cuándo vio la aldea el signo."
+          },
+          {
+            "es": "Cuánto cuesta el barco."
+          },
+          {
+            "es": "Quién escribió la carta."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Wann hat das Dorf das Zeichen gesehen?: «¿cuándo vio la aldea el signo?»."
+        },
+        "grammarIds": [
+          "uhrzeit"
+        ]
+      },
+      {
+        "id": "c06-eval-tanya",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué descubrimos al final?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "auch",
+              "reading": "auch",
+              "lemmaId": "auch"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Fahrkarte",
+              "reading": "Fahrkarte",
+              "lemmaId": "fahrkarte"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya también tiene un pasaje."
+          },
+          "grammarIds": [
+            "haben",
+            "akkusativ"
+          ]
+        },
+        "options": [
+          {
+            "es": "Que Tanya también va en el barco."
+          },
+          {
+            "es": "Que Tanya se queda en la capital."
+          },
+          {
+            "es": "Que Tanya vende pasajes."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Tanja hat auch eine Fahrkarte: «Tanya también tiene un pasaje»."
+        },
+        "grammarIds": [
+          "von-bis"
+        ]
+      }
+    ]
+  }
+}

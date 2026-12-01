@@ -1,0 +1,2650 @@
+{
+  "id": "fantasy-de-c09",
+  "title": {
+    "es": "Mil caras"
+  },
+  "cover": "/stories/fantasy/covers/ch09.webp",
+  "recap": [
+    {
+      "id": "c09-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Raiko",
+          "reading": "Raiko",
+          "lemmaId": "raiko"
+        },
+        {
+          "surface": "war",
+          "reading": "war",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "stark",
+          "reading": "stark",
+          "lemmaId": "stark"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Raikō era fuerte."
+      },
+      "grammarIds": [
+        "war-hatte",
+        "adjektive"
+      ]
+    },
+    {
+      "id": "c09-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Das",
+          "reading": "Das",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Gesicht",
+          "reading": "Gesicht",
+          "lemmaId": "gesicht"
+        },
+        {
+          "surface": "ist",
+          "reading": "ist",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "anders",
+          "reading": "anders",
+          "lemmaId": "anders"
+        },
+        {
+          "surface": "geworden",
+          "reading": "geworden",
+          "lemmaId": "werden"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "La cara se volvió otra."
+      },
+      "grammarIds": [
+        "werden",
+        "perfekt-sein"
+      ]
+    },
+    {
+      "id": "c09-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tsuru lo vio y no dijo nada. A la mañana siguiente, el anciano vino a buscarnos. O eso creímos."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c09-l1",
+      "unit": "a2-01",
+      "title": {
+        "es": "Dos ancianos"
+      },
+      "prep": {
+        "grammar": [
+          "komparativ"
+        ],
+        "vocab": [
+          "als",
+          "hand",
+          "fuchs",
+          "mensch",
+          "echt",
+          "gleich",
+          "dieser"
+        ],
+        "cards": [
+          "als",
+          "hand",
+          "fuchs",
+          "mensch",
+          "echt",
+          "gleich",
+          "dieser"
+        ],
+        "forms": [
+          "komparativ"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch09-l1-two-elders.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c09-l1-door",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al amanecer, el anciano vino a buscarnos. Nos llevó a su casa, abrió la puerta… y junto al fuego, sentado, estaba el anciano."
+            }
+          },
+          {
+            "id": "c09-l1-two",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Da",
+                "reading": "Da",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "sind",
+                "reading": "sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "zwei",
+                "reading": "zwei",
+                "lemmaId": "zwei"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Hay dos!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c09-l1-real",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "echt",
+                "reading": "echt",
+                "lemmaId": "echt"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Yo soy el de verdad!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c09-l1-me",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "echt",
+                "reading": "echt",
+                "lemmaId": "echt"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡No, yo soy el de verdad!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c09-l1-which",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "echt",
+                "reading": "echt",
+                "lemmaId": "echt"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es el de verdad?"
+            },
+            "grammarIds": [
+              "fragen"
+            ]
+          },
+          {
+            "id": "c09-l1-older",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "älter",
+                "reading": "älter",
+                "lemmaId": "alt"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Este es más viejo."
+            },
+            "grammarIds": [
+              "komparativ"
+            ]
+          },
+          {
+            "id": "c09-l1-same",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Nein",
+                "reading": "Nein",
+                "lemmaId": "nein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Die",
+                "reading": "Die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "sind",
+                "reading": "sind",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gleich",
+                "reading": "gleich",
+                "lemmaId": "gleich"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No. Las caras son iguales."
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c09-l1-hands",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru se adelantó. Tomó una mano de cada anciano, cerró los ojos y se quedó así, quieta, mientras los dos protestaban."
+            }
+          },
+          {
+            "id": "c09-l1-colder",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Diese",
+                "reading": "Diese",
+                "lemmaId": "dieser"
+              },
+              {
+                "surface": "Hand",
+                "reading": "Hand",
+                "lemmaId": "hand"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "kalt",
+                "reading": "kalt",
+                "lemmaId": "kalt"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "kälter",
+                "reading": "kälter",
+                "lemmaId": "kalt"
+              },
+              {
+                "surface": "als",
+                "reading": "als",
+                "lemmaId": "als"
+              },
+              {
+                "surface": "meine",
+                "reading": "meine",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Esta mano está fría. Está más fría que la mía."
+            },
+            "grammarIds": [
+              "adjektive",
+              "komparativ"
+            ]
+          },
+          {
+            "id": "c09-l1-nothuman",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "kein",
+                "reading": "kein",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Mensch",
+                "reading": "Mensch",
+                "lemmaId": "mensch"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Él no es una persona."
+            },
+            "grammarIds": [
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c09-l1-smoke",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El anciano frío sonrió con una boca que no era la suya. Un soplo de niebla, olor a resina… y ya no había nadie."
+            }
+          },
+          {
+            "id": "c09-l1-what",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué ha sido eso?"
+            },
+            "grammarIds": [
+              "fragen",
+              "war-hatte"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c09-l1-q-two",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué hay en la casa del anciano?"
+          },
+          "lineId": "c09-l1-two",
+          "options": [
+            {
+              "es": "Dos ancianos iguales."
+            },
+            {
+              "es": "Un zorro."
+            },
+            {
+              "es": "Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Da sind zwei: «hay dos»."
+          }
+        },
+        {
+          "id": "c09-l1-q-hand",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Cómo sabe Tsuru cuál es falso?"
+          },
+          "lineId": "c09-l1-colder",
+          "options": [
+            {
+              "es": "Una mano está más fría que la suya."
+            },
+            {
+              "es": "Uno es más viejo."
+            },
+            {
+              "es": "Uno no habla."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Sie ist kälter als meine: «está más fría que la mía»."
+          }
+        },
+        {
+          "id": "c09-l1-q-als",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "kälter",
+                "reading": "kälter",
+                "lemmaId": "kalt"
+              },
+              {
+                "surface": "als",
+                "reading": "als",
+                "lemmaId": "als"
+              },
+              {
+                "surface": "meine",
+                "reading": "meine",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Está más fría que la mía."
+            },
+            "grammarIds": [
+              "komparativ"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "als",
+            "wie"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Al comparar, «que» es als."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c09-l2",
+      "unit": "a2-02",
+      "title": {
+        "es": "La deuda de Tsuru"
+      },
+      "prep": {
+        "grammar": [
+          "superlativ"
+        ],
+        "vocab": [
+          "gut",
+          "nett",
+          "geist",
+          "yokai",
+          "nehmen"
+        ],
+        "cards": [
+          "gut",
+          "nett",
+          "geist",
+          "yokai",
+          "nehmen"
+        ],
+        "forms": [
+          "superlativ"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch09-l2-confession.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c09-l2-square",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El anciano de verdad nos sentó en la plaza y, en voz baja, como si la montaña pudiera oírle, nos habló del zorro."
+            }
+          },
+          {
+            "id": "c09-l2-fox",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Geist",
+                "reading": "Geist",
+                "lemmaId": "geist"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Yokai",
+                "reading": "Yokai",
+                "lemmaId": "yokai"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Era el zorro. Es un espíritu, un yōkai."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "ein-kein"
+            ]
+          },
+          {
+            "id": "c09-l2-oldest",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "älteste",
+                "reading": "älteste",
+                "lemmaId": "alt"
+              },
+              {
+                "surface": "Yokai",
+                "reading": "Yokai",
+                "lemmaId": "yokai"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El zorro es el yōkai más antiguo de aquí."
+            },
+            "grammarIds": [
+              "superlativ"
+            ]
+          },
+          {
+            "id": "c09-l2-strongest",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "er",
+                "reading": "er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "am",
+                "reading": "am",
+                "lemmaId": "am"
+              },
+              {
+                "surface": "stärksten",
+                "reading": "stärksten",
+                "lemmaId": "stark"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Y es el más fuerte."
+            },
+            "grammarIds": [
+              "superlativ"
+            ]
+          },
+          {
+            "id": "c09-l2-takes",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Nimmt",
+                "reading": "Nimmt",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿El zorro se lleva caras?"
+            },
+            "grammarIds": [
+              "fragen",
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c09-l2-yes",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "nimmt",
+                "reading": "nimmt",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Se lleva caras."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c09-l2-confess",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru se miraba las manos. Luego levantó la cabeza y, por primera vez delante de todos, habló de aquella noche."
+            }
+          },
+          {
+            "id": "c09-l2-small",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "klein",
+                "reading": "klein",
+                "lemmaId": "klein"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "und",
+                "reading": "und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo era pequeña, y era de noche."
+            },
+            "grammarIds": [
+              "war-hatte"
+            ]
+          },
+          {
+            "id": "c09-l2-there",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Da",
+                "reading": "Da",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Dorf",
+                "reading": "Dorf",
+                "lemmaId": "dorf"
+              },
+              {
+                "surface": "gefunden",
+                "reading": "gefunden",
+                "lemmaId": "finden"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Ahí estaba el zorro. Él encontró la aldea."
+            },
+            "grammarIds": [
+              "war-hatte",
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "c09-l2-debt",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "No hizo falta que dijera más. Aquella noche, el zorro la había llevado de vuelta a casa. Tsuru le debía la vida."
+            }
+          },
+          {
+            "id": "c09-l2-someone",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Jemand",
+                "reading": "Jemand",
+                "lemmaId": "jemand"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "da",
+                "reading": "da",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "…",
+                "reading": "…",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Alguien estaba ahí… ¿Era el zorro?"
+            },
+            "grammarIds": [
+              "war-hatte"
+            ]
+          },
+          {
+            "id": "c09-l2-kind",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "netteste",
+                "reading": "netteste",
+                "lemmaId": "nett"
+              },
+              {
+                "surface": "Yokai",
+                "reading": "Yokai",
+                "lemmaId": "yokai"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. El zorro es el yōkai más amable."
+            },
+            "grammarIds": [
+              "superlativ"
+            ]
+          },
+          {
+            "id": "c09-l2-faces",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Nett",
+                "reading": "Nett",
+                "lemmaId": "nett"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Er",
+                "reading": "Er",
+                "lemmaId": "er"
+              },
+              {
+                "surface": "nimmt",
+                "reading": "nimmt",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Amable? ¡Se lleva caras!"
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c09-l2-silence",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Nadie contestó a eso. Tsuru tampoco."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c09-l2-q-fox",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué dice el anciano del zorro?"
+          },
+          "lineId": "c09-l2-oldest",
+          "options": [
+            {
+              "es": "Que es el yōkai más antiguo de aquí."
+            },
+            {
+              "es": "Que es el yōkai más joven."
+            },
+            {
+              "es": "Que es amigo de Raikō."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Der älteste Yokai: «el yōkai más antiguo»."
+          }
+        },
+        {
+          "id": "c09-l2-q-confess",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué confiesa Tsuru?"
+          },
+          "lineId": "c09-l2-there",
+          "options": [
+            {
+              "es": "Que de pequeña el zorro encontró su aldea."
+            },
+            {
+              "es": "Que el zorro es su enemigo."
+            },
+            {
+              "es": "Que nunca ha visto al zorro."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Er hat das Dorf gefunden: «él encontró la aldea»."
+          }
+        },
+        {
+          "id": "c09-l2-q-netteste",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "netteste",
+                "reading": "netteste",
+                "lemmaId": "nett"
+              },
+              {
+                "surface": "Yokai",
+                "reading": "Yokai",
+                "lemmaId": "yokai"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El zorro es el yōkai más amable."
+            },
+            "grammarIds": [
+              "superlativ"
+            ]
+          },
+          "blank": 4,
+          "options": [
+            "netteste",
+            "netter"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Delante del sustantivo: der … -ste."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c09-l3",
+      "unit": "a1-26",
+      "title": {
+        "es": "Lo que quiere Tanya"
+      },
+      "prep": {
+        "grammar": [
+          "moechten"
+        ],
+        "vocab": [
+          "moechten",
+          "essenz",
+          "flasche",
+          "lila",
+          "geheimnis",
+          "wald"
+        ],
+        "cards": [
+          "moechten",
+          "essenz",
+          "flasche",
+          "lila",
+          "geheimnis",
+          "wald"
+        ],
+        "forms": [
+          "moechten"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch09-l3-essence.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-shrine.webp",
+        "lines": [
+          {
+            "id": "c09-l3-smoke",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Volvimos al santuario. De la piedra partida salía un humo fino, morado, que subía despacio y no se iba con el viento."
+            }
+          },
+          {
+            "id": "c09-l3-fog",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "lila",
+                "reading": "lila",
+                "lemmaId": "lila"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué es eso? ¡Es morado!"
+            },
+            "grammarIds": [
+              "fragen",
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c09-l3-essence",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Essenz",
+                "reading": "Essenz",
+                "lemmaId": "essenz"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es esencia."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
+            "id": "c09-l3-tanya",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "Tanja",
+                "reading": "Tanja",
+                "lemmaId": "tanya"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Tanya!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c09-l3-roof",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Estaba sentada en el tejado del santuario, con un frasco de cristal abierto en la mano. El humo morado entraba en él como el agua en un embudo."
+            }
+          },
+          {
+            "id": "c09-l3-leaves",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Zauber",
+                "reading": "Zauber",
+                "lemmaId": "zauber"
+              },
+              {
+                "surface": "macht",
+                "reading": "macht",
+                "lemmaId": "machen"
+              },
+              {
+                "surface": "Essenz",
+                "reading": "Essenz",
+                "lemmaId": "essenz"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un hechizo hace esencia."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c09-l3-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Un hechizo deja esencia en el lugar, como el fuego deja ceniza. Se puede recoger y guardar. Pocos saben hacerlo. Tanya, sí."
+            }
+          },
+          {
+            "id": "c09-l3-want",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "möchte",
+                "reading": "möchte",
+                "lemmaId": "moechten"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quisiera esto."
+            },
+            "grammarIds": [
+              "moechten"
+            ]
+          },
+          {
+            "id": "c09-l3-use",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Warum",
+                "reading": "Warum",
+                "lemmaId": "warum"
+              },
+              {
+                "surface": "möchtest",
+                "reading": "möchtest",
+                "lemmaId": "moechten"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Essenz",
+                "reading": "Essenz",
+                "lemmaId": "essenz"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Por qué quieres la esencia?"
+            },
+            "grammarIds": [
+              "fragen",
+              "moechten"
+            ]
+          },
+          {
+            "id": "c09-l3-secret",
+            "kind": "dialogue",
+            "speaker": "tanya",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Geheimnis",
+                "reading": "Geheimnis",
+                "lemmaId": "geheimnis"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es un secreto."
+            },
+            "grammarIds": [
+              "das-ist"
+            ]
+          },
+          {
+            "id": "c09-l3-jump",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Brunhild saltó al tejado. Llegó a tiempo de atravesarla como a humo. Tanya se rio, tapó el frasco y ya no estaba."
+            }
+          },
+          {
+            "id": "c09-l3-ran",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "weg",
+                "reading": "weg",
+                "lemmaId": "weg"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Se ha ido!"
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c09-l3-pays",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "text": {
+              "es": "Lo que Tanya quiere, lo acaba pagando alguien. Siempre ha sido así."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c09-l3-q-essence",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué es el humo morado, según Tanya?"
+          },
+          "lineId": "c09-l3-essence",
+          "options": [
+            {
+              "es": "Esencia."
+            },
+            {
+              "es": "Niebla."
+            },
+            {
+              "es": "Fuego."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Das ist Essenz: «es esencia»."
+          }
+        },
+        {
+          "id": "c09-l3-q-want",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué quiere Tanya?"
+          },
+          "lineId": "c09-l3-want",
+          "options": [
+            {
+              "es": "La esencia."
+            },
+            {
+              "es": "Las monedas de Volker."
+            },
+            {
+              "es": "La espada de Aljoscha."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich möchte das: «quisiera esto», la esencia."
+          }
+        },
+        {
+          "id": "c09-l3-q-moechte",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Tanya."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "möchte",
+                "reading": "möchte",
+                "lemmaId": "moechten"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Quisiera esto."
+            },
+            "grammarIds": [
+              "moechten"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "möchte",
+            "möchten"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con ich: möchte."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch09-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Da",
+              "reading": "Da",
+              "lemmaId": "da"
+            },
+            {
+              "surface": "waren",
+              "reading": "waren",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "zwei",
+              "reading": "zwei",
+              "lemmaId": "zwei"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Había dos."
+          },
+          "grammarIds": [
+            "war-hatte"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Eine",
+              "reading": "Eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Hand",
+              "reading": "Hand",
+              "lemmaId": "hand"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "kälter",
+              "reading": "kälter",
+              "lemmaId": "kalt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Una mano estaba más fría."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "komparativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "kein",
+              "reading": "kein",
+              "lemmaId": "kein"
+            },
+            {
+              "surface": "Mensch",
+              "reading": "Mensch",
+              "lemmaId": "mensch"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Él no era una persona."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "ein-kein"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "älteste",
+              "reading": "älteste",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "Yokai",
+              "reading": "Yokai",
+              "lemmaId": "yokai"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el yōkai más antiguo de aquí."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "am",
+              "reading": "am",
+              "lemmaId": "am"
+            },
+            {
+              "surface": "stärksten",
+              "reading": "stärksten",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es el más fuerte."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "klein",
+              "reading": "klein",
+              "lemmaId": "klein"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "und",
+              "reading": "und",
+              "lemmaId": "und"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Dorf",
+              "reading": "Dorf",
+              "lemmaId": "dorf"
+            },
+            {
+              "surface": "gefunden",
+              "reading": "gefunden",
+              "lemmaId": "finden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru era pequeña, y el zorro encontró la aldea."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "perfekt-haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "netteste",
+              "reading": "netteste",
+              "lemmaId": "nett"
+            },
+            {
+              "surface": "Yokai",
+              "reading": "Yokai",
+              "lemmaId": "yokai"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el yōkai más amable."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Essenz",
+              "reading": "Essenz",
+              "lemmaId": "essenz"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "lila",
+              "reading": "lila",
+              "lemmaId": "lila"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La esencia es morada."
+          },
+          "grammarIds": [
+            "adjektive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "möchte",
+              "reading": "möchte",
+              "lemmaId": "moechten"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Essenz",
+              "reading": "Essenz",
+              "lemmaId": "essenz"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya quiere la esencia."
+          },
+          "grammarIds": [
+            "moechten"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Jetzt",
+              "reading": "Jetzt",
+              "lemmaId": "jetzt"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Essenz",
+              "reading": "Essenz",
+              "lemmaId": "essenz"
+            },
+            {
+              "surface": "in",
+              "reading": "in",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Flasche",
+              "reading": "Flasche",
+              "lemmaId": "flasche"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ahora la esencia está en el frasco."
+          },
+          "grammarIds": [
+            "wo-dativ"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "In",
+              "reading": "In",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Nacht",
+              "reading": "Nacht",
+              "lemmaId": "nacht"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "im",
+              "reading": "im",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Wald",
+              "reading": "Wald",
+              "lemmaId": "wald"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Por la noche hay un zorro en el bosque."
+          },
+          "grammarIds": [
+            "uhrzeit",
+            "wo-dativ"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Gesicht",
+              "reading": "Gesicht",
+              "lemmaId": "gesicht"
+            },
+            {
+              "surface": "von",
+              "reading": "von",
+              "lemmaId": "von"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tiene la cara de Tsuru."
+          },
+          "grammarIds": [
+            "haben",
+            "akkusativ"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c09-eval-oldest",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "älteste",
+              "reading": "älteste",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "Yokai",
+              "reading": "Yokai",
+              "lemmaId": "yokai"
+            },
+            {
+              "surface": "hier",
+              "reading": "hier",
+              "lemmaId": "hier"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "El zorro es el yōkai más antiguo de aquí."
+          },
+          "grammarIds": [
+            "superlativ"
+          ]
+        },
+        "options": [
+          {
+            "es": "El zorro es el yōkai más antiguo de aquí."
+          },
+          {
+            "es": "El zorro es más viejo que Tsuru."
+          },
+          {
+            "es": "El zorro es un yōkai joven."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Der älteste: «el más antiguo»."
+        },
+        "grammarIds": [
+          "superlativ"
+        ]
+      },
+      {
+        "id": "c09-eval-kaelter",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Eine",
+              "reading": "Eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Hand",
+              "reading": "Hand",
+              "lemmaId": "hand"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "kälter",
+              "reading": "kälter",
+              "lemmaId": "kalt"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Una mano estaba más fría."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "komparativ"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "kälter",
+          "kalt"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Comparativo: kalt → kälter."
+        },
+        "grammarIds": [
+          "komparativ"
+        ]
+      },
+      {
+        "id": "c09-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Tanja",
+              "reading": "Tanja",
+              "lemmaId": "tanya"
+            },
+            {
+              "surface": "möchte",
+              "reading": "möchte",
+              "lemmaId": "moechten"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Essenz",
+              "reading": "Essenz",
+              "lemmaId": "essenz"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tanya quiere la esencia."
+          },
+          "grammarIds": [
+            "moechten"
+          ]
+        },
+        "distractors": [
+          "flasche"
+        ],
+        "feedback": {
+          "es": "Möchte en segundo lugar y lo que quiere detrás, en acusativo."
+        },
+        "grammarIds": [
+          "moechten"
+        ]
+      },
+      {
+        "id": "c09-eval-kind",
+        "kind": "choice",
+        "prompt": {
+          "es": "Según Tsuru, ¿cómo es el zorro?"
+        },
+        "lineId": "c09-l2-kind",
+        "options": [
+          {
+            "es": "El yōkai más amable."
+          },
+          {
+            "es": "El yōkai más malo."
+          },
+          {
+            "es": "Un yōkai como los demás."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Der netteste Yokai: «el yōkai más amable»."
+        },
+        "grammarIds": [
+          "superlativ"
+        ]
+      },
+      {
+        "id": "c09-eval-face",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué descubrimos al final?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Er",
+              "reading": "Er",
+              "lemmaId": "er"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "das",
+              "reading": "das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Gesicht",
+              "reading": "Gesicht",
+              "lemmaId": "gesicht"
+            },
+            {
+              "surface": "von",
+              "reading": "von",
+              "lemmaId": "von"
+            },
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tiene la cara de Tsuru."
+          },
+          "grammarIds": [
+            "haben",
+            "akkusativ"
+          ]
+        },
+        "options": [
+          {
+            "es": "Que el zorro tiene la cara de Tsuru."
+          },
+          {
+            "es": "Que Tsuru está en el bosque."
+          },
+          {
+            "es": "Que Tanya tiene un zorro."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Das Gesicht von Tsuru: «la cara de Tsuru»."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      }
+    ]
+  }
+}

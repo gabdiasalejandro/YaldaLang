@@ -1,0 +1,2394 @@
+{
+  "id": "fantasy-de-c08",
+  "title": {
+    "es": "El pueblo de la niebla"
+  },
+  "cover": "/stories/fantasy/covers/ch08.webp",
+  "recap": [
+    {
+      "id": "c08-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Das",
+          "reading": "Das",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Schiff",
+          "reading": "Schiff",
+          "lemmaId": "schiff"
+        },
+        {
+          "surface": "ist",
+          "reading": "ist",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "nach",
+          "reading": "nach",
+          "lemmaId": "nach"
+        },
+        {
+          "surface": "Akitsu",
+          "reading": "Akitsu",
+          "lemmaId": "akitsu"
+        },
+        {
+          "surface": "gefahren",
+          "reading": "gefahren",
+          "lemmaId": "fahren"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El barco fue a Akitsu."
+      },
+      "grammarIds": [
+        "von-bis",
+        "perfekt-sein"
+      ]
+    },
+    {
+      "id": "c08-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Tsuru",
+          "reading": "Tsuru",
+          "lemmaId": "tsuru"
+        },
+        {
+          "surface": "hat",
+          "reading": "hat",
+          "lemmaId": "haben"
+        },
+        {
+          "surface": "das",
+          "reading": "das",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Dorf",
+          "reading": "Dorf",
+          "lemmaId": "dorf"
+        },
+        {
+          "surface": "gefunden",
+          "reading": "gefunden",
+          "lemmaId": "finden"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Tsuru encontró la aldea."
+      },
+      "grammarIds": [
+        "perfekt-haben"
+      ]
+    },
+    {
+      "id": "c08-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Tsuru nos guio por la montaña sin una sola duda, como quien vuelve a casa. Nadie le preguntó por qué conocía el camino. Debimos hacerlo."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c08-l1",
+      "unit": "a1-23",
+      "title": {
+        "es": "El sello partido"
+      },
+      "prep": {
+        "grammar": [
+          "wo-dativ"
+        ],
+        "vocab": [
+          "vor",
+          "hinter",
+          "auf",
+          "tor",
+          "schrein",
+          "stein",
+          "dach"
+        ],
+        "cards": [
+          "vor",
+          "hinter",
+          "auf",
+          "tor",
+          "schrein",
+          "stein",
+          "dach"
+        ],
+        "forms": [
+          "dativ-ort"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l1-shrine-seal.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-shrine.webp",
+        "lines": [
+          {
+            "id": "c08-l1-fog",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "En Akitsu la niebla no se levanta: se queda. Subimos al pueblo por terrazas de arroz y, más arriba, por una escalera de piedra cubierta de musgo."
+            }
+          },
+          {
+            "id": "c08-l1-shrine",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Hier",
+                "reading": "Hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Schrein",
+                "reading": "Schrein",
+                "lemmaId": "schrein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aquí está el santuario."
+            },
+            "grammarIds": [
+              "artikel"
+            ]
+          },
+          {
+            "id": "c08-l1-mark",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Vor",
+                "reading": "Vor",
+                "lemmaId": "vor"
+              },
+              {
+                "surface": "dem",
+                "reading": "dem",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Tor",
+                "reading": "Tor",
+                "lemmaId": "tor"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Delante del torii hay un signo!"
+            },
+            "grammarIds": [
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "c08-l1-circle",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El círculo roto de siete puntas, quemado en la piedra, delante del arco rojo. Igual que bajo el río de Mikula."
+            }
+          },
+          {
+            "id": "c08-l1-inside",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Im",
+                "reading": "Im",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "Schrein",
+                "reading": "Schrein",
+                "lemmaId": "schrein"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Stein",
+                "reading": "Stein",
+                "lemmaId": "stein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dentro del santuario hay una piedra."
+            },
+            "grammarIds": [
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "c08-l1-broke",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Stein",
+                "reading": "Stein",
+                "lemmaId": "stein"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gebrochen",
+                "reading": "gebrochen",
+                "lemmaId": "brechen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La piedra se ha partido."
+            },
+            "grammarIds": [
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "c08-l1-seal",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Era un sello."
+            },
+            "grammarIds": [
+              "war-hatte"
+            ]
+          },
+          {
+            "id": "c08-l1-came",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gebrochen",
+                "reading": "gebrochen",
+                "lemmaId": "brechen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Und",
+                "reading": "Und",
+                "lemmaId": "und"
+              },
+              {
+                "surface": "jetzt",
+                "reading": "jetzt",
+                "lemmaId": "jetzt"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El sello se ha roto. ¿Y ahora?"
+            },
+            "grammarIds": [
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "c08-l1-gone",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "gegangen",
+                "reading": "gegangen",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Se ha ido."
+            },
+            "grammarIds": [
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "c08-l1-rule",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Un sello roto deja escapar lo que contenía. Siempre. Por eso nadie rompe uno por curiosidad. Y este no se había roto solo: alguien lo había partido a golpes."
+            }
+          },
+          {
+            "id": "c08-l1-what",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "im",
+                "reading": "im",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "Stein",
+                "reading": "Stein",
+                "lemmaId": "stein"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué había en la piedra?"
+            },
+            "grammarIds": [
+              "fragen",
+              "war-hatte",
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "c08-l1-dunno",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "hier",
+                "reading": "hier",
+                "lemmaId": "hier"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No está aquí."
+            },
+            "grammarIds": [
+              "nicht"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l1-q-mark",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Dónde está el signo?"
+          },
+          "lineId": "c08-l1-mark",
+          "options": [
+            {
+              "es": "Delante del torii."
+            },
+            {
+              "es": "Detrás del santuario."
+            },
+            {
+              "es": "Sobre el tejado."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Vor dem Tor: «delante del torii»."
+          }
+        },
+        {
+          "id": "c08-l1-q-stone",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le ha pasado a la piedra del santuario?"
+          },
+          "lineId": "c08-l1-broke",
+          "options": [
+            {
+              "es": "Se ha partido."
+            },
+            {
+              "es": "Ha desaparecido."
+            },
+            {
+              "es": "Se ha vuelto morada."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Der Stein ist gebrochen: «la piedra se ha partido»."
+          }
+        },
+        {
+          "id": "c08-l1-q-im",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Volker."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Im",
+                "reading": "Im",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "Schrein",
+                "reading": "Schrein",
+                "lemmaId": "schrein"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Stein",
+                "reading": "Stein",
+                "lemmaId": "stein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Dentro del santuario hay una piedra."
+            },
+            "grammarIds": [
+              "wo-dativ"
+            ]
+          },
+          "blank": 0,
+          "options": [
+            "Im",
+            "Am"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "In + dem = im: im Schrein."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c08-l2",
+      "unit": "a1-24",
+      "title": {
+        "es": "El puente"
+      },
+      "prep": {
+        "grammar": [
+          "imperativ-du"
+        ],
+        "vocab": [
+          "weg",
+          "her",
+          "schwach",
+          "oder"
+        ],
+        "cards": [
+          "weg",
+          "her",
+          "schwach",
+          "oder"
+        ],
+        "forms": [
+          "imperativ-du"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l2-bridge-duel.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-wooden-bridge.webp",
+        "lines": [
+          {
+            "id": "c08-l2-bridge",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "El único camino al otro lado del barranco era un puente de madera. En medio, apoyado en la barandilla, nos esperaba un chico de nuestra edad. Espada de Akitsu, mirada aburrida. Y en la guarda, grabado, un círculo roto con siete puntas."
+            }
+          },
+          {
+            "id": "c08-l2-oi",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "da",
+                "reading": "da",
+                "lemmaId": "da"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Tú, ahí!"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l2-me",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Yo?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l2-you",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Komm",
+                "reading": "Komm",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "her",
+                "reading": "her",
+                "lemmaId": "her"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, tú. Ven aquí."
+            },
+            "grammarIds": [
+              "imperativ-du"
+            ]
+          },
+          {
+            "id": "c08-l2-katana",
+            "kind": "dialogue",
+            "speaker": "volker",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Auf",
+                "reading": "Auf",
+                "lemmaId": "auf"
+              },
+              {
+                "surface": "dem",
+                "reading": "dem",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡La espada! ¡En la espada está el signo!"
+            },
+            "grammarIds": [
+              "wo-dativ"
+            ]
+          },
+          {
+            "id": "c08-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Soy Raikō."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c08-l2-choose",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Geh",
+                "reading": "Geh",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "weg",
+                "reading": "weg",
+                "lemmaId": "weg"
+              },
+              {
+                "surface": "oder",
+                "reading": "oder",
+                "lemmaId": "oder"
+              },
+              {
+                "surface": "kämpf",
+                "reading": "kämpf",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Vete o pelea!"
+            },
+            "grammarIds": [
+              "imperativ-du"
+            ]
+          },
+          {
+            "id": "c08-l2-fight",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "kämpfe",
+                "reading": "kämpfe",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Peleo!"
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c08-l2-fast",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Fue rápido. Demasiado. Aljoscha atacó dos veces y las dos veces cortó aire. Raikō ni siquiera desenvainó del todo: un golpe con la vaina en la muñeca, otro en las costillas, y Aljoscha estaba en el suelo del puente."
+            }
+          },
+          {
+            "id": "c08-l2-still",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "text": {
+              "es": "Brunhild me miró. Volker me miró. Yo no me moví."
+            }
+          },
+          {
+            "id": "c08-l2-weak",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "schwach",
+                "reading": "schwach",
+                "lemmaId": "schwach"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Eres débil."
+            },
+            "grammarIds": [
+              "adjektive"
+            ]
+          },
+          {
+            "id": "c08-l2-dislike",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Schwach",
+                "reading": "Schwach",
+                "lemmaId": "schwach"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "mag",
+                "reading": "mag",
+                "lemmaId": "moegen"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Débil! Eso no me gusta."
+            },
+            "grammarIds": [
+              "moegen-gern"
+            ]
+          },
+          {
+            "id": "c08-l2-sign",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "für",
+                "reading": "für",
+                "lemmaId": "fuer"
+              },
+              {
+                "surface": "ein",
+                "reading": "ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué clase de signo es ese?"
+            },
+            "grammarIds": [
+              "wie-ist"
+            ]
+          },
+          {
+            "id": "c08-l2-nope",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Geh",
+                "reading": "Geh",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "nach",
+                "reading": "nach",
+                "lemmaId": "nach"
+              },
+              {
+                "surface": "Hause",
+                "reading": "Hause",
+                "lemmaId": "haus"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ritter",
+                "reading": "Ritter",
+                "lemmaId": "ritter"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Vete a casa, caballero."
+            },
+            "grammarIds": [
+              "imperativ-du",
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c08-l2-gone",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Se fue por el otro lado del puente, sin prisa, silbando."
+            }
+          },
+          {
+            "id": "c08-l2-why",
+            "kind": "dialogue",
+            "speaker": "brunhild",
+            "expression": "annoyed",
+            "tokens": [
+              {
+                "surface": "Kapitänin",
+                "reading": "Kapitänin",
+                "lemmaId": "kapitaenin"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "warum",
+                "reading": "warum",
+                "lemmaId": "warum"
+              },
+              {
+                "surface": "kämpfen",
+                "reading": "kämpfen",
+                "lemmaId": "kaempfen"
+              },
+              {
+                "surface": "Sie",
+                "reading": "Sie",
+                "lemmaId": "sie-formal"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Capitana, ¿por qué no lucha usted?"
+            },
+            "grammarIds": [
+              "fragen",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c08-l2-now",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Heute",
+                "reading": "Heute",
+                "lemmaId": "heute"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Hoy no."
+            },
+            "grammarIds": [
+              "nicht"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l2-q-weak",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le dice Raikō a Aljoscha después del duelo?"
+          },
+          "lineId": "c08-l2-weak",
+          "options": [
+            {
+              "es": "Que es débil."
+            },
+            {
+              "es": "Que es fuerte."
+            },
+            {
+              "es": "Que es su amigo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Du bist schwach: «eres débil»."
+          }
+        },
+        {
+          "id": "c08-l2-q-sword",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Volker en la espada de Raikō?"
+          },
+          "lineId": "c08-l2-katana",
+          "options": [
+            {
+              "es": "El signo."
+            },
+            {
+              "es": "Sangre."
+            },
+            {
+              "es": "Una moneda."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Auf dem Schwert ist das Zeichen: «en la espada está el signo»."
+          }
+        },
+        {
+          "id": "c08-l2-q-komm",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la orden de Raikō."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Komm",
+                "reading": "Komm",
+                "lemmaId": "kommen"
+              },
+              {
+                "surface": "her",
+                "reading": "her",
+                "lemmaId": "her"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí, tú. Ven aquí."
+            },
+            "grammarIds": [
+              "imperativ-du"
+            ]
+          },
+          "blank": 4,
+          "options": [
+            "Komm",
+            "Kommst"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Imperativo con du: la raíz del verbo, sin du."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c08-l3",
+      "unit": "a1-25",
+      "title": {
+        "es": "La cara del anciano"
+      },
+      "prep": {
+        "grammar": [
+          "werden"
+        ],
+        "vocab": [
+          "werden",
+          "gesicht",
+          "anders",
+          "dunkel",
+          "blass"
+        ],
+        "cards": [
+          "werden",
+          "gesicht",
+          "anders",
+          "dunkel",
+          "blass"
+        ],
+        "forms": [
+          "werden"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch08-l3-elder-face.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c08-l3-dusk",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al atardecer, el anciano del pueblo nos recibió en la plaza, con té y con prisa. Aljoscha llevaba la muñeca vendada y no hablaba."
+            }
+          },
+          {
+            "id": "c08-l3-night",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "In",
+                "reading": "In",
+                "lemmaId": "in"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": "werden",
+                "reading": "werden",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "anders",
+                "reading": "anders",
+                "lemmaId": "anders"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Por la noche, las caras cambian."
+            },
+            "grammarIds": [
+              "uhrzeit",
+              "werden"
+            ]
+          },
+          {
+            "id": "c08-l3-afraid",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Wir",
+                "reading": "Wir",
+                "lemmaId": "wir"
+              },
+              {
+                "surface": "mögen",
+                "reading": "mögen",
+                "lemmaId": "moegen"
+              },
+              {
+                "surface": "die",
+                "reading": "die",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No nos gusta la noche."
+            },
+            "grammarIds": [
+              "moegen-gern",
+              "nicht"
+            ]
+          },
+          {
+            "id": "c08-l3-dark",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "wird",
+                "reading": "wird",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": "dunkel",
+                "reading": "dunkel",
+                "lemmaId": "dunkel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Está oscureciendo."
+            },
+            "grammarIds": [
+              "werden"
+            ]
+          },
+          {
+            "id": "c08-l3-home",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "wird",
+                "reading": "wird",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": "Nacht",
+                "reading": "Nacht",
+                "lemmaId": "nacht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "gehe",
+                "reading": "gehe",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "nach",
+                "reading": "nach",
+                "lemmaId": "nach"
+              },
+              {
+                "surface": "Hause",
+                "reading": "Hause",
+                "lemmaId": "haus"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Se hace de noche. Me voy a casa."
+            },
+            "grammarIds": [
+              "werden",
+              "von-bis"
+            ]
+          },
+          {
+            "id": "c08-l3-blink",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Entonces pasó. Durante un instante, lo que dura un parpadeo, la cara del anciano no fue la suya. Fue otra, joven y pálida. Luego volvió."
+            }
+          },
+          {
+            "id": "c08-l3-face",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Gesicht",
+                "reading": "Gesicht",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "anders",
+                "reading": "anders",
+                "lemmaId": "anders"
+              },
+              {
+                "surface": "geworden",
+                "reading": "geworden",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "La cara se ha vuelto otra."
+            },
+            "grammarIds": [
+              "werden",
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "c08-l3-eh",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "Was",
+                "reading": "Was",
+                "lemmaId": "was"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Qué?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l3-what",
+            "kind": "dialogue",
+            "speaker": "elder",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Sí?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l3-no",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Nichts",
+                "reading": "Nichts",
+                "lemmaId": "nichts"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Nada."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c08-l3-white",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Tsuru",
+                "reading": "Tsuru",
+                "lemmaId": "tsuru"
+              },
+              {
+                "surface": "wird",
+                "reading": "wird",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": "blass",
+                "reading": "blass",
+                "lemmaId": "blass"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Tsuru se pone pálida."
+            },
+            "grammarIds": [
+              "werden"
+            ]
+          },
+          {
+            "id": "c08-l3-words",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esa noche Tsuru no dijo nada más. Yo tampoco. A veces, lo que uno ve necesita una noche entera para convertirse en palabras."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c08-l3-q-face",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ve Tsuru?"
+          },
+          "lineId": "c08-l3-face",
+          "options": [
+            {
+              "es": "Que la cara del anciano cambia."
+            },
+            {
+              "es": "Que el anciano se va."
+            },
+            {
+              "es": "Que Raikō vuelve."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Das Gesicht ist anders geworden: «la cara se ha vuelto otra»."
+          }
+        },
+        {
+          "id": "c08-l3-q-wird",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "wird",
+                "reading": "wird",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": "dunkel",
+                "reading": "dunkel",
+                "lemmaId": "dunkel"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Está oscureciendo."
+            },
+            "grammarIds": [
+              "werden"
+            ]
+          },
+          "blank": 1,
+          "options": [
+            "wird",
+            "werden"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con es, werden es wird."
+          }
+        },
+        {
+          "id": "c08-l3-q-night",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué pasa por la noche, según el anciano?"
+          },
+          "lineId": "c08-l3-night",
+          "options": [
+            {
+              "es": "Las caras cambian."
+            },
+            {
+              "es": "Llega un barco."
+            },
+            {
+              "es": "Hace mucho frío."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Die Gesichter werden anders: «las caras cambian»."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch08-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Vor",
+              "reading": "Vor",
+              "lemmaId": "vor"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Tor",
+              "reading": "Tor",
+              "lemmaId": "tor"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Zeichen",
+              "reading": "Zeichen",
+              "lemmaId": "zeichen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Delante del torii había un signo."
+          },
+          "grammarIds": [
+            "wo-dativ",
+            "war-hatte"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Der",
+              "reading": "Der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Stein",
+              "reading": "Stein",
+              "lemmaId": "stein"
+            },
+            {
+              "surface": "im",
+              "reading": "im",
+              "lemmaId": "in"
+            },
+            {
+              "surface": "Schrein",
+              "reading": "Schrein",
+              "lemmaId": "schrein"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "gebrochen",
+              "reading": "gebrochen",
+              "lemmaId": "brechen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La piedra del santuario se ha partido."
+          },
+          "grammarIds": [
+            "wo-dativ",
+            "perfekt-sein"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Auf",
+              "reading": "Auf",
+              "lemmaId": "auf"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Brücke",
+              "reading": "Brücke",
+              "lemmaId": "bruecke"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "En el puente estaba Raikō."
+          },
+          "grammarIds": [
+            "wo-dativ",
+            "war-hatte"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "schwach",
+              "reading": "schwach",
+              "lemmaId": "schwach"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha fue débil."
+          },
+          "grammarIds": [
+            "war-hatte",
+            "adjektive"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Geh",
+              "reading": "Geh",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "weg",
+              "reading": "weg",
+              "lemmaId": "weg"
+            },
+            {
+              "surface": "oder",
+              "reading": "oder",
+              "lemmaId": "oder"
+            },
+            {
+              "surface": "kämpf",
+              "reading": "kämpf",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vete o pelea!"
+          },
+          "grammarIds": [
+            "imperativ-du"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": "geworden",
+              "reading": "geworden",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Ha oscurecido."
+          },
+          "grammarIds": [
+            "werden",
+            "perfekt-sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Das",
+              "reading": "Das",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Gesicht",
+              "reading": "Gesicht",
+              "lemmaId": "gesicht"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "anders",
+              "reading": "anders",
+              "lemmaId": "anders"
+            },
+            {
+              "surface": "geworden",
+              "reading": "geworden",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La cara se ha vuelto otra."
+          },
+          "grammarIds": [
+            "werden",
+            "perfekt-sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Tsuru",
+              "reading": "Tsuru",
+              "lemmaId": "tsuru"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "blass",
+              "reading": "blass",
+              "lemmaId": "blass"
+            },
+            {
+              "surface": "geworden",
+              "reading": "geworden",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Tsuru se ha puesto pálida."
+          },
+          "grammarIds": [
+            "werden",
+            "perfekt-sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Und",
+              "reading": "Und",
+              "lemmaId": "und"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "?",
+              "reading": "?",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "wird",
+              "reading": "wird",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": "stark",
+              "reading": "stark",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¿Y Aljoscha? Aljoscha se hará fuerte."
+          },
+          "grammarIds": [
+            "werden"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c08-eval-where",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Dónde estaba el signo?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Vor",
+              "reading": "Vor",
+              "lemmaId": "vor"
+            },
+            {
+              "surface": "dem",
+              "reading": "dem",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Tor",
+              "reading": "Tor",
+              "lemmaId": "tor"
+            },
+            {
+              "surface": "war",
+              "reading": "war",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "ein",
+              "reading": "ein",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "Zeichen",
+              "reading": "Zeichen",
+              "lemmaId": "zeichen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Delante del torii había un signo."
+          },
+          "grammarIds": [
+            "wo-dativ",
+            "war-hatte"
+          ]
+        },
+        "options": [
+          {
+            "es": "Delante del torii."
+          },
+          {
+            "es": "Detrás del torii."
+          },
+          {
+            "es": "Sobre el puente."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Vor dem Tor: «delante del torii»."
+        },
+        "grammarIds": [
+          "wo-dativ"
+        ]
+      },
+      {
+        "id": "c08-eval-geh",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Geh",
+              "reading": "Geh",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "weg",
+              "reading": "weg",
+              "lemmaId": "weg"
+            },
+            {
+              "surface": "oder",
+              "reading": "oder",
+              "lemmaId": "oder"
+            },
+            {
+              "surface": "kämpf",
+              "reading": "kämpf",
+              "lemmaId": "kaempfen"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡Vete o pelea!"
+          },
+          "grammarIds": [
+            "imperativ-du"
+          ]
+        },
+        "blank": 0,
+        "options": [
+          "Geh",
+          "Gehst"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Imperativo con du: Geh, sin -st."
+        },
+        "grammarIds": [
+          "imperativ-du"
+        ]
+      },
+      {
+        "id": "c08-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "wird",
+              "reading": "wird",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": "dunkel",
+              "reading": "dunkel",
+              "lemmaId": "dunkel"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Está oscureciendo."
+          },
+          "grammarIds": [
+            "werden"
+          ]
+        },
+        "distractors": [
+          "anders"
+        ],
+        "feedback": {
+          "es": "Es + wird + adjetivo: algo cambia."
+        },
+        "grammarIds": [
+          "werden"
+        ]
+      },
+      {
+        "id": "c08-eval-tsuru",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué dijo Tsuru en la plaza?"
+        },
+        "lineId": "c08-l3-face",
+        "options": [
+          {
+            "es": "Que la cara del anciano se volvió otra."
+          },
+          {
+            "es": "Que el anciano era fuerte."
+          },
+          {
+            "es": "Que quería volver a casa."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Das Gesicht ist anders geworden: «la cara se ha vuelto otra»."
+        },
+        "grammarIds": [
+          "werden"
+        ]
+      }
+    ]
+  }
+}
