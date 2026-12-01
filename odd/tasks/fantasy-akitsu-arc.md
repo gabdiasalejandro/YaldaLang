@@ -52,3 +52,4 @@ Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm
 - L17: fix1 done (B1, B2, translation advisories); commit pending audio for ja c14-l2-ran (generated in T9a's final pnpm audio run).
 - L18: T9b done (lore 02 ja/de, 5 sections, 19 lines each, images kings-cover/01-05). Committed without arte.md: arte.md mixes our lore rows with the user's image integrations (rows → Integrada) from another tool; awaiting the user before committing it.
 - L19: open UX choice from T9a: a word tap opens the bubble only (no seek); seeking from a word via «Escuchar desde aquí». Alternative: tap word = bubble + seek.
+- L20: story-mode verifier: no blockers (S7, S8 PASS). Fixed advisory 1 (sentence focusable + hint) ; pnpm check OK 221. Remaining advisories: ja lore02 お守りは命を取った nuance, minor ja/de parity additions.
