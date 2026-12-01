@@ -28,8 +28,8 @@ Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm
 - T8 [S4,S6] delegated — de chapters 11–15. done (pnpm content strict OK)
 - T10 [S4] delegated — neutral words in shared ja grammar/vocab examples; 駅/電気/写真 removed from fantasy preps. done (tokyo lines unchanged; Risk item 3, validator covers both stories)
 - T9 [S5] unblocked (L13) — split into T9a and T9b.
-- T9a [S7] delegated (writer reason: parallel with T9b, disjoint surfaces) — story-mode lore reader + section audio. running
-- T9b [S8] delegated (parallel) — lore 02 content ja+de + images. running
+- T9a [S7] delegated — story-mode lore reader + section audio. done 1d83538 (pnpm check 221 tests OK; pnpm content strict OK; test:offline fails only on undrawn fantasy covers ERR_FAILED). Risk: item 3 (shared ReadingText) → verifier running
+- T9b [S8] delegated — lore 02 ja+de. done 990afc1 (arte.md rows uncommitted, see L18)
 
 ## Log
 
@@ -47,3 +47,8 @@ Branch: feat/remake-v2. Delivery: work-unit commits (ask-on-risk). Runner: `pnpm
 - L12 (user): "lo que no me gusta es el formato, que sean como un montón de oraciones que vas reproduciendo, y la ui de la historia, no sé qué otra propuesta tienes para que se sienta como estar leyendo un pequeño cuento con audio más continuo y que se de clic para ver palabras de forma individual y no la traducción completa"
 - L13 (user): story-mode proposal → "Sí, con escape (Recommended)".
 - L14: pnpm check OK after T8 (211 tests, build OK). Independent feature verifier launched over 6951f10..3476544.
+- L15: Independent verifier (6951f10..3476544): S3, S4 pass; S5 pass except B1; S2 partial (B2); S6 pass with language advisories. Blockers: B1 ja ch14 closing 「切ったら、勝った」 reads as fact (contradicts arc) + unnatural たら+past in l2; B2 stale de question feedback/options (ch03, ch04). One correction batch launched (fix1) incl. translation-only advisories. Remaining advisories for the user: de naturalness («um drei Uhr nachts», «Es ist weg», «gehört der Fuchs dir», «annehmen»), ja ambiguity (長老…冷たい, 顔が白く→青く), ja/de parity details (sign hour, ch06 l2 title), ch15 rumor told by Vasilisa not a villager, Kuzu shares Tsuru's voice also in ch13/15, de-male-3 shared by 4 characters (non-commercial base).
+- L16: Untracked files appeared from another tool ("image_gen integrado"): apps/web/public/stories/fantasy/characters/{berendei,court-mage,elder,raiko}-neutral.webp, docs/stories/fantasy/imagegen-akitsu.json, and an arte.md modification. Not ours; left untouched.
+- L17: fix1 done (B1, B2, translation advisories); commit pending audio for ja c14-l2-ran (generated in T9a's final pnpm audio run).
+- L18: T9b done (lore 02 ja/de, 5 sections, 19 lines each, images kings-cover/01-05). Committed without arte.md: arte.md mixes our lore rows with the user's image integrations (rows → Integrada) from another tool; awaiting the user before committing it.
+- L19: open UX choice from T9a: a word tap opens the bubble only (no seek); seeking from a word via «Escuchar desde aquí». Alternative: tap word = bubble + seek.
