@@ -1,0 +1,2262 @@
+{
+  "id": "fantasy-de-c12",
+  "title": {
+    "es": "El sello roto"
+  },
+  "cover": "/stories/fantasy/covers/ch12.webp",
+  "recap": [
+    {
+      "id": "c12-recap-1",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Der",
+          "reading": "Der",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Fuchs",
+          "reading": "Fuchs",
+          "lemmaId": "fuchs"
+        },
+        {
+          "surface": "war",
+          "reading": "war",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "verletzt",
+          "reading": "verletzt",
+          "lemmaId": "verletzen"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        },
+        {
+          "surface": "Er",
+          "reading": "Er",
+          "lemmaId": "er"
+        },
+        {
+          "surface": "ist",
+          "reading": "ist",
+          "lemmaId": "sein"
+        },
+        {
+          "surface": "verschwunden",
+          "reading": "verschwunden",
+          "lemmaId": "verschwinden"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "El zorro estaba herido. Desapareció."
+      },
+      "grammarIds": [
+        "war-hatte",
+        "perfekt-sein"
+      ]
+    },
+    {
+      "id": "c12-recap-2",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "tokens": [
+        {
+          "surface": "Raiko",
+          "reading": "Raiko",
+          "lemmaId": "raiko"
+        },
+        {
+          "surface": "will",
+          "reading": "will",
+          "lemmaId": "wollen"
+        },
+        {
+          "surface": "den",
+          "reading": "den",
+          "lemmaId": "der"
+        },
+        {
+          "surface": "Fuchs",
+          "reading": "Fuchs",
+          "lemmaId": "fuchs"
+        },
+        {
+          "surface": ".",
+          "reading": ".",
+          "lemmaId": "punct"
+        }
+      ],
+      "translation": {
+        "es": "Raikō quiere al zorro."
+      },
+      "grammarIds": [
+        "wollen"
+      ]
+    },
+    {
+      "id": "c12-recap-3",
+      "kind": "narration",
+      "speaker": "vasilisa",
+      "text": {
+        "es": "Raikō dijo que el zorro era «nuestro». Suyo y de alguien más. Esa noche, Aljoscha no habló con nadie."
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fantasy-de-c12-l1",
+      "unit": "a1-33",
+      "title": {
+        "es": "No vayas solo"
+      },
+      "prep": {
+        "grammar": [
+          "imperativ-nicht"
+        ],
+        "vocab": [
+          "angst",
+          "vergessen",
+          "morgen",
+          "toeten",
+          "sterben"
+        ],
+        "cards": [
+          "angst",
+          "vergessen",
+          "morgen",
+          "toeten",
+          "sterben"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l1-alone.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-village-terraces.webp",
+        "lines": [
+          {
+            "id": "c12-l1-dawn",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al amanecer, Aljoscha ya tenía la espada a la espalda. No me pidió permiso. Esta vez no."
+            }
+          },
+          {
+            "id": "c12-l1-morning",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "tokens": [
+              {
+                "surface": "Es",
+                "reading": "Es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "Morgen",
+                "reading": "Morgen",
+                "lemmaId": "morgen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Es de mañana."
+            },
+            "grammarIds": [
+              "sein"
+            ]
+          },
+          {
+            "id": "c12-l1-alone",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "geh",
+                "reading": "geh",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "allein",
+                "reading": "allein",
+                "lemmaId": "allein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, no vayas solo."
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          {
+            "id": "c12-l1-go",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "gehe",
+                "reading": "gehe",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": "tötet",
+                "reading": "tötet",
+                "lemmaId": "toeten"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Voy. ¡Raikō va a matar al zorro!"
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c12-l1-die",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "stirb",
+                "reading": "stirb",
+                "lemmaId": "sterben"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, ¡no te mueras!"
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          {
+            "id": "c12-l1-fine",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "grin",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "sterbe",
+                "reading": "sterbe",
+                "lemmaId": "sterben"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Hab",
+                "reading": "Hab",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "keine",
+                "reading": "keine",
+                "lemmaId": "kein"
+              },
+              {
+                "surface": "Angst",
+                "reading": "Angst",
+                "lemmaId": "angst"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No voy a morir. ¡No tengas miedo!"
+            },
+            "grammarIds": [
+              "nicht",
+              "imperativ-nicht"
+            ]
+          },
+          {
+            "id": "c12-l1-strong",
+            "kind": "dialogue",
+            "speaker": "vasilisa",
+            "expression": "stern",
+            "tokens": [
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "stark",
+                "reading": "stark",
+                "lemmaId": "stark"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Vergiss",
+                "reading": "Vergiss",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Raikō es fuerte. No lo olvides."
+            },
+            "grammarIds": [
+              "adjektive",
+              "imperativ-nicht"
+            ]
+          },
+          {
+            "id": "c12-l1-me",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "bin",
+                "reading": "bin",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "auch",
+                "reading": "auch",
+                "lemmaId": "auch"
+              },
+              {
+                "surface": "stärker",
+                "reading": "stärker",
+                "lemmaId": "stark"
+              },
+              {
+                "surface": "geworden",
+                "reading": "geworden",
+                "lemmaId": "werden"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Yo también me he hecho más fuerte."
+            },
+            "grammarIds": [
+              "komparativ",
+              "werden",
+              "perfekt-sein"
+            ]
+          },
+          {
+            "id": "c12-l1-let",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Podría haberlo detenido. Lo habría desarmado antes de que llegara a la puerta. No lo hice. Hay cosas que solo se aprenden perdiendo."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l1-q-alone",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pide Vasilisa a Aljoscha?"
+          },
+          "lineId": "c12-l1-alone",
+          "options": [
+            {
+              "es": "Que no vaya solo."
+            },
+            {
+              "es": "Que vaya solo."
+            },
+            {
+              "es": "Que se quede en la cama."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Geh nicht allein: «no vayas solo»."
+          }
+        },
+        {
+          "id": "c12-l1-q-die",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué le pide Tsuru?"
+          },
+          "lineId": "c12-l1-die",
+          "options": [
+            {
+              "es": "Que no se muera."
+            },
+            {
+              "es": "Que mate a Raikō."
+            },
+            {
+              "es": "Que no tenga miedo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Stirb nicht: «no te mueras»."
+          }
+        },
+        {
+          "id": "c12-l1-q-nicht",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la frase de Vasilisa."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "geh",
+                "reading": "geh",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "allein",
+                "reading": "allein",
+                "lemmaId": "allein"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Aljoscha, no vayas solo."
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          "blank": 3,
+          "options": [
+            "nicht",
+            "kein"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Imperativo + nicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c12-l2",
+      "unit": "a1-34",
+      "title": {
+        "es": "Sin cortesía"
+      },
+      "prep": {
+        "grammar": [
+          "du-sie"
+        ],
+        "vocab": [
+          "ihr-formal",
+          "meister",
+          "brauchen",
+          "name",
+          "alle",
+          "kraft",
+          "zu"
+        ],
+        "cards": [
+          "ihr-formal",
+          "meister",
+          "brauchen",
+          "name",
+          "alle",
+          "kraft",
+          "zu"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l2-second-duel.webp",
+        "background": "/stories/fantasy/backgrounds/akitsu-wooden-bridge.webp",
+        "lines": [
+          {
+            "id": "c12-l2-wait",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Raikō lo esperaba en el camino de cedros, junto al puente, sentado en una piedra, como si tuviera todo el día. Lo que sigue me lo contó Aljoscha después."
+            }
+          },
+          {
+            "id": "c12-l2-body",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Wie",
+                "reading": "Wie",
+                "lemmaId": "wie"
+              },
+              {
+                "surface": "geht",
+                "reading": "geht",
+                "lemmaId": "gehen"
+              },
+              {
+                "surface": "es",
+                "reading": "es",
+                "lemmaId": "es"
+              },
+              {
+                "surface": "dir",
+                "reading": "dir",
+                "lemmaId": "dir"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Eres tú? ¿Qué tal estás?"
+            },
+            "grammarIds": [
+              "du-sie",
+              "fragen"
+            ]
+          },
+          {
+            "id": "c12-l2-fine",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Gut",
+                "reading": "Gut",
+                "lemmaId": "gut"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Bien."
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c12-l2-name",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "deinen",
+                "reading": "deinen",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Namen",
+                "reading": "Namen",
+                "lemmaId": "name"
+              },
+              {
+                "surface": "vergessen",
+                "reading": "vergessen",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "He olvidado tu nombre."
+            },
+            "grammarIds": [
+              "du-sie",
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "c12-l2-remember",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Aljoscha",
+                "reading": "Aljoscha",
+                "lemmaId": "aljoscha"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Vergiss",
+                "reading": "Vergiss",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": "!",
+                "reading": "!",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¡Aljoscha! ¡No lo olvides!"
+            },
+            "grammarIds": [
+              "imperativ-nicht"
+            ]
+          },
+          {
+            "id": "c12-l2-duel",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Esta vez Aljoscha aguantó. Diez golpes, veinte. Raikō dejó de sonreír un momento. Luego empezó a hablar mientras peleaba, como quien charla del tiempo."
+            }
+          },
+          {
+            "id": "c12-l2-master",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Mein",
+                "reading": "Mein",
+                "lemmaId": "mein"
+              },
+              {
+                "surface": "Meister",
+                "reading": "Meister",
+                "lemmaId": "meister"
+              },
+              {
+                "surface": "braucht",
+                "reading": "braucht",
+                "lemmaId": "brauchen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Mi maestro necesita al zorro."
+            },
+            "grammarIds": [
+              "possessiv",
+              "akkusativ"
+            ]
+          },
+          {
+            "id": "c12-l2-faces",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": "kann",
+                "reading": "kann",
+                "lemmaId": "koennen"
+              },
+              {
+                "surface": "alle",
+                "reading": "alle",
+                "lemmaId": "alle"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "nehmen",
+                "reading": "nehmen",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El zorro puede tomar todas las caras."
+            },
+            "grammarIds": [
+              "koennen-bitte"
+            ]
+          },
+          {
+            "id": "c12-l2-enter",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Y con la cara de cualquiera, dijo, se entra donde uno quiera. Lo dijo sin bajar la espada."
+            }
+          },
+          {
+            "id": "c12-l2-kings",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "expression": "smirk",
+            "tokens": [
+              {
+                "surface": "Mit",
+                "reading": "Mit",
+                "lemmaId": "mit"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Kraft",
+                "reading": "Kraft",
+                "lemmaId": "kraft"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "alten",
+                "reading": "alten",
+                "lemmaId": "alt"
+              },
+              {
+                "surface": "Könige",
+                "reading": "Könige",
+                "lemmaId": "koenig"
+              },
+              {
+                "surface": "besiege",
+                "reading": "besiege",
+                "lemmaId": "besiegen"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "alle",
+                "reading": "alle",
+                "lemmaId": "alle"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Con la fuerza de los reyes antiguos, venceré a todos."
+            },
+            "grammarIds": [
+              "verben-praesens"
+            ]
+          },
+          {
+            "id": "c12-l2-knees",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Al final, Aljoscha estaba otra vez de rodillas. Raikō le apoyó el filo en el cuello… y lo retiró."
+            }
+          },
+          {
+            "id": "c12-l2-kill",
+            "kind": "dialogue",
+            "speaker": "raiko",
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "töte",
+                "reading": "töte",
+                "lemmaId": "toeten"
+              },
+              {
+                "surface": "dich",
+                "reading": "dich",
+                "lemmaId": "dich"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Du",
+                "reading": "Du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "bist",
+                "reading": "bist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "zu",
+                "reading": "zu",
+                "lemmaId": "zu"
+              },
+              {
+                "surface": "schwach",
+                "reading": "schwach",
+                "lemmaId": "schwach"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "No te mato. Eres demasiado débil."
+            },
+            "grammarIds": [
+              "nicht",
+              "adjektive"
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l2-q-master",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué necesita el maestro de Raikō?"
+          },
+          "lineId": "c12-l2-master",
+          "options": [
+            {
+              "es": "Al zorro."
+            },
+            {
+              "es": "A Aljoscha."
+            },
+            {
+              "es": "A Tanya."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Mein Meister braucht den Fuchs: «mi maestro necesita al zorro»."
+          }
+        },
+        {
+          "id": "c12-l2-q-name",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué ha olvidado Raikō?"
+          },
+          "lineId": "c12-l2-name",
+          "options": [
+            {
+              "es": "El nombre de Aljoscha."
+            },
+            {
+              "es": "El camino."
+            },
+            {
+              "es": "El signo."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Ich habe deinen Namen vergessen: «he olvidado tu nombre»."
+          }
+        },
+        {
+          "id": "c12-l2-q-du",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Raikō tutea a Aljoscha. Completa su frase."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "deinen",
+                "reading": "deinen",
+                "lemmaId": "dein"
+              },
+              {
+                "surface": "Namen",
+                "reading": "Namen",
+                "lemmaId": "name"
+              },
+              {
+                "surface": "vergessen",
+                "reading": "vergessen",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "He olvidado tu nombre."
+            },
+            "grammarIds": [
+              "du-sie",
+              "perfekt-haben"
+            ]
+          },
+          "blank": 2,
+          "options": [
+            "deinen",
+            "Ihren"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Con du: dein. Ihr es el posesivo de Sie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fantasy-de-c12-l3",
+      "unit": "a2-03",
+      "title": {
+        "es": "Lo que sabemos"
+      },
+      "prep": {
+        "grammar": [
+          "relativsatz"
+        ],
+        "vocab": [
+          "mann",
+          "frau",
+          "retten",
+          "boese",
+          "nebel",
+          "liegen",
+          "verlieren",
+          "wieder",
+          "geschichte"
+        ],
+        "cards": [
+          "mann",
+          "frau",
+          "retten",
+          "boese",
+          "nebel",
+          "liegen",
+          "verlieren",
+          "wieder",
+          "geschichte"
+        ],
+        "forms": [
+          "relativpronomen"
+        ]
+      },
+      "scene": {
+        "panel": "/stories/fantasy/panels/ch12-l3-tsuru-finds.webp",
+        "background": "/stories/fantasy/backgrounds/campfire-night.webp",
+        "lines": [
+          {
+            "id": "c12-l3-found",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru lo encontró sentado contra un cedro, con la cara llena de tierra. No le preguntó nada. Se sentó a su lado."
+            }
+          },
+          {
+            "id": "c12-l3-lost",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "sad",
+            "tokens": [
+              {
+                "surface": "Hast",
+                "reading": "Hast",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "du",
+                "reading": "du",
+                "lemmaId": "du"
+              },
+              {
+                "surface": "verloren",
+                "reading": "verloren",
+                "lemmaId": "verlieren"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Perdiste?"
+            },
+            "grammarIds": [
+              "perfekt-haben",
+              "fragen"
+            ]
+          },
+          {
+            "id": "c12-l3-yes",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "hurt",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Ich",
+                "reading": "Ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "habe",
+                "reading": "habe",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "verloren",
+                "reading": "verloren",
+                "lemmaId": "verlieren"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Perdí."
+            },
+            "grammarIds": [
+              "perfekt-haben"
+            ]
+          },
+          {
+            "id": "c12-l3-draw",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Tsuru cogió un palo y empezó a dibujar en la tierra: un círculo roto, un zorro. Como cuando anota en su cuaderno. Siguieron hablando de vuelta en el campamento, junto al fuego."
+            }
+          },
+          {
+            "id": "c12-l3-who",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mann",
+                "reading": "Mann",
+                "lemmaId": "mann"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "gebrochen",
+                "reading": "gebrochen",
+                "lemmaId": "brechen"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es el hombre que rompió el sello?"
+            },
+            "grammarIds": [
+              "relativsatz",
+              "fragen"
+            ]
+          },
+          {
+            "id": "c12-l3-raiko",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Auf",
+                "reading": "Auf",
+                "lemmaId": "auf"
+              },
+              {
+                "surface": "dem",
+                "reading": "dem",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "war",
+                "reading": "war",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Raikō. En la espada estaba el signo."
+            },
+            "grammarIds": [
+              "wo-dativ",
+              "war-hatte"
+            ]
+          },
+          {
+            "id": "c12-l3-sword",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "curious",
+            "tokens": [
+              {
+                "surface": "Ein",
+                "reading": "Ein",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Schwert",
+                "reading": "Schwert",
+                "lemmaId": "schwert"
+              },
+              {
+                "surface": "mit",
+                "reading": "mit",
+                "lemmaId": "mit"
+              },
+              {
+                "surface": "dem",
+                "reading": "dem",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Zeichen",
+                "reading": "Zeichen",
+                "lemmaId": "zeichen"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Una espada con el signo?"
+            },
+            "grammarIds": []
+          },
+          {
+            "id": "c12-l3-remember",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Ja",
+                "reading": "Ja",
+                "lemmaId": "ja"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "Das",
+                "reading": "Das",
+                "lemmaId": "das"
+              },
+              {
+                "surface": "vergesse",
+                "reading": "vergesse",
+                "lemmaId": "vergessen"
+              },
+              {
+                "surface": "ich",
+                "reading": "ich",
+                "lemmaId": "ich"
+              },
+              {
+                "surface": "nicht",
+                "reading": "nicht",
+                "lemmaId": "nicht"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Sí. Eso no lo olvido."
+            },
+            "grammarIds": [
+              "nicht"
+            ]
+          },
+          {
+            "id": "c12-l3-want",
+            "kind": "dialogue",
+            "speaker": "tsuru",
+            "expression": "determined",
+            "tokens": [
+              {
+                "surface": "Der",
+                "reading": "Der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Meister",
+                "reading": "Meister",
+                "lemmaId": "meister"
+              },
+              {
+                "surface": "von",
+                "reading": "von",
+                "lemmaId": "von"
+              },
+              {
+                "surface": "Raiko",
+                "reading": "Raiko",
+                "lemmaId": "raiko"
+              },
+              {
+                "surface": "braucht",
+                "reading": "braucht",
+                "lemmaId": "brauchen"
+              },
+              {
+                "surface": "den",
+                "reading": "den",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "nimmt",
+                "reading": "nimmt",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "El maestro de Raikō necesita al zorro que se lleva caras."
+            },
+            "grammarIds": [
+              "relativsatz"
+            ]
+          },
+          {
+            "id": "c12-l3-power",
+            "kind": "dialogue",
+            "speaker": "aljoscha",
+            "tokens": [
+              {
+                "surface": "Einen",
+                "reading": "Einen",
+                "lemmaId": "ein"
+              },
+              {
+                "surface": "Fuchs",
+                "reading": "Fuchs",
+                "lemmaId": "fuchs"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "alle",
+                "reading": "alle",
+                "lemmaId": "alle"
+              },
+              {
+                "surface": "Gesichter",
+                "reading": "Gesichter",
+                "lemmaId": "gesicht"
+              },
+              {
+                "surface": "nehmen",
+                "reading": "nehmen",
+                "lemmaId": "nehmen"
+              },
+              {
+                "surface": "kann",
+                "reading": "kann",
+                "lemmaId": "koennen"
+              },
+              {
+                "surface": ".",
+                "reading": ".",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "Un zorro que puede tomar todas las caras."
+            },
+            "grammarIds": [
+              "relativsatz",
+              "koennen-bitte"
+            ]
+          },
+          {
+            "id": "c12-l3-throne",
+            "kind": "narration",
+            "speaker": "vasilisa",
+            "text": {
+              "es": "Ninguno de los dos dijo lo obvio: con una cara así, se puede entrar hasta en la sala del trono."
+            }
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "c12-l3-q-who",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Quién rompió el sello?"
+          },
+          "lineId": "c12-l3-raiko",
+          "options": [
+            {
+              "es": "Raikō."
+            },
+            {
+              "es": "Tanya."
+            },
+            {
+              "es": "El zorro."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Auf dem Schwert war das Zeichen: «en la espada estaba el signo»."
+          }
+        },
+        {
+          "id": "c12-l3-q-want",
+          "kind": "choice",
+          "prompt": {
+            "es": "¿Qué necesita el maestro de Raikō?"
+          },
+          "lineId": "c12-l3-want",
+          "options": [
+            {
+              "es": "Al zorro que se lleva caras."
+            },
+            {
+              "es": "A Tsuru."
+            },
+            {
+              "es": "Una espada."
+            }
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Den Fuchs, der Gesichter nimmt: «al zorro que se lleva caras»."
+          }
+        },
+        {
+          "id": "c12-l3-q-der",
+          "kind": "cloze",
+          "prompt": {
+            "es": "Completa la pregunta de Tsuru."
+          },
+          "sentence": {
+            "tokens": [
+              {
+                "surface": "Wer",
+                "reading": "Wer",
+                "lemmaId": "wer"
+              },
+              {
+                "surface": "ist",
+                "reading": "ist",
+                "lemmaId": "sein"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Mann",
+                "reading": "Mann",
+                "lemmaId": "mann"
+              },
+              {
+                "surface": ",",
+                "reading": ",",
+                "lemmaId": "punct"
+              },
+              {
+                "surface": "der",
+                "reading": "der",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "das",
+                "reading": "das",
+                "lemmaId": "der"
+              },
+              {
+                "surface": "Siegel",
+                "reading": "Siegel",
+                "lemmaId": "siegel"
+              },
+              {
+                "surface": "gebrochen",
+                "reading": "gebrochen",
+                "lemmaId": "brechen"
+              },
+              {
+                "surface": "hat",
+                "reading": "hat",
+                "lemmaId": "haben"
+              },
+              {
+                "surface": "?",
+                "reading": "?",
+                "lemmaId": "punct"
+              }
+            ],
+            "translation": {
+              "es": "¿Quién es el hombre que rompió el sello?"
+            },
+            "grammarIds": [
+              "relativsatz",
+              "fragen"
+            ]
+          },
+          "blank": 5,
+          "options": [
+            "der",
+            "den"
+          ],
+          "answer": 0,
+          "feedback": {
+            "es": "Der Mann → der: aquí el relativo es el sujeto."
+          }
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "panel": "/stories/fantasy/panels/ch12-closing.webp",
+    "prose": [
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "hat",
+              "reading": "hat",
+              "lemmaId": "haben"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "wieder",
+              "reading": "wieder",
+              "lemmaId": "wieder"
+            },
+            {
+              "surface": "besiegt",
+              "reading": "besiegt",
+              "lemmaId": "besiegen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō volvió a vencer a Aljoscha."
+          },
+          "grammarIds": [
+            "perfekt-haben"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Aber",
+              "reading": "Aber",
+              "lemmaId": "aber"
+            },
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "stärker",
+              "reading": "stärker",
+              "lemmaId": "stark"
+            },
+            {
+              "surface": "geworden",
+              "reading": "geworden",
+              "lemmaId": "werden"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Pero Aljoscha se ha hecho más fuerte."
+          },
+          "grammarIds": [
+            "komparativ",
+            "werden",
+            "perfekt-sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Raiko",
+              "reading": "Raiko",
+              "lemmaId": "raiko"
+            },
+            {
+              "surface": "will",
+              "reading": "will",
+              "lemmaId": "wollen"
+            },
+            {
+              "surface": "die",
+              "reading": "die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Kraft",
+              "reading": "Kraft",
+              "lemmaId": "kraft"
+            },
+            {
+              "surface": "der",
+              "reading": "der",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "alten",
+              "reading": "alten",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "Könige",
+              "reading": "Könige",
+              "lemmaId": "koenig"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Raikō quiere la fuerza de los reyes antiguos."
+          },
+          "grammarIds": [
+            "wollen"
+          ]
+        }
+      ],
+      [
+        {
+          "tokens": [
+            {
+              "surface": "Es",
+              "reading": "Es",
+              "lemmaId": "es"
+            },
+            {
+              "surface": "ist",
+              "reading": "ist",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "Nacht",
+              "reading": "Nacht",
+              "lemmaId": "nacht"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "Alle",
+              "reading": "Alle",
+              "lemmaId": "alle"
+            },
+            {
+              "surface": "sind",
+              "reading": "sind",
+              "lemmaId": "sein"
+            },
+            {
+              "surface": "zusammen",
+              "reading": "zusammen",
+              "lemmaId": "zusammen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Es de noche. Están todos juntos."
+          },
+          "grammarIds": [
+            "sein"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Kapitänin",
+              "reading": "Kapitänin",
+              "lemmaId": "kapitaenin"
+            },
+            {
+              "surface": "will",
+              "reading": "will",
+              "lemmaId": "wollen"
+            },
+            {
+              "surface": "eine",
+              "reading": "eine",
+              "lemmaId": "ein"
+            },
+            {
+              "surface": "alte",
+              "reading": "alte",
+              "lemmaId": "alt"
+            },
+            {
+              "surface": "Geschichte",
+              "reading": "Geschichte",
+              "lemmaId": "geschichte"
+            },
+            {
+              "surface": "erzählen",
+              "reading": "erzählen",
+              "lemmaId": "erzaehlen"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La capitana quiere contar una historia antigua."
+          },
+          "grammarIds": [
+            "wollen"
+          ]
+        },
+        {
+          "tokens": [
+            {
+              "surface": "Die",
+              "reading": "Die",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Geschichte",
+              "reading": "Geschichte",
+              "lemmaId": "geschichte"
+            },
+            {
+              "surface": "von",
+              "reading": "von",
+              "lemmaId": "von"
+            },
+            {
+              "surface": "zwei",
+              "reading": "zwei",
+              "lemmaId": "zwei"
+            },
+            {
+              "surface": "Königen",
+              "reading": "Königen",
+              "lemmaId": "koenig"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "La historia de dos reyes."
+          },
+          "grammarIds": [
+            "plural-zahlen"
+          ]
+        }
+      ]
+    ],
+    "evaluation": [
+      {
+        "id": "c12-eval-alone",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué significa la frase?"
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Geh",
+              "reading": "Geh",
+              "lemmaId": "gehen"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "allein",
+              "reading": "allein",
+              "lemmaId": "allein"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "¡No vayas solo!"
+          },
+          "grammarIds": [
+            "imperativ-nicht"
+          ]
+        },
+        "options": [
+          {
+            "es": "¡No vayas solo!"
+          },
+          {
+            "es": "¡Ve solo!"
+          },
+          {
+            "es": "¡No vengas!"
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Geh nicht allein: «no vayas solo»."
+        },
+        "grammarIds": [
+          "imperativ-nicht"
+        ]
+      },
+      {
+        "id": "c12-eval-die",
+        "kind": "cloze",
+        "prompt": {
+          "es": "Completa la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Aljoscha",
+              "reading": "Aljoscha",
+              "lemmaId": "aljoscha"
+            },
+            {
+              "surface": ",",
+              "reading": ",",
+              "lemmaId": "punct"
+            },
+            {
+              "surface": "stirb",
+              "reading": "stirb",
+              "lemmaId": "sterben"
+            },
+            {
+              "surface": "nicht",
+              "reading": "nicht",
+              "lemmaId": "nicht"
+            },
+            {
+              "surface": "!",
+              "reading": "!",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Aljoscha, ¡no te mueras!"
+          },
+          "grammarIds": [
+            "imperativ-nicht"
+          ]
+        },
+        "blank": 3,
+        "options": [
+          "nicht",
+          "kein"
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Imperativo + nicht."
+        },
+        "grammarIds": [
+          "imperativ-nicht"
+        ]
+      },
+      {
+        "id": "c12-eval-build",
+        "kind": "build",
+        "prompt": {
+          "es": "Ordena la frase."
+        },
+        "sentence": {
+          "tokens": [
+            {
+              "surface": "Mein",
+              "reading": "Mein",
+              "lemmaId": "mein"
+            },
+            {
+              "surface": "Meister",
+              "reading": "Meister",
+              "lemmaId": "meister"
+            },
+            {
+              "surface": "braucht",
+              "reading": "braucht",
+              "lemmaId": "brauchen"
+            },
+            {
+              "surface": "den",
+              "reading": "den",
+              "lemmaId": "der"
+            },
+            {
+              "surface": "Fuchs",
+              "reading": "Fuchs",
+              "lemmaId": "fuchs"
+            },
+            {
+              "surface": ".",
+              "reading": ".",
+              "lemmaId": "punct"
+            }
+          ],
+          "translation": {
+            "es": "Mi maestro necesita al zorro."
+          },
+          "grammarIds": [
+            "possessiv",
+            "akkusativ"
+          ]
+        },
+        "distractors": [
+          "ihr-formal"
+        ],
+        "feedback": {
+          "es": "El verbo va en segundo lugar."
+        },
+        "grammarIds": [
+          "possessiv"
+        ]
+      },
+      {
+        "id": "c12-eval-name",
+        "kind": "choice",
+        "prompt": {
+          "es": "¿Qué le dice Raikō a Aljoscha, tuteándolo?"
+        },
+        "lineId": "c12-l2-name",
+        "options": [
+          {
+            "es": "Que ha olvidado su nombre."
+          },
+          {
+            "es": "Que es muy fuerte."
+          },
+          {
+            "es": "Que se vaya a casa."
+          }
+        ],
+        "answer": 0,
+        "feedback": {
+          "es": "Deinen Namen: «tu nombre», con du."
+        },
+        "grammarIds": [
+          "du-sie"
+        ]
+      }
+    ]
+  }
+}

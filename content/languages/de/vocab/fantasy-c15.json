@@ -1,0 +1,399 @@
+[
+  {
+    "id": "selbst",
+    "surface": "selbst",
+    "reading": "selbst",
+    "meaning": {
+      "es": "yo mismo, tú misma… (en persona)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "mache",
+            "reading": "mache",
+            "lemmaId": "machen"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "selbst",
+            "reading": "selbst",
+            "lemmaId": "selbst"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Lo hago yo mismo."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sein-poss",
+    "surface": "sein",
+    "reading": "sein",
+    "meaning": {
+      "es": "su (de él)"
+    },
+    "forms": [
+      {
+        "surface": "seine",
+        "reading": "seine"
+      },
+      {
+        "surface": "seinem",
+        "reading": "seinem"
+      },
+      {
+        "surface": "seinen",
+        "reading": "seinen"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "schläft",
+            "reading": "schläft",
+            "lemmaId": "schlafen"
+          },
+          {
+            "surface": "mit",
+            "reading": "mit",
+            "lemmaId": "mit"
+          },
+          {
+            "surface": "seinem",
+            "reading": "seinem",
+            "lemmaId": "sein-poss"
+          },
+          {
+            "surface": "eigenen",
+            "reading": "eigenen",
+            "lemmaId": "eigen"
+          },
+          {
+            "surface": "Gesicht",
+            "reading": "Gesicht",
+            "lemmaId": "gesicht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El zorro duerme con su propia cara."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eigen",
+    "surface": "eigen",
+    "reading": "eigen",
+    "meaning": {
+      "es": "propio, propia"
+    },
+    "forms": [
+      {
+        "surface": "eigenen",
+        "reading": "eigenen"
+      },
+      {
+        "surface": "eigenes",
+        "reading": "eigenes"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "mein",
+            "reading": "mein",
+            "lemmaId": "mein"
+          },
+          {
+            "surface": "eigenes",
+            "reading": "eigenes",
+            "lemmaId": "eigen"
+          },
+          {
+            "surface": "Schwert",
+            "reading": "Schwert",
+            "lemmaId": "schwert"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Esta es mi propia espada."
+        },
+        "grammarIds": [
+          "possessiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geruecht",
+    "surface": "Gerücht",
+    "reading": "Gerücht",
+    "meaning": {
+      "es": "rumor"
+    },
+    "forms": [
+      {
+        "surface": "Gerüchte",
+        "reading": "Gerüchte"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "ein",
+            "reading": "ein",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Gerücht",
+            "reading": "Gerücht",
+            "lemmaId": "geruecht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Es un rumor."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "n",
+      "plural": "Gerüchte"
+    }
+  },
+  {
+    "id": "frage",
+    "surface": "Frage",
+    "reading": "Frage",
+    "meaning": {
+      "es": "pregunta"
+    },
+    "forms": [
+      {
+        "surface": "Fragen",
+        "reading": "Fragen"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "habe",
+            "reading": "habe",
+            "lemmaId": "haben"
+          },
+          {
+            "surface": "eine",
+            "reading": "eine",
+            "lemmaId": "ein"
+          },
+          {
+            "surface": "Frage",
+            "reading": "Frage",
+            "lemmaId": "frage"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tengo una pregunta."
+        },
+        "grammarIds": [
+          "haben"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "f",
+      "plural": "Fragen"
+    }
+  },
+  {
+    "id": "wissen",
+    "surface": "wissen",
+    "reading": "wissen",
+    "meaning": {
+      "es": "saber"
+    },
+    "forms": [
+      {
+        "surface": "weiß",
+        "reading": "weiß"
+      },
+      {
+        "surface": "weißt",
+        "reading": "weißt"
+      },
+      {
+        "surface": "wusste",
+        "reading": "wusste"
+      },
+      {
+        "surface": "gewusst",
+        "reading": "gewusst"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "weiß",
+            "reading": "weiß",
+            "lemmaId": "wissen"
+          },
+          {
+            "surface": "das",
+            "reading": "das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "nicht",
+            "reading": "nicht",
+            "lemmaId": "nicht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "No lo sé."
+        },
+        "grammarIds": [
+          "nicht"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schon",
+    "surface": "schon",
+    "reading": "schon",
+    "meaning": {
+      "es": "ya"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Raiko",
+            "reading": "Raiko",
+            "lemmaId": "raiko"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "schon",
+            "reading": "schon",
+            "lemmaId": "schon"
+          },
+          {
+            "surface": "da",
+            "reading": "da",
+            "lemmaId": "da"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Raikō ya está ahí."
+        },
+        "grammarIds": [
+          "sein"
+        ]
+      }
+    ]
+  }
+]

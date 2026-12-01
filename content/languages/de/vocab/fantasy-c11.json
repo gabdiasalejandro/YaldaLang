@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vertrauen",
+    "surface": "vertrauen",
+    "reading": "vertrauen",
+    "meaning": {
+      "es": "confiar (en)"
+    },
+    "forms": [
+      {
+        "surface": "vertraue",
+        "reading": "vertraue"
+      },
+      {
+        "surface": "vertraust",
+        "reading": "vertraust"
+      },
+      {
+        "surface": "vertraut",
+        "reading": "vertraut"
+      },
+      {
+        "surface": "Vertrau",
+        "reading": "Vertrau"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "vertraue",
+            "reading": "vertraue",
+            "lemmaId": "vertrauen"
+          },
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Confío en Tsuru."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "erzaehlen",
+    "surface": "erzählen",
+    "reading": "erzählen",
+    "meaning": {
+      "es": "contar (algo que pasó)"
+    },
+    "forms": [
+      {
+        "surface": "erzähle",
+        "reading": "erzähle"
+      },
+      {
+        "surface": "erzählst",
+        "reading": "erzählst"
+      },
+      {
+        "surface": "erzählt",
+        "reading": "erzählt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Aljoscha",
+            "reading": "Aljoscha",
+            "lemmaId": "aljoscha"
+          },
+          {
+            "surface": "erzählt",
+            "reading": "erzählt",
+            "lemmaId": "erzaehlen"
+          },
+          {
+            "surface": "viel",
+            "reading": "viel",
+            "lemmaId": "viel"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Aljoscha cuenta mucho."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "licht",
+    "surface": "Licht",
+    "reading": "Licht",
+    "meaning": {
+      "es": "luz"
+    },
+    "forms": [
+      {
+        "surface": "Lichter",
+        "reading": "Lichter"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Im",
+            "reading": "Im",
+            "lemmaId": "in"
+          },
+          {
+            "surface": "Schrein",
+            "reading": "Schrein",
+            "lemmaId": "schrein"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "kein",
+            "reading": "kein",
+            "lemmaId": "kein"
+          },
+          {
+            "surface": "Licht",
+            "reading": "Licht",
+            "lemmaId": "licht"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "En el santuario no hay luz."
+        },
+        "grammarIds": [
+          "wo-dativ",
+          "ein-kein"
+        ]
+      }
+    ],
+    "extra": {
+      "gender": "n",
+      "plural": "Lichter"
+    }
+  },
+  {
+    "id": "unser",
+    "surface": "unser",
+    "reading": "unser",
+    "meaning": {
+      "es": "nuestro, nuestra"
+    },
+    "forms": [
+      {
+        "surface": "unsere",
+        "reading": "unsere"
+      },
+      {
+        "surface": "Unser",
+        "reading": "Unser"
+      },
+      {
+        "surface": "Unsere",
+        "reading": "Unsere"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Das",
+            "reading": "Das",
+            "lemmaId": "das"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "unser",
+            "reading": "unser",
+            "lemmaId": "unser"
+          },
+          {
+            "surface": "Schiff",
+            "reading": "Schiff",
+            "lemmaId": "schiff"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Este es nuestro barco."
+        },
+        "grammarIds": [
+          "das-ist"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zurueck",
+    "surface": "zurück",
+    "reading": "zurück",
+    "meaning": {
+      "es": "de vuelta, atrás"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Komm",
+            "reading": "Komm",
+            "lemmaId": "kommen"
+          },
+          {
+            "surface": "zurück",
+            "reading": "zurück",
+            "lemmaId": "zurueck"
+          },
+          {
+            "surface": "!",
+            "reading": "!",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "¡Vuelve!"
+        },
+        "grammarIds": [
+          "imperativ-du"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verletzen",
+    "surface": "verletzen",
+    "reading": "verletzen",
+    "meaning": {
+      "es": "herir (verletzt: herido)"
+    },
+    "forms": [
+      {
+        "surface": "verletze",
+        "reading": "verletze"
+      },
+      {
+        "surface": "verletzt",
+        "reading": "verletzt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Der",
+            "reading": "Der",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Fuchs",
+            "reading": "Fuchs",
+            "lemmaId": "fuchs"
+          },
+          {
+            "surface": "ist",
+            "reading": "ist",
+            "lemmaId": "sein"
+          },
+          {
+            "surface": "verletzt",
+            "reading": "verletzt",
+            "lemmaId": "verletzen"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "El zorro está herido."
+        },
+        "grammarIds": [
+          "adjektive"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heilen",
+    "surface": "heilen",
+    "reading": "heilen",
+    "meaning": {
+      "es": "curar"
+    },
+    "forms": [
+      {
+        "surface": "heile",
+        "reading": "heile"
+      },
+      {
+        "surface": "heilst",
+        "reading": "heilst"
+      },
+      {
+        "surface": "heilt",
+        "reading": "heilt"
+      },
+      {
+        "surface": "geheilt",
+        "reading": "geheilt"
+      }
+    ],
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Tsuru",
+            "reading": "Tsuru",
+            "lemmaId": "tsuru"
+          },
+          {
+            "surface": "heilt",
+            "reading": "heilt",
+            "lemmaId": "heilen"
+          },
+          {
+            "surface": "den",
+            "reading": "den",
+            "lemmaId": "der"
+          },
+          {
+            "surface": "Ritter",
+            "reading": "Ritter",
+            "lemmaId": "ritter"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Tsuru cura al caballero."
+        },
+        "grammarIds": [
+          "akkusativ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dich",
+    "surface": "dich",
+    "reading": "dich",
+    "meaning": {
+      "es": "te, a ti (acusativo)"
+    },
+    "examples": [
+      {
+        "tokens": [
+          {
+            "surface": "Ich",
+            "reading": "Ich",
+            "lemmaId": "ich"
+          },
+          {
+            "surface": "sehe",
+            "reading": "sehe",
+            "lemmaId": "sehen"
+          },
+          {
+            "surface": "dich",
+            "reading": "dich",
+            "lemmaId": "dich"
+          },
+          {
+            "surface": ".",
+            "reading": ".",
+            "lemmaId": "punct"
+          }
+        ],
+        "translation": {
+          "es": "Te veo."
+        },
+        "grammarIds": [
+          "verben-praesens"
+        ]
+      }
+    ]
+  }
+]
